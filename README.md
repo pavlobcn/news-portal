@@ -1,8 +1,19 @@
-# News for 2026-11-28 15:05
+# News for 2026-11-28 21:20
 
 Previous day: [2026-11-27](./data/2026-11-27.md)
 
 ## ua.korrespondent.net
+21:10 [Двоє підлітків важкопоранені через атаку на Синельникове](https://ua.korrespondent.net/ukraine/4932871-dvoie-pidlitkiv-vazhkoporaneni-cherez-ataku-na-synelnykove)<br>
+20:27 [Україна замовила у Швеції радари на 450 млн євро](https://ua.korrespondent.net/world/4932865-ukraina-zamovyla-u-shvetsii-radary-na-450-mln-yevro)<br>
+19:49 [Росіяни вдарили по зерновому складу на Одещині](https://ua.korrespondent.net/ukraine/4932863-rosiiany-vdaryly-po-zernovomu-skladu-na-odeschyni)<br>
+19:26 [Укренерго визначилось з графіками на 29 листопада](https://ua.korrespondent.net/ukraine/4932861-ukrenerho-vyznachylos-z-hrafikamy-na-29-lystopada)<br>
+18:54 [У Кременчуці є загиблі через атаку "шахеда"](https://ua.korrespondent.net/ukraine/4932857-u-kremenchutsi-ye-zahybli-cherez-ataku-shakheda)<br>
+18:29 [В Бердянську потрапили під удар командири Рубікону](https://ua.korrespondent.net/ukraine/4932855-v-berdiansku-potrapyly-pid-udar-komandyry-rubikonu)<br>
+17:31 [Уражено експортне серце Росії - Генштаб](https://ua.korrespondent.net/ukraine/4932845-urazheno-eksportne-sertse-rosii-henshtab)<br>
+17:04 [США спростували заяву Ірану щодо "відбитих" танкерів](https://ua.korrespondent.net/world/4932841-ssha-sprostuvaly-zaiavu-iranu-schodo-vidbytykh-tankeriv)<br>
+16:42 ["Шахеди" продовжують атакувати Київ, є жертви](https://ua.korrespondent.net/city/kiev/4932836-shakhedy-prodovzhuuit-atakuvaty-kyiv-ye-zhertvy)<br>
+16:14 [SEVILLA SALES SUMMIT SL поставляє сонячні панелі та інвертори для України](https://ua.korrespondent.net/business/4932832-SEVILLA-SALES-SUMMIT-SL-postavliaie-soniachni-paneli-ta-invertory-dlia-ukrainy)<br>
+15:24 [Командир взводу ЗСУ отримав вирок через втрату десятків дронів](https://ua.korrespondent.net/ukraine/4932825-komandyr-vzvodu-zsu-otrymav-vyrok-cherez-vtratu-desiatkiv-droniv)<br>
 14:40 [В Австрії знову затримали двох українців за підозрою у шпигунстві](https://ua.korrespondent.net/world/4932819-v-avstrii-znovu-zatrymaly-dvokh-ukraintsiv-za-pidozroui-u-shpyhunstvi)<br>
 13:39 [Кубок NBA: відомі учасники чвертьфіналів](https://ua.korrespondent.net/sport/basketball/4932809-kubok-NBA-vidomi-uchasnyky-chvertfinaliv)<br>
 13:26 [Державі повернули Жовтневий палац у Києві](https://ua.korrespondent.net/city/kiev/4932800-derzhavi-povernuly-zhovtnevyi-palats-u-kyievi)<br>
@@ -32,6 +43,8 @@ Previous day: [2026-11-27](./data/2026-11-27.md)
 00:52 [США атакували судно в Оманській затоці, яке намагалося прорвати блокаду](https://ua.korrespondent.net/world/4932727-ssha-atakuvaly-sudno-v-omanskii-zatotsi-yake-namahalosia-prorvaty-blokadu)<br>
 
 ## as.com
+20:23 [Así están las Ventanas: ocho equipos clasificados para el Mundial](https://as.com/baloncesto/mas_baloncesto/asi-estan-las-ventanas-ocho-equipos-clasificados-para-el-mundial-f202611-n/)<br>
+17:42 [Giannis Antetokounmpo lamenta la derrota de Grecia: “Teníamos que haber ganado”](https://as.com/baloncesto/mas_baloncesto/giannis-antetokounmpo-lamenta-la-derrota-de-grecia-teniamos-que-haber-ganado-f202611-n/)<br>
 13:59 [Doncic, más desquiciado que nunca: una trifulca con un aficionado y 12 triples fallados](https://as.com/videos/asi-desquicio-wembanyama-a-doncic-12-triples-fallados-y-trifulca-final-con-un-aficionado-de-los-spurs-f202611-v/)<br>
 12:27 [“El Madrid me daba más dinero que el Barça, llamé a mi representante y le dije que no”](https://as.com/baloncesto/acb/el-madrid-me-daba-mas-dinero-que-el-barca-llame-a-mi-representante-y-le-dije-que-no-f202611-n/)<br>
 10:34 [Andrés Feliz acaricia el Mundial](https://as.com/baloncesto/mas_baloncesto/andres-feliz-acaricia-el-mundial-f202611-n/)<br>
@@ -39,6 +52,15 @@ Previous day: [2026-11-27](./data/2026-11-27.md)
 05:27 [Control de esfuerzos en la Selección](https://as.com/baloncesto/mas_baloncesto/control-de-esfuerzos-en-la-seleccion-f202611-n/)<br>
 
 ## www.elperiodico.com
+20:20 [Las fuerzas de seguridad alertan de que cada tres días sale un narcosubmarino hacia Europa](https://www.elperiodico.com/es/internacional/20261128/fuerzas-seguridad-cada-tres-dias-narcosubmarino-europa-136966812)<br>
+20:14 [Un terremoto de magnitud 5 sacude Los Ángeles](https://www.elperiodico.com/es/internacional/20261128/terremoto-los-angeles-magnitud-5-danos-136966121)<br>
+17:00 [Quedar con tus amigos para limpiar la casa: la curiosa costumbre sueca que convierte las tareas domésticas en un plan social](https://www.elperiodico.com/es/vida-y-estilo/20261128/limpiar-casa-amigos-metodo-staddag-suecia-bienestar-dv-126708588)<br>
+16:47 [La Seguridad Social permite aumentar un 20% la pensión de incapacidad permanente a partir de los 55 años](https://www.elperiodico.com/es/economia/20261128/seguridad-social-permite-aumentar-20-por-ciento-pension-incapacidad-permanente-mayores-55-anos-136960879)<br>
+16:00 [Drones, sirenas y balas de goma: Catalunya estudia nuevas medidas para ahuyentar a los lobos del ganado](https://www.elperiodico.com/es/sociedad/20261128/drones-sirenas-balas-de-goma-metodos-ahuyentar-lobos-ganado-cataluna-136891876)<br>
+16:00 [Más de 400.000 hogares se enfrentan a multas de hasta 10.000 euros si no digitalizan sus contadores de agua caliente antes de enero: "Vamos contra reloj"](https://www.elperiodico.com/es/sociedad/20261128/hogares-multas-digitalizar-contadores-agua-caliente-enero-contra-reloj-136744391)<br>
+16:00 [Una noche para Disfrutar con Emma Vilarasau y el doctor catalán que hubiera sido un gran político](https://www.elperiodico.com/es/opinion/20261128/barcelona-catala-catalana-any-emma-vilarasau-disfrutar-premios-136935587)<br>
+16:00 ["El administrador no nos ha dicho nada": la actualización de los contadores de agua caliente pilla en fuera de juego a los vecinos](https://www.elperiodico.com/es/sociedad/20261128/administrador-cambio-contadores-agua-caliente-fuera-juego-vecinos-136746804)<br>
+16:00 [Catalunya cambia la gestión de los ataques de lobos y osos: Agricultura asumirá las indemnizaciones y las ayudas a partir de 2027](https://www.elperiodico.com/es/sociedad/20261128/gestion-ataques-oso-lobo-cataluna-dependera-conselleria-agricultura-136878098)<br>
 14:55 [Muere en Xàtiva a los 48 años Francisco Domínguez, conocido empresario, exconcejal del PP y destacado fallero](https://www.elperiodico.com/es/economia/20261128/muere-francisco-dominguez-48-anos-empresario-exconcejal-pp-136959105)<br>
 14:45 [Géiser en la calle Muntaner: las obras de la L8 en Barcelona provocan una gran fuga que ha dejado sin agua a varias fincas](https://www.elperiodico.com/es/barcelona/20261128/fuga-agua-calle-muntaner-barcelona-obras-l8-136958634)<br>
 14:30 [Casi la mitad de los pensionistas en España cobran menos del salario mínimo](https://www.elperiodico.com/es/economia/20261128/pensionistas-espana-pensiones-salario-minimo-136958656)<br>
@@ -73,6 +95,7 @@ Previous day: [2026-11-27](./data/2026-11-27.md)
 06:01 [Crónica desde Chongqing, la ciudad de moda en TikTok que un día fue capital de China](https://www.elperiodico.com/es/internacional/20261128/cronica-chongqing-ciudad-moda-tiktok-capital-china-136949996)<br>
 06:01 [Un simulador de drones para combatir las nuevas amenazas del mundo](https://www.elperiodico.com/es/economia/20261128/simulador-drones-combatir-nuevas-amenazas-136949958)<br>
 06:01 [Los sueldos competitivos y el talento en Alicante atraen a las grandes firmas](https://www.elperiodico.com/es/economia/20261128/sueldos-competitivos-talento-alicante-atraen-136949956)<br>
+06:00 [El videojuego GTA VI, demasiado políticamente correcto para unos y demasiado peligroso para otros](https://www.elperiodico.com/es/videos/videojuegos/gta-vi-politicamente-correcto-peligroso/136877699.shtml)<br>
 04:50 [Más allá del punto G: ¿qué es el punto A y el punto C y qué papel tienen en el placer femenino?](https://www.elperiodico.com/es/salud/20261128/punto-g-a-c-placer-femenino-orgasmo-136949761)<br>
 04:50 [Las escritoras lo han ganado todo este otoño](https://www.elperiodico.com/es/ocio-y-cultura/libros/20261128/escritoras-han-ganado-otono-136829416)<br>
 04:50 [Gioconda Belli: "Estamos exilados de la realidad que conocíamos"](https://www.elperiodico.com/es/ocio-y-cultura/libros/20261128/gioconda-belli-entrevista-premio-fil-feria-guadalajara-136678040)<br>
