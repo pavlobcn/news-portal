@@ -1,8 +1,9 @@
-# News for 2026-11-28 21:20
+# News for 2026-11-28 22:42
 
 Previous day: [2026-11-27](./data/2026-11-27.md)
 
 ## ua.korrespondent.net
+21:45 [Генштаб зафіксував затишшя на п'яти напрямках](https://ua.korrespondent.net/ukraine/4932877-henshtab-zafiksuvav-zatyshshia-na-piaty-napriamkakh)<br>
 21:10 [Двоє підлітків важкопоранені через атаку на Синельникове](https://ua.korrespondent.net/ukraine/4932871-dvoie-pidlitkiv-vazhkoporaneni-cherez-ataku-na-synelnykove)<br>
 20:27 [Україна замовила у Швеції радари на 450 млн євро](https://ua.korrespondent.net/world/4932865-ukraina-zamovyla-u-shvetsii-radary-na-450-mln-yevro)<br>
 19:49 [Росіяни вдарили по зерновому складу на Одещині](https://ua.korrespondent.net/ukraine/4932863-rosiiany-vdaryly-po-zernovomu-skladu-na-odeschyni)<br>

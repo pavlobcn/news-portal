@@ -1,5 +1,77 @@
 [
   {
+    "title": "Прем'єр Канади порівняв злочини Путіна та Сталіна",
+    "link": "https://ua.korrespondent.net/world/worldabus/4932881-premier-kanady-porivniav-zlochyny-putina-ta-stalina",
+    "pubDate": "2026-11-28 22:31:00",
+    "category": "Огляд преси",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4659161.jpg\">Диктатор РФ продовжує злочинну \"спадщину\" Сталіна, наголосив Марк Карні з нагоди Дня пам'яті жертв Голодомору.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Dime tu ocupación y te diré a quien votas en las elecciones: esto es lo que eligen los pensionistas, agricultores, estudiantes, policías...",
+    "link": "https://www.elperiodico.com/es/politica/20261128/dime-ocupacion-dire-votas-elecciones-generales-29n-pensionistas-agricultores-estudiantes-policias-136969099",
+    "pubDate": "2026-11-28 22:27:25",
+    "category": "",
+    "description": "<h2>El PSOE encuentra entre los jubilados y los desempleados sus principales caladeros de votos, mientras que Vox lidera la intención de voto entre las fuerzas de seguridad y varias profesiones de la clase trabajadora. El PP, por su parte, obtiene su mejor resultado entre los directivos y los agricultores y Frente Amplio, en los profesionales vinculados a la ciencia y al trabajo intelectual</h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Athletic denuncia insultos racistas hacia Iñaki y Nico Williams en La Rosaleda",
+    "link": "https://www.elperiodico.com/es/deportes/20261128/athletic-denuncia-insultos-racistas-inaki-136968719",
+    "pubDate": "2026-11-28 22:21:13",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/deportes/20261128/malaga-athletic-resultado-resumen-136964162\">El Athletic hace valer una buena primera parte para vencer a un Málaga que no sale de la crisis (3-4)</a></h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "В аеропорту Будапешта знайшли 70 кг марихуани у валізах",
+    "link": "https://ua.korrespondent.net/world/4932879-v-aeroportu-budapeshta-znaishly-70-kh-marykhuany-u-valizakh",
+    "pubDate": "2026-11-28 22:00:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4659120.jpg\">Якщо громадян Нідерландів визнають винними, то за угорськими законами термін ув’язнення може становити від 5 до 20 років або навіть довічне ув’язнення.",
+    "topic": "марихуана",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Генштаб зафіксував затишшя на п'яти напрямках",
+    "link": "https://ua.korrespondent.net/ukraine/4932877-henshtab-zafiksuvav-zatyshshia-na-piaty-napriamkakh",
+    "pubDate": "2026-11-28 21:45:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4659119.jpg\">Найбільш активно рашисти діють на Костянтинівському напрямку, де зафіксовано 10 боїв у районах трьох населених пунктів.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un millar de personas exigen en Barcelona liberar a los detenidos del 11-N",
+    "link": "https://www.elperiodico.com/es/videos/sociedad/millar-personas-exigen-barcelona-liberar-video/136967921.shtml",
+    "pubDate": "2026-11-28 21:35:21",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 55
+  },
+  {
+    "title": "Брентфорд поклав на лопатки Манчестер Юнайтед: 4:0",
+    "link": "https://ua.korrespondent.net/sport/football/4932874-brentford-poklav-na-lopatky-manchester-yunaited-40",
+    "pubDate": "2026-11-28 21:33:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4659055.jpg\">Лондонська команда змогла виграти матч, забивши господарям поля чотири голи і не пропустивши у відповідь жодного.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Україна повернула 23 громадян з ТОТ",
+    "link": "https://ua.korrespondent.net/ukraine/4932873-ukraina-povernula-23-hromadian-z-tot",
+    "pubDate": "2026-11-28 21:31:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4659077.jpg\">Для багатьох з цих людей рішення виїхати на підконтрольну Україні територію визрівало місяцями, зазначив Дмитро Лубінець.",
+    "topic": "політика",
+    "topic_match_probability": 60
+  },
+  {
     "title": "Двоє підлітків важкопоранені через атаку на Синельникове",
     "link": "https://ua.korrespondent.net/ukraine/4932871-dvoie-pidlitkiv-vazhkoporaneni-cherez-ataku-na-synelnykove",
     "pubDate": "2026-11-28 21:10:00",
