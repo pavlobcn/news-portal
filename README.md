@@ -1,8 +1,10 @@
-# News for 2026-11-29 09:59
+# News for 2026-11-29 12:01
 
 Previous day: [2026-11-28](./data/2026-11-28.md)
 
 ## ua.korrespondent.net
+11:49 [РФ знову вдарили по Харкову: серед постраждалих - однорічна дитина](https://ua.korrespondent.net/city/kharkov/4932945-rf-znovu-vdaryly-po-kharkovu-sered-postrazhdalykh-odnorichna-dytyna)<br>
+10:36 [За добу з лінії фронту на Донеччині евакуювали понад 530 цивільних](https://ua.korrespondent.net/ukraine/4932938-za-dobu-z-linii-frontu-na-donechchyni-evakuuivaly-ponad-530-tsyvilnykh)<br>
 09:50 [Атака дронів на Волинь: відомо про наслідки](https://ua.korrespondent.net/ukraine/4932934-ataka-droniv-na-volyn-vidomo-pro-naslidky)<br>
 08:59 [У Харкові дрон поцілив у зупинку громадського транспорту](https://ua.korrespondent.net/city/kharkov/4932929-u-kharkovi-dron-potsilyv-u-zupynku-hromadskoho-transportu)<br>
 08:32 [У РФ атаковано завод ракетного палива - соцмережі](https://ua.korrespondent.net/world/russia/4932927-u-rf-atakovano-zavod-raketnoho-palyva-sotsmerezhi)<br>
@@ -27,6 +29,13 @@ Previous day: [2026-11-28](./data/2026-11-28.md)
 05:32 [España - Grecia: horario, TV, cómo y dónde ver las Ventanas FIBA del Mundial 2027](https://as.com/baloncesto/mas_baloncesto/espana-grecia-horario-tv-como-y-donde-ver-las-ventanas-fiba-del-mundial-2027-f202611-n/)<br>
 
 ## www.elperiodico.com
+11:52 [¿Bailar en un concierto se está convirtiendo en cosa de valientes?](https://www.elperiodico.com/es/ocio-y-cultura/20261129/bailar-concierto-convirtiendo-cosa-valientes-136971439)<br>
+11:30 [Adrià Gasol (33 años), hermano de Pau y Marc Gasol, sobre su regreso a Barcelona: "Gran parte de mis amigos son catalanes y siempre que escribía por WhatsApp se reían de mí"](https://www.elperiodico.com/es/barcelona/20261129/adria-gasol-hermano-pau-marc-baloncesto-barcelona-cataluna-dv-136744350)<br>
+11:00 [Una jueza de Barcelona concede una incapacidad a una trabajadora social con fibromialgia y depresión grave](https://www.elperiodico.com/es/sucesos/20261129/juez-barcelona-concede-incapacidad-trabajadora-fibromialgia-depresion-136930191)<br>
+10:17 [Humanismo algorítmico frente a la guerra fría de la IA: la hoja de ruta para Europa del experto Nourdine Bihmane](https://www.elperiodico.com/es/tendencias21/20261129/humanismo-algoritmico-frente-guerra-fria-136976319)<br>
+10:05 [Jóvenes extutelados catalanes que llegan a la universidad: "En la ESO las profesoras me decían que no me imaginara estudiando Bachillerato"](https://www.elperiodico.com/es/sociedad/20261129/jovenes-extutelados-catalanes-llegan-universidad-eso-profesoras-bachillerato-136458847)<br>
+10:00 [Vecinos del norte de L'Hospitalet reclaman medidas contra el incivismo: "Falta pedagogía"](https://www.elperiodico.com/es/barcelona/20261129/vecinos-norte-lhospital-reclaman-medidas-contra-incivismo-falta-pedagogia-136931159)<br>
+10:00 [¿Periodismo? Vale la pena vivir para este oficio](https://www.elperiodico.com/es/opinion/20261129/periodismo-vale-pena-vivir-oficio-136948616)<br>
 09:30 [Eugenio Lara, ferretero: "Un cliente te pide un tornillo normal, pero ¿qué es normal? Tenemos miles de referencias"](https://www.elperiodico.com/es/economia/20261129/eugenio-lara-ferretero-cliente-pide-tornillo-normal-referencias-dv-136931894)<br>
 09:16 [Álvaro González (23 años) estudió el grado de FP de Logística y Transporte y no le hizo falta buscar trabajo: "Me contrataron el mismo día que acabé las prácticas"](https://www.elperiodico.com/es/economia/20261129/alvaro-gonzalez-23-anos-estudio-136934425)<br>
 09:07 [Guerra Ucrania - Rusia, última hora en directo](https://www.elperiodico.com/es/internacional/20261129/guerra-ucrania-rusia-ultima-hora-126605559)<br>
