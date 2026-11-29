@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Última hora de Catalunya hoy, en directo | Sucesos, tráfico, elecciones, el tiempo y todas las noticias en Barcelona, Girona, Tarragona y Lleida",
+    "link": "https://www.elperiodico.com/es/catalunya/20261129/cataluna-barcelona-noticias-girona-tarragona-lleida-ultima-hora-directo-136910839",
+    "pubDate": "2026-11-29 07:00:00",
+    "category": "",
+    "description": "",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 55
+  },
+  {
+    "title": "Росія атакувала Одесу: пошкоджено будинок",
+    "link": "https://ua.korrespondent.net/city/odessa/4932899-rosiia-atakuvala-odesu-poshkodzheno-budynok",
+    "pubDate": "2026-11-29 01:57:00",
+    "category": "Одеса",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4659389.jpg\">Повітряні сили ЗСУ перед атакою попереджали про рух російських безпілотників у напрямку Одеси.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Україна нарощує далекобійні удари по РФ - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/worldabus/4932897-ukraina-naroschuie-dalekobiini-udary-po-rf-zmi",
+    "pubDate": "2026-11-29 01:38:00",
+    "category": "Огляд преси",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4659368.jpg\">Географія українських операцій охоплює п'ять морів і простягається більш ніж на 2400 км, пише The New York Times.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Тбілісі охопили масштабні демонстрації",
+    "link": "https://ua.korrespondent.net/world/4932895-tbilisi-okhopyly-masshtabni-demonstratsii",
+    "pubDate": "2026-11-29 00:59:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4659318.jpg\">Протестувальники вимагали відновити переговори про вступ до ЄС та виступали проти зближення країни з Росією.",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Нетаньягу запропонував супернику очолити уряд",
+    "link": "https://ua.korrespondent.net/world/4932893-netaniahu-zaproponuvav-supernyku-ocholyty-uriad",
+    "pubDate": "2026-11-29 00:36:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4659297.jpg\">Переможець недавніх виборів в Ізраїлі погодився обговорити пропозицію прем'єра та запропонував почати переговори протягом доби.",
+    "topic": "вибори",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "RAM Rampage: una pick-up con alma de todoterreno y modales de turismo",
+    "link": "https://www.elperiodico.com/es/motor/20261129/ram-rampage-pick-up-alma-todoterreno-modales-turismo-136956210",
+    "pubDate": "2026-11-29 00:05:02",
+    "category": "",
+    "description": "<h2>La nueva propuesta de la marca estadounidense combina una carrocería de dimensiones compactas, capacidad de carga de hasta 1.015 kilos y dos motorizaciones de 200 y 272 CV. Llegará a Europa en febrero de 2027 con dos versiones diferenciadas</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  }
+]
