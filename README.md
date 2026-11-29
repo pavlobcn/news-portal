@@ -1,8 +1,10 @@
-# News for 2026-11-29 18:27
+# News for 2026-11-29 19:05
 
 Previous day: [2026-11-28](./data/2026-11-28.md)
 
 ## ua.korrespondent.net
+18:58 [РФ атакувала багатоповерхівку у Дніпрі: поранено хлопчика](https://ua.korrespondent.net/city/dnepr/4932997-rf-atakuvala-bahatopoverkhivku-u-dnipri-poraneno-khlopchyka)<br>
+18:39 [У Туреччині впав дрон, який використовує Україна](https://ua.korrespondent.net/world/4932995-u-turechchyni-vpav-dron-yakyi-vykorystovuie-ukraina)<br>
 18:20 [Росія атакує Рівненщину: 13 поранених, п’ятеро у тяжкому стані](https://ua.korrespondent.net/ukraine/4932993-rosiia-atakuie-rivnenschynu-13-poranenykh-piatero-u-tiazhkomu-stani)<br>
 18:01 [Залізничний колапс у Європі: Eurostar масово скасовує поїзди](https://ua.korrespondent.net/business/companies/4932990-zaliznychnyi-kolaps-u-yevropi-Eurostar-masovo-skasovuie-poizdy)<br>
 17:42 [Генштаб розповів, як відпрацювала ППО за тиждень](https://ua.korrespondent.net/ukraine/4932986-henshtab-rozpoviv-yak-vidpratsuivala-ppo-za-tyzhden)<br>
