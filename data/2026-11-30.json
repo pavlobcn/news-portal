@@ -1,10 +1,766 @@
 [
   {
+    "title": "Заманили у пастку: у Чорногорії росіян підозрюють у вбивстві українця",
+    "link": "https://ua.korrespondent.net/world/4933324-zamanyly-u-pastku-u-chornohorii-rosiian-pidozruiuit-u-vbyvstvi-ukraintsia",
+    "pubDate": "2026-11-30 21:58:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662193.jpg\">У Чорногорії встановили особи чотирьох громадян Росії, яких підозрюють у жорстокому вбивстві 30-річного українця. За версією слідства, чоловіка заманили у віддалену місцевість, де позбавили життя.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "'El Periódico de España' celebra la III edición de los Premios Empresa del Año Banco Sabadell en Madrid",
+    "link": "https://www.elperiodico.com/es/economia/20261130/periodico-espana-celebra-iii-edicion-137038564",
+    "pubDate": "2026-11-30 21:57:01",
+    "category": "",
+    "description": "<h2>Los galardones, que ya son un referente en el panorama socioeconómico, distinguen a ocho empresas y empresarios que contribuyen a generar riqueza, innovación y empleo en la región</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Кінець залежності від Росії: Чехія змінює паливо для АЕС",
+    "link": "https://ua.korrespondent.net/business/companies/4933321-kinets-zalezhnosti-vid-rosii-chekhiia-zminuiie-palyvo-dlia-aes",
+    "pubDate": "2026-11-30 21:42:00",
+    "category": "Новини компаній",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662192.jpg\">Чеська АЕС Темелін завантажила в реактор перші паливні касети американського виробництва. Повністю відмовитися від російського палива на станції планують до 2029 року.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Китайський Highlander стане першим електрокаром Toyota з ДВЗ",
+    "link": "https://ua.korrespondent.net/lifestyle/motors/4933328-kytaiskyi-Highlander-stane-pershym-elektrokarom-Toyota-z-dvz",
+    "pubDate": "2026-11-30 21:37:00",
+    "category": "Автомобілі",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662217.jpg\">Нове покоління кросовера дебютує на початку 2027 року та отримає силову установку EREV, у якій бензиновий двигун працює як генератор для електричного мотору.",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Miguel Ángel García Martín (Comunidad de Madrid): \"Las empresas y autónomos son los motores de todo lo bueno que va a suceder en nuestro país\"",
+    "link": "https://www.elperiodico.com/es/economia/20261130/miguel-angel-garcia-martin-comunidad-137037660",
+    "pubDate": "2026-11-30 21:35:56",
+    "category": "",
+    "description": "<h2>El consejero de Presidencia, Justicia y Administración Local de la Comunidad de Madrid ha reclamado una mayor colaboración público-privada para afrontar desafíos como el acceso a la vivienda y la retención del talento joven</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los usuarios de patinetes eléctricos podrían tener que pasar por la autoescuela antes de circular",
+    "link": "https://www.elperiodico.com/es/motor/20261130/usuarios-patinetes-electricos-pasar-autoescuela-137010506",
+    "pubDate": "2026-11-30 21:30:02",
+    "category": "",
+    "description": "<h2>La Fiscalía de Seguridad Vial de Andalucía plantea que los conductores de estos vehículos reciban una formación básica sobre las normas de tráfico</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Raquel Sans i Guerra dejará la vicepresidencia del Parlament en enero",
+    "link": "https://www.elperiodico.com/es/politica/20261130/raquel-sans-guerra-dejara-vicepresidencia-137037225",
+    "pubDate": "2026-11-30 21:28:41",
+    "category": "",
+    "description": "<h2>La diputada de ERC dejará el acta para reanudar la trayectoria profesional como directora del Instituto de Ciencias Fotónicas</h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Подарунка Путіну не буде: Зеленський про окупацію",
+    "link": "https://ua.korrespondent.net/ukraine/4933319-podarunka-putinu-ne-bude-zelenskyi-pro-okupatsiui",
+    "pubDate": "2026-11-30 21:26:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662172.jpg\">Україна не визнаватиме захоплені Росією території частиною РФ, попри руйнування та спроби Москви закріпити свої претензії.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "З'явився перший трейлер нових Зоряних війн",
+    "link": "https://ua.korrespondent.net/showbiz/cinema/4933323-ziavyvsia-pershyi-treiler-novykh-zorianykh-viin",
+    "pubDate": "2026-11-30 21:12:00",
+    "category": "Кіно новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662214.jpg\">Головну роль у новій стрічці зіграє Раян Гослінг. Фільм розповість самостійну історію з новими персонажами, події якої відбуватимуться приблизно через п'ять років після дев'ятого епізоду.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Начальник Генштабу Чехії їде до України",
+    "link": "https://ua.korrespondent.net/world/4933315-nachalnyk-henshtabu-chekhii-yide-do-ukrainy",
+    "pubDate": "2026-11-30 21:10:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662170.jpg\">Прем’єр Чехії Андрей Бабіш заявив, що начальник Генерального штабу Мирослав Главач має відвідати Україну. Раніше його поїздка опинилася в центрі суперечки між чеськими політиками.",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "José Manuel Entrecanales, Premio Empresario del Año Banco Sabadell: \"Estamos viviendo un ciclo de macroinversión en infraestructuras\"",
+    "link": "https://www.elperiodico.com/es/economia/20261130/jose-manuel-entrecanales-premio-empresario-137036929",
+    "pubDate": "2026-11-30 21:09:08",
+    "category": "",
+    "description": "<h2>El presidente ejecutivo y CEO de Acciona ha sido galardonado por su trayectoria al frente de la empresa familiar, con una facturación superior a los 20.000 millones de euros y más de 70.000 empleados y presencia en 52 países</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cotrina, líder del PSOE extremeño, se desmarca de la carrera para suceder a Pedro Sánchez",
+    "link": "https://www.elperiodico.com/es/politica/20261130/cotrina-lider-psoe-extremeno-desmarca-137036885",
+    "pubDate": "2026-11-30 21:05:58",
+    "category": "",
+    "description": "<h2>Pese a aparecer en algunas quinielas, el secretario general de la formación en Extremadura ha subrayado su deseo de ser \"el próximo presidente de la Junta\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "Sant Boi alcanza un acuerdo histórico con Defensa para sacar el cuartel militar del centro de la ciudad",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/sant-boi-alcanza-acuerdo-historico-defensa-para-sacar-cuartel-militar-centro-ciudad-137036151",
+    "pubDate": "2026-11-30 21:00:57",
+    "category": "",
+    "description": "<h2>El ayuntamiento buscará apoyo de otras administraciones para comprar los terrenos por 31,7 millones de euros y desbloquear un plan urbanístico que prevé 3.200 nuevas viviendas</h2><h2>CONTEXTO | <a href=\"https://www.elperiodico.com/es/barcelona/20250929/sant-boi-da-primer-paso-122078853\" target=\"_blank\">Sant Boi da un primer paso para desbloquear el traslado del cuartel militar y construir 1.600 viviendas</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La primera batalla campal de los demócratas se libra en el Senado",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/primera-batalla-campal-democratas-senado-schumer-van-hollen-137036679",
+    "pubDate": "2026-11-30 20:55:24",
+    "category": "",
+    "description": "<h2>Los senadores demócratas escogen este martes si mantienen al mismo líder de la última década u optan por el cambio</h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "Felipe González considera \"coherente\" la dimisión de Pedro Sánchez",
+    "link": "https://www.elperiodico.com/es/videos/politica/felipe-gonzalez-considera-coherente-dimision/137036505.shtml",
+    "pubDate": "2026-11-30 20:52:22",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Мелоні та Мерц попередили про ризик розширення війни РФ",
+    "link": "https://ua.korrespondent.net/world/4933313-meloni-ta-merts-poperedyly-pro-ryzyk-rozshyrennia-viiny-rf",
+    "pubDate": "2026-11-30 20:51:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662146.jpg\">На тлі атак на російські судна вони закликали Київ до розсудливості та координації з європейськими союзниками.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "У Монголії знайшли рукописи з повчаннями Чингісхана",
+    "link": "https://ua.korrespondent.net/tech/science/4933317-u-monholii-znaishly-rukopysy-z-povchanniamy-chynhiskhana",
+    "pubDate": "2026-11-30 20:36:00",
+    "category": "Новини науки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662171.jpg\">Під час розкопок буддійського храмового комплексу археологи виявили близько 30 фрагментів рукописів традиційним монгольським письмом, які приписують засновнику Монгольської імперії.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Herido grave el conductor de un tractor tras caer desde un puente de diez metros en Tarragona",
+    "link": "https://www.elperiodico.com/es/sucesos/20261130/tarragona-herido-grave-conductor-tractor-guiamets-137035611",
+    "pubDate": "2026-11-30 20:34:56",
+    "category": "",
+    "description": "<h2>El hombre ha tenido que ser evacuado en un helicóptero medicalizado dada la dificultad para acceder a la zona</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "У Франції літак упав біля школи: є жертви",
+    "link": "https://ua.korrespondent.net/world/4933308-u-frantsii-litak-upav-bilia-shkoly-ye-zhertvy",
+    "pubDate": "2026-11-30 20:34:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662120.jpg\">У французькому місті Брюе-ла-Бюїсьєр легкомоторний літак упав неподалік школи. Пілот загинув, однак серед дітей та інших людей постраждалих немає.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El nuevo Mercedes-Benz GLA estrena tres versiones híbridas desde 49.000 euros",
+    "link": "https://www.elperiodico.com/es/motor/20261130/nuevo-mercedes-benz-gla-hibrido-precio-espana-gama-equipamiento-137016808",
+    "pubDate": "2026-11-30 20:31:34",
+    "category": "",
+    "description": "<h2>La nueva generación del SUV compacto alemán gana espacio interior, incorpora un sistema de hibridación de 48 voltios y lleva la inteligencia artificial a su habitáculo</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Eslovenia mantiene viva la esperanza",
+    "link": "https://as.com/baloncesto/mas_baloncesto/eslovenia-mantiene-viva-la-esperanza-f202611-n/",
+    "pubDate": "2026-11-30 20:29:09",
+    "category": "Baloncesto",
+    "description": "La selección eslovena derrotó a Hungría (76-88) en un duelo muy disputado y mantiene vivas sus opciones de clasificación al Mundial.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Concentración en la plaza de Sant Jaume contra el avance de la derecha y la extrema derecha tras las elecciones generales.",
+    "link": "https://www.elperiodico.com/es/fotos/barcelona/concentracion-plaza-sant-jaume-avance-137035839",
+    "pubDate": "2026-11-30 20:20:57",
+    "category": "",
+    "description": "",
+    "topic": "вибори",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "Felipe González elogia ahora a Pedro Sánchez: considera \"coherente\" su dimisión y espera que se abra \"un debate de reconciliación\" en el PSOE",
+    "link": "https://www.elperiodico.com/es/politica/20261130/felipez-gonzalez-elogia-ahora-pedro-sanchez-137035730",
+    "pubDate": "2026-11-30 20:19:40",
+    "category": "",
+    "description": "<h2 class=\"item\">González se había enfrentado públicamente al presidente del Gobierno y llegó a asegurar que iba a votar en blanco</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261130/sanchez-elecciones-generales-29-noviembre-directo-136960134\" target=\"_blank\">Últimas noticias de las elecciones generales del 29N, en directo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Україна та США готують зустріч на найвищому рівні",
+    "link": "https://ua.korrespondent.net/ukraine/4933306-ukraina-ta-ssha-hotuuit-zustrich-na-naivyschomu-rivni",
+    "pubDate": "2026-11-30 20:17:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662095.jpg\">Україна, США та Європа найближчими тижнями мають узгодити підготовку зустрічі українського й американського лідерів.",
+    "topic": "політика",
+    "topic_match_probability": 92
+  },
+  {
+    "title": "Bruno Colomer (Codorníu), nuevo presidente de la patronal Aecava",
+    "link": "https://www.elperiodico.com/es/economia/20261130/bruno-colomer-codorniu-asume-presidencia-137035629",
+    "pubDate": "2026-11-30 20:15:15",
+    "category": "",
+    "description": "<h2>El director técnico de Codorníu releva a Joaquim Tosas al frente de la Associació d'Elaboradors de Cava </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sorigué, Bimsa y The Grid, entre las premiadas por el Barcelona ConTech Hub por su innovación en el sector de la construcción",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/construccion-barcelona-sorigue-actia-bimsa-the-grid-ocean-ecostructures-137034580",
+    "pubDate": "2026-11-30 20:13:25",
+    "category": "",
+    "description": "<h2>La vivienda y los fenómenos meteorológicos han centrado el debate en el Col·legi d'Arquitectes de Catalunya </h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261130/video-espero-arreglen-situacion-vivienda-137027582\">\"Espero que arreglen la situación de la vivienda\": las soluciones que los barceloneses piden al nuevo gobierno tras las elecciones generales</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Dirigentes territoriales proponen a Patxi López para que presida la gestora que pilotará al PSOE hasta que se elija nuevo líder",
+    "link": "https://www.elperiodico.com/es/politica/20261130/patxi-lopez-suma-enteros-presidir-gestora-psoe-137034601",
+    "pubDate": "2026-11-30 20:00:18",
+    "category": "",
+    "description": "<h2 class=\"item\">El portavoz de los socialistas en el Congreso todavía no ha recibido una propuesta formal</h2><h2 class=\"item\">Todos los secretarios generales autonómicos quieren que el congreso extraordinario sea después de las elecciones de mayo</h2><h2 class=\"item\">\"No podemos abrirnos en canal antes de unos comicios cruciales\", dice un secretario general autonómico</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261130/sanchez-elecciones-generales-29-noviembre-directo-136960134\" target=\"_blank\">Última hora de las elecciones generales, en directo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Marruecos y los 9.000 migrantes de Ceuta, equilibrismos en la UE: Cómo sería la política exterior de PP con Vox",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/politica-exterior-gobierno-pp-vox-marruecos-israel-trump-137035253",
+    "pubDate": "2026-11-30 20:00:18",
+    "category": "",
+    "description": "<h2>La crisis migratoria de la Ciudad Autónoma obligará a Feijóo a conciliar las exigencias de mano dura de Abascal con la necesidad de cooperar con Rabat, mientras Israel celebra el vuelco electoral y se abren incógnitas sobre el apoyo a Ucrania y la relación con Bruselas</h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "Хабар за закриття справи та повернення авто: у Рівному затримали адвоката",
+    "link": "https://ua.korrespondent.net/ukraine/4933300-khabar-za-zakryttia-spravy-ta-povernennia-avto-u-rivnomu-zatrymaly-advokata",
+    "pubDate": "2026-11-30 19:59:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662069.jpeg\">Фігурант  пропонував  клієнту  3500  доларів  за  закриття  справи  про  обіг  прекурсорів.",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Tres muertes en Lleida en 24 horas por inhalar monóxido de carbono: el \"asesino silencioso\" que ataca a los más vulnerables",
+    "link": "https://www.elperiodico.com/es/sociedad/20261130/tres-muertes-lleida-24-horas-137033789",
+    "pubDate": "2026-11-30 19:53:19",
+    "category": "",
+    "description": "<h2 class=\"item\">La pobreza energética, clave en las intoxicaciones por este gas</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20261130/tercera-muerte-lleida-intoxicacion-monoxido-carbono-bomberos-137012820\">Tres muertes en Lleida en menos de 24 horas por intoxicación por monóxido de carbono</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "ChatGPT responde en su cuarto cumpleaños: \"Curiosidad por lo que viene y humildad ante todo lo que aún no sabemos\"",
+    "link": "https://www.elperiodico.com/es/tecnologia/20261130/entrevista-chatgpt-cuatro-anos-137009921",
+    "pubDate": "2026-11-30 19:45:40",
+    "category": "",
+    "description": "<h2>La inteligencia artificial de OpenAI marca cuatro años de desarrollo operativo esquivando las salidas de tono iniciales y ofreciendo mayor contexto sobre sus limitaciones como sistema matemático sin conciencia propia</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El final de la resiliencia",
+    "link": "https://www.elperiodico.com/es/opinion/20261130/final-resiliencia-pedro-sanchez-psoe-editorial-137034675",
+    "pubDate": "2026-11-30 19:43:46",
+    "category": "",
+    "description": "<h2>Sánchez ha sido un secretario general del PSOE eficaz e innovador, pero su ductilidad y la velocidad de sus contorsiones han dejado heridas en las instituciones democráticas</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261130/quinielas-sucesion-pedro-sanchez-psoe-137020322\">Las quinielas para la sucesión de Pedro Sánchez en el PSOE: de Salvador Illa a una mujer o la renovación generacional</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Miles de personas se concentran en la plaza Sant Jaume de Barcelona tras la victoria de PP y Vox en las generales",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/cientos-personas-concentran-plaza-sant-jaume-victoria-pp-vox-137034703",
+    "pubDate": "2026-11-30 19:42:58",
+    "category": "",
+    "description": "<h2>La gran afluencia de asistentes a la concentración ha obligado a cortar al tráfico la Via Laietana y uno de los accesos a la plaza Sant Jaume</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\" target=\"_blank\">Elecciones generales 29N, en directo | Pedro Sánchez dimite, nuevo candidato del PSOE, reacciones y última hora de Feijóo y el PP</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Ексзаступника директора бронетанкового заводу засудили до 7 років",
+    "link": "https://ua.korrespondent.net/ukraine/4933302-ekszastupnyka-dyrektora-bronetankovoho-zavodu-zasudyly-do-7-rokiv",
+    "pubDate": "2026-11-30 19:41:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662094.jpg\">Колишнього заступника директора Житомирського бронетанкового заводу засудили до семи років ув’язнення. Його визнали винним у розтраті державного майна на понад 4,5 млн грн.",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 92
+  },
+  {
+    "title": "Tunkara, la perla del Barça, lleva a España a los octavos del Mundial sub-17",
+    "link": "https://www.elperiodico.com/es/deportes/20261130/tunkara-perla-barca-lleva-espana-137034486",
+    "pubDate": "2026-11-30 19:29:20",
+    "category": "",
+    "description": "<h2 class=\"item\">El joven azulgrana, de 16 años, marcó un doblete en el triunfo ante Uzbekistán (4-1). Irlanda espera en la próxima ronda en el campeonato de Catar.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Ударом дрона важко поранено гауляйтера Каховки",
+    "link": "https://ua.korrespondent.net/ukraine/4933295-udarom-drona-vazhko-poraneno-hauliaitera-kakhovky",
+    "pubDate": "2026-11-30 19:26:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662066.png\">Унаслідок атаки безпілотника важких поранень зазнав так званий очільник окупаційної адміністрації міста Павло Філіпчук.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La promesa del alba",
+    "link": "https://www.elperiodico.com/es/opinion/20261130/promesa-alba-josep-maria-flotats-romain-gary-articulo-anna-grau-137034136",
+    "pubDate": "2026-11-30 19:18:17",
+    "category": "",
+    "description": "<h2>La gran literatura francesa está toda dopada de gente así. De judíos eslavos y otros parias de la tierra poseídos por un oscuro genio que ansían volcar en la nación más resplandeciente</h2><h2><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261112/josep-maria-flotats-estrena-promesa-136373739\">Josep Maria Flotats estrena 'La promesa de l'alba': \"Romain Gary me permite revivir una sociedad y una época\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sabadell destina más de 2,2 millones para impulsar el empleo en los barrios con más dificultades",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/sabadell-destina-2-2-millones-impulsar-empleo-barrios-dificultades-137033305",
+    "pubDate": "2026-11-30 19:14:34",
+    "category": "",
+    "description": "<h2>El programa 'Treball als Barris', financiado por el SOC, aumenta casi un 10% su presupuesto y prevé atender a cerca de 800 personas durante 2027</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261109/sabadell-prioriza-mejora-barrios-seguridad-barrios-presupuesto-136249281\" target=\"_blank\">Sabadell prioriza la mejora de los barrios y la seguridad en su presupuesto de 303 millones para 2027</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cirsa avala su absorción por Lottomatica tras 48 años de historia en Catalunya",
+    "link": "https://www.elperiodico.com/es/economia/20261130/cirsa-avala-absorcion-lottomatica-48-137034077",
+    "pubDate": "2026-11-30 19:09:10",
+    "category": "",
+    "description": "<h2 class=\"item\">La compañía catalana prevé completar la operación con el grupo italiano Lottomatica en el segundo trimestre de 2027 </h2><h2 class=\"item\">El informe de fusión no prevé cambios sustanciales de empleo, aunque la compañía no descarta revisar \"duplicidades\" después </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Зарплати в Україні зросли: дані Держстату",
+    "link": "https://ua.korrespondent.net/business/financial/4933293-zarplaty-v-ukraini-zrosly-dani-derzhstatu",
+    "pubDate": "2026-11-30 19:09:00",
+    "category": "Новини фінансів",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662046.jpg\">У жовтні середня зарплата в Україні перевищила 33,5 тисячі гривень. Водночас різниця між доходами працівників у різних регіонах та сферах діяльності залишається суттєвою.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Una izquierda desconectada de la realidad",
+    "link": "https://www.elperiodico.com/es/opinion/20261130/izquierda-desconectada-realidad-elecciones-articulo-andreu-claret-137033788",
+    "pubDate": "2026-11-30 19:07:13",
+    "category": "",
+    "description": "<h2>El ejemplo más palmario de esta desconexión entre el discurso político y lo que sucede reside en la política migratoria</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261130/colau-frente-amplio-fracaso-sanchez-rufian-137009864\">Colau reconoce su fracaso electoral y atribuye parte de la responsabilidad a Sánchez y Rufián</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los vecinos creen que Barcelona ha empeorado en el último año con la inseguridad y la vivienda como principales preocupaciones",
+    "link": "https://www.elperiodico.com/es/videos/politica/vecinos-creen-barcelona-empeorado-ultimo/137033861.shtml",
+    "pubDate": "2026-11-30 19:06:20",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Росія організувала диверсії проти Starlink у Європі - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/4933287-rosiia-orhanizuvala-dyversii-proty-Starlink-u-yevropi-zmi",
+    "pubDate": "2026-11-30 18:53:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662024.jpg\">Німецькі спецслужби пов’язали диверсії проти об’єктів Starlink у трьох європейських країнах із російськими спецслужбами.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "¿Extrema derecha o extremo derecho?, por Lluís Carrasco",
+    "link": "https://www.elperiodico.com/es/deportes/20261130/extrema-derecha-o-extremo-derecho-137032418",
+    "pubDate": "2026-11-30 18:43:53",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Відключення світла 1 грудня: Укренерго назвало графіки",
+    "link": "https://ua.korrespondent.net/ukraine/4933291-vidkluichennia-svitla-1-hrudnia-ukrenerho-nazvalo-hrafiky",
+    "pubDate": "2026-11-30 18:40:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662026.jpg\">В Україні 1 грудня продовжать діяти графіки відключення світла. Причина - наслідки російських атак.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Атака на Rheinmetall у Кувейті: Україна відкинула натяки Ірану",
+    "link": "https://ua.korrespondent.net/ukraine/4933284-ataka-na-Rheinmetall-u-kuveiti-ukraina-vidkynula-natiaky-iranu",
+    "pubDate": "2026-11-30 18:37:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662003.jpg\">Україна категорично заперечує будь-яку причетність до атаки безпілотників на об’єкт німецького концерну Rheinmetall у Кувейті.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Дука заявив, що у НАБУ не хочуть питань на поліграфі про завдання іноземців",
+    "link": "https://ua.korrespondent.net/ukraine/politics/4933288-duka-zaiavyv-scho-u-nabu-ne-khochut-pytan-na-polihrafi-pro-zavdannia-inozemtsiv",
+    "pubDate": "2026-11-30 18:30:00",
+    "category": "Новини політики",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662025.jpg\">Генерал-майор наголосив, що йдеться про стандартне контррозвідувальне запитання, на яке під час проходження поліграфа відповідають співробітники Служби безпеки України, а в НАБУ не хочуть.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "De Jong podría estar un mes de baja",
+    "link": "https://www.elperiodico.com/es/deportes/20261130/jong-mes-baja-137017785",
+    "pubDate": "2026-11-30 18:28:18",
+    "category": "",
+    "description": "<h2>El centrocampista neerlandés sufrió una lesión muscular en el sóleo de la pierna izquierda, y de confirmarse el pronostico no jugará hasta enero</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Україна розглядає можливість експорту зерна через Білорусь - ЗМІ",
+    "link": "https://ua.korrespondent.net/business/economics/4933283-ukraina-rozghliadaie-mozhlyvist-eksportu-zerna-cherez-bilorus-zmi",
+    "pubDate": "2026-11-30 18:26:00",
+    "category": "Новини економіки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662004.jpg\">Порти Балтійського моря в Латвії, Литві та Естонії потенційно можуть обробляти до 20 млн тонн зерна.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Нацбанк визначив курс гривні на перший день зими",
+    "link": "https://ua.korrespondent.net/business/financial/4933281-natsbank-vyznachyv-kurs-hryvni-na-pershyi-den-zymy",
+    "pubDate": "2026-11-30 18:19:00",
+    "category": "Новини фінансів",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662002.jpg\">На міжбанку американська валюта додала в ціні 4 копійки і завершила торги на рівні 45,04-45,07 грн/долар.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Las 10 películas destacadas de diciembre en salas y plataformas: del blockbuster Marvel 'Vengadores: Doomsday' al blockbuster de ciencia ficción 'Dune: Parte tres'",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261130/10-peliculas-destacadas-diciembre-salas-137030657",
+    "pubDate": "2026-11-30 18:18:43",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Inglaterra revoluciona la educación secundaria: más formación técnica y creativa y menos peso de la Historia y los idiomas",
+    "link": "https://www.elperiodico.com/es/sociedad/20261130/inglaterra-revolucion-educacion-secundaria-mas-asignaturas-creativas-menos-historia-idiomas-reforma-curriculum-137031808",
+    "pubDate": "2026-11-30 18:14:33",
+    "category": "",
+    "description": "<h2 class=\"item\">La reforma del currículo escolar, que empezará a aplicarse en 2028, potenciará las materias técnicas y creativas y solo mantendrá la obligatoriedad de Matemáticas, Inglés y Ciencias</h2><h2 class=\"item\">El Gobierno mantiene que, ante el auge de la inteligencia artificial, es preciso poner el sistema al día y priorizar el “aspecto humano”</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261015/inglaterra-equiparar-expresion-oral-lectura-escritura-reforma-nuevos-examenes-135379917\" target=\"_blank\">Inglaterra equiparará la expresión oral a la lectura y la escritura en los nuevos exámenes de secundaria</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Geely Monjaro EM-i: un SUV familiar que supera las expectativas",
+    "link": "https://www.elperiodico.com/es/motor/20261130/geely-monjaro-em-suv-familiar-supera-expectativas-137011753",
+    "pubDate": "2026-11-30 18:13:21",
+    "category": "",
+    "description": "<h2 class=\"item\">El nuevo buque insignia de Geely apuesta por un diseño de inspiración europea, un habitáculo amplio y refinado y un sofisticado sistema híbrido enchufable con tracción total eléctrica</h2><h2 class=\"item\">Su elevada potencia y una autonomía eléctrica de 116 kilómetros completan una propuesta que busca destacar en el segmento D</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Зеленський назвав пріоритети співпраці з новим урядом Швеції",
+    "link": "https://ua.korrespondent.net/world/4933279-zelenskyi-nazvav-priorytety-spivpratsi-z-novym-uriadom-shvetsii",
+    "pubDate": "2026-11-30 18:10:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661982.jpg\">Володимир Зеленський привітав Ульфа Крістерссона з перепризначенням і розраховує на поглиблення підтримки України.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Tiempo en Catalunya mañana martes: bajan las temperaturas y persisten las nieblas en el territorio",
+    "link": "https://www.elperiodico.com/es/tiempo/20261130/tiempo-cataluna-hoy-martes-1-diciembre-niebla-lluvia-dv-loc-137029663",
+    "pubDate": "2026-11-30 18:08:52",
+    "category": "",
+    "description": "<h2 class=\"item\">La inestabilidad llegará este fin de semana con lluvias que alcanzarán las comarcas de Barcelona y Girona</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tiempo/20261126/mapa-alertas-meteocat-aemet-frio-lluvias-nieve-barcelona-cataluna-136891978\" >Mapa de alertas de Meteocat y Aemet por frío, lluvias, viento y nieve en Barcelona y resto de Catalunya: dónde consultar</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "¿Está Internet en peligro? La IA amenaza con acabar con el cifrado que protege tu información en la red",
+    "link": "https://www.elperiodico.com/es/tecnologia/20261130/ia-acabar-cifrado-proteccion-informacion-internet-datos-encriptacion-anthropic-openai-137028150",
+    "pubDate": "2026-11-30 18:03:16",
+    "category": "",
+    "description": "<h2>La comunidad científica alerta sobre el riesgo de que empresas como Anthropic y OpenAI puedan haber desarrollado algoritmos capaces de comprometer el cifrado que garantiza la seguridad de las telecomunicaciones actuales</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Consulta los datos internos de todas las encuestas del GESOP sobre las elecciones generales 2026",
+    "link": "https://www.elperiodico.com/es/politica/20261130/encuestas-gesop-el-periodico-datos-internos-elecciones-generales-2026-137026914",
+    "pubDate": "2026-11-30 18:00:56",
+    "category": "",
+    "description": "<h2>Los sondeos publicados en EL PERIÓDICO y en 'The Adelaide Review' fueron los más certeros de la campaña electoral</h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "'El Retrovisor de Neomotor': Stellantis abandona la competición, Europa pone cuotas a los híbridos importados y análisis de las pruebas finales de The Car Of The Year",
+    "link": "https://www.elperiodico.com/es/motor/20261130/retrovisor-neomotor-stellantis-abandona-competicion-cuotas-europa-videopodcast-136995089",
+    "pubDate": "2026-11-30 18:00:56",
+    "category": "",
+    "description": "<h2 class=\"item\">Xavier Pérez y Joan Dalmau analizan en este tercer capítulo las consecuencias del adiós a las carreras del grupo Stellantis, el impacto de las cuotas impuestas por la UE a partir de mañana a los hibiridos importados (no solo de China) y más temas de actualidad.</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Meloni traslada a Merz su temor a que la guerra de Ucrania \"se extienda\" al Mediterráneo",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/meloni-merz-extension-guerra-ucrania-mediterraneo-137030991",
+    "pubDate": "2026-11-30 17:49:27",
+    "category": "",
+    "description": "<h2>La italiana también ha hablado de los centros para identificar y repatriar a migrantes en Albania, un proyecto similar al que ahora se ha aprobado a nivel europeo con Ruanda</h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Зеленський озвучив дані розвідки щодо планів Росії",
+    "link": "https://ua.korrespondent.net/ukraine/4933275-zelenskyi-ozvuchyv-dani-rozvidky-schodo-planiv-rosii",
+    "pubDate": "2026-11-30 17:49:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661980.jpg\">Володимир Путін не відмовляється від ідеї повністю контролювати весь колишній простір радянської присутності, констатував президент України.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Los orígenes de Alberto Núñez Feijóo",
+    "link": "https://www.elperiodico.com/es/videos/politica/origenes-alberto-nunez-feijoo/137030780.shtml",
+    "pubDate": "2026-11-30 17:48:42",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "La protección del comercio local y la presión fiscal a los pisos turísticos reciben el apoyo mayoritario de los barceloneses",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/proteccion-comercio-local-presion-fiscal-pisos-turisticos-reciben-apoyo-mayoritario-barceloneses-137024854",
+    "pubDate": "2026-11-30 17:38:28",
+    "category": "",
+    "description": "<h2>Siete de cada diez vecinos respaldan ampliamente medidas como la compra municipal de locales en peligro o una red comercial con precios asequibles</h2><h2>COMERCIO | <a href=\"https://www.elperiodico.com/es/barcelona/20261028/goteo-cierres-comercios-plantear-mecanismos-proteger-establecimientos-emblematicos-135791344\" target=\"_blank\">El goteo crónico de cierres empuja a Barcelona a plantearse mecanismos imaginativos para proteger los comercios emblemáticos</a></h2><h2>IBI | <a href=\"https://www.elperiodico.com/es/barcelona/20261009/collboni-redobla-presion-pisos-turisticos-subir-150-por-ciento-recargo-ibi-135167033\" target=\"_blank\">Barcelona da luz verde inicial a multiplicar la presión fiscal a los pisos turísticos antes de eliminarlos en 2028</a></h2>",
+    "topic": "туристичні квартири",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Un 68% de los vecinos cree que Barcelona ha empeorado en el último año con la inseguridad y la vivienda como principales preocupaciones",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/68-vecinos-cree-barcelona-empeorado-doce-meses-inseguridad-vivienda-preocupaciones-137016573",
+    "pubDate": "2026-11-30 17:35:09",
+    "category": "",
+    "description": "<h2>Un 58% de los vecinos aprueba la gestión del alcalde, Jaume Collboni</h2><h2>Seis de cada diez considera que la economía municipal se ha deteriorado</h2><h2>ANTERIOR BARÓMETRO | <a href=\"https://www.elperiodico.com/es/barcelona/20260710/barometro-principales-preocupaciones-vivienda-inseguridad-inmigracion-132320853\">Vivienda e inseguridad se mantienen como las principales preocupaciones y la inmigración sube al tercer puesto</a></h2><h2>INTENCIÓN DE VOTO | <a href=\"https://www.elperiodico.com/es/barcelona/20260710/barometro-intencion-voto-collboni-gana-erc-repunta-junts-cae-entra-alianca-132322960\">Collboni ganaría unas elecciones municipales hoy en Barcelona, ERC repuntaría y Aliança y VOX superarían a Junts</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "México limita la entrada de ciudadanos rusos en Cancún para contener la presencia de espías del Kremlin",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/mexico-limita-entrada-ciudadanos-rusos-contener-espias-kremlin-137030136",
+    "pubDate": "2026-11-30 17:30:47",
+    "category": "",
+    "description": "<h2>Pese a las medidas adoptadas por el Gobierno mexicano, Rusia continúa disponiendo en el balneario caribeño de un 'hub' de agentes de inteligencia que gestionan informadores y redes en el vecino EEUU</h2>",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "La boda más surrealista del 29-N: al novio y a seis invitados les tocó mesa electoral el mismo día del enlace",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261130/boda-elecciones-29n-novio-invitados-mesa-electoral-madre-bebe-lactante-dv-137013596",
+    "pubDate": "2026-11-30 17:28:48",
+    "category": "",
+    "description": "<h2>Otra situación curiosa de la jornada la protagonizó un bebé lactante, que estuvo en una mesa electoral en Cantabria junto a su madre </h2><h2>Directo | <a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\">Reacciones y última hora de los resultados electorales del 29N y la victoria de Feijóo</a></h2><h2><a href=\"https://www.elperiodico.com/es/vida-y-estilo/20261130/memes-elecciones-29n-aqui-no-hay-quien-viva-los-simpson-dv-137008837\">Los mejores memes de la jornada electoral del 29-N: de 'Aquí no hay quien viva' a 'Los Simpson'</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "La avería de un tren de Rodalies entre Arc de Triomf y Catalunya deja graves retrasos en la R1 y la R4",
+    "link": "https://www.elperiodico.com/es/sociedad/20261130/averia-tren-rodalies-arc-triomf-cataluna-graves-retrasos-r1-r4-137029359",
+    "pubDate": "2026-11-30 17:22:16",
+    "category": "",
+    "description": "<h2 class=\"item\">El tren afectado ha podido retroceder hasta el andén y los pasajeros han descendido sin incidencias</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261125/incidencia-tren-rodalies-arc-triomf-retrasos-media-hora-r1-r4-renfe-136831621\">La incidencia en un tren de Rodalies en Arc de Triomf deja retrasos de más de media hora en la R1 y la R4</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261127/enesima-incidencia-infraestructura-r4-rodalies-renfe-retrasos-una-hora-semana-cuarto-dia-consecutivo-136933926\">La enésima incidencia en la infraestructura de la R4 de Rodalies provoca retrasos de casi una hora por cuarto día consecutivo</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Cortado el servicio de metro de la L1 entre Hospital de Bellvitge y Avinguda Carrilet por una incidencia técnica",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/cortado-servicio-metro-l1-hospital-bellvitge-avinguda-carrilet-incidencia-tecnica-137029311",
+    "pubDate": "2026-11-30 17:18:29",
+    "category": "",
+    "description": "<h2>La circulación de trenes está interrumpida en este tramo por una avería detectada en un convoy en la estación de Urgell</h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 92
+  },
+  {
+    "title": "Feijóo, el funambulista",
+    "link": "https://www.elperiodico.com/es/opinion/20261130/feijoo-funambulista-pp-elecciones-articulo-joan-lopez-alegre-137028596",
+    "pubDate": "2026-11-30 17:13:06",
+    "category": "",
+    "description": "<h2>El líder del PP no debe dudar, ni dar pasos en falso, pero tampoco pensárselo dos veces y, por otra parte, ni sus socios de gobierno ni sus votantes se lo permitirán</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261129/feijoo-hombre-convencido-gobernar-136997546\">Feijóo, el hombre convencido de saber gobernar</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La AN condena a 16 años de cárcel al hijo mayor de Pujol y absuelve a cinco hermanos",
+    "link": "https://www.elperiodico.com/es/videos/sucesos/an-condena-16-anos-carcel/137029202.shtml",
+    "pubDate": "2026-11-30 17:10:00",
+    "category": "",
+    "description": "",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 88
+  },
+  {
+    "title": "Росіяни вбили дроном цивільних у Краматорську",
+    "link": "https://ua.korrespondent.net/ukraine/4933264-rosiiany-vbyly-dronom-tsyvilnykh-u-kramatorsku",
+    "pubDate": "2026-11-30 17:09:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661934.jpg\">Рашисти здійснили черговий цілеспрямований удар по мирних мешканцях, які просто їхали на авто у своїх справах.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Україна увійшла до засновників нового Банку оборони",
+    "link": "https://ua.korrespondent.net/ukraine/4933261-ukraina-uviishla-do-zasnovnykiv-novoho-banku-oborony",
+    "pubDate": "2026-11-30 17:05:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661911.jpg\">Україна разом із вісьмома державами підписала угоду про створення нового міжнародного Банку оборони, безпеки та стійкості. Його статутний капітал становитиме 100 млрд євро, а початок роботи запланований на 2027 рік.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Kim Jong-un viaja a Pekín tras haber ignorado las invitaciones de Trump durante meses",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/kim-jong-un-viaja-pekin-tras-ignorar-invitaciones-trump-meses-137028945",
+    "pubDate": "2026-11-30 17:01:06",
+    "category": "",
+    "description": "<h2>El líder de Corea del Norte llega este martes a Pekín, según las agencias de noticias de ambos países, para hablar sobre cooperación económica en un viaje inédito en cuatro décadas</h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "El horóscopo de mañana, martes 1 de diciembre: amor, trabajo, dinero y salud para todos los signos del zodíaco",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261130/horoscopo-hoy-martes-1-diciembre-dv-136802379",
+    "pubDate": "2026-11-30 17:00:45",
+    "category": "",
+    "description": "<h2 class=\"item\">Conoce la suerte de tu horóscopo a partir de los signos del zodíaco, según la astrología</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/temas/horoscopo-11990\" >Consulta el horóscopo diario de tu signo de ayer, hoy y mañana</a></h2>",
+    "topic": "гороскопи",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El PNV plantea que el PSOE se abstenga en la investidura de Feijóo para evitar que \"Abascal sea vicepresidente\"",
+    "link": "https://www.elperiodico.com/es/politica/20261130/pnv-plantea-psoe-abstenga-investidura-137028716",
+    "pubDate": "2026-11-30 16:57:10",
+    "category": "",
+    "description": "<h2>Tras obtener tres escaños, el PNV analiza sus resultados electorales y propone al PSOE una vía para evitar que Vox participe en la gobernabilidad del Estado español</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Трамп закликав Ізраїль відкласти удари по Ірану до формування нового уряду",
+    "link": "https://ua.korrespondent.net/world/4933257-tramp-zaklykav-izrail-vidklasty-udary-po-iranu-do-formuvannia-novoho-uriadu",
+    "pubDate": "2026-11-30 16:57:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661891.jpg\">Нетаньягу стверджує, ніби Іран намагається розробити хімічну зброю. Трамп висловлює сумнів щодо того.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Catalunya prepara un plan para formar a los universitarios ante el uso masivo de la IA",
+    "link": "https://www.elperiodico.com/es/sociedad/20261130/cataluna-prepara-plan-formar-ia-estudianes-universidad-137027680",
+    "pubDate": "2026-11-30 16:55:22",
+    "category": "",
+    "description": "<h2 class=\"item\">El programa se implantará a partir de septiembre de 2027 a través de microcredenciales, dirigidas al alumnado y los docentes</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Досвід українських атомників – у центрі уваги міжнародної ядерної спільноти",
+    "link": "https://ua.korrespondent.net/business/4933130-dosvid-ukrainskykh-atomnykiv-u-tsentri-uvahy-mizhnarodnoi-yadernoi-spilnoty",
+    "pubDate": "2026-11-30 16:55:00",
+    "category": "Новини бізнесу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661432.jpeg\">\r\nФахівці навчально-тренувальних центрів Південноукраїнської та Рівненської АЕС представили досвід АТ «НАЕК «Енергоатом»  на міжнародному засіданні у межах розгляду програми «Людина - Технологія - Організація» (EHPRG).",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Lester Quiñones reconoce el interés del Barça y el Madrid",
+    "link": "https://as.com/baloncesto/euroliga/lester-quinones-reconoce-el-interes-del-barca-y-el-madrid-f202611-n/",
+    "pubDate": "2026-11-30 16:53:43",
+    "category": "Ventanas FIBA",
+    "description": "El escolta, concentrado con la República Dominicana, desveló que los azulgranas le llamaron la semana pasada.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Dos de los tres municipios de Catalunya donde ha ganado Vox están en el Alt Empordà",
+    "link": "https://www.elperiodico.com/es/politica/20261130/municipios-catalunya-vox-alt-emporda-137027968",
+    "pubDate": "2026-11-30 16:49:14",
+    "category": "",
+    "description": "<h2 class=\"item\">El partido de extrema derecha se ha impuesto en las elecciones generales en Vilamalla y Sant Climent Sescebes, donde ha sumado 94 y 41 votos más que en 2023, respectivamente</h2><h2 class=\"item\">La tercera localidad donde ha obtenido la victoria es La Pobla de Mafumet, cerca de Tarragona</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tarragona/20261130/singularidades-tres-municipios-catalunya-ganado-vox-elecciones-generales-2026-137015139\">Las singularidades de los tres únicos municipios de Catalunya donde Vox ha sido el partido más votado</a> </h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Belarra evita toda autocrítica tras la debacle de Podemos y responsabiliza a Sánchez: \"En mi vida he lamentado tanto tener razón\"",
+    "link": "https://www.elperiodico.com/es/politica/20261130/podemos-evita-autocritica-resultados-responsabiliza-sanchez-137028285",
+    "pubDate": "2026-11-30 16:45:31",
+    "category": "",
+    "description": "<h2>La secretaria general morada anuncia que iniciarán un \"proceso profundo de reflexión y de reorganización\"</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\">Elecciones generales 29N, en directo | Pedro Sánchez dimite, reacciones y última hora de Feijóo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "La zona de prensa del Camp Nou se llamará 'Tribuna Puyal'",
+    "link": "https://www.elperiodico.com/es/deportes/20261130/zona-prensa-camp-nou-llamara-137026712",
+    "pubDate": "2026-11-30 16:38:19",
+    "category": "",
+    "description": "<h2>El Barça reconoce la labor profesional del periodista que recuperó las transmisiones radiofónicas catalán hace 50 años </h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Reconstrucción",
+    "link": "https://www.elperiodico.com/es/opinion/20261130/reconstruccion-psoe-pedro-sanchez-articulo-pilar-rahola-137027507",
+    "pubDate": "2026-11-30 16:37:01",
+    "category": "",
+    "description": "<h2>La primera tarea del PSOE tendrá que ser recuperar el espacio central ideológico que ha perdido con el giro de Sánchez hacia las posiciones más extremas de la izquierda</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261130/pedro-sanchez-dimite-secretario-general-psoe-137013471\">Pedro Sánchez dimite como líder del PSOE y deja el partido en manos de una gestora</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "Las 5 claves de la actualidad política de este lunes",
+    "link": "https://www.elperiodico.com/es/videos/politica/5-claves-actualidad-politica-lunes/137027775.shtml",
+    "pubDate": "2026-11-30 16:35:11",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
     "title": "El Museu Nacional Arqueològic de Tarragona reabre este viernes tras ocho años de obras y lo celebra con dos actos ciudadanos",
     "link": "https://www.elperiodico.com/es/tarragona/20261130/tarragona-reinaugurara-museu-nacional-arqueologic-viernes-fiestas-abiertas-ciudadania-136932222",
     "pubDate": "2026-11-30 16:32:42",
     "category": "",
     "description": "<h2 class=\"item\">La reapertura llega tras una profunda renovación arquitectónica y museográfica, con actos musicales, actividades familiares y jornadas de puertas abiertas hasta el 5 de enero</h2><h2 class=\"item\">CONTEXTO | <a>El renovado Museu Arqueològic de Tarragona prepara su reapertura este diciembre tras ocho años de obras</a></h2><h2 class=\"item\">ADAPTACIÓN | <a>Tarragona estrena el nuevo Museu Nacional Arqueològic, que espera reabrir en 2026 con una museización más moderna</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Museu Nacional Arqueològic de Tarragona reabre este viernes tras ocho años de obras y lo celebra con dos actos ciudadanos",
+    "link": "https://www.elperiodico.com/es/tarragona/20261130/museu-nacional-arqueologic-tarragona-reapertura-viernes-obras-actos-celebracion-136932222",
+    "pubDate": "2026-11-30 16:32:42",
+    "category": "",
+    "description": "<h2 class=\"item\">La reapertura llega tras una profunda renovación arquitectónica y museográfica, con actos musicales, actividades familiares y jornadas de puertas abiertas hasta el 5 de enero</h2><h2 class=\"item\">CONTEXTO | <a href=\"https://www.elperiodico.com/es/tarragona/20260817/museu-arqueologic-tarragona-reapertura-diciembre-ocho-anos-obras-133421491\">El renovado Museu Arqueològic de Tarragona prepara su reapertura este diciembre tras ocho años de obras</a></h2><h2 class=\"item\">ADAPTACIÓN | <a href=\"https://www.elperiodico.com/es/tarragona/20250109/tarragona-estrena-nuevo-museu-nacional-113242615\">Tarragona estrena el nuevo Museu Nacional Arqueològic, que espera reabrir en 2026 con una museización más moderna</a></h2>",
     "topic": "",
     "topic_match_probability": 0
   },

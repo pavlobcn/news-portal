@@ -1,8 +1,22 @@
-# News for 2026-11-30 16:35
+# News for 2026-11-30 22:21
 
 Previous day: [2026-11-29](./data/2026-11-29.md)
 
 ## ua.korrespondent.net
+21:42 [Кінець залежності від Росії: Чехія змінює паливо для АЕС](https://ua.korrespondent.net/business/companies/4933321-kinets-zalezhnosti-vid-rosii-chekhiia-zminuiie-palyvo-dlia-aes)<br>
+21:12 [З'явився перший трейлер нових Зоряних війн](https://ua.korrespondent.net/showbiz/cinema/4933323-ziavyvsia-pershyi-treiler-novykh-zorianykh-viin)<br>
+20:36 [У Монголії знайшли рукописи з повчаннями Чингісхана](https://ua.korrespondent.net/tech/science/4933317-u-monholii-znaishly-rukopysy-z-povchanniamy-chynhiskhana)<br>
+20:34 [У Франції літак упав біля школи: є жертви](https://ua.korrespondent.net/world/4933308-u-frantsii-litak-upav-bilia-shkoly-ye-zhertvy)<br>
+19:26 [Ударом дрона важко поранено гауляйтера Каховки](https://ua.korrespondent.net/ukraine/4933295-udarom-drona-vazhko-poraneno-hauliaitera-kakhovky)<br>
+19:09 [Зарплати в Україні зросли: дані Держстату](https://ua.korrespondent.net/business/financial/4933293-zarplaty-v-ukraini-zrosly-dani-derzhstatu)<br>
+18:53 [Росія організувала диверсії проти Starlink у Європі - ЗМІ](https://ua.korrespondent.net/world/4933287-rosiia-orhanizuvala-dyversii-proty-Starlink-u-yevropi-zmi)<br>
+18:40 [Відключення світла 1 грудня: Укренерго назвало графіки](https://ua.korrespondent.net/ukraine/4933291-vidkluichennia-svitla-1-hrudnia-ukrenerho-nazvalo-hrafiky)<br>
+18:37 [Атака на Rheinmetall у Кувейті: Україна відкинула натяки Ірану](https://ua.korrespondent.net/ukraine/4933284-ataka-na-Rheinmetall-u-kuveiti-ukraina-vidkynula-natiaky-iranu)<br>
+18:26 [Україна розглядає можливість експорту зерна через Білорусь - ЗМІ](https://ua.korrespondent.net/business/economics/4933283-ukraina-rozghliadaie-mozhlyvist-eksportu-zerna-cherez-bilorus-zmi)<br>
+18:19 [Нацбанк визначив курс гривні на перший день зими](https://ua.korrespondent.net/business/financial/4933281-natsbank-vyznachyv-kurs-hryvni-na-pershyi-den-zymy)<br>
+17:09 [Росіяни вбили дроном цивільних у Краматорську](https://ua.korrespondent.net/ukraine/4933264-rosiiany-vbyly-dronom-tsyvilnykh-u-kramatorsku)<br>
+17:05 [Україна увійшла до засновників нового Банку оборони](https://ua.korrespondent.net/ukraine/4933261-ukraina-uviishla-do-zasnovnykiv-novoho-banku-oborony)<br>
+16:55 [Досвід українських атомників – у центрі уваги міжнародної ядерної спільноти](https://ua.korrespondent.net/business/4933130-dosvid-ukrainskykh-atomnykiv-u-tsentri-uvahy-mizhnarodnoi-yadernoi-spilnoty)<br>
 16:28 [Захист від мін і швидкість до 140 км/год: нові бронемашини ЗСУ](https://ua.korrespondent.net/ukraine/4933252-zakhyst-vid-min-i-shvydkist-do-140-kmhod-novi-bronemashyny-zsu)<br>
 16:14 [Після землетрусу поблизу Лос-Анджелеса сталося понад 100 афтершоків](https://ua.korrespondent.net/world/4933248-pislia-zemletrusu-poblyzu-los-andzhelesa-stalosia-ponad-100-aftershokiv)<br>
 16:13 [Дві хвилі. Росія готує новий масований обстріл](https://ua.korrespondent.net/ukraine/4933243-dvi-khvyli-rosiia-hotuie-novyi-masovanyi-obstril)<br>
@@ -53,12 +67,31 @@ Previous day: [2026-11-29](./data/2026-11-29.md)
 03:59 [В РФ загорівся найбільший машинобудівний завод](https://ua.korrespondent.net/world/russia/4933054-v-rf-zahorivsia-naibilshyi-mashynobudivnyi-zavod)<br>
 
 ## as.com
+20:29 [Eslovenia mantiene viva la esperanza](https://as.com/baloncesto/mas_baloncesto/eslovenia-mantiene-viva-la-esperanza-f202611-n/)<br>
+16:53 [Lester Quiñones reconoce el interés del Barça y el Madrid](https://as.com/baloncesto/euroliga/lester-quinones-reconoce-el-interes-del-barca-y-el-madrid-f202611-n/)<br>
 10:19 [Compromiso mundial](https://as.com/baloncesto/mas_baloncesto/compromiso-mundial-f202611-n/)<br>
 09:41 [Chus Mateo: “Es un triunfo de todos”](https://as.com/baloncesto/mas_baloncesto/chus-mateo-es-un-triunfo-de-todos-f202611-n/)<br>
 09:39 [Ataman se rinde a la joya del Madrid](https://as.com/baloncesto/mas_baloncesto/ataman-se-rinde-a-la-joya-del-madrid-f202611-n/)<br>
 
 ## www.elperiodico.com
+21:57 ['El Periódico de España' celebra la III edición de los Premios Empresa del Año Banco Sabadell en Madrid](https://www.elperiodico.com/es/economia/20261130/periodico-espana-celebra-iii-edicion-137038564)<br>
+21:35 [Miguel Ángel García Martín (Comunidad de Madrid): "Las empresas y autónomos son los motores de todo lo bueno que va a suceder en nuestro país"](https://www.elperiodico.com/es/economia/20261130/miguel-angel-garcia-martin-comunidad-137037660)<br>
+21:09 [José Manuel Entrecanales, Premio Empresario del Año Banco Sabadell: "Estamos viviendo un ciclo de macroinversión en infraestructuras"](https://www.elperiodico.com/es/economia/20261130/jose-manuel-entrecanales-premio-empresario-137036929)<br>
+21:00 [Sant Boi alcanza un acuerdo histórico con Defensa para sacar el cuartel militar del centro de la ciudad](https://www.elperiodico.com/es/barcelona/20261130/sant-boi-alcanza-acuerdo-historico-defensa-para-sacar-cuartel-militar-centro-ciudad-137036151)<br>
+20:15 [Bruno Colomer (Codorníu), nuevo presidente de la patronal Aecava](https://www.elperiodico.com/es/economia/20261130/bruno-colomer-codorniu-asume-presidencia-137035629)<br>
+20:13 [Sorigué, Bimsa y The Grid, entre las premiadas por el Barcelona ConTech Hub por su innovación en el sector de la construcción](https://www.elperiodico.com/es/barcelona/20261130/construccion-barcelona-sorigue-actia-bimsa-the-grid-ocean-ecostructures-137034580)<br>
+19:53 [Tres muertes en Lleida en 24 horas por inhalar monóxido de carbono: el "asesino silencioso" que ataca a los más vulnerables](https://www.elperiodico.com/es/sociedad/20261130/tres-muertes-lleida-24-horas-137033789)<br>
+19:45 [ChatGPT responde en su cuarto cumpleaños: "Curiosidad por lo que viene y humildad ante todo lo que aún no sabemos"](https://www.elperiodico.com/es/tecnologia/20261130/entrevista-chatgpt-cuatro-anos-137009921)<br>
+19:18 [La promesa del alba](https://www.elperiodico.com/es/opinion/20261130/promesa-alba-josep-maria-flotats-romain-gary-articulo-anna-grau-137034136)<br>
+19:14 [Sabadell destina más de 2,2 millones para impulsar el empleo en los barrios con más dificultades](https://www.elperiodico.com/es/barcelona/20261130/sabadell-destina-2-2-millones-impulsar-empleo-barrios-dificultades-137033305)<br>
+19:09 [Cirsa avala su absorción por Lottomatica tras 48 años de historia en Catalunya](https://www.elperiodico.com/es/economia/20261130/cirsa-avala-absorcion-lottomatica-48-137034077)<br>
+18:18 [Las 10 películas destacadas de diciembre en salas y plataformas: del blockbuster Marvel 'Vengadores: Doomsday' al blockbuster de ciencia ficción 'Dune: Parte tres'](https://www.elperiodico.com/es/ocio-y-cultura/20261130/10-peliculas-destacadas-diciembre-salas-137030657)<br>
+18:14 [Inglaterra revoluciona la educación secundaria: más formación técnica y creativa y menos peso de la Historia y los idiomas](https://www.elperiodico.com/es/sociedad/20261130/inglaterra-revolucion-educacion-secundaria-mas-asignaturas-creativas-menos-historia-idiomas-reforma-curriculum-137031808)<br>
+18:08 [Tiempo en Catalunya mañana martes: bajan las temperaturas y persisten las nieblas en el territorio](https://www.elperiodico.com/es/tiempo/20261130/tiempo-cataluna-hoy-martes-1-diciembre-niebla-lluvia-dv-loc-137029663)<br>
+18:03 [¿Está Internet en peligro? La IA amenaza con acabar con el cifrado que protege tu información en la red](https://www.elperiodico.com/es/tecnologia/20261130/ia-acabar-cifrado-proteccion-informacion-internet-datos-encriptacion-anthropic-openai-137028150)<br>
+16:55 [Catalunya prepara un plan para formar a los universitarios ante el uso masivo de la IA](https://www.elperiodico.com/es/sociedad/20261130/cataluna-prepara-plan-formar-ia-estudianes-universidad-137027680)<br>
 16:32 [El Museu Nacional Arqueològic de Tarragona reabre este viernes tras ocho años de obras y lo celebra con dos actos ciudadanos](https://www.elperiodico.com/es/tarragona/20261130/tarragona-reinaugurara-museu-nacional-arqueologic-viernes-fiestas-abiertas-ciudadania-136932222)<br>
+16:32 [El Museu Nacional Arqueològic de Tarragona reabre este viernes tras ocho años de obras y lo celebra con dos actos ciudadanos](https://www.elperiodico.com/es/tarragona/20261130/museu-nacional-arqueologic-tarragona-reapertura-viernes-obras-actos-celebracion-136932222)<br>
 16:17 [WhatsApp estrena una nueva función para personalizar tus conversaciones: así podrás crear tus propios 'stickers' con sonido](https://www.elperiodico.com/es/tecnologia/20261130/stickers-sonido-whatsapp-dv-136887858)<br>
 16:03 [Malas noticias para los esquiadores: la mayor estación de esquí de España permanecerá cerrada este puente de la Purísima](https://www.elperiodico.com/es/sociedad/20261130/malas-noticias-esquiadores-mayor-estacion-espana-cerrada-puente-purisima-137026447)<br>
 15:59 [La Justicia da vía libre a la llegada del buque 'Med Emre' a Cartagena y rechaza las cautelarísimas solicitadas por Murcia](https://www.elperiodico.com/es/sociedad/20261130/justicia-da-via-libre-llegada-137026767)<br>
