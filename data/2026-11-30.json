@@ -1,11 +1,533 @@
 [
   {
+    "title": "El CGPJ analizará si el juez que subió un vídeo contra el PSOE incurrió en responsabilidad disciplinaria",
+    "link": "https://www.elperiodico.com/es/politica/20261130/cgpj-analizara-juez-subio-video-137011661",
+    "pubDate": "2026-11-30 11:05:56",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "РФ інтенсивно атакує Сумщину: двоє у важкому стані",
+    "link": "https://ua.korrespondent.net/ukraine/4933143-rf-intensyvno-atakuie-sumschynu-dvoie-u-vazhkomu-stani",
+    "pubDate": "2026-11-30 11:03:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661481.jpg\">Унаслідок атак госпіталізували двох людей із тяжкими опіками. Росіяни застосовують комбіновані атаки й завдають повторних ударів по цивільнійі інфраструктурі, що ускладнює ліквідацію наслідків обстрілів.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un cargador con pantalla para quien no quiere regalar lo de siempre",
+    "link": "https://www.elperiodico.com/es/tecnologia/20261130/cargador-pantalla-regalo-precio-anker-137010522",
+    "pubDate": "2026-11-30 11:01:39",
+    "category": "",
+    "description": "<h2>El cargador Anker Nano de 45 W incorpora una pantalla inteligente que informa de la carga, la temperatura y el estado de la batería, con especial atención al cuidado del iPhone</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El PSC resiste en el barrio de Lamine Yamal en Mataró pese a la crecida de ERC, PP y Vox",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/psc-mataro-resiste-rocafonda-barrio-lamine-yamal-aumento-erc-pp-vox-137009285",
+    "pubDate": "2026-11-30 11:01:18",
+    "category": "",
+    "description": "<h2>Los socialistas han reunido más votos, pero el aumento en la participación hace que las distancias se acorten con los demás partidos</h2><h2>MATARÓ | <a href=\"https://www.elperiodico.com/es/barcelona/20261130/psc-gana-elecciones-generales-mataro-erc-pp-suben-vox-no-capitaliza-descontento-137006545\">El PSC gana las elecciones generales en Mataró: ERC y PP se disparan y Vox no consigue capitalizar el descontento</a></h2><h2>DIRECTO | <a href=\"https://www.elperiodico.com/es/politica/20261130/elecciones-generales-espana-2026-resultados-29n-ultima-hora-directo-136972340\" >Resultados elecciones generales en España, 29N en directo: última hora del escrutinio y quién va ganando</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "PNV y Coalición Canaria se abren a explorar la posibilidad de unirse en el Congreso para tener grupo parlamentario propio",
+    "link": "https://www.elperiodico.com/es/politica/20261130/pnv-coalicion-canaria-grupo-parlamentario-propio-137011331",
+    "pubDate": "2026-11-30 11:00:53",
+    "category": "",
+    "description": "<h2>Fuentes parlamentarias señalan que reglamentariamente tendría encaje. Los tres diputados del PNV y los dos de Coalición Canaria sumarían el mínimo necesario para evitar el Grupo Mixto</h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "'Los anillos del poder' luce sin brillo",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261130/anillos-poder-luce-sin-brillo-137011322",
+    "pubDate": "2026-11-30 11:00:33",
+    "category": "",
+    "description": "<h2>Mientras en otros títulos similares el machaque es continuo y hay que hacer labores de prestidigitación para evitar comerse algún que otro spoiler en redes, me ha dado la sensación de que ha pasado más desapercibida</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Estas son las 4 provincias con el último escaño muy ajustado que depende del voto CERA",
+    "link": "https://www.elperiodico.com/es/politica/20261130/ultimos-escanos-provincias-congreso-pp-psoe-136962688",
+    "pubDate": "2026-11-30 11:00:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261129/resultados-elecciones-generales-espana-noviembre-2026-municipios-provincias-136961803\" target=\"_blank\">Resultados de las elecciones en España 2026: generales y por municipios, provincias y autonomías</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\" target=\"_blank\">DIRECTO | Elecciones generales 29N, en directo: última hora del escrutinio y reacciones</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261128/elecciones-generales-2026-resultados-graficos-mapas-datos-136938373\" target=\"_blank\">MULTIMEDIA | Las elecciones generales 2026, en gráficos, mapas y datos clave</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Alerta sanitaria en España por un anestésico común asociado a un grave riesgo neurológico en personas con raíces venezolanas",
+    "link": "https://www.elperiodico.com/es/sanidad/20261130/alerta-sanitaria-espana-anestesico-riesgo-neurologico-personas-ascendencia-venezolana-137009312",
+    "pubDate": "2026-11-30 10:59:13",
+    "category": "",
+    "description": "<h2 class=\"item\">La AEMPS recomienda evitar temporalmente este anestésico en personas que tengan confirmada una alteración genética hereditaria transmitida por vía materna</h2><h2 class=\"item\">Europa investiga casos de encefalopatía aguda grave, con lesiones cerebrales, secuelas neurológicas e incluso fallecimientos, tras la exposición a sevoflurano, un anestésico de uso hospitalario</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sanidad/20260429/medicos-describen-caso-clinico-extremadamente-inusual-complicacion-cardiaca-anestesia-127780584\">Los médicos detectan un caso clínico \"muy inusual\": una complicación cardiaca asociada a una anestesia habitual</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Rufián quita hierro al incidente con Junqueras, pero avisa: \"Yo siempre quiero el balón\"",
+    "link": "https://www.elperiodico.com/es/politica/20261130/gabriel-rufian-incidente-oriol-junqueras-valoracion-elecciones-generales-137009442",
+    "pubDate": "2026-11-30 10:51:29",
+    "category": "",
+    "description": "<h2 class=\"item\">El candidato de ERC vuelve a abogar por la unidad de las izquierdas tras la victoria del PP y Vox</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\" target=\"_blank\">DIRECTO | Resultados, ganador y reacciones a las elecciones generales del 29N</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261129/erc-elecciones-generales-noviembre-gabriel-rufian-136990056\" target=\"_blank\">ERC vuelve a crecer con Rufián pero deja de ser decisiva en el Congreso</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261129/catalunya-elecciones-generales-noviembre-2026-136995090\" target=\"_blank\">Catalunya pierde la llave de la gobernabilidad de España y su influencia en el Congreso</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Аварійні відключення у шести областях - Укренерго",
+    "link": "https://ua.korrespondent.net/ukraine/4933141-avariini-vidkluichennia-u-shesty-oblastiakh-ukrenerho",
+    "pubDate": "2026-11-30 10:50:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661460.jpg\">Лише протягом минулого тижня рашисти 79 разів цілеспрямовано атакували українську енергетику та нафтогазовий сектор.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Кубок Девіса вчетверте поспіль в руках італійців",
+    "link": "https://ua.korrespondent.net/sport/tenis/4933138-kubok-devisa-vchetverte-pospil-v-rukakh-italiitsiv",
+    "pubDate": "2026-11-30 10:48:00",
+    "category": "Новини тенісу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661437.jpg\">Четвертий рік поспіль італійська збірна піднімає над головою Кубок Девіса, продовживши тріумфальну серію.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Rescatan a una persona de un coche volcado en la carretera entre Mont-ras y la playa de Castell",
+    "link": "https://www.elperiodico.com/es/sucesos/20261130/rescatan-persona-coche-volcado-carretera-137010745",
+    "pubDate": "2026-11-30 10:46:41",
+    "category": "",
+    "description": "<h2>El vehículo ha quedado en una posición inestable en un tramo que atraviesa una riera y donde falta un trozo de barandilla</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Girona y el calvario de las comunicaciones",
+    "link": "https://www.elperiodico.com/es/opinion/20261130/girona-calvario-comunicaciones-137010730",
+    "pubDate": "2026-11-30 10:46:13",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Arranca el Mundial de piscina corta en Pekín con la presencia de Hugo González, Luca Hoek e Irene Ciércoles",
+    "link": "https://www.elperiodico.com/es/deportes/20261130/arranca-mundial-piscina-corta-pekin-137010713",
+    "pubDate": "2026-11-30 10:45:54",
+    "category": "",
+    "description": "<h2>España acude con la baja de última hora de Carles Coll y una expedición con siete nadadores y seis nadadoras </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Мінкульт скасував критичність для низки відомих гуртів та видань",
+    "link": "https://ua.korrespondent.net/ukraine/4933136-minkult-skasuvav-krytychnist-dlia-nyzky-vidomykh-hurtiv-ta-vydan",
+    "pubDate": "2026-11-30 10:44:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661457.jpg\">Мінкультури виключило 19 підприємств та установ із переліку критично важливих для економіки й життєдіяльності населення.",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Polémica en Murcia: prohíben a los aficionados del Sant Andreu lucir sus camisetas",
+    "link": "https://www.elperiodico.com/es/deportes/20261130/polemica-murcia-prohiben-aficionados-sant-137009347",
+    "pubDate": "2026-11-30 10:43:44",
+    "category": "",
+    "description": "<h2>Los seguidores del conjunto cuatribarrado tuvieron problemas para acceder al Enrique Roca con bufandas y símbolos del equipo, aunque el club murciano terminó rectificando y permitiendo el acceso </h2>",
+    "topic": "спорт",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "La guardia gallega de Feijóo: cuatro años de turbulencias hasta la victoria final",
+    "link": "https://www.elperiodico.com/es/politica/20261130/guardia-gallega-feijoo-cuatro-anos-137010625",
+    "pubDate": "2026-11-30 10:43:06",
+    "category": "",
+    "description": "<h2>Marta Varela, Mar Sánchez Sierra, Luis de la Matta, Álvaro Pérez y Lucas Martinón conforman el círculo de confianza que acompañó al líder del PP desde la Xunta a Génova y ahora se prepara para dar el salto a Moncloa </h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Помер фронтмен The Beach Boys, якому було 85 років",
+    "link": "https://ua.korrespondent.net/showbiz/music/4933113-pomer-frontmen-The-Beach-Boys-yakomu-bulo-85-rokiv",
+    "pubDate": "2026-11-30 10:42:00",
+    "category": "Музика",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661384.jpg\">Артист, чий голос та творчий внесок стали візитівкою культового колективу та сформували цілу епоху в історії популярної музики, пішов із життя у віці 85 років.",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los camiones están implicados en 3 de cada 10 accidentes con víctimas en la AP-7",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/camiones-implicados-tres-cada-diez-accidentes-ap7-catalunya-136799401",
+    "pubDate": "2026-11-30 10:42:00",
+    "category": "",
+    "description": "<h2>Un 27,3% de los siniestros están relacionados con vehículos pesados, aunque únicamente representan el 22,5% del tráfico rodado</h2><h2>Directo | <a href=\"https://www.elperiodico.com/es/barcelona/20261126/trafico-rodalies-barcelona-cataluna-hoy-ultima-hora-directo-136600874\" >Tráfico y Rodalies en Barcelona y resto de Catalunya | Incidencias, cortes, accesos y estado de las carreteras</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El PP penetra en el barrio de Collboni: los populares irrumpen en Diagonal Mar en medio de calles dominadas por el PSC",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/elecciones-generales-resultados-barcelona-pp-barrio-collboni-137007306",
+    "pubDate": "2026-11-30 10:39:32",
+    "category": "",
+    "description": "<h2 class=\"item\">El apoyo a Alberto Núñez Feijóo asciende al 33% en calles del entorno del parque de Diagonal Mar, en un contorno en que los socialistas siguen predominando</h2><h2 class=\"item\">MAPA | <a href=\"https://www.elperiodico.com/es/barcelona/20261130/elecciones-generales-resultados-calles-barcelona-pp-137005627\">Las calles de Barcelona que más han votado al PP: Feijóo arrasa en el ‘Upper Diagonal’, el paseo de Gràcia y el bastión policial de la Verneda</a></h2><h2 class=\"item\">BARCELONA | <a href=\"https://www.elperiodico.com/es/politica/20261129/psc-impone-barcelona-pp-escala-segunda-fuerza-elecciones-generales-2026-136992504\">Elecciones generales 2026 en Barcelona: el PSC se impone y el PP se estrena como segunda fuerza</a></h2><h2 class=\"item\">DIRECTO | <a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\">Resultados elecciones generales en España, 29N en directo: última hora del escrutinio y quién va ganando</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Pillada una pareja con 11 kilos de cocaína en el coche tras cruzar la frontera por la Jonquera",
+    "link": "https://www.elperiodico.com/es/sucesos/20261130/pillada-pareja-11-kilos-cocaina-coche-frontera-jonquera-137009465",
+    "pubDate": "2026-11-30 10:38:44",
+    "category": "",
+    "description": "<h2 class=\"item\">Los dos ocupantes del vehículo aseguraron que regresaban de una estancia en Barcelona</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Trump celebra la derrota de Pedro Sánchez en las urnas: “Merecía perder”",
+    "link": "https://www.elperiodico.com/es/videos/politica/trump-celebra-derrota-pedro-sanchez-urnas-merecia-perder-video/137010256.shtml",
+    "pubDate": "2026-11-30 10:36:05",
+    "category": "",
+    "description": "",
+    "topic": "вибори",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Ford Ranger Wolftrak, un pick-up que remolca hasta 3.500 kilos y lleva sus propios enchufes",
+    "link": "https://www.elperiodico.com/es/motor/20261130/ford-ranger-wolftrak-pick-up-136879642",
+    "pubDate": "2026-11-30 10:30:15",
+    "category": "",
+    "description": "<h2>La nueva edición especial del Ranger llegará a Europa en 2027 con un motor V6 diésel o una mecánica híbrida enchufable</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "No hay equipo igual en Europa: el Barça de Flick es la mejor máquina ofensiva",
+    "link": "https://www.elperiodico.com/es/deportes/20261130/hay-equipo-igual-europa-barca-137009394",
+    "pubDate": "2026-11-30 10:26:20",
+    "category": "",
+    "description": "<h2>El conjunto azulgrana ha anotado ya 56 goles en 14 jornadas, con una media de cuatro goles por partido. Sus registros superan a los del Madrid, el Atlético, el PSG, el Arsenal o el Bayern</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Colau reconoce su fracaso electoral y atribuye parte de la responsabilidad a Sánchez y Rufián",
+    "link": "https://www.elperiodico.com/es/politica/20261130/colau-frente-amplio-fracaso-sanchez-rufian-137009864",
+    "pubDate": "2026-11-30 10:25:02",
+    "category": "",
+    "description": "<h2>La candidata del Frente Amplio apuesta por buscar un \"coliderazgo\" con la izquierda plural que hay en muchos territorios</h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "НБА: Михайлюк пропустив перемогу Юти",
+    "link": "https://ua.korrespondent.net/sport/basketball/4933121-nba-mykhailuik-propustyv-peremohu-yuty",
+    "pubDate": "2026-11-30 10:23:00",
+    "category": "Новини баскетболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661406.jpg\">Напружена ніч у регулярному чемпіонаті НБА подарувала гарячі розв'язки: Маямі вирвав непросту перемогу у протистоянні з Клівлендом, а Лейкерс ледь не розгубили перевагу над Мемфісом.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "ГУР закликало світ ізолювати російських учених, які працюють на війну",
+    "link": "https://ua.korrespondent.net/ukraine/4933125-hur-zaklykalo-svit-izoluivaty-rosiiskykh-uchenykh-yaki-pratsuiuit-na-viinu",
+    "pubDate": "2026-11-30 10:21:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661408.jpg\">Частина викритих російських науковців продовжує публікуватися в міжнародних наукових виданнях. Серед напрямів їхньої роботи - гіперзвукові технології, системи зв’язку та матеріали для радіолокаційних систем.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Compromiso mundial",
+    "link": "https://as.com/baloncesto/mas_baloncesto/compromiso-mundial-f202611-n/",
+    "pubDate": "2026-11-30 10:19:24",
+    "category": "Baloncesto",
+    "description": "La participación de los Euroligas en esta Ventana ha sido clave para que la Selección acaricie Qatar 2027. “Me hace sentir orgullo”, asegura Chus Mateo.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Звільнено село Філія на Дніпропетровщині - Азов",
+    "link": "https://ua.korrespondent.net/ukraine/4933124-zvilneno-selo-filiia-na-dnipropetrovschyni-azov",
+    "pubDate": "2026-11-30 10:19:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661410.jpg\">Цей населений пункт має ключове значення для Новопавлівського напрямку, зазначили військові.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Після стрілянини біля особняка Ріанна зробила першу заяву",
+    "link": "https://ua.korrespondent.net/lifestyle/4933103-pislia-strilianyny-bilia-osobniaka-rianna-zrobyla-pershu-zaiavu",
+    "pubDate": "2026-11-30 10:17:00",
+    "category": "LifestyleFashion",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661349.jpg\">Всесвітньо відома співачка Ріанна порушила мовчання щодо моторошного інциденту, який стався поблизу її оселі 8 березня.",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Barcelona también da la espalda a Colau: pierde en su barrio y solo triunfa en calles de Gràcia y las más turísticas del centro",
+    "link": "https://www.elperiodico.com/es/videos/politica/barcelona-da-espalda-colau-pierde-su-barrio-video/137009264.shtml",
+    "pubDate": "2026-11-30 10:09:36",
+    "category": "",
+    "description": "",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Multitudinario homenaje en un municipio de Barcelona a una maestra fallecida a los 45 años",
+    "link": "https://www.elperiodico.com/es/sociedad/20261130/homenaje-municipio-barcelona-sant-joan-vilatorrada-maestra-cristina-gomez-baena-137008869",
+    "pubDate": "2026-11-30 10:07:48",
+    "category": "",
+    "description": "<h2>La jornada en Sant Joan de Vilatorrada en memoria de la docente Cristina Gómez Baena sirvió para recaudar fondos destinados a la investigación del cáncer de mama metastásico</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Nerea, que estudió Arte y Matemáticas, dejó la ciudad para ser pastora: \"Nos parece que cualquiera puede hacer este trabajo pero es una profesión altamente cualificada\"",
+    "link": "https://www.elperiodico.com/es/economia/20261130/ganaderia-pueblo-palencia-pastora-explotacion-familiar-nerea-dv-136913832",
+    "pubDate": "2026-11-30 10:05:30",
+    "category": "",
+    "description": "<h2>La joven, que vive en un pequeño pueblo de Palencia, tiene claro qué es lo que más disfruta de su día a día: \"Estar en la naturaleza y entre animales. Esto no lo cambiaría por nada\"</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261020/cambio-vida-ganaderia-familiar-lugo-galicia-monica-dv-et-leg-135164259\">Mónica, la ingeniera que asumió una ganadería tras perder a su padre: \"No sabía ni poner una brida\"</a></h2><h2><a href=\"https://www.elperiodico.com/es/economia/20260826/todo-dejaron-volver-origenes-aldea-asturias-ganaderia-forja-david-rocio-dv-et-133491092\">David y Rocío renunciaron a todo para volver a sus orígenes en una aldea: \"Cuando todos los demás están por ahí, unas semanas de vacaciones, sabes que tú no, estás aquí todo el día metido y es muy sacrificado\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Guerra Ucrania - Rusia, última hora en directo",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/guerra-ucrania-rusia-ultima-hora-126605559",
+    "pubDate": "2026-11-30 10:05:00",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Directo GUERRA DE IRÁN | Última hora</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "НХЛ: Чикаго здивував перемогою над Міннесотою",
+    "link": "https://ua.korrespondent.net/sport/hokey/4933117-nkhl-chykaho-zdyvuvav-peremohoui-nad-minnesotoui",
+    "pubDate": "2026-11-30 10:01:00",
+    "category": "Новини хокею",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661386.jpg\">Чикаго сенсаційно здолав Міннесоту й оформив 5-ту перемогу поспіль, а Бостон після нічиєї в основний час в овертаймі дотиснув Ванкувер.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Crisis en Oriente Medio: efectos de la guerra en Irán y tensión en Israel en directo",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/guerra-iran-israel-ultima-hora-directo-130265713",
+    "pubDate": "2026-11-30 10:00:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/internacional/20260410/guerra-ucrania-rusia-ultima-hora-zelenski-trump-putin-directo-126605559\" >DIRECTO | Guerra Ucrania - Rusia, en directo: última hora</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cierres tardíos por falta de papeletas, una camiseta antifascista vetada y la broma a Feijóo: las insólitas anécdotas de las elecciones",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261130/elecciones-generales-anecdotas-dv-137008459",
+    "pubDate": "2026-11-30 09:58:44",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\" >Resultados, ganador y reacciones a las elecciones generales del 29N, en directo | Última hora de Feijóo, Sánchez, Abascal y Colau</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261129/feijoo-vuelve-ganar-participacion-historica-136997262\" >Feijóo gana de nuevo y podrá gobernar con Vox: \"Hemos logrado derribar el muro\"</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "РФ атакувала Донеччину КАБами і дронами: є жертва",
+    "link": "https://ua.korrespondent.net/ukraine/4933114-rf-atakuvala-donechchynu-kabamy-i-dronamy-ye-zhertva",
+    "pubDate": "2026-11-30 09:58:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661378.jpg\">Упродовж доби на Донеччині внаслідок російських атак загинула жінка, ще двоє людей дістали поранення. Пошкоджень зазнали житлові будинки, магазин, автомобілі та об’єкти інфраструктури.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Курс іранської валюти рекордно обвалився",
+    "link": "https://ua.korrespondent.net/business/financial/4933116-kurs-iranskoi-valuity-rekordno-obvalyvsia",
+    "pubDate": "2026-11-30 09:55:00",
+    "category": "Новини фінансів",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661385.jpg\">У жовтні споживчі ціни в Ірані зросли на 88% порівняно з аналогічним періодом минулого року. Особливо сильно подорожчали продукти харчування та напої – на 112%.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La agencia de viajes de Banyoles investigada por estafa acumula 26 denuncias y desaparece del local",
+    "link": "https://www.elperiodico.com/es/sucesos/20261130/agencia-viajes-banyoles-investigada-estafa-local-137008453",
+    "pubDate": "2026-11-30 09:53:47",
+    "category": "",
+    "description": "<h2 class=\"item\">Los Mossos han trasladado todas las diligencias a los juzgados y la responsable continúa investigada</h2><h2 class=\"item\">Los perjudicados calculan que hay más de 80 personas afectadas y que el importe económico supera los 50.000 euros</h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Frente Obrero rozó el empate Podemos en las elecciones generales: sacó 40.500 votos más que en 2023 y hubo confusión con Frente Amplio",
+    "link": "https://www.elperiodico.com/es/politica/20261130/frente-obrero-frente-amplio-podemos-resultados-elecciones-generales-136995440",
+    "pubDate": "2026-11-30 09:52:10",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\">DIRECTO | Resultados y reacciones tras las elecciones generales </a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261130/mapa-municipios-cataluna-resultados-elecciones-generales-2026-136965998\">MAPA | Consulta los resultados de las elecciones generales en Catalunya</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los centros de datos disparan un 10% el consumo eléctrico de Aragón, que crece cinco veces más que en España",
+    "link": "https://www.elperiodico.com/es/economia/20261130/centros-datos-disparan-10-consumo-137008705",
+    "pubDate": "2026-11-30 09:51:12",
+    "category": "",
+    "description": "<h2>El tirón de las infraestructuras digitales y de la actividad industrial elevan un 10,1% la demanda de electricidad en la comunidad durante el primer semestre frente al 1,9% que crece la media nacional</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La prensa internacional se hace amplio eco de la inminente llegada de la extrema derecha al Gobierno de España",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/prensa-internacional-amplio-eco-probable-llegada-extrema-derecha-gobierno-espana-137008551",
+    "pubDate": "2026-11-30 09:46:39",
+    "category": "",
+    "description": "<h2>Los medios estadounidenses y europeos analizan la trascendente victoria del PP más allá de la mera derrota de Sánchez</h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Не купуйте кота в мішку: як перевірити вживане авто перед угодою",
+    "link": "https://ua.korrespondent.net/articles/4933106-ne-kupuite-kota-v-mishku-yak-pereviryty-vzhyvane-avto-pered-uhodoui",
+    "pubDate": "2026-11-30 09:43:00",
+    "category": "Статті",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661356.jpg\">Приваблива ціна та блискучий кузов ще не гарантують вдалої покупки. Розповідаємо, як перевірити технічний стан, документи та історію автомобіля, щоб не втратити гроші.",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Chus Mateo: “Es un triunfo de todos”",
+    "link": "https://as.com/baloncesto/mas_baloncesto/chus-mateo-es-un-triunfo-de-todos-f202611-n/",
+    "pubDate": "2026-11-30 09:41:08",
+    "category": "Baloncesto",
+    "description": "Chus Mateo, seleccionador nacional, y el base Álvaro Cárdenas atendieron a los medios tras la victoria frente a Grecia en las Ventanas.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Ataman se rinde a la joya del Madrid",
+    "link": "https://as.com/baloncesto/mas_baloncesto/ataman-se-rinde-a-la-joya-del-madrid-f202611-n/",
+    "pubDate": "2026-11-30 09:39:12",
+    "category": "Baloncesto",
+    "description": "Omer Kutluay debuta con Turquía a sus 17 años y el seleccionador solo tiene palabras de elogio.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Харкові затримали агентку ФСБ",
+    "link": "https://ua.korrespondent.net/city/kharkov/4933107-u-kharkovi-zatrymaly-ahentku-fsb",
+    "pubDate": "2026-11-30 09:37:00",
+    "category": "Харків",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661357.jpg\">Рецидивістка обходила прифронтову місцевість, щоб виявити військові локації і передати координати своєму куратору.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Precio de la gasolina y diésel hoy, 30 de noviembre en España: consulta el precio de los carburantes",
+    "link": "https://www.elperiodico.com/es/economia/20261130/precio-gasolina-diesel-hoy-30-noviembre-dv-137007902",
+    "pubDate": "2026-11-30 09:36:41",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Guerra de EEUU e Israel contra Irán, en directo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260303/afectara-espana-conflicto-iran-gas-gasolina-luz-inflacion-euribor-127492297\">¿Cómo afectará a España el conflicto con Irán? Gas, gasolina, luz, inflación y euríbor, en el punto de mira</a></h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "У Херсоні показали наслідки удару семи авіабомб",
+    "link": "https://ua.korrespondent.net/ukraine/4933105-u-khersoni-pokazaly-naslidky-udaru-semy-aviabomb",
+    "pubDate": "2026-11-30 09:34:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661355.jpg\">Російська авіація атакувала Херсон сімома керованими авіабомбами за 15 хвилин. У місті пошкоджено лікарні, школи, будинки та магазин, один чоловік перебуває в лікарні.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Роналду вперше вийде на поле разом із сином",
+    "link": "https://ua.korrespondent.net/sport/football/4933079-ronaldu-vpershe-vyide-na-pole-razom-iz-synom",
+    "pubDate": "2026-11-30 09:33:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661236.jpg\">Кріштіану-молодший отримав виклик до першої команди саудівського клубу та вперше візьме участь у тренуванні разом зі своїм батьком.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Учені прогнозують нову кліматичну аномалію у 2027 році",
+    "link": "https://ua.korrespondent.net/tech/science/4932967-ucheni-prohnozuuit-novu-klimatychnu-anomaliui-u-2027-rotsi",
+    "pubDate": "2026-11-30 09:31:00",
+    "category": "Новини науки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4660219.jpg\">Метеорологи прогнозують, що супер-Ель-Ніньйо 2027 року швидко піде на спад, поступившись місцем протилежній фазі.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Dos accidentes y una avería complican el tráfico en las rondas de Barcelona este lunes",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/accidentes-averia-complican-trafico-rondas-barcelona-137008000",
+    "pubDate": "2026-11-30 09:30:25",
+    "category": "",
+    "description": "<h2>La ronda de Dalt y la ronda Litoral han llegado a acumular más de 30 kilómetros de retenciones durante las primeras horas de la mañana</h2><h2>DIRECTO | <a href=\"https://www.elperiodico.com/es/barcelona/20261125/trafico-rodalies-barcelona-cataluna-hoy-ultima-hora-directo-136600874\" >Tráfico y transporte público en Barcelona y Catalunya, hoy: incidencias, cortes, Rodalies y estado de las carreteras</a></h2><h2>CAMIONES | <a href=\"https://www.elperiodico.com/es/barcelona/20261129/transit-cobro-retirada-camiones-accidente-ap7-136886272\" >Trànsit empieza a cobrar por retirar los camiones accidentados en la AP-7: 43.000 euros en 54 días</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Arranca el juicio contra el expresidente de Filipinas Rodrigo Duterte por los asesinatos extrajudiciales durante su “guerra contra la droga”",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/juicio-expresidente-filipinas-rodrigo-duterte-cpi-137007976",
+    "pubDate": "2026-11-30 09:25:44",
+    "category": "",
+    "description": "<h2>Las organizaciones de derechos humanos estiman que hasta 30.000 personas fueron asesinadas por su presunta vinculación con el consumo de drogas y el narcotráfico</h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "El discurso de Juliana Canet en los Ondas desata la polémica entre Ricard Ustrell y los consejos profesionales de Catalunya Ràdio y TV3",
+    "link": "https://www.elperiodico.com/es/tele/20261130/juliana-canet-ondas-ricard-ustrell-catalunya-radio-polemica-137006619",
+    "pubDate": "2026-11-30 09:24:19",
+    "category": "",
+    "description": "<h2 class=\"item\">El Consell Professional de la emisora pública acusó de censura a 'El matí de Catalunya Ràdio'</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20261127/juliana-canet-ondas-2026-discurso-catalan-136912924\">Juliana Canet sacude los premios Ondas con un alegato político: \"Hablar catalán es un acto de liberación, de decir que no es tan fácil pisotearnos\"</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "ЗСУ потіснили РФ на двох ділянках Донеччини - ISW",
+    "link": "https://ua.korrespondent.net/ukraine/4933099-zsu-potisnyly-rf-na-dvokh-diliankakh-donechchyny-ISW",
+    "pubDate": "2026-11-30 09:17:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661325.jpg\">Сили оборони України мають просування поблизу Костянтинівки та Добропілля. Аналітики ISW також повідомили про спроби росіян проникнути до Нового Донбасу.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Viaja de Israel a Alicante para una cita romántica y acaba secuestrado y desplumado: le roban casi un millón en criptomonedas",
+    "link": "https://www.elperiodico.com/es/sucesos/20261130/viaja-israel-alicante-cita-romantica-137007517",
+    "pubDate": "2026-11-30 09:13:28",
+    "category": "",
+    "description": "<h2>La Policía ha detenido a dos personas y busca a otras tres por retener tres días a la víctima y agredirla hasta que entregó las claves de sus monederos digitales</h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Las hijas del expresidente del Gobierno José Luis Rodríguez Zapatero declaran en la Audiencia Nacional",
+    "link": "https://www.elperiodico.com/es/videos/politica/hijas-expresidente-gobierno-jose-luis-rodriguez-zapatero-declaran-audiencia-nacional-video/137007218.shtml",
+    "pubDate": "2026-11-30 09:05:45",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
     "title": "Barcelona también da la espalda a Colau: pierde en su barrio y solo triunfa en calles de Gràcia y las más turísticas del centro",
     "link": "https://www.elperiodico.com/es/barcelona/20261130/elecciones-generales-resultados-frente-amplio-colau-barcelona-137006336",
     "pubDate": "2026-11-30 09:04:55",
     "category": "",
     "description": "<h2 class=\"item\">Aun con una caída más suave que en el conjunto de España, el Frente Amplio obtiene peor resultado que Sumar en la ciudad y reduce las victorias a puntos marcados por la gentrificación y el turismo, como la plaza del Sol y la Rambla</h2><h2 class=\"item\">BARCELONA | <a href=\"https://www.elperiodico.com/es/politica/20261129/psc-impone-barcelona-pp-escala-segunda-fuerza-elecciones-generales-2026-136992504\">Elecciones generales 2026 en Barcelona: el PSC se impone y el PP se estrena como segunda fuerza</a></h2><h2 class=\"item\">DIRECTO | <a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\">Resultados elecciones generales en España, 29N en directo: última hora del escrutinio y quién va ganando</a></h2>",
     "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Гравець збірної України отримав перелом після моторошного зіткнення",
+    "link": "https://ua.korrespondent.net/sport/football/4933095-hravets-zbirnoi-ukrainy-otrymav-perelom-pislia-motoroshnoho-zitknennia",
+    "pubDate": "2026-11-30 09:01:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661303.jpg\">Краснопір отримав перелом носа, а крім того, виникла підозра на струс мозку - футболіста довелося екстрено доправити до лікарні.",
+    "topic": "спорт",
     "topic_match_probability": 100
   },
   {
@@ -558,6 +1080,24 @@
     "topic_match_probability": 0
   },
   {
+    "title": "Sabores para brindar y compartir esta Navidad: ideas ricas para acertar en la mesa o regalar",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261130/sabores-brindar-compartir-navidad-bc-136825143",
+    "pubDate": "2026-11-30 05:00:00",
+    "category": "",
+    "description": "<h2 style=\"text-align: justify;\">Desde turrones que sorprenden hasta vinos pensados para acompañar las mejores sobremesas, repasamos propuestas sabrosas y muy apetecibles para estas fiestas</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Qué regalar esta Navidad para acertar de lleno: ideas originales y con estilo para sorprender",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261130/regalo-navidad-acertar-lleno-ideas-bc-136828402",
+    "pubDate": "2026-11-30 05:00:00",
+    "category": "",
+    "description": "<h2 style=\"text-align: justify;\">Una guía práctica con propuestas actuales, útiles y con un toque especial para dar en el clavo con cualquier detalle estas fiestas</h2>",
+    "topic": "торгові центри, розпродажі",
+    "topic_match_probability": 75
+  },
+  {
     "title": "Дрони атакують Ленінградську область Росії",
     "link": "https://ua.korrespondent.net/world/russia/4933058-drony-atakuuit-leninhradsku-oblast-rosii",
     "pubDate": "2026-11-30 04:58:00",
@@ -717,6 +1257,15 @@
     "category": "",
     "description": "",
     "topic": "portada de EL PERIÓDICO",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "ELECCIONES 29N | Lo que España espera del Gobierno de Feijóo",
+    "link": "https://www.elperiodico.com/es/politica/elecciones-29n-territorios-retos-136798249-rm/index.html",
+    "pubDate": "2026-11-30 01:15:00",
+    "category": "",
+    "description": "",
+    "topic": "вибори",
     "topic_match_probability": 100
   },
   {
