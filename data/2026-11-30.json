@@ -1,5 +1,113 @@
 [
   {
+    "title": "У ЗСУ створюють Командування далекобійних ударів",
+    "link": "https://ua.korrespondent.net/ukraine/4933339-u-zsu-stvoruiuit-komanduvannia-dalekobiinykh-udariv",
+    "pubDate": "2026-11-30 23:49:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662336.jpg\">Зеленський подав на розгляд парламенту невідкладний законопроєкт щодо організацій Командування сил далекобійного (глобального) впливу.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Expulsan a un migrante de Ceuta por agredir sexualmente a una monitora en un centro de acogida",
+    "link": "https://www.elperiodico.com/es/sociedad/20261130/expulsan-migrante-ceuta-agredir-sexualmente-137039482",
+    "pubDate": "2026-11-30 23:44:12",
+    "category": "",
+    "description": "<h2>El magistrado del Tribunal de Instancia número 2 de Ceuta sustituyó la pena de dos años de cárcel por la expulsión del territorio nacional durante un periodo de cinco años</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La inteligencia portuguesa advierte de aumento de ciberataques que usan la IA",
+    "link": "https://www.elperiodico.com/es/internacional/20261130/inteligencia-portuguesa-advierte-aumento-ciberataques-137039465",
+    "pubDate": "2026-11-30 23:38:01",
+    "category": "",
+    "description": "<h2>El SIS alerta de que el uso de inteligencia artificial facilita la ejecución de ciberataques masivos contra infraestructuras críticas y servicios esenciales en Portugal durante los próximos seis meses</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "РФ скинула понад 10 КАБів на Ізюм: є постраждалі і руйнування",
+    "link": "https://ua.korrespondent.net/ukraine/4933337-rf-skynula-ponad-10-kabiv-na-izuim-ye-postrazhdali-i-ruinuvannia",
+    "pubDate": "2026-11-30 23:20:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662316.jpg\">Зруйновані та пошкоджені десятки приватних житлових будинків, дошкільний заклад, господарські споруди, три легкові авто.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Once afectados por el incendio de una zona de contadores de un edificio de Badalona",
+    "link": "https://www.elperiodico.com/es/barcelona/20261130/nueve-afectados-herido-incendio-vivienda-badalona-137039326",
+    "pubDate": "2026-11-30 23:14:05",
+    "category": "",
+    "description": "<h2>Las llamas se han originado en los bajos del inmueble</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Barbón, centrado en Asturias, no aspirará a suceder a Sánchez",
+    "link": "https://www.elperiodico.com/es/politica/20261130/barbon-centrado-asturias-aspirara-suceder-137039178",
+    "pubDate": "2026-11-30 23:04:57",
+    "category": "",
+    "description": "<h2>El presidente del Principado, que repetirá como candidato del PSOE en las autonómicas de mayo, se descarta para la carrera de relevo del líder saliente</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Un Espanyol espeso topa con el muro del Getafe y sigue sin despegar en casa",
+    "link": "https://www.elperiodico.com/es/deportes/20261130/espanyol-espeso-topa-muro-getafe-137038983",
+    "pubDate": "2026-11-30 22:59:13",
+    "category": "",
+    "description": "<h2 class=\"item\">El equipo perico, que no gana en Cornellà desde la primera jornada, sumó el segundo 0-0 consecutivo en su estadio contra el peor visitante de la Liga. Fortuño evitó la derrota con un paradón en el último segundo.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Судно РФ затонуло поблизу Єгипту після атаки - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/4933332-sudno-rf-zatonulo-poblyzu-yehyptu-pislia-ataky-zmi",
+    "pubDate": "2026-11-30 22:52:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662295.jpg\">Судно Baltic Leader випустило повідомлення про лихо, в якому йшлося про \"акт піратства/збройний напад\", після чого перестало виходити на зв'язок.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La portada de EL PERIÓDICO del 1 de diciembre de 2026",
+    "link": "https://www.elperiodico.com/es/sociedad/20261130/portada-periodico-1-diciembre-2026-137039008",
+    "pubDate": "2026-11-30 22:50:12",
+    "category": "",
+    "description": "",
+    "topic": "portada de EL PERIÓDICO",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Broncano ironiza en 'La Revuelta' tras la victoria de PP y Vox y la dimisión de Pedro Sánchez: \"¿Qué va a hacer ahora Iker Jiménez?\"",
+    "link": "https://www.elperiodico.com/es/tele/yotele/20261130/david-broncano-ironiza-la-revuelta-victoria-pp-vox-dimision-pedro-sanchez-iker-jimenez-137038892",
+    "pubDate": "2026-11-30 22:40:31",
+    "category": "",
+    "description": "<h2>El programa de La 1 arranca con Sergio Bezos caracterizado como \"un cayetano\" para adaptarse al cambio de ciclo político, mientras Grison lanza un dardo a Iker Jiménez</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Зеленський попередив про нові атаки РФ",
+    "link": "https://ua.korrespondent.net/ukraine/4933330-zelenskyi-poperedyv-pro-novi-ataky-rf",
+    "pubDate": "2026-11-30 22:24:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662256.jpg\">Українська розвідка має інформацію про підготовку росіян до нових ударів, які можуть бути вже найближчими ночами.",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Зміна влади в Іспанії. Значення для України",
+    "link": "https://ua.korrespondent.net/world/4933335-zmina-vlady-v-ispanii-znachennia-dlia-ukrainy",
+    "pubDate": "2026-11-30 22:12:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662315.jpg\">Народна партія загалом дотримується загальноєвропейського курсу та твердо обіцяє продовжувати допомагати Україні.",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Заманили у пастку: у Чорногорії росіян підозрюють у вбивстві українця",
     "link": "https://ua.korrespondent.net/world/4933324-zamanyly-u-pastku-u-chornohorii-rosiian-pidozruiuit-u-vbyvstvi-ukraintsia",
     "pubDate": "2026-11-30 21:58:00",
