@@ -603,6 +603,15 @@
     "topic_match_probability": 0
   },
   {
+    "title": "Війна на Близькому Сході. Онлайн",
+    "link": "https://ua.korrespondent.net/world/4858866-viina-na-blyzkomu-skhodi-onlain",
+    "pubDate": "2026-11-30 18:06:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4473659.jpg\">США та Ізраїль проводять масштабну операцію проти Ірану. Тегеран у відповідь атакує військові об'єкти США майже у всіх країнах Перської затоки.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
     "title": "¿Está Internet en peligro? La IA amenaza con acabar con el cifrado que protege tu información en la red",
     "link": "https://www.elperiodico.com/es/tecnologia/20261130/ia-acabar-cifrado-proteccion-informacion-internet-datos-encriptacion-anthropic-openai-137028150",
     "pubDate": "2026-11-30 18:03:16",
@@ -889,6 +898,15 @@
     "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4661889.jpg\">Експрезидента Франції визнали винним у причетності до злочинної організації у справі про лівійське фінансування кампанії 2007 року.",
     "topic": "політика",
     "topic_match_probability": 75
+  },
+  {
+    "title": "Así están las Ventanas: doce equipos clasificados para el Mundial",
+    "link": "https://as.com/baloncesto/mas_baloncesto/asi-estan-las-ventanas-ocho-equipos-clasificados-para-el-mundial-f202611-n/",
+    "pubDate": "2026-11-30 16:29:39",
+    "category": "Baloncesto",
+    "description": "Aparte de Qatar, como anfitriona, otras once selecciones se han sacado ya su billete para la próxima Copa del Mundo.",
+    "topic": "",
+    "topic_match_probability": 0
   },
   {
     "title": "Захист від мін і швидкість до 140 км/год: нові бронемашини ЗСУ",
@@ -1402,6 +1420,15 @@
     "description": "<h2>El contexto inflacionario y la previsión de subida de tipos por parte del BCE han llevado a la tasa hipotecaria a marcas máximos recientes</h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "Las quinielas para la sucesión de Pedro Sánchez en el PSOE: de Salvador Illa a una mujer o la renovación generacional",
+    "link": "https://www.elperiodico.com/es/politica/20261130/quinielas-sucesion-pedro-sanchez-psoe-137020322",
+    "pubDate": "2026-11-30 13:39:52",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261130/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\" target=\"_blank\">Elecciones generales 29N, en directo | Pedro Sánchez dimite, nuevo candidato del PSOE, reacciones y última hora de Feijóo y el PP</a></h2><h2 class=\"item\">Si el Comité Federal mantiene la intención de aplazar el próximo congreso extraordinario hasta las municipales, sus resultados serán un elemento clave para el futuro liderazgo del PSOE</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
   },
   {
     "title": "Pedro Sánchez dimite como líder del PSOE",
