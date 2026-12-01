@@ -1,10 +1,496 @@
 [
   {
+    "title": "El SEPE permite cobrar por adelantado el paro pendiente a los desempleados que quieran emprender: estos son los requisitos",
+    "link": "https://www.elperiodico.com/es/economia/20261201/sepe-permite-cobrar-adelantado-paro-para-emprender-dv-137053487",
+    "pubDate": "2026-12-01 12:59:44",
+    "category": "",
+    "description": "<h2>La capitalización permite recibir hasta el 100% de la prestación contributiva que queda por cobrar para poner en marcha un negocio, incorporarse a una cooperativa o participar en determinadas sociedades</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Govern inicia los trabajos para elaborar el Pacto social contra el estigma y la discriminación de las personas con VIH",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/govern-pacto-discriminacion-estigma-personas-vih-catalunya-137052333",
+    "pubDate": "2026-12-01 12:59:04",
+    "category": "",
+    "description": "<h2 class=\"item\">El 26 % de las personas encuestadas que viven con el VIH sufrió alguna situación de estigma o discriminación durante los doce meses anteriores, según un estudio del Ministerio de Sanidad de 2024.</h2><h2 class=\"item\">El nuevo Pacto definirá las actuaciones para prevenir y combatir las situaciones de discriminación que todavía afectan a las personas con VIH</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261201/estudio-diagnostico-tardio-barcelona-vih-sida-envejecimiento-celular-137046692\" target=\"_blank\">Un nuevo estudio demuestra que el diagnóstico tardío del VIH acelera el envejecimiento celular</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sanidad/20261123/cuatro-diez-personas-vih-indetectable-evitan-sexo-miedo-transmitir-virus-136747415\" target=\"_blank\">Cuatro de cada diez personas con VIH indetectable evitan el sexo por miedo a transmitir el virus</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Нейросеть Claude знайшла спосіб зламати шифрування майбутнього",
+    "link": "https://ua.korrespondent.net/business/web/4933477-neiroset-Claude-znaishla-sposib-zlamaty-shyfruvannia-maibutnoho",
+    "pubDate": "2026-12-01 12:58:00",
+    "category": "Інтернет та IT",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663212.jpg\">ШІ запропонував спосіб злому постквантового шифрування. Однак застосувати цей метод на практиці поки що неможливо - таких потужностей у світі немає.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El refugio de Miguel Ángel Muñoz (43 años) en Catalunya: siete años escapándose a la Costa Brava para desconectar entre playas, calas y montaña",
+    "link": "https://www.elperiodico.com/es/gente/20261201/miguel-angel-munoz-actor-refugio-costa-brava-cataluna-dv-137048816",
+    "pubDate": "2026-12-01 12:54:41",
+    "category": "",
+    "description": "<h2>La localización ideal del actor cuenta con varios pueblos mágicos, entre los que se encuentran Cadaqués, Palamós y Calella de Palafrugell</h2><h2><a href=\"https://www.elperiodico.com/es/gente/20261110/maxi-iglesias-actor-vivienda-salario-alquiler-adolescencia-dv-135801315\">Maxi Iglesias (35 años), sobre la vivienda: \"Al principio vivía en un pisito de 50 metros cuadrados, con tres perros y sin habitación propia\"</a></h2><h2><a href=\"https://www.elperiodico.com/es/gente/20261124/lamine-yamal-padre-monforte-lemos-lugo-galicia-palacio-dv-136361537\">El pueblo de Galicia que ha conquistado al padre de Lamine Yamal: una fortaleza medieval, su propio Escorial y una gastronomía tradicional</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Nadal y Federer entrenan juntos por primera vez en cuatro años",
+    "link": "https://www.elperiodico.com/es/deportes/20261201/nadal-federer-entrenan-primera-vez-137053147",
+    "pubDate": "2026-12-01 12:52:23",
+    "category": "",
+    "description": "",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "PEUGEOT 408 – це любов: чому так не хочеться виходити з-за його керма",
+    "link": "https://ua.korrespondent.net/business/auto/4932252-PEUGEOT-408-tse-luibov-chomu-tak-ne-khochetsia-vykhodyty-z-za-yoho-kerma",
+    "pubDate": "2026-12-01 12:50:00",
+    "category": "Авто новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4655451.jpg\">\r\nЛюбов складно пояснити і ще складніше описати. Тому ми знайшли синонім, який у випадку Peugeot 408 все пояснює.",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Турецький гранд полює на українського півзахисника - ЗМІ",
+    "link": "https://ua.korrespondent.net/sport/football/4933463-turetskyi-hrand-poluiie-na-ukrainskoho-pivzakhysnyka-zmi",
+    "pubDate": "2026-12-01 12:48:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663154.jpg\">Турецький клуб серйозно націлився на українського півзахисника Єгора Ярмолюка та вже розпочав переговори щодо його переходу.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Don Simón contra Inditex: la EUIPO da la razón por segunda vez al grupo gallego y anula la marca Viña Zara",
+    "link": "https://www.elperiodico.com/es/economia/20261201/don-simon-inditex-euipo-da-137053413",
+    "pubDate": "2026-12-01 12:46:35",
+    "category": "",
+    "description": "<h2>La sala de recursos del organismo europeo considera que existe riesgo de confusión para el consumidor</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un estudio sitúa la migración como parte de la solución a las vacantes que no logran cubrir las empresas canarias",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/estudio-situa-migracion-parte-solucion-137044473",
+    "pubDate": "2026-12-01 12:46:19",
+    "category": "",
+    "description": "<h2>La Cátedra Juan Miguel Sanjuán plantea formar en FP a extranjeros para ayudar a completar los más de 77.000 puestos técnicos que van a generarse en los próximos años</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Colonos israelíes incendian y vandalizan dos iglesias católicas en nuevos ataques en Cisjordania",
+    "link": "https://www.elperiodico.com/es/internacional/20261201/colonos-israelies-incendian-vandalizan-iglesias-catolicas-cisjordania-137053248",
+    "pubDate": "2026-12-01 12:46:05",
+    "category": "",
+    "description": "<h2>El Gobierno en funciones condena los ataques y el líder de la oposición, Gadi Eisenkot, los califica de \"actos de terrorismo\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 82
+  },
+  {
+    "title": "Los Mossos buscan a una mujer de 77 años desaparecida en Barcelona",
+    "link": "https://www.elperiodico.com/es/barcelona/20261201/mossos-buscan-mujer-desaparecida-gracia-137052455",
+    "pubDate": "2026-12-01 12:44:37",
+    "category": "",
+    "description": "<h2>La policía catalana pide la colaboración ciudadana para localizar a María Magdalena, a la que se perdió la pista el lunes</h2><h2><a href=\"https://www.elperiodico.com/es/sucesos/20261005/detenida-cuidadora-hombre-vulnerable-tarragona-incapacidad-enfermedad-135026725\" >Detenida la cuidadora de un hombre vulnerable en Tarragona por robarle más de 25.000 euros</a></h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20261128/mossos-ciberestafas-navidad-compras-internet-136953387\" >Los Mossos refuerzan la vigilancia para evitar ciberestafas en las compras de Navidad tras aumentar un 36% el año pasado</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 55
+  },
+  {
+    "title": "Netflix отримав штраф в Італії за жарт про пеніс статуї Давида",
+    "link": "https://ua.korrespondent.net/showbiz/cinema/4933449-Netflix-otrymav-shtraf-v-italii-za-zhart-pro-penis-statui-davyda",
+    "pubDate": "2026-12-01 12:41:00",
+    "category": "Кіно новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663109.jpg\">Стрімінговий гігант Netflix зазнав фінансового покарання через невдалий гумор у власному кінопроєкті.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un trabajador del Parque de la Naturaleza de Cabárceno, ingresado en la UCI tras morderle una mamba negra",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/trabajador-parque-cabarceno-ingresado-mordedura-serpiente-mamba-negra-137052264",
+    "pubDate": "2026-12-01 12:38:00",
+    "category": "",
+    "description": "<h2>El empleado se encuentra \"estable\" tras aplicársele el antídoto contra la mordedura de la de las serpientes más venenosas del mundo</h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20240707/cabarceno-record-mundial-nacimiento-elefantes-cautividad-117958339\" target=\"_blank\">La clave de que Cabárceno sea donde más elefantes nacen en cautividad del mundo: machos y hembras viven separados</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Смертельне побиття солдата на Рівненщині: судять командира роти",
+    "link": "https://ua.korrespondent.net/ukraine/4933474-smertelne-pobyttia-soldata-na-rivnenschyni-sudiat-komandyra-roty",
+    "pubDate": "2026-12-01 12:37:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663191.jpg\">На Рівненському полігоні військовослужбовець помер після побиття, в якому обвинувачують командира роти. Офіцер також наказав прив’язати потерпілого до ліжка, а згодом намагався перекласти провину на інших солдатів.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El precio del euríbor hoy, 1 de diciembre: el mes se inicia con buenas noticias para los hipotecados",
+    "link": "https://www.elperiodico.com/es/economia/20261201/precio-euribor-hoy-1-diciembre-dv-137043656",
+    "pubDate": "2026-12-01 12:36:14",
+    "category": "",
+    "description": "<h2 class=\"item\">El euríbor hoy: este es el índice en el que se sitúa</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20261104/hipotecas-variables-encarecerse-86-euros-mes-dv-136068812\" >Las hipotecas variables pueden encarecerse hasta 86 euros al mes a quienes les toque revisión ahora</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Catalunya se prepara para un invierno con más días de temperaturas suaves que de frío intenso y con un gran interrogante sobre las lluvias",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/cataluna-invierno-prevision-temperaturas-lluvias-137050604",
+    "pubDate": "2026-12-01 12:34:37",
+    "category": "",
+    "description": "<h2 class=\"item\">La Agencia Estatal de Meteorología afirma que hay hasta un 70% de probabilidades de que las temperaturas de este invierno sean más altas de lo habitual para la época, aunque no se descartan episodios puntuales de frío o nevadas</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261201/espana-invierno-calido-normal-lluvias-prevision-aemet-137047223\">España se adentra en un invierno más cálido de lo normal y con más riesgo de lluvias en la mitad oeste del país</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Dos robos de cobre provocan retrasos en la R2 y la R3 de Rodalies y en los Regionals del sur de Catalunya",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/robos-cobre-provocan-retrasos-r2-r3-rodalies-regionals-sur-cataluna-renfe-137051805",
+    "pubDate": "2026-12-01 12:32:15",
+    "category": "",
+    "description": "<h2 class=\"item\">Los retrasos pueden superar los 15 minutos en todas las líneas</h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Así es Casa Malagrida, la joya modernista de Paseo de Gràcia que acogerá la segunda edición de Ecléctica Barcelona",
+    "link": "https://www.elperiodico.com/es/gente/20261201/eclectica-barcelona-2027-casa-malagrida-paseo-gracia-asi-es-palacio-modernista-137044053",
+    "pubDate": "2026-12-01 12:30:51",
+    "category": "",
+    "description": "<h2>El palacete centenario se transformará del 2 al 15 de junio de 2027 en una gran casa contemporánea con 16 estancias ideadas por interioristas y figuras de la cultura, unas creaciones que, esta vez, permanecerán en el edificio</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20260610/eclectica-barcelona-circulo-ecuestre-exposicion-interiorismo-casa-ideal-131199430\" target=\"_blank\">¿Y si la casa contemporánea ideal se alojara en el Círculo Ecuestre? Así es Eclèctica Barcelona, una original expo de experimentación doméstica</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Gala Premios Empresa del Año El Periódico de España",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/gala-premios-empresa-ano-periodico-bc-137052283",
+    "pubDate": "2026-12-01 12:29:50",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "ЗСУ уразили оборонний завод і МіГ-31 в Росії",
+    "link": "https://ua.korrespondent.net/ukraine/4933470-zsu-urazyly-oboronnyi-zavod-i-mih-31-v-rosii",
+    "pubDate": "2026-12-01 12:29:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663184.jpg\">Завод імені Морозова виробляє вибухові речовини та твердопаливні заряди для двигунів балістичних ракет Іскандер-М.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "'El Periódico de España' celebra la III edición de los Premios Empresa del Año Banco Sabadell en Madrid",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/periodico-espana-celebra-iii-edicion-bc-137051969",
+    "pubDate": "2026-12-01 12:25:38",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La memoria de las víctimas de ETA centra el primer acto oficial del Rey tras las elecciones",
+    "link": "https://www.elperiodico.com/es/politica/20261201/memoria-victimas-eta-primer-acto-felipe-rey-elecciones-bildu-137051949",
+    "pubDate": "2026-12-01 12:25:38",
+    "category": "",
+    "description": "<h2 class=\"item\">Felipe VI recibe en Zarzuela a la nueva dirección del Centro Memorial de las Víctimas del Terrorismo, encabezada desde octubre por el catedrático Fernando Reinares</h2><h2 class=\"item\">EH Bildu se convirtió el domingo por primera vez en la fuerza más votada en Euskadi en unas elecciones generales, 15 años después del fin de la violencia de ETA</h2>",
+    "topic": "вибори",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "USTEC aparca las huelgas y abre una nueva etapa de defensa de la escuela \"pública, laica, coeducadora y en catalán\" tras el resultado del 29-N",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/ustec-aparca-huelgas-abre-nueva-etapa-defensa-escuela-publica-en-catalan-laica-coeducadora-137048618",
+    "pubDate": "2026-12-01 12:25:30",
+    "category": "",
+    "description": "<h2 class=\"item\">El sindicato ha anunciado que enviará una carta al president Salvador Illa para solicitar la convocatoria de una reunión urgente con la comunidad educativa durante la próxima semana</h2><h2 class=\"item\">La organización convoca el 16 de enero un encuentro con \"familias, alumnado y entidades\" para articular una \"respuesta colectiva\" ante el auge de la extrema derecha</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261201/debate-excepcional-educacion-pleno-monografico-parlament-cataluna-cuarto-desde-1980-crisis-resultados-conflicto-profesores-136914159\">Catalunya afronta un debate excepcional sobre educación en el Parlament: solo tres plenos monográficos en 46 años</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "El mercado del automóvil crece un 9,9% en noviembre con los eléctricos al alza",
+    "link": "https://www.elperiodico.com/es/motor/20261201/mercado-automovil-crece-9-9-137051424",
+    "pubDate": "2026-12-01 12:25:19",
+    "category": "",
+    "description": "<h2>Mientras el Plan Auto+ agota fondo el acumulado del año supera 1,11 millones de turismos vendidos</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "РФ масовано атакувала Черкаси ракетами та дронами",
+    "link": "https://ua.korrespondent.net/ukraine/4933468-rf-masovano-atakuvala-cherkasy-raketamy-ta-dronamy",
+    "pubDate": "2026-12-01 12:25:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663186.jpg\">Під прицілом був обласний центр і транспортна інфраструктура. Інформацію щодо наслідків атаки уточнюють.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El ciclista australiano Ben O'Connor, segundo de la Vuelta 2024, sufre un atropello en Andorra",
+    "link": "https://www.elperiodico.com/es/deportes/20261201/ciclista-australiano-ben-oconnor-segundo-137049691",
+    "pubDate": "2026-12-01 12:20:51",
+    "category": "",
+    "description": "<h2 class=\"item\">El corredor denuncia en las redes sociales que fue embestido por un vehículo matriculado en Francia que se dio a la fuga cerca de la capital del país pirenaico.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "США втратили дворазового олімпійського чемпіона",
+    "link": "https://ua.korrespondent.net/sport/4933443-ssha-vtratyly-dvorazovoho-olimpiiskoho-chempiona",
+    "pubDate": "2026-12-01 12:15:00",
+    "category": "Новини спорту",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663063.jpg\">Даг Джертсен помер у віці 59 років після дворічної боротьби з хронічним онкологічним захворюванням.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "У Гостомелі згорів притулок для тварин: десятки загинули",
+    "link": "https://ua.korrespondent.net/ukraine/4933464-u-hostomeli-zghoriv-prytulok-dlia-tvaryn-desiatky-zahynuly",
+    "pubDate": "2026-12-01 12:13:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663155.jpg\">Щонайменше 34 коти й собаки загинули, майже 150 чотирилапих вдалося врятувати. Частину врятованих тварин доправили до лікарень, де ветеринари борються за їхнє життя.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "ЄСПЛ зобов'язав РФ відповісти за зникнення українських дітей у Криму",
+    "link": "https://ua.korrespondent.net/world/4933460-yespl-zoboviazav-rf-vidpovisty-za-znyknennia-ukrainskykh-ditei-u-krymu",
+    "pubDate": "2026-12-01 12:09:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663153.jpg\">РФ приховувала інформацію про долю десяти дітей з Криму, змінила їхнє громадянство та позбавила української ідентичності.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un Barça novato frente al ‘rey’ del Clásico",
+    "link": "https://as.com/baloncesto/euroliga/un-barca-novato-frente-al-rey-del-clasico-f202612-n/",
+    "pubDate": "2026-12-01 12:08:50",
+    "category": "Baloncesto",
+    "description": "Antes del partido de este jueves (20:45), Llull suma 124 Clásicos, una cifra que casi triplica los 43 que acumulan entre todos los jugadores de un Barça con 12 novedades.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los diputados del PSC, PP, Vox y Aliança Catalana no recibirán no recibirán a Puigdemont en el Parlament a su regreso a Catalunya",
+    "link": "https://www.elperiodico.com/es/politica/20261201/diputados-psc-vox-pp-alianca-catalana-no-recibiran-puigdemont-parlament-regreso-cataluna-137049286",
+    "pubDate": "2026-12-01 12:07:26",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261022/lluis-puig-regreso-parlament-cataluna-135621301\" target=\"_blank\">Lluís Puig vuelve al Parlament y retira el lazo amarillo de su escaño: \"Me sigo declarando independentista\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261125/puigdemont-cuando-volvera-claves-regreso-amnistia-proces-136751341\" target=\"_blank\">Puigdemont regresará a Catalunya el 12 de diciembre: ¿qué hará? ¿cuáles son sus planes de futuro?</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La AP7 es la vía que más muertos en carretera acumula en Catalunya este año: un 13,4% de los 119 registrados",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/ap7-via-muertos-carretera-acumula-accidentes-ano-victimas-137050417",
+    "pubDate": "2026-12-01 12:02:51",
+    "category": "",
+    "description": "<h2>La siniestralidad mortal bajó un 12% hasta finales de noviembre </h2><h2>Motoristas, ciclistas y peatones representan casi el 59% de las víctimas mortales</h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20261023/autopista-ap7-velocidad-limitada-100kmh-plan-transit-cataluna-reducir-accidentes-135582689\">Cambios en la AP-7 en 2027: Trànsit podrá limitar la velocidad a 100km/h en 200 kilómetros de la autopista</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Камалія зізналась у смертельній хворобі, через яку схудла",
+    "link": "https://ua.korrespondent.net/lifestyle/4933407-kamaliia-ziznalas-u-smertelnii-khvorobi-cherez-yaku-skhudla",
+    "pubDate": "2026-12-01 12:01:00",
+    "category": "LifestyleFashion",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662987.jpg\">Зовнішні зміни популярної української співачки Камалії, яка останнім часом помітно схудла, мають серйозне медичне підґрунтя.",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Мілан підсилив свій штаб фахівцем із Бундесліги",
+    "link": "https://ua.korrespondent.net/sport/football/4933456-milan-pidsylyv-svii-shtab-fakhivtsem-iz-bundeslihy",
+    "pubDate": "2026-12-01 11:57:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663132.jpg\">Роботу в міланському клубі фахівець почне виконувати після переходу з франкфуртського Айнтрахта.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Collboni ofrece a Comuns y ERC pactar unos \"presupuestos progresistas\" ante la \"amenaza de retroceso en derechos\" tras las elecciones generales",
+    "link": "https://www.elperiodico.com/es/barcelona/20261201/collboni-ofrece-comuns-erc-pactar-presupuestos-progresistas-amenaza-retroceso-derechos-victoria-pp-elecciones-137045887",
+    "pubDate": "2026-12-01 11:56:08",
+    "category": "",
+    "description": "<h2>Los Comuns van más allá y proponen a socialistas y republicanos un \"pacto de ciudad para hacer frente al futuro gobierno\" del Estado</h2><h2>El alcalde de Barcelona también se ha mostrado en contra de que el PSOE facilite una hipotética investidura en solitario de Alberto Núñez Feijóo</h2><h2>RESULTADOS ELECCIONES BARCELONA | <a href=\"https://www.elperiodico.com/es/politica/20261129/psc-impone-barcelona-pp-escala-segunda-fuerza-elecciones-generales-2026-136992504\">El PSC se impone y el PP se estrena como segunda fuerza</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Сибіга проведе переговори у Брюсселі",
+    "link": "https://ua.korrespondent.net/ukraine/4933457-sybiha-provede-perehovory-u-bruisseli",
+    "pubDate": "2026-12-01 11:54:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663133.jpg\">Посадовець візьме участь у міністерському засіданні Ради Україна – НАТО під головуванням генерального секретаря Альянсу Марка Рютте.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "División entre los líderes territoriales del PSOE sobre cuándo celebrar el congreso: antes o después de las municipales",
+    "link": "https://www.elperiodico.com/es/politica/20261201/division-opiniones-lideres-territoriales-psoe-137050108",
+    "pubDate": "2026-12-01 11:51:31",
+    "category": "",
+    "description": "<h2 class=\"item\">Los partidarios de hacerlo antes quieren \"cerrar el melón\" de la sucesión antes de los comicios de mayo</h2><h2 class=\"item\">Los que prefieren esperar al verano plantean hacer un \"debate profundo y sin prisas\" no solo sobre el liderazgo</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261201/sanchez-elecciones-generales-29-noviembre-directo-136960134\" target=\"_blank\">Última hora de las elecciones generales del 29N, en directo</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Los jugadores de los New York Knicks no quieren ser los primeros campeones de la NBA en visitar a Trump",
+    "link": "https://www.elperiodico.com/es/deportes/20261201/knicks-campeones-nba-visita-trump-cuestion-137047966",
+    "pubDate": "2026-12-01 11:45:56",
+    "category": "",
+    "description": "<h2>El propietario de la franquicia neoyorquina es amigo personal y donante de campaña del presidente y se había comprometido a cumplir con la protocolaria visita</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Òmnium Cultural llama a la movilización del catalanismo para frenar las políticas del PP y Vox: \"Son una amenaza\"",
+    "link": "https://www.elperiodico.com/es/politica/20261201/pp-vox-victoria-omnium-cultural-amenaza-catalanismo-137046021",
+    "pubDate": "2026-12-01 11:43:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Xavier Antich pide a la sociedad civil que haga \"inaplicables\" las políticas de Feijóo y Abascal en Catalunya</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261201/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340\" target=\"_blank\">DIRECTO | Elecciones generales: Última hora de las negociaciones del pacto PP-Vox y la dimisión de Pedro Sánchez</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20260911/diada-catalunya-omnium-frente-civico-monstruo-extrema-derecha-xavier-antich-134181437\" target=\"_blank\">Òmnium reclama un \"frente cívico\" para ahuyentar al \"monstruo\" de la extrema derecha</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261001/anc-independentismo-referendum-nuevo-embate-134387936\" target=\"_blank\">El \"nuevo embate\" al Estado de la ANC no genera en el independentismo el entusiasmo de otros tiempos</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Протиракетний щит Трампа: SpaceX виключили з ключової частини",
+    "link": "https://ua.korrespondent.net/business/companies/4933453-protyraketnyi-schyt-trampa-SpaceX-vykluichyly-z-kluichovoi-chastyny",
+    "pubDate": "2026-12-01 11:40:00",
+    "category": "Новини компаній",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663112.jpg\">Компанію Ілона  Маска усунули  від розробки  космічних перехоплювачів  для ПРО Золотий купол.",
+    "topic": "політика",
+    "topic_match_probability": 78
+  },
+  {
+    "title": "Канада втратила право проводити етап Кубка світу через росіян",
+    "link": "https://ua.korrespondent.net/sport/4933450-kanada-vtratyla-pravo-provodyty-etap-kubka-svitu-cherez-rosiian",
+    "pubDate": "2026-12-01 11:36:00",
+    "category": "Новини спорту",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663107.jpg\">Причиною такого рішення стала політика уряду Канади, який відмовляє у в'їзді російським і білоруським спортсменам та офіційним особам.",
+    "topic": "спорт",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "У Києві четверо загиблих внаслідок атаки Росії",
+    "link": "https://ua.korrespondent.net/city/kiev/4933451-u-kyievi-chetvero-zahyblykh-vnaslidok-ataky-rosii",
+    "pubDate": "2026-12-01 11:33:00",
+    "category": "Київ",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663111.jpg\">Наразі в столиці відбій ракетної загрози. Поліція відкриває рух мостами Києва між лівим та правим берегами Дніпра.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El desencanto de un hostelero de Figueres: \"Pagaba 2.000 euros de alquiler y era muy esclavo. A las ocho de la tarde no hay nada\"",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261201/desencanto-hostelero-figueres-pagaba-2-137049189",
+    "pubDate": "2026-12-01 11:31:41",
+    "category": "",
+    "description": "<h2>Tras cerrar su bar en la calle de la Jonquera, Miguel Ángel Carmona se ha buscado la vida como camarero en Tossa de Mar y alerta de que cada vez cuesta más encontrar personal cualificado</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 72
+  },
+  {
+    "title": "Si tienes 10.000 euros ahorrados, estos son los bancos que ofrecen hasta un 4% por tu dinero",
+    "link": "https://www.elperiodico.com/es/economia/20261201/10-mil-euros-ahorrados-bancos-ofrecen-4-por-ciento-tae-tin-dv-137047980",
+    "pubDate": "2026-12-01 11:30:48",
+    "category": "",
+    "description": "<h2>Algunas entidades ofrecen un 3% sin exigir nómina, mientras que los depósitos alcanzan el 4% a cambio de mantener el dinero inmovilizado</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Обстріл понівечив авто - як повернути його вартість",
+    "link": "https://ua.korrespondent.net/articles/4933437-obstril-ponivechyv-avto-yak-povernuty-yoho-vartist",
+    "pubDate": "2026-12-01 11:30:00",
+    "category": "Статті",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663085.jpeg\">Автомобіль пошкодило під час обстрілу: як зафіксувати збитки та отримати компенсацію.",
+    "topic": "автомобілі",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Champion Casino - відповіді на головні питання про нову ліцензію",
+    "link": "https://ua.korrespondent.net/business/4929761-Champion-Casino-vidpovidi-na-holovni-pytannia-pro-novu-litsenziui",
+    "pubDate": "2026-12-01 11:30:00",
+    "category": "Новини бізнесу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4643716.jpg\">Ліцензія Чемпіон казино від 29 вересня 2026 року | Рішення PlayCity | Перевірка ліцензії до 2031 року | Правила акаунта, верифікації та виплат",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El parón que debe cambiar por completo la dinámica del Barça de Sekulic",
+    "link": "https://www.elperiodico.com/es/deportes/20261201/paron-debe-cambiar-completo-dinamica-136879641",
+    "pubDate": "2026-12-01 11:27:54",
+    "category": "",
+    "description": "<h2>Las últimas cuatro derrotas consecutivas fueron un jarro de agua fría tras los nueve triunfos consecutivos y dejaron al descubierto los problemas que debe solucionar el técnico esloveno antes de un mes de diciembre muy exigente </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El PSC rechaza abstenerse en una investidura de Feijóo y se mantiene en el \"no es no\" de Sánchez al PP",
+    "link": "https://www.elperiodico.com/es/politica/20261201/psc-rechaza-abstenerse-investidura-feijoo-mantiene-no-sanchez-137043666",
+    "pubDate": "2026-12-01 11:26:16",
+    "category": "",
+    "description": "<h2>La dirección de Illa descarta facilitar la llegada del PP a la Moncloa para que Feijóo \"asuma la responsabilidad\" de haber normalizado el pacto con Vox y apuesta por ejercer la oposición desde el primer minuto </h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261201/govern-salvador-illa-hoja-ruta-feijoo-financiacion-rodalies-fla-137027942\" target=\"_blank\">El Govern de Illa mantiene su hoja de ruta y defenderá ante Feijóo la financiación, el traspaso de Rodalies y la quita del FLA</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Росіяни завдали подвійного удару бойовими дронами по Харкову",
+    "link": "https://ua.korrespondent.net/city/kharkov/4933447-rosiiany-zavdaly-podviinoho-udaru-boiovymy-dronamy-po-kharkovu",
+    "pubDate": "2026-12-01 11:23:00",
+    "category": "Харків",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663108.jpg\">У Харкові внаслідок подвійної атаки російських БпЛА постраждала жінка. Також пошкоджено два автомобілі.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 72
+  },
+  {
+    "title": "La policía toma un instituto de Torrent (Valencia) tras la difusión de un vídeo de un menor con fusiles",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/policia-toma-instituto-torrent-difusion-137048703",
+    "pubDate": "2026-12-01 11:22:18",
+    "category": "",
+    "description": "<h2>La Policía Nacional ha localizado al estudiante en el centro educativo, donde esta misma mañana un incendio ha obligado a desalojar al alumnado, sin que por el momento conste relación entre ambos sucesos.</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "La esclavitud se hace relato de terror en forma de \"fantasma africano cabreado\"",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261201/esclavitud-relato-terror-forma-fantasma-137016360",
+    "pubDate": "2026-12-01 11:15:46",
+    "category": "",
+    "description": "<h2 class=\"item\">María Fernanda Ampuero traza conexiones entre comercio de esclavos, extractivismo y explotación en los relatos ilustrados de 'La puerta de no retorno' </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261130/lisa-tuttle-escritoras-rabia-la-meva-mort-136511602\">Lisa Tuttle: \"Durante mucho tiempo a las escritoras se les decía que no debían expresar su rabia\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "¿Qué pasará con RTVE tras la victoria del PP y Vox? El futuro de Broncano, Intxaurrondo y José Pablo López",
+    "link": "https://www.elperiodico.com/es/tele/yotele/20261201/pasara-rtve-victoria-pp-vox-futuro-broncano-intxaurrondo-jose-pablo-lopez-137044337",
+    "pubDate": "2026-12-01 11:04:19",
+    "category": "",
+    "description": "<h2>Los contratos de los principales programas, la legislación europea y el mandato del actual presidente dificultan una transformación inmediata de la televisión pública</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
     "title": "El Ufesa Sirius 1500: el radiador que entra en escena cuando el frío aprieta",
     "link": "https://www.elperiodico.com/es/tecnologia/20261201/ufesa-sirius-1500-radiador-precio-137044228",
     "pubDate": "2026-12-01 11:03:23",
     "category": "",
     "description": "<h2>Con 1.500 W, programación semanal y un diseño ligero, este emisor térmico se presenta como una alternativa práctica para caldear estancias de hasta 15 m² sin convertir el invierno en una factura insoportable</h2><h2>Las pruebas realizadas en plena temporada fría muestran calor rápido, silencio, control sencillo y una flexibilidad que lo hace apto tanto para vivir fijo en una pared como para desplazarse de habitación en habitación</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Шестеро загиблих: США уразили катер у Карибах",
+    "link": "https://ua.korrespondent.net/world/4933438-shestero-zahyblykh-ssha-urazyly-kater-u-karybakh",
+    "pubDate": "2026-12-01 11:03:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663084.jpg\">США заявляють про продовження операції проти наркоторговців у Латинській Америці та ураження швидкісного катера у Карибському морі.",
+    "topic": "політика",
+    "topic_match_probability": 72
+  },
+  {
+    "title": "Гривня зміцніла в обмінниках у перший день зими",
+    "link": "https://ua.korrespondent.net/business/financial/4933435-hryvnia-zmitsnila-v-obminnykakh-u-pershyi-den-zymy",
+    "pubDate": "2026-12-01 11:00:00",
+    "category": "Новини фінансів",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663083.jpg\">Середній курс продажу долара впав до рівня 45,27 гривні, а курс продажу євро становить 49,80 гривні.",
     "topic": "",
     "topic_match_probability": 0
   },
