@@ -1,5 +1,572 @@
 [
   {
+    "title": "El Ufesa Sirius 1500: el radiador que entra en escena cuando el frío aprieta",
+    "link": "https://www.elperiodico.com/es/tecnologia/20261201/ufesa-sirius-1500-radiador-precio-137044228",
+    "pubDate": "2026-12-01 11:03:23",
+    "category": "",
+    "description": "<h2>Con 1.500 W, programación semanal y un diseño ligero, este emisor térmico se presenta como una alternativa práctica para caldear estancias de hasta 15 m² sin convertir el invierno en una factura insoportable</h2><h2>Las pruebas realizadas en plena temporada fría muestran calor rápido, silencio, control sencillo y una flexibilidad que lo hace apto tanto para vivir fijo en una pared como para desplazarse de habitación en habitación</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El PSOE resiste en los dos barrios más pobres de España: Los Pajaritos y el Polígono Sur de Sevilla",
+    "link": "https://www.elperiodico.com/es/politica/20261201/psoe-resiste-barrios-pobres-espana-137043052",
+    "pubDate": "2026-12-01 10:59:59",
+    "category": "",
+    "description": "<h2>El PP gana por primera vez unas generales en la provincia y vence en ocho de los once distritos de la capital, pero los socialistas mantienen amplias mayorías en secciones electorales de Los Pajaritos y el Polígono Sur, dos de las zonas con menor renta del país</h2>",
+    "topic": "вибори (але не президента України чи США)",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Detenido en Navarra un acusado de abusar sexualmente de dos menores en Argentina",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/detenido-navarra-acusado-abusar-sexualmente-137047231",
+    "pubDate": "2026-12-01 10:54:36",
+    "category": "",
+    "description": "<h2>La detención se produjo el pasado 21 de noviembre, tras recibir los agentes una comunicación sobre la posible presencia de una persona buscada internacionalmente</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 94
+  },
+  {
+    "title": "Disney працює над новою частиною Один вдома",
+    "link": "https://ua.korrespondent.net/showbiz/cinema/4933411-Disney-pratsuiie-nad-novoui-chastynoui-odyn-vdoma",
+    "pubDate": "2026-12-01 10:54:00",
+    "category": "Кіно новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662991.jpg\">Американська кінокомпанія Disney розпочала ранню розробку продовження легендарної різдвяної комедії Один вдома.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Осквернення пам'ятки: у Чилі затримали 14 французьких спортсменів",
+    "link": "https://ua.korrespondent.net/sport/4933433-oskvernennia-pamiatky-u-chyli-zatrymaly-14-frantsuzkykh-sportsmeniv",
+    "pubDate": "2026-12-01 10:52:00",
+    "category": "Новини спорту",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663062.jpg\">Бігунів звинувачують у незаконному проникненні на охоронювану археологічну територію в пустелі Атакама, де розташований стародавній геогліф.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 72
+  },
+  {
+    "title": "Hugo González y los Celtics ganan a los Mavs de Santi Aldama en una gran noche para ambos",
+    "link": "https://www.elperiodico.com/es/deportes/20261201/hugo-gonzalez-celtics-ganan-mavs-137045020",
+    "pubDate": "2026-12-01 10:50:43",
+    "category": "",
+    "description": "<h2>El madrileño firma 6 puntos y 7 rebotes en 30 minutos y el canario, 17 puntos en 22 minutos, mientras que los Nets de Jordi Fernández caen ante unos Thunder sin Aday Mara </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Christine Lagarde será la nueva presidenta del Foro de Davos",
+    "link": "https://www.elperiodico.com/es/economia/20261201/christine-lagarde-sera-nueva-presidenta-foro-davos-137046929",
+    "pubDate": "2026-12-01 10:47:05",
+    "category": "",
+    "description": "<h2>Christine Lagarde podría convertirse en la segunda presidenta permanente en los 55 años de historia de la organización, consolidando su trayectoria en las principales instituciones económicas internacionales</h2>",
+    "topic": "політика",
+    "topic_match_probability": 58
+  },
+  {
+    "title": "Andalucía tras el 29N: El PSOE se desploma en las grandes ciudades y pierde en casi todas a las puertas de las municipales",
+    "link": "https://www.elperiodico.com/es/politica/20261201/andalucia-29n-psoe-desploma-grandes-137043051",
+    "pubDate": "2026-12-01 10:44:09",
+    "category": "",
+    "description": "<h2>Los socialistas sufren un retroceso en el voto urbano que abre un periodo de reflexión interna con el objetivo de reforzar a los candidatos y candidatas que va a coincidir con la crisis orgánica abierta a raíz de la dimisión de Pedro Sáncez </h2>",
+    "topic": "вибори (але не президента України чи США)",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "La aFFaC reclama reorientar el debate educativo en Catalunya y situar la red pública en el centro",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/affac-reclama-reorientar-debate-educativo-catalunya-priorizar-escuela-publica-137045752",
+    "pubDate": "2026-12-01 10:40:52",
+    "category": "",
+    "description": "<h2 class=\"item\">La federación critica que la fase de escucha separe a familias y docentes y que la planificación de la oferta quede fuera de los ejes del debate</h2><h2 class=\"item\">De cara al pleno monográfico que empieza este martes, pide a los grupos parlamentarios un compromiso para priorizar la red pública</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261201/debate-excepcional-educacion-pleno-monografico-parlament-cataluna-cuarto-desde-1980-crisis-resultados-conflicto-profesores-136914159\">Catalunya afronta un debate excepcional sobre educación en el Parlament: solo tres plenos monográficos en 46 años</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 72
+  },
+  {
+    "title": "РФ створює \"експортні\" структури на ТОТ: що планує вивозити з України",
+    "link": "https://ua.korrespondent.net/ukraine/4933427-rf-stvoruiie-eksportni-struktury-na-tot-scho-planuie-vyvozyty-z-ukrainy",
+    "pubDate": "2026-12-01 10:39:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663042.jpg\">На захоплених територіях України окупанти формують \"експортні\" ради й центри, шукають іноземних покупців та розбудовують логістику для вивезення місцевої продукції. Йдеться, зокрема, про зерно й промислове обладнання.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Київ під ударом балістики, 10 постраждалих",
+    "link": "https://ua.korrespondent.net/city/kiev/4933426-kyiv-pid-udarom-balistyky-10-postrazhdalykh",
+    "pubDate": "2026-12-01 10:37:00",
+    "category": "Київ",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663040.jpg\">Також у бік української столиці прямують російські крилаті ракети. Вони вже перебувають на Київщині.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Mónica Cervera (51 años), actriz, sobre lo peor de tener que vivir en la calle: \"La intemperie, estás desolado y te ves devaluado socialmente: te conviertes en un andrajo\"",
+    "link": "https://www.elperiodico.com/es/gente/20261201/monica-cervera-actriz-indigente-prision-marbella-dv-137043482",
+    "pubDate": "2026-12-01 10:32:13",
+    "category": "",
+    "description": "<h2>La intérprete, nominada al Goya a mejor actriz revelación en 2005, pone el foco en el miedo que pasa: \"Me han atacado en la calle\"</h2><h2><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20240103/actriz-monica-cervera-qu-nominada-96500961\">Mónica Cervera, nominada al Goya por 'Crimen Ferpecto', vive en la indigencia</a></h2><h2><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20250219/actriz-monica-cervera-detenida-marbella-118231668\">La actriz Mónica Cervera, en prisión provisional tras ser detenida en Marbella por una causa penal</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Ювентус ледь не загубив свого гравця після розгрому",
+    "link": "https://ua.korrespondent.net/sport/football/4933299-yuventus-led-ne-zahubyv-svoho-hravtsia-pislia-rozghromu",
+    "pubDate": "2026-12-01 10:29:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662090.jpg\">Андреа Камб'язо ледь не залишився у Комо після виїзного матчу, у якому туринці зазнали розгромної поразки.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Govern concede a Isidro Fainé la Medalla de Oro de la Generalitat",
+    "link": "https://www.elperiodico.com/es/politica/20261201/isidro-faine-medalla-oro-generalitat-cataluna-govern-137045686",
+    "pubDate": "2026-12-01 10:26:35",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20260901/govern-medalla-oro-generalitat-ferran-adria-caterina-biscari-133829176\">El Govern concede la Medalla de Oro de la Generalitat al chef Ferran Adrià y a la doctora Caterina Biscari</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "La Policía Nacional detiene al presunto autor de la macroestafa con las entradas al concierto de Estopa en Valencia",
+    "link": "https://www.elperiodico.com/es/sucesos/20261201/policia-nacional-detiene-presunto-autor-macroestafa-entradas-concierto-estopa-valencia-137045799",
+    "pubDate": "2026-12-01 10:23:08",
+    "category": "",
+    "description": "<h2 class=\"item\">El presunto timador se entrega en una comisaría de València por temor a represalias de los perjudicados  </h2><h2 class=\"item\">Una de las víctimas de Pau L. T.: \"No solo nos han timado dinero, es que además han jugado con nuestra ilusión\"</h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Малахова показала дітей від угорського продюсера",
+    "link": "https://ua.korrespondent.net/lifestyle/4933393-malakhova-pokazala-ditei-vid-uhorskoho-produisera",
+    "pubDate": "2026-12-01 10:21:00",
+    "category": "LifestyleFashion",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662923.jpg\">Зірка поділилася з аудиторією рідкісним особистим знімком та відверто висловилася про материнство.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Antonio Alonso, científico forense: \"Los jueces que absolvieron a Dani Alves interpretaron erróneamente las pruebas biológicas\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/dani-alves-absolucion-violacion-tsjc-antonio-alonso-exdirector-instituto-nacional-ciencias-forenses-jueces-interpretaron-erroneamente-pruebas-biologicas-137044123",
+    "pubDate": "2026-12-01 10:18:48",
+    "category": "",
+    "description": "<h2 class=\"item\">El exdirector del Instituto Nacional de Toxicología y Ciencias Forenses (INTCF) denuncia que en la absolución del futbolista el TSJC confió en un perito privado que se inventó un resultado e ignoró las evidencias científicas</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261201/supremo-revisara-martes-absolucion-dani-alves-agresion-sexual-136920924\" target=\"_blank\">El Supremo revisa el martes la sentencia que absolvió a Dani Alves de violación</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 88
+  },
+  {
+    "title": "Фахівці з’ясували, чий дрон упав у Туреччині",
+    "link": "https://ua.korrespondent.net/world/4933421-fakhivtsi-ziasuvaly-chyi-dron-upav-u-turechchyni",
+    "pubDate": "2026-12-01 10:17:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663017.jpg\">За результатами дослідження встановили, що це безпілотник-камікадзе FP-1, розроблений українською компанією Fire Point.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cesc Fàbregas se mete en un lío político después de la victoria del PP y Vox: \"Al mencionar las elecciones, mi intención era simplemente señalar que era un día importante para España como país\"",
+    "link": "https://www.elperiodico.com/es/deportes/20261201/cesc-fabregas-mete-lio-politico-137041810",
+    "pubDate": "2026-12-01 10:17:00",
+    "category": "",
+    "description": "<h2>Quien fuera jugador del Barça y ahora entrenador del Como trata de aclarar que no se alegró del triunfo de la derecha en España</h2>",
+    "topic": "вибори (але не президента України чи США)",
+    "topic_match_probability": 92
+  },
+  {
+    "title": "GWM despliega su ofensiva SUV: tres modelos para conquistar desde el asfalto hasta el campo",
+    "link": "https://www.elperiodico.com/es/motor/20261201/gwm-despliega-ofensiva-suv-tres-modelos-conquistar-asfalto-campo-137014079",
+    "pubDate": "2026-12-01 10:15:07",
+    "category": "",
+    "description": "<h2>La marca china refuerza su presencia en España con los HAVAL JOLION MAX, HAVAL H7 y TANK 300, tres propuestas electrificadas que combinan tecnología propia con distintas arquitecturas de tracción</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Найбільший хабар в історії: хто стоїть за оборудкою Трампа з Лукойлом",
+    "link": "https://ua.korrespondent.net/articles/4933422-naibilshyi-khabar-v-istorii-khto-stoit-za-oborudkoui-trampa-z-lukoilom",
+    "pubDate": "2026-12-01 10:15:00",
+    "category": "Статті",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663018.jpg\">Американський консорціум домовився про придбання закордонних активів російського нафтового гіганта. За лаштунками угоди - мільярди доларів, непрозорі інтереси та зв'язки з найближчим оточенням Дональда Трампа.",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 86
+  },
+  {
+    "title": "Cae una banda que prostituía migrantes en locales de Madrid, Barcelona y Tenerife para saldar deudas de 13.000 euros",
+    "link": "https://www.elperiodico.com/es/sucesos/20261201/cae-banda-prostituia-migrantes-locales-tenerife-barcelona-madrid-137044665",
+    "pubDate": "2026-12-01 10:12:50",
+    "category": "",
+    "description": "<h2>La Policía Nacional detiene a 23 personas y libera a tres víctimas</h2><h2><a href=\"https://www.elperiodico.com/es/sucesos/20240730/policia-libera-32-mujeres-explotadas-106270715\">La Policía libera a 32 mujeres explotadas sexualmente</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 82
+  },
+  {
+    "title": "Tráfico y Rodalies en Barcelona y resto de Catalunya hoy 1 de diciembre, en directo | Incidencias, cortes, accesos y estado de las carreteras",
+    "link": "https://www.elperiodico.com/es/barcelona/20261201/trafico-rodalies-barcelona-cataluna-hoy-ultima-hora-directo-136600874",
+    "pubDate": "2026-12-01 10:12:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Consulta el estado de las carreteras, las incidencias en las rondas y los accesos a Barcelona y las afectaciones en Rodalies, metro, autobuses y FGC durante el día de hoy</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261129/transit-cobro-retirada-camiones-accidente-ap7-136886272\" >Trànsit empieza a cobrar por retirar los camiones accidentados en la AP-7: 43.000 euros en 54 días</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Sindarov se disfraza de Kasparov para arrasar a Gukesh en el Mundial de ajedrez",
+    "link": "https://www.elperiodico.com/es/deportes/20261201/sindarov-disfraza-kasparov-arrasar-gukesh-ajedrez-137045182",
+    "pubDate": "2026-12-01 10:11:23",
+    "category": "",
+    "description": "<h2>La victoria en la sexta partida con un triunfo con negras con un Dragón en 25 movimientos ya es historia de este deporte </h2>",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 82
+  },
+  {
+    "title": "Полк щодня: листопад став найкривавішим для Росії",
+    "link": "https://ua.korrespondent.net/ukraine/4933419-polk-schodnia-lystopad-stav-naikryvavishym-dlia-rosii",
+    "pubDate": "2026-12-01 10:11:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663015.jpg\">Також рекордним за втратами для РФ вже став 2026 рік – 449 404 військових. Це більше, ніж за будь-який цілий рік повномасштабної війни.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "НБА: Шарлотт перериває серію із семи поразок",
+    "link": "https://ua.korrespondent.net/sport/basketball/4933416-nba-sharlott-pereryvaie-seriui-iz-semy-porazok",
+    "pubDate": "2026-12-01 10:01:00",
+    "category": "Новини баскетболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4663014.jpg\">Ігровий день у регулярному чемпіонаті НБА відкрили перемоги Детройта над Денвером та Шарлотт над Вашингтоном.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "¿Cuándo cambia la luna este mes? Este es el día en que habrá Luna nueva, llena y cuarto menguante y creciente en diciembre 2026",
+    "link": "https://www.elperiodico.com/es/ciencia/20261201/cuando-cambia-luna-mes-diciembre-2026-fases-lunares-hoy-dv-136845042",
+    "pubDate": "2026-12-01 10:00:55",
+    "category": "",
+    "description": "<h2 class=\"item\">Del cuarto menguante a la llena, el único satélite natual de la Tierra ofrece varias citas astronómicas antes de acabar el año</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ciencia/20261122/geminidas-lluvia-estrellas-diciembre-meteoros-dv-136402036\">Las gemínidas de diciembre: hasta 150 estrellas fugaces por hora en la gran lluvia de meteoros del año</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ciencia/20261113/otono-astronomico-2026-lluvias-estrellas-superlunas-cambio-hora-dv-134667980\">Cuatro lluvias de estrellas, dos superlunas y un cambio de hora: así luce el cielo en otoño 2026</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Veolia crece en Asia con la compra de un fabricante chino de membranas para tratar agua",
+    "link": "https://www.elperiodico.com/es/economia/20261201/veolia-mercado-asia-compra-fabricante-china-membranas-agua-137042535",
+    "pubDate": "2026-12-01 10:00:27",
+    "category": "",
+    "description": "<h2 class=\"item\">La compañía francesa adquiere dos plantas que producen estos elementos clave para potabilizar, reutilizar y desalinizar agua</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20261125/daniel-tugues-veolia-apuesta-colaboracion-136852063\" target=\"_blank\">Daniel Tugues (Veolia): \"La apuesta por la colaboración público-privada es tímida, nos podrían sacar mucho más juego\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Elecciones generales 29N, en directo | Última hora de las negociaciones del pacto PP-Vox, dimisión de Pedro Sánchez y reacciones",
+    "link": "https://www.elperiodico.com/es/politica/20261201/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340",
+    "pubDate": "2026-12-01 10:00:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261129/resultados-elecciones-generales-espana-noviembre-2026-municipios-provincias-136961803\" target=\"_blank\">Mapa de resultados de las elecciones, en directo: generales y por municipios, provincias y autonomías</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261130/senado-elecciones-generales-29n-como-queda-escanos-136980796\" target=\"_blank\">Cómo queda el Senado en las elecciones del 29N: así se reparten los escaños</a></h2>",
+    "topic": "вибори (але не президента України чи США)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Зірка Чужоземки приєднується до нового Володаря перснів",
+    "link": "https://ua.korrespondent.net/showbiz/cinema/4933305-zirka-chuzhozemky-pryiednuietsia-do-novoho-volodaria-persniv",
+    "pubDate": "2026-12-01 09:57:00",
+    "category": "Кіно новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662116.jpg\">Зірка популярного серіалу Чужоземка Сем Г'юен офіційно приєднався до проєкту, де виконає роль лісоруба Берріка.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "На Черкащині РФ пошкодила підприємства, будинки та електромережу",
+    "link": "https://ua.korrespondent.net/ukraine/4933413-na-cherkaschyni-rf-poshkodyla-pidpryiemstva-budynky-ta-elektromerezhu",
+    "pubDate": "2026-12-01 09:53:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662993.jpg\">Російські війська атакували промислову інфраструктуру Черкас, спричинивши кілька пожеж. За попередніми даними, троє людей дістали травми.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Нові відключення у дев'яти областях - Укренерго",
+    "link": "https://ua.korrespondent.net/ukraine/4933412-novi-vidkluichennia-u-deviaty-oblastiakh-ukrenerho",
+    "pubDate": "2026-12-01 09:52:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662992.jpg\">Енергетики докладають максимум зусиль, щоб якнайшвидше повернути світло споживачам, запевнили в Укренерго.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "НХЛ: розгром Рейнджерс та перемога Юти в овертаймі",
+    "link": "https://ua.korrespondent.net/sport/hokey/4933409-nkhl-rozghrom-reindzhers-ta-peremoha-yuty-v-overtaimi",
+    "pubDate": "2026-12-01 09:44:00",
+    "category": "Новини хокею",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662989.jpg\">У вечірній зустрічі Оттава здобула вольову перемогу на виїзді над Нешвіллом, а Нью-Йорк Рейнджерс зазнав розгрому від Кароліни.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 94
+  },
+  {
+    "title": "Macrooperativo policial en Barcelona y en Madrid contra el crimen organizado y el narcotráfico",
+    "link": "https://www.elperiodico.com/es/videos/sociedad/macrooperativo-policial-barcelona-madrid-crimen-organizado-narcotrafico-video/137043798.shtml",
+    "pubDate": "2026-12-01 09:43:30",
+    "category": "",
+    "description": "",
+    "topic": "марихуана",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "J. K. Rowling dicta sentencia sobre la serie de Harry Potter",
+    "link": "https://www.elperiodico.com/es/tele/20261201/rowling-serie-harry-potter-hbo-137042887",
+    "pubDate": "2026-12-01 09:33:37",
+    "category": "",
+    "description": "<h2 class=\"item\">HBO Max ofrecerá, a partir del 25 de diciembre, las aventuras del niño mago</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20261130/series-estrenos-diciembre-2026-netflix-hbo-disney-movistar-apple-filmin-skyshowtime-prime-amazon-atresplayer-3cat-136796034\">Las 10 series que no te puedes perder este diciembre</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "Атака на Київ: пошкоджено дитсадок і держустанову",
+    "link": "https://ua.korrespondent.net/kyiv/4933404-ataka-na-kyiv-poshkodzheno-dytsadok-i-derzhustanovu",
+    "pubDate": "2026-12-01 09:32:00",
+    "category": "Київ новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662967.jpg\">Кілька об’єктів зазнали пошкоджень через падіння уламків. Міський голова повідомив про руйнування на території недобудови, пошкодження дитсадка та падіння уламків біля адмінбудівлі.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У китайській гробниці знайшли коштовності вагою понад 3 тонни",
+    "link": "https://ua.korrespondent.net/tech/science/4933296-u-kytaiskii-hrobnytsi-znaishly-koshtovnosti-vahoui-ponad-3-tonny",
+    "pubDate": "2026-12-01 09:31:00",
+    "category": "Новини науки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662067.jpg\">Справжню сенсацію зробили археологи під час розкопок стародавньої гробниці епохи династії Західна Хань у Китаї.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Довбик не розглядає перехід у Валенсію - ЗМІ",
+    "link": "https://ua.korrespondent.net/sport/football/4933402-dovbyk-ne-rozghliadaie-perekhid-u-valensiui-zmi",
+    "pubDate": "2026-12-01 09:29:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662966.jpg\">Валенсія зацікавлена у послугах українського бомбардира, однак сам форвард відкидає варіант із переходом до клубу.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Росія запустила десятки крилатих ракет",
+    "link": "https://ua.korrespondent.net/ukraine/4933401-rosiia-zapustyla-desiatky-krylatykh-raket",
+    "pubDate": "2026-12-01 09:27:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662965.jpg\">Рух усіма мостами Києва тимчасово перекрито у зв'язку з повітряною тривогою \"червоного\" рівня небезпеки.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Precio del petróleo hoy, 1 de diciembre por la Guerra en Irán: consulta el precio del barril de Brent",
+    "link": "https://www.elperiodico.com/es/economia/20261201/precio-petroleo-hoy-1-diciembre-dv-137043617",
+    "pubDate": "2026-12-01 09:22:37",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Guerra de EEUU e Israel contra Irán, en directo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260303/afectara-espana-conflicto-iran-gas-gasolina-luz-inflacion-euribor-127492297\">¿Cómo afectará a España el conflicto con Irán? Gas, gasolina, luz, inflación y euríbor, en el punto de mira</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La Policía Nacional detiene a un narco en Sant Joan Despí en otra operación contra el tráfico de cocaína",
+    "link": "https://www.elperiodico.com/es/sucesos/20261201/policia-nacional-detiene-narco-sant-joan-despi-cocaina-trafico-137043496",
+    "pubDate": "2026-12-01 09:22:06",
+    "category": "",
+    "description": "<h2>Se trata de una banda asentada en Madrid que tendría ramificaciones en Barcelona y Girona</h2><h2><a href=\"https://www.elperiodico.com/es/sucesos/20261003/operacion-mossos-narcotrafico-girona-siete-detenidos-hachis-ocho-toneladas-134971586\">Los Mossos dan su mayor golpe contra el tráfico de hachís: siete detenidos y ocho toneladas requisadas en Figueres</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 69
+  },
+  {
+    "title": "Precio de la gasolina y diésel hoy, 1 de diciembre en España: consulta el precio de los carburantes",
+    "link": "https://www.elperiodico.com/es/economia/20261201/precio-gasolina-diesel-hoy-1-diciembre-dv-137043294",
+    "pubDate": "2026-12-01 09:19:36",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Guerra de EEUU e Israel contra Irán, en directo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260303/afectara-espana-conflicto-iran-gas-gasolina-luz-inflacion-euribor-127492297\">¿Cómo afectará a España el conflicto con Irán? Gas, gasolina, luz, inflación y euríbor, en el punto de mira</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Кім Чен Ин прибув до Китаю з держвізитом",
+    "link": "https://ua.korrespondent.net/world/4933399-kim-chen-yn-prybuv-do-kytaui-z-derzhvizytom",
+    "pubDate": "2026-12-01 09:10:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662945.jpg\">Глава КНДР прибув до Китаю броньованим потягом. Це перший державний візит північнокорейського лідера до КНР із 1982 року.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Генштаб: 100 боїв і 177 авіабомб за добу",
+    "link": "https://ua.korrespondent.net/ukraine/4933395-henshtab-100-boiv-i-177-aviabomb-za-dobu",
+    "pubDate": "2026-12-01 09:02:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662924.jpg\">Найбільшу кількість російських атак минулої доби зафіксували на Костянтинівському напрямку. Загалом Генштаб повідомив про 100 бойових зіткнень.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "'Trinity' (Netflix), nueva serie del creador de 'Line of duty': una intriga adictiva marcada por la ansiedad nuclear de nuestra época",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261201/trinity-netflix-nueva-serie-creador-137021193",
+    "pubDate": "2026-12-01 09:01:24",
+    "category": "",
+    "description": "<h2 class=\"item\">Jed Mercurio, rey británico de la adrenalina serializada, está detrás de este 'thriller' conspirativo con Richard Madden ('Bodyguard') como un secretario de Defensa que intriga y atrae a la oficial naval interpretada por Gugu Mbatha-Raw </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261126/critica-las-esposas-cazadoras-temporada-2-netflix-136835457\" target=\"_blank\">Crítica de 'Las esposas cazadoras (temporada 2)' (Netflix): un fenómeno sorpresa alargado con bastante inteligencia</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261124/blade-runner-2099-serie-entrevista-creadora-136784727\" target=\"_blank\">'Blade Runner 2099' (Prime Video) convierte Barcelona en Los Angeles</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "El Ibex 35 estrena diciembre con subidas y supera los 19.500 puntos",
+    "link": "https://www.elperiodico.com/es/economia/20261201/ibex-35-estrena-diciembre-subidas-137043209",
+    "pubDate": "2026-12-01 09:00:06",
+    "category": "",
+    "description": "<h2>Los mercados descuentan un incremento de los tipos de interés en Estados Unidos hasta la horquilla del 4,00-4,25% durante la próxima reunión de la Reserva Federal</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La carcajada de Sánchez se congela",
+    "link": "https://www.elperiodico.com/es/opinion/20261201/carcajada-sanchez-congela-137043070",
+    "pubDate": "2026-12-01 08:53:28",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 82
+  },
+  {
+    "title": "Catalunya afronta un debate excepcional sobre educación en el Parlament: solo tres plenos monográficos en 46 años",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/debate-excepcional-educacion-pleno-monografico-parlament-cataluna-cuarto-desde-1980-crisis-resultados-conflicto-profesores-136914159",
+    "pubDate": "2026-12-01 08:40:00",
+    "category": "",
+    "description": "<h2 class=\"item\">La sesión, solicitada por Junts y aplazada durante más de cuatro meses, llega con el conflicto docente enquistado, el deterioro académico y las incógnitas sobre el fiasco en los resultados de PISA sin despejar</h2><h2 class=\"item\">Pese a las dificultades que arrastra el sistema educativo, el último debate monográfico sobre el tema se celebró en 2023, tras el relevo del 'conseller' Josep Gonzàlez-Cambray</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261010/joan-manuel-pozo-consell-educacio-catalunya-director-debate-educacion-cataluna-sindicatos-interlocutores-medidas-practicas-135063136\">Joan Manuel del Pozo, presidente del Consell d'Educació de Catatalunya: \"El debate sobre el sistema educativo buscará medidas prácticas que cambien el malestar\"</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Macroestafa con las entradas para Estopa en Valencia: \"No solo nos han timado dinero, es que han jugado con nuestra ilusión\"",
+    "link": "https://www.elperiodico.com/es/sucesos/20261201/macroestafa-entradas-estopa-valencia-han-137042833",
+    "pubDate": "2026-12-01 08:35:39",
+    "category": "",
+    "description": "<h2 class=\"item\">La Policía Nacional y la Guardia Civil reciben un aluvión de denuncias de afectados que se concentrarán en una única investigación </h2><h2 class=\"item\">\"Hemos caído porque la persona que hizo de intermediaria es del club de fans de Estopa e incluso han promocionado quedadas estoperas organizadas por ella en València\"</h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "У ДСНС розповіли про наслідки атаки КАБами на Ізюм",
+    "link": "https://ua.korrespondent.net/ukraine/4933387-u-dsns-rozpovily-pro-naslidky-ataky-kabamy-na-izuim",
+    "pubDate": "2026-12-01 08:35:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662882.jpg\">Російські війська кількома хвилями атакували Ізюм керованими авіабомбами. За даними ДСНС, постраждали щонайменше 15 людей.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Wilbur, el gimnasta de 'El Grand Prix', estrena programa propio en TVE",
+    "link": "https://www.elperiodico.com/es/tele/20261201/wilbur-aprendemos-grand-prix-clan-programa-137042286",
+    "pubDate": "2026-12-01 08:32:17",
+    "category": "",
+    "description": "<h2 class=\"item\">El cómico y acróbata recorre colegios de España en el programa de Clan 'Aprendemos con Wilbur'</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20230807/wilbur-grand-prix-quien-es-90611062\">¿Quién es Wilbur, el personaje más controvertido de 'El Grand Prix'?</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "TLC, el heredero de Hezonja se desploma",
+    "link": "https://as.com/baloncesto/euroliga/tlc-el-heredero-de-hezonja-se-desploma-f202612-n/",
+    "pubDate": "2026-12-01 08:31:38",
+    "category": "Baloncesto",
+    "description": "Luwawu-Cabarrot llegó al Madrid en el mejor momento de su carrera para cubrir la marcha del croata. De momento está lejos de las expectativas.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Feijóo reúne a la plana mayor del PP con Aznar y Rajoy a las puertas de La Moncloa",
+    "link": "https://www.elperiodico.com/es/politica/20261201/feijoo-reune-plana-mayor-pp-137042689",
+    "pubDate": "2026-12-01 08:28:43",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 96
+  },
+  {
+    "title": "Agentes en Barcelona, en el macrooperativo policial contra el crimen organizado y el narcotráfico",
+    "link": "https://www.elperiodico.com/es/videos/barcelona/agentes-barcelona-macrooperativo-policial-crimen-organizado-narcotrafico-video/137042600.shtml",
+    "pubDate": "2026-12-01 08:20:07",
+    "category": "",
+    "description": "",
+    "topic": "марихуана",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "¿Puede un chileno preparar los mejores 'nigiris' de Barcelona en Jara Sushi Omakase?",
+    "link": "https://www.elperiodico.com/es/gastronomia/restaurantes/20261201/restaurante-jara-sushi-omakase-japones-barcelona-137027372",
+    "pubDate": "2026-12-01 08:17:36",
+    "category": "",
+    "description": "<h2 class=\"item\">Los hermanos Robby y Jonathan Jara defienden una barra con sakes, ingredientes de primera y una gran habilidad con el arroz y el pescado</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20230524/mejores-restaurantes-japoneses-nigiris-barcelona-86731076\">Buenos restaurantes de Barcelona que te harán gozar con sus 'nigiris'</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20251209/mejores-restaurantes-asiaticos-de-barcelona-86733104\">Si buscas un restaurante asiático en Barcelona, no puedes perderte esta lista</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La gastronomía está de luto: mueren el chef Juan Amador y el pastelero Sergi Vela",
+    "link": "https://www.elperiodico.com/es/gastronomia/20261201/mueren-chef-juan-amador-pastelero-sergi-vela-137013577",
+    "pubDate": "2026-12-01 08:16:33",
+    "category": "",
+    "description": "<h2 class=\"item\">Noviembre se despide con el adiós a dos figuras de prestigio</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/20260430/muere-josep-bullich-cocinero-129704009\">Muere Josep Bullich, uno de los chefs históricos de la cocina catalana</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/20260721/muere-chef-paco-ron-132672021\">Luto en la gastronomía española por la muerte del chef Paco Ron</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 91
+  },
+  {
+    "title": "Дрони РФ з шести напрямків: як спрацювали сили ППО",
+    "link": "https://ua.korrespondent.net/ukraine/4933378-drony-rf-z-shesty-napriamkiv-yak-spratsuivaly-syly-ppo",
+    "pubDate": "2026-12-01 08:14:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662838.jpg\">Російські війська вночі запустили по Україні понад сотню дронів, серед них - 86 реактивних \"шахедів\". Повітряні сили повідомили про 76 знешкоджених цілей.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Зеленський попередив про загрозу ракетного удару",
+    "link": "https://ua.korrespondent.net/ukraine/4933382-zelenskyi-poperedyv-pro-zahrozu-raketnoho-udaru",
+    "pubDate": "2026-12-01 07:57:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662841.jpeg\">Росія може завдати ракетного удару по Києву вранці 1 грудня. У столиці вже обмежують рух на окремих ділянках доріг, зокрема мостами, повідомив президент.",
+    "topic": "політика",
+    "topic_match_probability": 72
+  },
+  {
+    "title": "У Херсоні російський дрон влучив у будинок: загинула жінка",
+    "link": "https://ua.korrespondent.net/ukraine/4933376-u-khersoni-rosiiskyi-dron-vluchyv-u-budynok-zahynula-zhinka",
+    "pubDate": "2026-12-01 07:31:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662818.jpg\">У Херсоні розслідують черговий воєнний злочин РФ: російський дрон влучив у житловий будинок, загинула місцева жителька.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Estos son los mejores restaurantes abiertos en Barcelona en 2026",
+    "link": "https://www.elperiodico.com/es/gastronomia/restaurantes/20261201/mejores-restaurantes-abiertos-barcelona-ano-2026-130815563",
+    "pubDate": "2026-12-01 07:30:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Te recomendamos estos sitios donde disfrutarás de una buena (o buenísima) mesa</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20260514/buenos-restaurantes-mont-bar-barcelona-suto-taverna-clinic-albarada-130157125\">10 buenos restaurantes que debes probar antes de que acabe mayo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20260414/buenos-restaurantes-barcelona-colmado-carpanta-iberia-cruix-129041067\">7 buenos restaurantes que debes conocer antes de que acabe abril</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Supremo revisará el martes la sentencia que absolvió a Dani Alves de violación",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/supremo-revisara-martes-absolucion-dani-alves-agresion-sexual-136920924",
+    "pubDate": "2026-12-01 07:30:00",
+    "category": "",
+    "description": "<h2 class=\"item\">La Sala Segunda fija para el 1 de diciembre la deliberación y fallo de los recursos interpuestos contra la sentencia del TSJC que absolvió al exfutbolista</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20250328/tsjc-absuelve-alves-agresion-sexual-115783609\" target=\"_blank\">El TSJC absuelve a Alves de agresión sexual a una joven en la discoteca Sutton</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 92
+  },
+  {
+    "title": "Macrooperativo de mil agentes en Barcelona y Madrid contra el narcotráfico de cocaína y hachís",
+    "link": "https://www.elperiodico.com/es/barcelona/20261201/operativo-policial-barcelona-crimen-organizado-mossos-madrid-narcotrafico-drogas-detenidos-137041962",
+    "pubDate": "2026-12-01 07:20:45",
+    "category": "",
+    "description": "<h2 class=\"item\">Se preven decenas de detenciones en los registros que se están produciendo en varios domicilios de la capital catalana y en la Zona Franca portuaria</h2><h2 class=\"item\">En la opèración participan los Mossos d'Esquadra, la Guardia Civil y Vigilancia Aduanera</h2>",
+    "topic": "марихуана",
+    "topic_match_probability": 72
+  },
+  {
+    "title": "РФ атакувала триповерхівку у Запоріжжі: є загиблий",
+    "link": "https://ua.korrespondent.net/city/zaporozhye/4933372-rf-atakuvala-trypoverkhivku-u-zaporizhzhi-ye-zahyblyi",
+    "pubDate": "2026-12-01 07:10:00",
+    "category": "Запоріжжя",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4662791.jpg\">Близько п’ятої ранку російські війська атакували Запоріжжя. Удар зруйнував частину житлової триповерхівки, забрав життя чоловіка та травмував трьох жінок.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "De Amaia al fin de gira de El Petit de Cal Eril: los mejores conciertos de este diciembre en Barcelona",
     "link": "https://www.elperiodico.com/es/que-hacer/planes/20261201/mejores-conciertos-diciembre-barcelona-amaia-el-petit-de-cal-eril-137016732",
     "pubDate": "2026-12-01 07:00:31",
@@ -142,6 +709,15 @@
     "description": "<h2>Un estudio con participación de la UMU vincula la comprensión del mensaje con una mayor predisposición a actuar, una relación más intensa entre los chicos</h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "Este pueblo medieval a una hora de Barcelona esconderá decenas de 'tions de Nadal' en sus calles de piedra",
+    "link": "https://www.elperiodico.com/es/que-hacer/planes/20261201/pueblo-medieval-barcelona-festa-tio-mura-nadal-tions-137032366",
+    "pubDate": "2026-12-01 06:01:26",
+    "category": "",
+    "description": "<h2 style=\"text-align: justify;\">El hábitat natural del ‘tió’ está en pleno parque natural de Sant Llorenç del Munt i l'Obac. Es la Festa del Tió de Mura. La Laponia catalana, donde cada año miles de domingueros llegan para vivir a tope la Navidad</h2><h2 style=\"text-align: justify;\"><a href=\"https://www.elperiodico.com/es/barcelona/20261130/donde-pedir-milagros-barcelona-santet-123081613\" target=\"_blank\">Los santos más populares: dónde ir a pedir milagros en Barcelona</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 76
   },
   {
     "title": "¿Hasta dónde pueden llegar Feijóo y Abascal?",
@@ -322,6 +898,15 @@
     "description": "<h2><a href=\"https://www.elperiodico.com/es/internacional/20260410/guerra-ucrania-rusia-ultima-hora-zelenski-trump-putin-directo-126605559\" >DIRECTO | Guerra Ucrania - Rusia, en directo: última hora</a></h2>",
     "topic": "політика",
     "topic_match_probability": 75
+  },
+  {
+    "title": "La app que te ayuda a ahorrar y comer mejor",
+    "link": "https://www.elperiodico.com/es/sociedad/20261201/app-ayuda-ahorrar-comer-mejor-bc-136669536",
+    "pubDate": "2026-12-01 05:30:53",
+    "category": "",
+    "description": "<h2>La app de fidelización de Bonpreu y Esclat incorpora la inteligencia artificial para ofrecer recomendaciones personalizadas, facilitar el ahorro y promover hábitos alimentarios más saludables</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 63
   },
   {
     "title": "Голову облради і нардепа оштрафували за недостовірне декларування",
