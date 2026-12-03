@@ -1,5 +1,59 @@
 [
   {
+    "title": "Дрони атакують Татарстан",
+    "link": "https://ua.korrespondent.net/world/russia/4933976-drony-atakuuit-tatarstan",
+    "pubDate": "2026-12-03 03:53:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4665840.jpg\">Моніторингові канали повідомляють про ймовірне влучання  у нафтопереробний комплекс Танеко.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Криму через шторм не працює поромна переправа",
+    "link": "https://ua.korrespondent.net/ukraine/4933937-u-krymu-cherez-shtorm-ne-pratsuiie-poromna-pereprava",
+    "pubDate": "2026-12-03 03:24:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4665489.jpg\">Морське сполучення між окупованим півостровом і Росією відсутнє вже кілька днів. На четвер змін не прогнозується.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Трамп заговорив про заміну Хеґсета - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/4933974-tramp-zahovoryv-pro-zaminu-khegseta-zmi",
+    "pubDate": "2026-12-03 02:52:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4665820.jpg\">Господар Білого дому усвідомлює, що непопулярність глави Пентагону в Конгресі може стати на заваді його останні два роки на посаді.",
+    "topic": "політика",
+    "topic_match_probability": 84
+  },
+  {
+    "title": "У НАТО вагаються щодо збиття ракет над Україною",
+    "link": "https://ua.korrespondent.net/world/4933972-u-nato-vahauitsia-schodo-zbyttia-raket-nad-ukrainoui",
+    "pubDate": "2026-12-03 02:26:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4665800.jpg\">США не бачать проблеми в тому, щоб збивати над Україною ракети, що прямуть в бік каїн НАТО. У Німеччині більш обережні у цьому питанні.",
+    "topic": "політика",
+    "topic_match_probability": 84
+  },
+  {
+    "title": "Переговірники Трампа пояснили Сенату свою тактику щодо Путіна",
+    "link": "https://ua.korrespondent.net/world/4933970-perehovirnyky-trampa-poiasnyly-senatu-svoui-taktyku-schodo-putina",
+    "pubDate": "2026-12-03 01:51:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4665761.jpg\">Кушнер і Віткофф заявили, що шанобливе ставлення до Путіна - це єдиний спосіб змусити його вести переговори добросовісно.",
+    "topic": "політика",
+    "topic_match_probability": 84
+  },
+  {
+    "title": "У Запорізькі області від удару РФ загинула людина",
+    "link": "https://ua.korrespondent.net/ukraine/4933967-u-zaporizki-oblasti-vid-udaru-rf-zahynula-luidyna",
+    "pubDate": "2026-12-03 01:22:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4665720.jpg\">Внаслідок російського удару по селу Новоолександрівка, що під Запоріжям, загинув чоловік.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Вогонь і кров: з'явилися фото атаки на Київ",
     "link": "https://ua.korrespondent.net/city/kiev/4933965-vohon-i-krov-ziavylysia-foto-ataky-na-kyiv",
     "pubDate": "2026-12-03 00:50:00",
