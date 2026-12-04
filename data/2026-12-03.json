@@ -909,6 +909,15 @@
     "topic_match_probability": 72
   },
   {
+    "title": "Edmundo González retorna a Venezuela para sumarse al proyecto político de Machado",
+    "link": "https://www.elperiodico.com/es/internacional/20261203/edmundo-gonzalez-llega-venezuela-sumarse-137149615",
+    "pubDate": "2026-12-03 15:40:34",
+    "category": "",
+    "description": "<h2>El excandidato presidencial se exilió en España en 2024. El día de su retorno, Delcy Rodríguez habló sobre los indultos a los opositores</h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
     "title": "La jueza imputa a la número 2 de Marlaska como responsable de la interlocución con las autoridades de Ceuta los días del asalto masivo",
     "link": "https://www.elperiodico.com/es/politica/20261203/jueza-investiga-entrada-masiva-ceuta-imputa-numero-2-marlaska-137149372",
     "pubDate": "2026-12-03 15:34:28",
@@ -970,6 +979,15 @@
     "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4666738.jpeg\">До реалізації схеми чоловік залучив співробітницю поліції, яка за гроші забезпечувала перевезення військових до медичних закладів.",
     "topic": "пограбування, афера",
     "topic_match_probability": 90
+  },
+  {
+    "title": "Escapadas que cambian de rumbo",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261203/escapadas-cambian-rumbo-137135268",
+    "pubDate": "2026-12-03 14:46:06",
+    "category": "",
+    "description": "<h2>Regalar un viaje es regalar tiempo y experiencias compartidas. Las tendencias para 2027 apuntan hacia destinos menos concurridos, escapadas culturales y formas de viajar más personales, en un sector que necesita reconciliar el crecimiento turístico con la sostenibilidad</h2>",
+    "topic": "",
+    "topic_match_probability": 0
   },
   {
     "title": "Lamine Yamal, lesionado: no podrá jugar hasta 2027",
@@ -1035,6 +1053,15 @@
     "topic_match_probability": 69
   },
   {
+    "title": "Dia anticipa subidas en la cesta de la compra en 2027: \"Vamos a seguir con una cierta presión inflacionaria\"",
+    "link": "https://www.elperiodico.com/es/economia/20261203/dia-anticipa-subidas-cesta-compra-137145742",
+    "pubDate": "2026-12-03 14:23:59",
+    "category": "",
+    "description": "<h2>El CEO global de la cadena de supermercados, Martín Tolcachir, asegura que su cesta media se ha encarecido por debajo de la inflación y destaca la elevada competencia del sector de la distribución en España para contener los precios</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 65
+  },
+  {
     "title": "Sin talento, la IA se queda en nada: los empresarios catalanes buscan cómo retener a sus jóvenes",
     "link": "https://www.elperiodico.com/es/economia/20261203/talento-ia-queda-empresarios-catalanes-137130135",
     "pubDate": "2026-12-03 14:21:15",
@@ -1051,6 +1078,24 @@
     "description": "<h2 class=\"item\">Una investigación del Centro Nacional de Investigaciones Oncológicas, liderada por Núria Malats, trabaja en una 'app' que estima el riesgo de desarrollar el tumor</h2><h2 class=\"item\">La investigación se centra en el estudio de la región HLA del genoma, una familia de genes que controla el sistema inmunitario y se caracteriza por una enorme variabilidad entre individuos</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sanidad/20260929/nuria-malats-cnio-cancer-retrasos-diagnostico-jovenes-134628053\">Núria Malats, investigadora del CNIO: \"Hay que evitar retrasos diagnósticos por pensar que alguien es demasiado joven para tener cáncer\"</a></h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "Un regalo que dura meses",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261203/regalo-dura-meses-137133902",
+    "pubDate": "2026-12-03 14:09:55",
+    "category": "",
+    "description": "<h2>Teatros y auditorios ofrecen fórmulas cada vez más flexibles para disfrutar de sus programaciones. Regalar un abono es una invitación a descubrir nuevos espectáculos y a vivir experiencias que no se agotan en una sola noche</h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "¿Qué nos recomiendan cinco voces de la cultura?",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261203/cinco-regalos-voces-cultura-137132057",
+    "pubDate": "2026-12-03 14:07:21",
+    "category": "",
+    "description": "<h2>Experiencias y propuestas para sorprender en Navidad y acertar con regalos que se disfrutan todo el año</h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 80
   },
   {
     "title": "Catalunya creará un 'banco hídrico' para financiar fábricas de agua y anticiparse a sequías",
