@@ -1,8 +1,9 @@
-# News for 2026-12-04 22:38
+# News for 2026-12-05 00:07
 
 Previous day: [2026-12-03](./data/2026-12-03.md)
 
 ## ua.korrespondent.net
+23:49 [Поблизу Тунісу затонув човен з мігрантами: десятки жертв](https://ua.korrespondent.net/world/4934572-poblyzu-tunisu-zatonuv-choven-z-mihrantamy-desiatky-zhertv)<br>
 22:13 [РФ атакувала Київ балістикою, є жертви](https://ua.korrespondent.net/city/kiev/4934564-rf-atakuvala-kyiv-balistykoui-ye-zhertvy)<br>
 20:49 [Телефонні номери та SMS: у Данії викрили масштабний витік даних](https://ua.korrespondent.net/world/4934550-telefonni-nomery-ta-SMS-u-danii-vykryly-masshtabnyi-vytik-danykh)<br>
 20:34 [Xiaomi показала смартфон Xiaomi 18 та розкрила характеристики камер](https://ua.korrespondent.net/lifestyle/gadgets/4934556-Xiaomi-pokazala-smartfon-Xiaomi-18-ta-rozkryla-kharakterystyky-kamer)<br>
@@ -87,6 +88,7 @@ Previous day: [2026-12-03](./data/2026-12-03.md)
 08:19 [Resumen del Real Madrid vs Barcelona de la Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-barcelona-de-la-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+23:59 [Almacenes más sostenibles, seguros y eficientes: así es el paso a la flota eléctrica](https://www.elperiodico.com/es/sociedad/20261204/almacenes-sostenibles-seguros-eficientes-paso-bc-137082839)<br>
 22:00 [El fotógrafo que retrató a las mujeres más famosas de España antes de la Guerra Civil: 114 imágenes que ahora salen a la luz en Madrid](https://www.elperiodico.com/es/ocio-y-cultura/20261204/fotografo-retrato-mujeres-famosas-espana-guerra-civil-137204509)<br>
 21:28 [Jonathan Nott, nuevo director musical del Liceu: "Un director ha de sorprender"](https://www.elperiodico.com/es/ocio-y-cultura/20261204/jonathan-nott-director-liceu-sorprender-137195676)<br>
 21:18 [Llegan a Baleares seis pateras con 144 inmigrantes en solo dos días](https://www.elperiodico.com/es/sociedad/20261204/llegan-baleares-seis-pateras-144-137203879)<br>
