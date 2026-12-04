@@ -1,8 +1,16 @@
-# News for 2026-12-04 16:58
+# News for 2026-12-04 18:09
 
 Previous day: [2026-12-03](./data/2026-12-03.md)
 
 ## ua.korrespondent.net
+18:07 [Росіяни атакували Кременчук, є загиблі](https://ua.korrespondent.net/ukraine/4934514-rosiiany-atakuvaly-kremenchuk-ye-zahybli)<br>
+17:52 [Вкладення українців в ОВДП досягли нового історичного максимуму](https://ua.korrespondent.net/business/financial/4934510-vkladennia-ukraintsiv-v-ovdp-dosiahly-novoho-istorychnoho-maksymumu)<br>
+17:35 [Дрон атакував комунальників у Слов'янську: є загиблий і поранений](https://ua.korrespondent.net/ukraine/4934506-dron-atakuvav-komunalnykiv-u-sloviansku-ye-zahyblyi-i-poranenyi)<br>
+17:31 [Стали відомі наслідки атаки ГУР на порт Темрюк](https://ua.korrespondent.net/ukraine/4934504-staly-vidomi-naslidky-ataky-hur-na-port-temruik)<br>
+17:17 [ОК Південь представили нового командувача](https://ua.korrespondent.net/ukraine/4934498-ok-pivden-predstavyly-novoho-komanduvacha)<br>
+17:08 [Інцидент на ядерному об'єкті РФ: чи є загроза Україні](https://ua.korrespondent.net/world/4934512-intsydent-na-yadernomu-obiekti-rf-chy-ye-zahroza-ukraini)<br>
+17:01 [Розгадано загадку римського корабля, який затонув 2200 років тому](https://ua.korrespondent.net/tech/science/4934198-rozghadano-zahadku-rymskoho-korablia-yakyi-zatonuv-2200-rokiv-tomu)<br>
+16:54 [В Україні побільшало офіційно зареєстрованих волонтерів](https://ua.korrespondent.net/ukraine/4934493-v-ukraini-pobilshalo-ofitsiino-zareiestrovanykh-volonteriv)<br>
 16:46 [США озброять Україну на понад $700 млн - ЗМІ](https://ua.korrespondent.net/world/4934492-ssha-ozbroiat-ukrainu-na-ponad-700-mln-zmi)<br>
 16:41 [Син Сумської розповів, що пережив після уколів для схуднення](https://ua.korrespondent.net/lifestyle/4934456-syn-sumskoi-rozpoviv-scho-perezhyv-pislia-ukoliv-dlia-skhudnennia)<br>
 16:17 [Експорт українського зерна впав на третину](https://ua.korrespondent.net/business/financial/4934478-eksport-ukrainskoho-zerna-vpav-na-tretynu)<br>
@@ -70,6 +78,11 @@ Previous day: [2026-12-03](./data/2026-12-03.md)
 08:19 [Resumen del Real Madrid vs Barcelona de la Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-barcelona-de-la-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+17:57 [Tiempo en Catalunya mañana sábado: llega una dana que hará descender los termómetros de forma pronunciada](https://www.elperiodico.com/es/tiempo/20261204/tiempo-cataluna-manana-sabado-5-de-diciembre-puente-temperaturas-lluvia-dv-loc-137193708)<br>
+17:44 [Gaudí con ojos como platos, con ojos de manga: la huella del arquitecto en la cultura japonesa](https://www.elperiodico.com/es/ocio-y-cultura/20261204/gaudi-ojos-platos-ojos-manga-137106008)<br>
+17:43 [La Ley de Propiedad Horizontal lo confirma: un solo vecino puede impedir que otro disfrute en exclusiva de la azotea del edificio](https://www.elperiodico.com/es/vivienda/20261204/ley-propiedad-horizontal-confirma-casos-vecino-usar-exclusiva-azotea-dv-128108437)<br>
+17:37 [La catalana MatHolding compra por 770 millones el gigante Netafim y se convierte en líder mundial del riego por goteo](https://www.elperiodico.com/es/economia/20261204/matholding-compra-netafim-lider-riego-goteo-137194799)<br>
+17:11 [El precio del euríbor hoy, 4 de diciembre: cierre de semana expectante en el mercado de las hipotecas](https://www.elperiodico.com/es/economia/20261204/precio-euribor-hoy-4-diciembre-dv-137195144)<br>
 16:56 [Plus Ultra retrasa hasta la próxima semana la presentación del concurso de acreedores](https://www.elperiodico.com/es/economia/20261204/plus-ultra-retrasa-proxima-semana-137194517)<br>
 16:50 [Solo se puede esperar](https://www.elperiodico.com/es/deportes/20261204/esperar-barraca-tangana-ballester-137194036)<br>
 16:42 [Aena reorganiza la dirección de El Prat ante la futura ampliación](https://www.elperiodico.com/es/economia/20261204/aena-reorganiza-direccion-prat-futura-ampliacion-137193783)<br>

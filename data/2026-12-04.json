@@ -1,5 +1,284 @@
 [
   {
+    "title": "Росіяни атакували Кременчук, є загиблі",
+    "link": "https://ua.korrespondent.net/ukraine/4934514-rosiiany-atakuvaly-kremenchuk-ye-zahybli",
+    "pubDate": "2026-12-04 18:07:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668785.jpg\">Також відомо про 10 постраждалих, серед яких – четверо дітей. Пошкоджено прилеглі будинки.",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Dacia Striker: Un crossover familiar barato con versiones híbridas de tracción delantera o 4x4",
+    "link": "https://www.elperiodico.com/es/motor/20261204/dacia-striker-crossover-familiar-barato-137162614",
+    "pubDate": "2026-12-04 18:05:41",
+    "category": "",
+    "description": "<h2>El nuevo modelo la marca rumana del Grupo Renault, a la venta desde 22.720 euros con una gama muy simple sometida a cuotas al fabricarse en Turquía.</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Domar el gasto público",
+    "link": "https://www.elperiodico.com/es/opinion/20261204/domar-gasto-publico-nuevo-gobierno-articulo-marti-saballs-pons-137194705",
+    "pubDate": "2026-12-04 18:05:18",
+    "category": "",
+    "description": "<h2>Los primeros deberes económicos del nuevo gobierno serán definir qué es primordial, qué merece ser reforzado y qué sobra en el sistema</h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Tiempo en Catalunya mañana sábado: llega una dana que hará descender los termómetros de forma pronunciada",
+    "link": "https://www.elperiodico.com/es/tiempo/20261204/tiempo-cataluna-manana-sabado-5-de-diciembre-puente-temperaturas-lluvia-dv-loc-137193708",
+    "pubDate": "2026-12-04 17:57:01",
+    "category": "",
+    "description": "<h2 class=\"item\">La visibilidad será complicada hasta primera hora de la tarde en la Depresión Central y en el prelitoral por la presencia de nuevos bancos de niebla</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261204/masa-aire-polar-bajada-temperaturas-espana-prevision-aemet-137171869\" >La llegada de una masa de aire polar provocará un desplome de las temperaturas y dejará valores por debajo de lo normal en toda España</a></h2>",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La cumbre del Mercosur se abre entre críticas de Lula a Milei por su acuerdo comercial con Trump",
+    "link": "https://www.elperiodico.com/es/internacional/20261204/cumbre-mercosur-criticas-lula-milei-acuerdo-estados-unidos-137197306",
+    "pubDate": "2026-12-04 17:56:31",
+    "category": "",
+    "description": "<h2>El presidente argentino advierte de que no aceptará vetos a su alianza con EEUU y el brasileño anuncia que también negociará por su cuenta con países externos al bloque</h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Вкладення українців в ОВДП досягли нового історичного максимуму",
+    "link": "https://ua.korrespondent.net/business/financial/4934510-vkladennia-ukraintsiv-v-ovdp-dosiahly-novoho-istorychnoho-maksymumu",
+    "pubDate": "2026-12-04 17:52:00",
+    "category": "Новини фінансів",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668762.jpg\">Найбільшими власниками державних облігацій залишаються банки з портфелем 897,3 млрд гривень.",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La huelga en los controles de seguridad del aeropuerto de El Prat se prolongará durante el puente por falta de negociación",
+    "link": "https://www.elperiodico.com/es/economia/20261204/huelga-aeropuerto-barcelona-el-prat-puente-diciembre-2026-137195652",
+    "pubDate": "2026-12-04 17:49:32",
+    "category": "",
+    "description": "<h2>El sindicato Csif y la dirección de I-SEC, la empresa que gestiona el servicio, se acusan mutuamente de falta de voluntad negociadora</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261204/convocada-huelga-controles-seguridad-aeropuerto-barcelona-el-prat-puente-navidad-137147010\">Largas colas y aglomeraciones en los controles de seguridad del aeropuerto de El Prat en el primer día de huelga de los vigilantes</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 45
+  },
+  {
+    "title": "La Generalitat y Aran pactan una financiación de 45 millones y refuerzan la gestión forestal",
+    "link": "https://www.elperiodico.com/es/politica/20261204/generalitat-aran-financiacion-gestion-forestal-deporte-sanidad-137195679",
+    "pubDate": "2026-12-04 17:48:36",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20260515/cataluna-val-aran-pactan-nuevo-modelo-financiacion-autogobierno-130214659\">La Generalitat y Aran pactan un nuevo modelo de financiación con 42,7 millones y el compromiso de avanzar en el autogobierno</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20251211/govern-aran-traspasa-competencias-dependencia-discapacidad-comision-bilateral-124648358\">El Govern traspasa al Aran la gestión de las ayudas por discapacidad y dependencia</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Sergio Ramos, sobre su finca de 44 hectáreas a 30 km de Sevilla: \"Cada vez que me puedo escapar vengo aquí, me gusta estar rodeado de animales, de los potros, de los caballos. Hasta los catorce años he montado porque era algo que me apasionaba\"",
+    "link": "https://www.elperiodico.com/es/gente/20261204/sergio-ramos-finca-44-hectareas-cerca-sevilla-animales-dv-137196447",
+    "pubDate": "2026-12-04 17:45:58",
+    "category": "",
+    "description": "<h2 class=\"item\">El exjugador del Real Madrid aún se encuentra sin equipo tras dejar Rayados de Monterrey, aunque se sigue ejercitando en su mansión</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261117/pilar-rubio-sergio-ramos-casa-sevilla-yeguada-dv-136256957\" target=\"_blank\" rel=\"nofollow\">Pilar Rubio (48 años) y Sergio Ramos (40 años) sobre su vivienda: \"Mi casa es donde esté mi familia y que pueda acoplar mi vida profesional\"</a></h2>",
+    "topic": "спорт",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Gaudí con ojos como platos, con ojos de manga: la huella del arquitecto en la cultura japonesa",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261204/gaudi-ojos-platos-ojos-manga-137106008",
+    "pubDate": "2026-12-04 17:44:01",
+    "category": "",
+    "description": "<h2 class=\"item\">El certamen que, inaugura este sábado su 32ª edición, espera recibir hasta el próximo martes cerca de 167.000 asistentes </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261204/junji-ito-maestro-manga-terror-entrevista-137184787\">Junji Ito, maestro del manga de terror: \"La realidad del mundo es mucho más aterradora que mis mangas\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20260404/gaudi-multiplica-novelas-comics-biografias-128619620\">Gaudí se multiplica en novelas, cómics y biografías para conmemorar el centenario de su muerte</a></h2>",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Endrick quiere irse al Milan y Dumfries y Alexander-Arnold están molestos con su irrelevancia en el Real Madrid",
+    "link": "https://www.elperiodico.com/es/deportes/20261204/endrick-dumfries-alexander-arnold-salidas-real-madrid-137196687",
+    "pubDate": "2026-12-04 17:43:10",
+    "category": "",
+    "description": "<h2>Los italianos han convencido al brasileño para negociar su traspaso y Mourinho ha tratado de rebajar el enfado de los laterales </h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La Ley de Propiedad Horizontal lo confirma: un solo vecino puede impedir que otro disfrute en exclusiva de la azotea del edificio",
+    "link": "https://www.elperiodico.com/es/vivienda/20261204/ley-propiedad-horizontal-confirma-casos-vecino-usar-exclusiva-azotea-dv-128108437",
+    "pubDate": "2026-12-04 17:43:00",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/vivienda/20260302/cuidado-poner-ascensor-finca-requisitos-ley-propiedad-horizontal-dv-127288690\" >Multas para algunos propietarios que instalan un ascensor en su bloque: debes cumplir con estos requisitios</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/vivienda/20260217/multas-propietarios-viviendas-setos-arboles-arbustos-incumplan-medidas-ley-dv-126926224\" >Multas a los propietarios de viviendas con setos o árboles que incumplan estas medidas: lo dice la ley</a></h2>",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un motorista crítico en un accidente que corta la A-2 en Aiguaviva y provoca retenciones kilométricas",
+    "link": "https://www.elperiodico.com/es/sucesos/20261204/motorista-critico-accidente-corta-2-137196666",
+    "pubDate": "2026-12-04 17:42:45",
+    "category": "",
+    "description": "<h2>El SEM ha trasladado al herido al Trueta y los Mossos investigan las circunstancias del siniestro</h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Dos peatones heridos en dos atropellos en Figueres",
+    "link": "https://www.elperiodico.com/es/sucesos/20261204/peatones-heridos-atropellos-figueres-137196661",
+    "pubDate": "2026-12-04 17:42:42",
+    "category": "",
+    "description": "<h2>Los dos atropellos se han producido este viernes por la mañana y ambos afectados han sido trasladados al Hospital de Figueres</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "La catalana MatHolding compra por 770 millones el gigante Netafim y se convierte en líder mundial del riego por goteo",
+    "link": "https://www.elperiodico.com/es/economia/20261204/matholding-compra-netafim-lider-riego-goteo-137194799",
+    "pubDate": "2026-12-04 17:37:55",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/economia/20261031/mat-holding-compra-netafim-pau-relat-seat-israel-135836326\" target=\"_blank\">'La Seat de Israel', el gran sueño de Pau Relat</a></h2>",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Польщі виступили проти усіх російських спортсменів",
+    "link": "https://ua.korrespondent.net/sport/4934507-u-polschi-vystupyly-proty-usikh-rosiiskykh-sportsmeniv",
+    "pubDate": "2026-12-04 17:36:00",
+    "category": "Новини спорту",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668716.jpg\">Спортивні функціонери Республіки Польща рекомендують відмовляти у в’їзді до країни для участі у змаганнях усім громадянам РФ, які представляють спорт.",
+    "topic": "спорт",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Дрон атакував комунальників у Слов'янську: є загиблий і поранений",
+    "link": "https://ua.korrespondent.net/ukraine/4934506-dron-atakuvav-komunalnykiv-u-sloviansku-ye-zahyblyi-i-poranenyi",
+    "pubDate": "2026-12-04 17:35:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668739.jpg\">Російський FPV-дрон влучив у автомобіль КП Благоустрій, який їхав на ліквідацію пошкоджень від обстрілів.",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Стали відомі наслідки атаки ГУР на порт Темрюк",
+    "link": "https://ua.korrespondent.net/ukraine/4934504-staly-vidomi-naslidky-ataky-hur-na-port-temruik",
+    "pubDate": "2026-12-04 17:31:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668740.jpg\">На території порту пошкоджене нафтоналивне обладнання та резервуарний парк, які використовувалися для забезпечення російської армії пальним.",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Трамп відреагував на ідею Польщі збивати ракети над Україною",
+    "link": "https://ua.korrespondent.net/world/4934502-tramp-vidreahuvav-na-ideui-polschi-zbyvaty-rakety-nad-ukrainoui",
+    "pubDate": "2026-12-04 17:28:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668738.jpg\">Дональд Трамп прокоментував пропозицію Польщі перехоплювати російські ракети та дрони ще над українською територією, якщо вони прямують до повітряного простору НАТО.",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "La renuncia de San Sebastián al Mundial 2030 provoca un terremoto político en Euskadi: \"El traje de alcalde le queda grande\"",
+    "link": "https://www.elperiodico.com/es/deportes/20261204/renuncia-san-sebastian-mundial-2030-137195828",
+    "pubDate": "2026-12-04 17:22:08",
+    "category": "",
+    "description": "<h2>El alcalde donostiarra, Jon Insausti, enfurece a su socio de gobierno, el PSE-EE, y a las autoridades de Bilbao y Vizcaya, también gobernadas por el PNV</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 92
+  },
+  {
+    "title": "ОК Південь представили нового командувача",
+    "link": "https://ua.korrespondent.net/ukraine/4934498-ok-pivden-predstavyly-novoho-komanduvacha",
+    "pubDate": "2026-12-04 17:17:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668708.jpg\">Олега Гончарука відрекомендував командувач Сухопутних військ бригадний генерал Святослав Заїць.",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Euskadi, una federación que crece en cada elección y reclama cerrar \"cuanto antes\" el nuevo liderazgo",
+    "link": "https://www.elperiodico.com/es/politica/20261204/euskadi-federacion-crece-eleccion-reclama-137193490",
+    "pubDate": "2026-12-04 17:11:58",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "El precio del euríbor hoy, 4 de diciembre: cierre de semana expectante en el mercado de las hipotecas",
+    "link": "https://www.elperiodico.com/es/economia/20261204/precio-euribor-hoy-4-diciembre-dv-137195144",
+    "pubDate": "2026-12-04 17:11:10",
+    "category": "",
+    "description": "<h2 class=\"item\">El euríbor hoy: este es el índice en el que se sitúa</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20261130/euribor-cierra-noviembre-3-314-137020678\" >El Euríbor cierra noviembre en el 3,314%, su valor más alto desde julio de 2024</a></h2>",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Інцидент на ядерному об'єкті РФ: чи є загроза Україні",
+    "link": "https://ua.korrespondent.net/world/4934512-intsydent-na-yadernomu-obiekti-rf-chy-ye-zahroza-ukraini",
+    "pubDate": "2026-12-04 17:08:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668784.jpg\">Українські фахівці оцінили можливі радіаційні наслідки та пояснили, чи може забруднене повітря дістатися України.",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Bloomberg розкрив роль Абрамовича у переговорах із РФ",
+    "link": "https://ua.korrespondent.net/world/4934494-Bloomberg-rozkryv-rol-abramovycha-u-perehovorakh-iz-rf",
+    "pubDate": "2026-12-04 17:06:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668683.jpg\">Норвегія та Фінляндія, за даними Bloomberg, могли залучити російського олігарха Романа Абрамовича, щоб передати Кремлю сигнал про готовність європейських лідерів до діалогу.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "PSOE de La Rioja: la federación socialista más pequeña exige voces territoriales en la nueva dirección",
+    "link": "https://www.elperiodico.com/es/politica/20261204/rioja-federacion-socialista-pequena-exige-voces-territoriales-137193772",
+    "pubDate": "2026-12-04 17:05:27",
+    "category": "",
+    "description": "<h2 class=\"item\">Javier García ha reclamado que el congreso extraordinario del PSOE sea después de las elecciones autonómicas</h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "El fin de la era Sánchez pone a prueba la influencia del PSC de Illa en el PSOE",
+    "link": "https://www.elperiodico.com/es/politica/20261204/anatomia-crisis-psoe-psc-salvador-illa-fin-era-pedro-sanchez-pone-prueba-influencia-psoe-137154295",
+    "pubDate": "2026-12-04 17:03:22",
+    "category": "",
+    "description": "<h2>Los socialistas catalanes miden sus pasos ante el relevo en Ferraz y buscan preservar la influencia que han ganado en los últimos años con una hoja de ruta continuista  </h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261202/gestora-psoe-jordi-hereu-ministro-psc-transicion-pedro-sanchez-137114535\" target=\"_blank\">El ministro Jordi Hereu se integrará en la gestora del PSOE como miembro del PSC</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261202/barones-psoe-pactan-ferraz-aplazar-debate-congreso-137120533\" target=\"_blank\">Todos los barones del PSOE sellan la paz con Ferraz y pactan aplazar el debate sobre la fecha del congreso</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "PSOE de Castilla-La Mancha: de referente de los críticos a integrarse en la nueva gestora",
+    "link": "https://www.elperiodico.com/es/politica/20261204/psoe-castilla-mancha-referente-criticos-137194082",
+    "pubDate": "2026-12-04 17:01:04",
+    "category": "",
+    "description": "<h2 class=\"item\">Emiliano García-Page dirige la cuarta federación en militantes y la primera en poder institucional</h2><h2 class=\"item\">Tras la dimisión de Pedro Sánchez, se ha alineado con el resto de secretarios generales y defiende que el congreso extraordinario sea después de las elecciones autonómicas</h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "El horóscopo de mañana, sábado 5 de diciembre: amor, trabajo, dinero y salud para todos los signos del zodíaco",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261204/horoscopo-hoy-sabado-5-diciembre-dv-137145879",
+    "pubDate": "2026-12-04 17:01:04",
+    "category": "",
+    "description": "<h2 class=\"item\">Conoce la suerte de tu horóscopo a partir de los signos del zodíaco, según la astrología</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/temas/horoscopo-11990\" >Consulta el horóscopo diario de tu signo de ayer, hoy y mañana</a></h2>",
+    "topic": "гороскопи",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Розгадано загадку римського корабля, який затонув 2200 років тому",
+    "link": "https://ua.korrespondent.net/tech/science/4934198-rozghadano-zahadku-rymskoho-korablia-yakyi-zatonuv-2200-rokiv-tomu",
+    "pubDate": "2026-12-04 17:01:00",
+    "category": "Новини науки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4667041.jpg\">Як зазначають фахівці з історії суднобудування, захист від проникнення морської води завжди був однією з найсерйозніших інженерних проблем для корабелів.",
+    "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Ceuta y Melilla, un PSOE reforzado desde escenarios complicados",
+    "link": "https://www.elperiodico.com/es/politica/20261204/ceuta-melilla-psoe-reforzado-escenarios-137194628",
+    "pubDate": "2026-12-04 16:59:03",
+    "category": "",
+    "description": "<h2>Mientras en Ceuta están con una gestora, el PSOE en Melilla trabaja unido y ha logrado, por primera vez, el diputado al Congreso en las pasadas elecciones </h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
     "title": "Plus Ultra retrasa hasta la próxima semana la presentación del concurso de acreedores",
     "link": "https://www.elperiodico.com/es/economia/20261204/plus-ultra-retrasa-proxima-semana-137194517",
     "pubDate": "2026-12-04 16:56:21",
@@ -34,6 +313,15 @@
     "description": "<h2>Actuemos con inteligencia política, rehaciendo la confianza entre actores diversos del campo progresista</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261202/catalunya-ley-memoria-democratica-multas-franquismo-137086417\">Catalunya aprueba la ley de memoria democrática para multar el enaltecimiento del franquismo</a></h2>",
     "topic": "політика",
     "topic_match_probability": 100
+  },
+  {
+    "title": "В Україні побільшало офіційно зареєстрованих волонтерів",
+    "link": "https://ua.korrespondent.net/ukraine/4934493-v-ukraini-pobilshalo-ofitsiino-zareiestrovanykh-volonteriv",
+    "pubDate": "2026-12-04 16:54:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668685.jpg\">Кількість офіційно зареєстрованих волонтерів в Україні від початку року збільшилася на 6% та станом на середину листопада досягла 12 607 осіб.",
+    "topic": null,
+    "topic_match_probability": 0
   },
   {
     "title": "Restaurantes de Barcelona, Mariscal y Uber se alían en una campaña de descuentos en los desplazamientos",
