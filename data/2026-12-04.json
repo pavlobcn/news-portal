@@ -1,5 +1,176 @@
 [
   {
+    "title": "Operación nieve hacia Andorra y el Pirineo este puente de diciembre: las carreteras vigiladas por Trànsit y dónde es obligatorio llevar cadenas",
+    "link": "https://www.elperiodico.com/es/trafico-y-transportes/20261204/operacion-nieve-andorra-pirineo-puente-diciembre-carreteras-cadenas-dv-137143107",
+    "pubDate": "2026-12-04 09:15:04",
+    "category": "",
+    "description": "<h2>El Servei Català de Trànsit prevé que 560.000 vehículos salgan del área metropolitana de Barcelona entre el viernes y el sábado, con especial incidencia en las vías de acceso a las zonas de montaña</h2><h2><a href=\"https://www.elperiodico.com/es/trafico-y-transportes/20261203/mejores-peores-horas-operacion-salida-puente-diciembre-cataluna-dv-137140556\">Operación salida del puente de diciembre en Catalunya: las peores horas para viajar y las carreteras con más retenciones según Trànsit</a></h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20261203/alerta-trafico-c17-eix-transversal-puente-diciembre-fira-avet-mercat-medieval-vic-137138562\">Alerta de tráfico en la C-17 y el Eix Transversal este puente de diciembre: el aviso de Trànsit por la Fira de l'Avet de Espinelves y el Mercat Medieval de Vic</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 92
+  },
+  {
+    "title": "Un juez reconoce por primera vez en Japón un matrimonio homosexual contraído en el extranjero",
+    "link": "https://www.elperiodico.com/es/internacional/20261204/juez-reconoce-primera-vez-japon-matrimonio-homosexual-contraido-extranjero-137170392",
+    "pubDate": "2026-12-04 09:14:39",
+    "category": "",
+    "description": "<h2>El magistrado que preside el tribunal afirma que, aunque \"no es posible contraer dicho matrimonio en Japón\", aquellos \"celebrados en el extranjero están exentos\"</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El precio de la vivienda repunta un 11,9% en el tercer trimestre, su menor alza en casi dos años",
+    "link": "https://www.elperiodico.com/es/economia/20261204/precio-vivienda-repunta-11-9-137170199",
+    "pubDate": "2026-12-04 09:11:20",
+    "category": "",
+    "description": "<h2>La tasa de variación anual de la vivienda nueva fue del 10,4%, tres puntos porcentuales más que el trimestre anterior</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Queco Novell sacude 'Polònia' con el anuncio de su marcha después de 20 años y ni Salvador Illa puede convencerle: \"Lo dejo\"",
+    "link": "https://www.elperiodico.com/es/tele/20261204/queco-novell-polonia-137168849",
+    "pubDate": "2026-12-04 09:07:30",
+    "category": "",
+    "description": "<h2 class=\"item\">El verdadero 'president' de la Generalitat ha aparecido este jueves en el 'show' humorístico </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20260219/polonia-tv3-3cat-20-anos-126752556\">20 años de 'Polònia': \"Los políticos han entendido que tomarse las cosas con humor suma\"</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "У родині зірки Формули-1 очікується поповнення",
+    "link": "https://ua.korrespondent.net/sport/formula/4934222-u-rodyni-zirky-formuly-1-ochikuietsia-popovnennia",
+    "pubDate": "2026-12-04 09:05:00",
+    "category": "Новини Формули-1",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4667137.jpg\">Про радісну подію пара повідомила, опублікувавши в Instagram спільне фото з пляжу із їхньою першою спільною донькою Лілі.\r\nілі",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Удар РФ по Одещині: пошкоджені склади, є поранені",
+    "link": "https://ua.korrespondent.net/city/odessa/4934321-udar-rf-po-odeschyni-poshkodzheni-sklady-ye-poraneni",
+    "pubDate": "2026-12-04 09:03:00",
+    "category": "Одеса",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668062.jpg\">Російська армія обстріляла цивільну інфраструктуру Одеської області. Пошкоджено продуктові склади, магазин та адміністративну будівлю логістичної компанії, п’ятеро людей постраждали.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Скільки годин працюватиме зарядна станція: ось як усе порахувати",
+    "link": "https://ua.korrespondent.net/articles/4934294-skilky-hodyn-pratsuivatyme-zariadna-stantsiia-os-yak-use-porakhuvaty",
+    "pubDate": "2026-12-04 09:01:00",
+    "category": "Статті",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4667901.jpg\">Дізнайтеся, як самостійно оцінити час роботи техніки від батареї. Пояснюємо формулу, втрати енергії та типові помилки.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Театр США вшанував пам'ять артиста України після удару РФ",
+    "link": "https://ua.korrespondent.net/showbiz/culture/4934215-teatr-ssha-vshanuvav-pamiat-artysta-ukrainy-pislia-udaru-rf",
+    "pubDate": "2026-12-04 08:59:00",
+    "category": "Новини культури",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4667130.jpg\">Засудження російського терору з Нью-Йорка: очільник Метрополітен-опери прокоментував обстріл Києва та загибель артиста Олександра Мельника.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Colau confirma que los Comuns acudirán al encuentro convocado por Otegi para tejer un frente de izquierdas",
+    "link": "https://www.elperiodico.com/es/politica/20261204/colau-confirma-comuns-acudiran-encuentro-otegi-izquierdas-gernika-137169409",
+    "pubDate": "2026-12-04 08:57:35",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261203/comuns-avanzaran-ano-congreso-varapalo-29n-reconnectar-calle-ada-colau-137153433\" target=\"_blank\">Los Comuns avanzarán un año su congreso tras el varapalo del 29-N y se emplazan a \"reconectar\" con la calle con Colau al frente</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261201/erc-acepta-invitacion-otegi-explorar-137062894\">ERC acepta la invitación de Otegi para explorar alianzas ante el Gobierno del PP y Vox</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "У ядерному центрі РФ сталася аварійна ситуація",
+    "link": "https://ua.korrespondent.net/world/russia/4934318-u-yadernomu-tsentri-rf-stalasia-avariina-sytuatsiia",
+    "pubDate": "2026-12-04 08:52:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668037.jpg\">На одному з виробничих майданчиків ядерного центру в російському Сарові стався інцидент. Керівництво підприємства заявило про тяжкі наслідки, але не уточнило, чи є постраждалі та що саме сталося.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Apuñalan a un hombre en el Centro de Málaga: \"¡Se está desangrando!\"",
+    "link": "https://www.elperiodico.com/es/sucesos/20261204/apunalan-hombre-centro-malaga-desangrando-137169358",
+    "pubDate": "2026-12-04 08:45:23",
+    "category": "",
+    "description": "<h2>La Policía Nacional investiga la agresión, que se produjo en el entorno de las calles Peña y Jinetes, donde los vecinos aseguran que ha aumentado mucho la venta de drogas y el consumo en la vía pública</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 97
+  },
+  {
+    "title": "Нафта дешевшає всупереч загрозам на Близькому Сході",
+    "link": "https://ua.korrespondent.net/business/economics/4934314-nafta-deshevshaie-vsuperech-zahrozam-na-blyzkomu-skhodi",
+    "pubDate": "2026-12-04 08:34:00",
+    "category": "Новини економіки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668014.jpg\">Ціни на нафту продовжили падіння попри напружену ситуацію на Близькому Сході. Зростання запасів у США послабило побоювання щодо дефіциту, однак аналітики попереджають про ризики для майбутніх поставок.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У що вірять зірки тенісу: Світоліна розповіла про дивні ритуали",
+    "link": "https://ua.korrespondent.net/sport/tenis/4934316-u-scho-viriat-zirky-tenisu-svitolina-rozpovila-pro-dyvni-rytualy",
+    "pubDate": "2026-12-04 08:31:00",
+    "category": "Новини тенісу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668015.jpg\">Перша ракетка з усмішкою пригадала, наскільки серйозно деякі тенісисти ставляться до власних забобонів.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 94
+  },
+  {
+    "title": "Las acusaciones en el caso Begoña Gómez reclaman al juez un impulso para sentarla ya ante el tribunal del jurado",
+    "link": "https://www.elperiodico.com/es/politica/20261204/acusaciones-caso-begona-gomez-reclaman-impulso-procesal-juicio-jurado-137160314",
+    "pubDate": "2026-12-04 08:30:02",
+    "category": "",
+    "description": "<h2>Acotan los documentos clave que deben enviarse a la Audiencia Provincial, entre los que incluyen informes de la UCO y peritaje informático</h2>",
+    "topic": "політика",
+    "topic_match_probability": 89
+  },
+  {
+    "title": "Operación salida del puente de diciembre en Catalunya, en directo | Retenciones en la AP-7, C-17 y estado de las carreteras hoy",
+    "link": "https://www.elperiodico.com/es/sociedad/20261204/operacion-salida-puente-diciembre-cataluna-hoy-ultima-hora-directo-137138540",
+    "pubDate": "2026-12-04 08:29:00",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261203/560-vehiculos-saldran-barcelona-puente-inmaculada-mas-controles-mossos-137106009\" target=\"_blank\">Más de 560.000 vehículos saldrán de Barcelona en el puente de la Constitución</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261130/cataluna-prevision-tiempo-semana-nubosidad-niebla-frio-137012850\" target=\"_blank\">La previsión del tiempo: frío y nieblas en Catalunya</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Барбра Стрейзанд обурилася затримкою зброї для України",
+    "link": "https://ua.korrespondent.net/lifestyle/4934221-barbra-streizand-oburylasia-zatrymkoui-zbroi-dlia-ukrainy",
+    "pubDate": "2026-12-04 08:27:00",
+    "category": "LifestyleFashion",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4667136.jpg\">Знаменита американська співачка та акторка Барбра Стрейзанд, яка відома своєю активною громадянською позицією, виступила з різкою критикою на адресу команди Дональда Трампа.",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 91
+  },
+  {
+    "title": "Resumen del Real Madrid vs Barcelona de la Euroliga",
+    "link": "https://as.com/videos/euroliga/resumen-del-real-madrid-vs-barcelona-de-la-euroliga-f202612-v/",
+    "pubDate": "2026-12-04 08:19:46",
+    "category": "Baloncesto",
+    "description": "Paseo triunfal del equipo blanco que no vio peligrar su victoria en ningún momento. Triunfo para el recuerdo porque, por primera vez en 82 años, el Madrid iguala los 174 triunfos del Barça.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "51 реактивний Shahed за ніч: як відпрацювала ППО",
+    "link": "https://ua.korrespondent.net/ukraine/4934307-51-reaktyvnyi-Shahed-za-nich-yak-vidpratsuivala-ppo",
+    "pubDate": "2026-12-04 08:12:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4667970.jpg\">Сили протиповітряної оборони знешкодили 44 російські безпілотники з 71 запущеного, зафіксовано влучання на 12 локаціях.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Nerea, de estudiar Arte y Matemáticas a dejar la ciudad para ser pastora: \"Nos parece que cualquiera puede hacer este trabajo pero es una profesión altamente cualificada\"",
+    "link": "https://www.elperiodico.com/es/economia/20261204/ganaderia-pueblo-palencia-pastora-explotacion-familiar-nerea-dv-136913832",
+    "pubDate": "2026-12-04 08:10:00",
+    "category": "",
+    "description": "<h2>La joven, que vive en un pequeño pueblo de Palencia, tiene claro qué es lo que más disfruta de su día a día: \"Estar en la naturaleza y entre animales. Esto no lo cambiaría por nada\"</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261020/cambio-vida-ganaderia-familiar-lugo-galicia-monica-dv-et-leg-135164259\">Mónica, la ingeniera que asumió una ganadería tras perder a su padre: \"No sabía ni poner una brida\"</a></h2><h2><a href=\"https://www.elperiodico.com/es/economia/20260826/todo-dejaron-volver-origenes-aldea-asturias-ganaderia-forja-david-rocio-dv-et-133491092\">David y Rocío renunciaron a todo para volver a sus orígenes en una aldea: \"Cuando todos los demás están por ahí, unas semanas de vacaciones, sabes que tú no, estás aquí todo el día metido y es muy sacrificado\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "DIRECTO | PP y Vox negocian el nuevo Gobierno y el PSOE prepara la transición sin Sánchez",
     "link": "https://www.elperiodico.com/es/politica/20261204/resultados-elecciones-generales-espana-2026-29n-reacciones-ultima-hora-directo-136972340",
     "pubDate": "2026-12-04 08:05:00",
