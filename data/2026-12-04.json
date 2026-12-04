@@ -1,5 +1,428 @@
 [
   {
+    "title": "РФ атакувала Київ балістикою, є жертви",
+    "link": "https://ua.korrespondent.net/city/kiev/4934564-rf-atakuvala-kyiv-balistykoui-ye-zhertvy",
+    "pubDate": "2026-12-04 22:13:00",
+    "category": "Київ",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4669056.jpg\">У Дніпровському районі пошкоджені два будинки. число загиблих зросло до двох, а постраждалих - до 12.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Реал обирає залишити Ендріка в команді",
+    "link": "https://ua.korrespondent.net/sport/football/4934562-real-obyraie-zalyshyty-endrika-v-komandi",
+    "pubDate": "2026-12-04 22:07:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4669035.jpg\">Бразильський гравець, за словами головного тренера мадридців Жозе Моурінью, здатен доповнити команду на найвищому рівні.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El fotógrafo que retrató a las mujeres más famosas de España antes de la Guerra Civil: 114 imágenes que ahora salen a la luz en Madrid",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261204/fotografo-retrato-mujeres-famosas-espana-guerra-civil-137204509",
+    "pubDate": "2026-12-04 22:00:31",
+    "category": "",
+    "description": "<h2>La finca de Vista Alegre, en Carabanchel, acoge hasta septiembre de 2027 una exposición de Luis Ramón Marín, por cuyo objetivo pasaron personalidades como Pastora Imperio, María Guerrero y Victoria Eugenia</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Скандал із Nvidia може обернутися імпічментом Трампу",
+    "link": "https://ua.korrespondent.net/world/4934532-skandal-iz-Nvidia-mozhe-obernutysia-impichmentom-trampu",
+    "pubDate": "2026-12-04 21:56:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668836.jpg\">Скандал навколо Nvidia та можливого постачання американських чипів до Китаю загострив конфлікт Дональда Трампа з однопартійцями.",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Союзники готують новий удар по \"тіньового флоту\" Росії",
+    "link": "https://ua.korrespondent.net/world/4934553-souiznyky-hotuuit-novyi-udar-po-tinovoho-flotu-rosii",
+    "pubDate": "2026-12-04 21:40:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668947.jpg\">Франція та Велика Британія об’єднали зусилля майже 40 країн, щоб посилити боротьбу з російським \"тіньовим флотом\".",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "El Porsche 911 Turbo de 2,7 millones que no puede matricularse",
+    "link": "https://www.elperiodico.com/es/motor/20261204/porsche-911-turbo-2-7-137172777",
+    "pubDate": "2026-12-04 21:30:24",
+    "category": "",
+    "description": "<h2>Porsche fabricó este exclusivo 911 Turbo en 2018, veinte años después de despedir a la generación 993, y ahora vuelve a protagonizar una subasta</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Jonathan Nott, nuevo director musical del Liceu: \"Un director ha de sorprender\"",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261204/jonathan-nott-director-liceu-sorprender-137195676",
+    "pubDate": "2026-12-04 21:28:09",
+    "category": "",
+    "description": "<h2>El músico inglés entusiasmó el jueves en su debut oficial frente a la Orquesta Sinfónica del Gran Teatre del Liceu con una electrizante versión de 'La consagración de la primavera'  </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Ексрадник Трампа засудили до ув'язнення",
+    "link": "https://ua.korrespondent.net/world/4934558-eksradnyk-trampa-zasudyly-do-uviaznennia",
+    "pubDate": "2026-12-04 21:23:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668949.jpg\">Його визнали винним у незаконному зберіганні секретних матеріалів, використаних для написання мемуарів.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Llegan a Baleares seis pateras con 144 inmigrantes en solo dos días",
+    "link": "https://www.elperiodico.com/es/sociedad/20261204/llegan-baleares-seis-pateras-144-137203879",
+    "pubDate": "2026-12-04 21:18:25",
+    "category": "",
+    "description": "<h2>En lo que va de año han arribado al archipiélago 426 embarcaciones con 7.698 migrantes</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Повернення українських дітей: новий крок в ОБСЄ",
+    "link": "https://ua.korrespondent.net/ukraine/4934548-povernennia-ukrainskykh-ditei-novyi-krok-v-obsie",
+    "pubDate": "2026-12-04 21:07:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668904.jpg\">Україна та Канада ініціювали створення в ОБСЄ міжнародної групи, яка працюватиме над поверненням українських дітей, незаконно вивезених Росією. До неї вже приєдналися 46 учасників.",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Catalunya cuela 19 restaurantes entre los mejores del mundo: uno alcanza una nota de 99 sobre 100",
+    "link": "https://www.elperiodico.com/es/gastronomia/20261204/mejores-restaurantes-barcelona-cataluna-espana-mundo-laliste-dv-loc-136872301",
+    "pubDate": "2026-12-04 21:00:00",
+    "category": "",
+    "description": "<h2 class=\"item\">La clasificación francesa 'La Liste', que elabora un ranking global único basado en miles de datos, incluye otros siete locales catalanes</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20261201/mejores-restaurantes-abiertos-barcelona-ano-2026-130815563\">Estos son los mejores restaurantes abiertos en Barcelona en 2026</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20261122/catala-any-2026-restaurante-disfrutar-136587564\">Los chefs del restaurante Disfrutar: Oriol Castro, Eduard Xatruch y Mateu Casañas reciben el premio Català de l’Any de El Periódico</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Toyota оновила водневий седан Mirai",
+    "link": "https://ua.korrespondent.net/lifestyle/motors/4934560-Toyota-onovyla-vodnevyi-sedan-Mirai",
+    "pubDate": "2026-12-04 20:53:00",
+    "category": "Автомобілі",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668970.jpg\">Водневий седан Toyota Mirai збереже запас ходу до 647 км, отримає новий чорний колір кузова та п'ятирічний доступ до Remote Connect.",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Телефонні номери та SMS: у Данії викрили масштабний витік даних",
+    "link": "https://ua.korrespondent.net/world/4934550-telefonni-nomery-ta-SMS-u-danii-vykryly-masshtabnyi-vytik-danykh",
+    "pubDate": "2026-12-04 20:49:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668926.jpg\">У Данії стався масштабний витік персональних даних через кібератаку на телекомунікаційного провайдера.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El vídeo que indigna al mundo del baloncesto: cuatro agresiones de un mismo jugador en un partido de categoría regional",
+    "link": "https://www.elperiodico.com/es/deportes/20261204/video-indigna-mundo-baloncesto-cuatro-137202791",
+    "pubDate": "2026-12-04 20:36:17",
+    "category": "",
+    "description": "<h2>El Club Baloncesto Benicarló, de Castellón, reclama medidas disciplinarias tras lo sucedido el pasado sábado en la localidad de Almassora en un partido de categoría senior masculina autonómica</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Xiaomi показала смартфон Xiaomi 18 та розкрила характеристики камер",
+    "link": "https://ua.korrespondent.net/lifestyle/gadgets/4934556-Xiaomi-pokazala-smartfon-Xiaomi-18-ta-rozkryla-kharakterystyky-kamer",
+    "pubDate": "2026-12-04 20:34:00",
+    "category": "Гаджети",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668948.jpg\">Новий флагман отримає дві 200-мегапіксельні камери Leica та новий механізм обробки зображень, максимально наближений до природного сприйняття кольорів людським оком.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Крістін Лагард запропонували очолити Всесвітній економічний форум",
+    "link": "https://ua.korrespondent.net/business/4934545-kristin-lahard-zaproponuvaly-ocholyty-vsesvitnii-ekonomichnyi-forum",
+    "pubDate": "2026-12-04 20:31:00",
+    "category": "Новини бізнесу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668903.jpg\">Крістін Лагард може очолити одну з найвпливовіших міжнародних економічних організацій. Рада піклувальників Всесвітнього економічного форуму одноголосно підтримала її кандидатуру.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Polestar 2 supera las 200.000 entregas antes de su relevo en 2027",
+    "link": "https://www.elperiodico.com/es/motor/20261204/polestar-2-supera-200-000-entregas-relevo-2027-137171003",
+    "pubDate": "2026-12-04 20:30:01",
+    "category": "",
+    "description": "<h2>El modelo eléctrico cierra su primera etapa tras recibir más de 100 premios</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Шахтар знову провів матч без перемоги, поділивши очки з Кривбасом",
+    "link": "https://ua.korrespondent.net/sport/football/4934552-shakhtar-znovu-proviv-match-bez-peremohy-podilyvshy-ochky-z-kryvbasom",
+    "pubDate": "2026-12-04 20:18:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668925.jpg\">Незважаючи на лише один зароблений бал, донецька команда усе так само в лідерах чемпіонату.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Саміт G20 у США: хто поїде від Росії",
+    "link": "https://ua.korrespondent.net/world/4934537-samit-G20-u-ssha-khto-poide-vid-rosii",
+    "pubDate": "2026-12-04 20:13:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668880.jpg\">Російський правитель Володимир Путін не братиме участі в саміті G20 у США, попри офіційне запрошення. Кремль уже визначив, хто очолить російську делегацію замість нього.",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "John Bolton, exasesor de Trump, condenado a seis meses de cárcel por compartir información clasificada",
+    "link": "https://www.elperiodico.com/es/internacional/20261204/john-bolton-exasesor-trump-condenado-137202209",
+    "pubDate": "2026-12-04 20:09:17",
+    "category": "",
+    "description": "<h2>El presidente de EEUU ha celebrado la sentencia contra su exaliado, al que ha calificado de \"sujeto despreciable\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "La conmovedora carta de Shengelia que emociona al mundo del baloncesto",
+    "link": "https://as.com/baloncesto/mas_baloncesto/la-conmovedora-carta-de-shengelia-que-emociona-al-mundo-del-baloncesto-f202612-n/",
+    "pubDate": "2026-12-04 20:03:06",
+    "category": "Baloncesto",
+    "description": "El capitán de Georgia explica cómo afrontó uno de los momentos más duros de su vida mientras lideraba a su selección.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El fundador de Lululemon afirma que la baja natalidad de las mujeres canadienses lleva a algunos hombres a importar esposas de Tailandia",
+    "link": "https://www.elperiodico.com/es/gente/20261204/fundador-lululemon-afirma-baja-natalidad-137190618",
+    "pubDate": "2026-12-04 20:00:43",
+    "category": "",
+    "description": "<h2>Chip Wilson, exdirectivo de Lululemon, también defendió que los hombres están mejor preparados para liderar empresas de moda femenina durante su controvertida participación en un foro </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Данська модель: партнери спрямували €2,6 млрд на українську зброю",
+    "link": "https://ua.korrespondent.net/ukraine/4934539-danska-model-partnery-spriamuvaly-26-mlrd-na-ukrainsku-zbroui",
+    "pubDate": "2026-12-04 19:55:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668881.png\">Найбільшим  донором  серед  окремих  держав  стала  Данія, яка  й започаткувала  цей  механізм.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "La Junta Electoral de Melilla rechaza la queja del PP por \"anomalías\" el 29N y el partido presenta un nuevo escrito",
+    "link": "https://www.elperiodico.com/es/politica/20261204/junta-electoral-melilla-rechaza-queja-137201977",
+    "pubDate": "2026-12-04 19:54:42",
+    "category": "",
+    "description": "<h2>La formación insiste en las \"incidencias\" detectadas en las elecciones generales en la ciudad autónoma, donde el PSOE obtuvo el triple de votos que los comicios de 2023</h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Сіренко виграв поєдинок у колишнього чемпіона світу рішенням усіх суддів",
+    "link": "https://ua.korrespondent.net/sport/boks/4934544-sirenko-vyhrav-poiedynok-u-kolyshnoho-chempiona-svitu-rishenniam-usikh-suddiv",
+    "pubDate": "2026-12-04 19:49:00",
+    "category": "Новини боксу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668859.jpg\">Український боксер Владислав Сіренко під час бою двічі відправляв свого суперника в нокдаун.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Rodalies aparta a un vigilante de seguridad por una actuación \"claramente desproporcionada\" contra una usuaria en Barcelona",
+    "link": "https://www.elperiodico.com/es/sucesos/20261204/rodalies-aparta-servicio-vigilante-seguridad-agresion-mujer-plaza-cataluna-barcelona-137201132",
+    "pubDate": "2026-12-04 19:41:05",
+    "category": "",
+    "description": "<h2 class=\"item\">Según varios testigos, el empleado ha propinado un puñetazo a la mujer, que había intentado pasar sin billete</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261202/generalitat-catalunya-solo-dos-multas-cobradas-renfe-desde-2011-incidencias-rodalies-136652570\" target=\"_blank\">La Generalitat ha abierto cinco expedientes sancionadores a Renfe en 15 años y solo ha cobrado dos multas</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "У центрі Києва впали уламки дрона: є постраждалий",
+    "link": "https://ua.korrespondent.net/city/kiev/4934541-u-tsentri-kyieva-vpaly-ulamky-drona-ye-postrazhdalyi",
+    "pubDate": "2026-12-04 19:37:00",
+    "category": "Київ",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668882.jpg\">У Шевченківському районі столиці уламки російського безпілотника впали біля аптеки. Внаслідок інциденту постраждала людина, пошкоджено вікна адміністративної будівлі.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "'La bola negra' consigue 11 nominaciones para los Critics Choice Awards",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261204/bola-negra-arrasa-nominaciones-critics-137201427",
+    "pubDate": "2026-12-04 19:35:49",
+    "category": "",
+    "description": "<h2>Javier Calvo y Javier Ambrossi hacen historia al convertirse en los primeros españoles en aspirar al premio a la mejor dirección de los críticos de EEUU, unos galardones a los que 'La Odisea' llegará con 19 candidaturas</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sigue en directo el Euskaltax Bilbao Basket - UCAM Murcia CAR de la Liga U",
+    "link": "https://as.com/videos/baloncesto/sigue-en-directo-el-euskaltax-bilbao-basket-ucam-murcia-car-de-la-liga-u-f202612-v/",
+    "pubDate": "2026-12-04 19:30:10",
+    "category": "Baloncesto",
+    "description": "Vive en directo el partido correspondiente a la jornada 11 de Liga U22 que enfrenta al el Euskaltax Bilbao Basket contra el UCAM Murcia CAR.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Росія більше не звітує ООН про військові супутники",
+    "link": "https://ua.korrespondent.net/world/russia/4934534-rosiia-bilshe-ne-zvituie-oon-pro-viiskovi-suputnyky",
+    "pubDate": "2026-12-04 19:20:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668857.png\">Росія припинила інформувати ООН про військових супутників після інформації про швидкий запуск апарату з ядерною бомбою.",
+    "topic": "політика",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Mueren envenenados 13 militares de Ucrania con sustancias tóxicas enviadas por correo",
+    "link": "https://www.elperiodico.com/es/internacional/20261204/militares-ucrania-muertos-envenenados-sustancias-toxicas-correo-137200806",
+    "pubDate": "2026-12-04 19:19:15",
+    "category": "",
+    "description": "<h2>Las víctimas recibieron unos paquetes con supuestos alimentos y medicamentos que se les proporcionaba como \"ayuda humanitaria\"</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sílvia Abril (55 años) sobre el divorcio de sus padres: \"Mi padre era una grandísima persona, pero tenía muchos defectos, era machista\"",
+    "link": "https://www.elperiodico.com/es/gente/20261204/silvia-abril-divorcio-padres-andreu-buenafuente-crianza-hija-joana-dv-136782534",
+    "pubDate": "2026-12-04 19:15:00",
+    "category": "",
+    "description": "<h2>La actriz cuenta que ella y su marido Andreu Buenafuente (61 años) <a href=\"https://www.elperiodico.com/es/gente/20261129/silvia-abril-andreu-buenafuente-joana-hija-educacion-crianza-movil-dv-136823578\">se niegan a que su hija Joana (13) tenga un 'smartphone'</a> y critica a los padres que se lo dan a menores de su edad: \"No saben lo que hacen. Me indigno\"</h2><h2><a href=\"https://www.elperiodico.com/es/gente/20261017/silvia-abril-monjas-colegio-teatro-tenoriu-andreu-buenafuente-david-olivares-dv-et-135167282\">Sílvia Abril (55 años), sobre las monjas de su colegio: \"He tenido personajes a mi alrededor desde pequeña para inspirarme en ellas, había una madre sargento\"</a></h2><h2><a href=\"https://www.elperiodico.com/es/gente/20260823/silvia-abril-estudios-derecho-pelicula-todos-los-colores-entrevista-dv-et-133357459\">Sílvia Abril (55 años), sobre su época estudiantil: \"Yo acabé haciendo Derecho por seguir a mis amigas... Hice hasta cuarto de carrera\"</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Cambio político y normalidad democrática",
+    "link": "https://www.elperiodico.com/es/opinion/20261204/cambio-politico-normalidad-democratica-articulo-josep-borrell-137199567",
+    "pubDate": "2026-12-04 19:04:56",
+    "category": "",
+    "description": "<h2>Los días felices para la democracia no son solo aquellos en los que ganan los nuestros. Ganar y perder es el funcionamiento normal </h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261203/sanchez-sucesion-psoe-traspaso-feijoo-137114595\">Sánchez traslada a los suyos que se mantendrá al margen de su sucesión y pide un traspaso con Feijóo “sin sombra de duda”</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "En estado grave un menor apuñalado en una pelea en el parque de Sant Martí, en Barcelona",
+    "link": "https://www.elperiodico.com/es/sociedad/20261204/estado-critico-menor-apunalado-pelea-sant-marti-bandas-juveniles-137199261",
+    "pubDate": "2026-12-04 19:04:09",
+    "category": "",
+    "description": "<h2 class=\"item\">Los Mossos mantienen abiertas todas las hipótesis, incluida la de un enfrentamiento entre bandas juveniles</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20261128/menor-herido-grave-arma-blanca-pelea-pacs-del-penedes-136964627\">Detenidos dos hombres de 47 y 31 años por el apuñalamiento de un niño de 11 años en una pelea en Pacs del Penedès</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Під час вибуху в ядерному центрі у РФ міг загинути розробник Орєшніка - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/russia/4934526-pid-chas-vybukhu-v-yadernomu-tsentri-u-rf-mih-zahynuty-rozrobnyk-orieshnika-zmi",
+    "pubDate": "2026-12-04 19:02:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668814.png\">Серед загиблих може бути один із розробників ракет Орєшнік, Тополь, Булава та інших видів зброї.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Caen dos clanes familiares de ladronas por el método del 'abrazo cariñoso' que operaban en toda España",
+    "link": "https://www.elperiodico.com/es/sucesos/20261204/caen-clanes-familiares-ladronas-metodo-abrazo-amoroso-137199738",
+    "pubDate": "2026-12-04 19:00:21",
+    "category": "",
+    "description": "<h2>La Policía ha practicado 56 detenciones, 40 de ellas en Barcelona</h2><h2>Las víctimas, personas vulnerables de avanzada edad o con discapacidad, eran asaltadas por mujeres que siempre utilizaban la misma vestimenta y el mismo peinado para simular que se trataba de una misma autora</h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "L'Hospitalet sigue sin Presupuesto 2027 al no prosperar la propuesta del PSC en el Pleno municipal",
+    "link": "https://www.elperiodico.com/es/barcelona/20261204/lhospitalet-sigue-presupuesto-2027-prosperar-propuesta-psc-pleno-municipal-137199545",
+    "pubDate": "2026-12-04 18:59:03",
+    "category": "",
+    "description": "<h2>Las cuentas de 375,65 millones de euros, un 3,28% superiores a las de este año, solo recibieron el apoyo de los 13 concejales socialistas, mientras que ERC, PP, Vox y los Comuns votaron en contra</h2><h2>El pleno sí aprobó por unanimidad un nuevo sistema de productividad para la Guardia Urbana</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261202/hospitalet-propone-financiar-por-primera-vez-hub-artistico-empresa-ampliacion-fira-137095597\" target=\"_blank\">L’Hospitalet propone financiar \"por primera vez\" su 'hub' artístico a cargo de la empresa de la ampliación de la Fira</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Китайські дослідники створили шапку для мозку, яка прискорює навчання",
+    "link": "https://ua.korrespondent.net/tech/science/4934530-kytaiski-doslidnyky-stvoryly-shapku-dlia-mozku-yaka-pryskoruiie-navchannia",
+    "pubDate": "2026-12-04 18:59:00",
+    "category": "Новини науки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668835.jpg\">Пристрій стимулює глибокі ділянки мозку електричними імпульсами і після одного 20-хвилинного сеансу покращує швидкість навчання, а також може допомагати людям із легкими симптомами депресії.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Netflix convierte un avión de Vueling en sala de cine para estrenar 'Emily en París'",
+    "link": "https://www.elperiodico.com/es/economia/20261204/netflix-preestrenara-ultima-temporada-emily-137199674",
+    "pubDate": "2026-12-04 18:49:22",
+    "category": "",
+    "description": "<h2>La aerolínea ofrecerá invitaciones para este vuelo exclusivo durante un desfile abierto al público que la compañía organizará en los Jardinets de Gràcia de Barcelona el 11 de diciembre</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Гаттузо вдруге поспіль стає кращим тренером Серії А",
+    "link": "https://ua.korrespondent.net/sport/football/4934528-hattuzo-vdruhe-pospil-staie-kraschym-trenerom-serii-a",
+    "pubDate": "2026-12-04 18:42:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668812.jpg\">Керманич Лаціо Дженнаро Гаттузо в листопаді визнаний кращим тренером чемпіонату Італії, як і в жовтні.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Трамп розкрив, чи приїде Путін на саміт G20 у США",
+    "link": "https://ua.korrespondent.net/world/4934519-tramp-rozkryv-chy-pryide-putin-na-samit-G20-u-ssha",
+    "pubDate": "2026-12-04 18:37:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668787.jpg\">Дональд Трамп не розраховує побачити Володимира Путіна серед учасників грудневого саміту G20 у Флориді. Водночас Росія, за його словами, все ж буде представлена на зустрічі.",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "De la capital del Maresme a la cuna modernista del vermut y Antoni Gaudí: los orígenes de Sílvia Abril (55 años) y Andreu Buenafuente (61 años), separados por 120 kilómetros en línea recta",
+    "link": "https://www.elperiodico.com/es/gente/20261204/silvia-abril-andreu-buenafuente-mataro-reus-raices-separadas-dv-136833066",
+    "pubDate": "2026-12-04 18:31:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Los dos actores, que tienen una hija adolescente, han construido una vida juntos, pero cada uno viene de una punta de Catalunya</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261128/silvia-abril-divorcio-padres-andreu-buenafuente-crianza-hija-joana-dv-136782534\" >Sílvia Abril (55 años) explica que ella y sus hermanas \"impulsaron\" el divorcio de sus padres: \"Mi padre era machista\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261128/javier-bardem-penelope-cruz-las-palmas-alcobendas-raices-separadas-dv-136873144\" >Las raíces separadas de Javier Bardem (57 años) y Penélope Cruz (52 años), 1.750 kilómetros en línea recta: de un paraíso en forma de isla a una localidad del área metropolitana de Madrid</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "¿Te despiertas a las 3 de la madrugada con la mente acelerada? Nuria Roure, psicóloga experta en sueño, revela por qué",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261204/despertarse-madrugada-causa-nuria-roure-psicologa-experta-sueno-dv-129607461",
+    "pubDate": "2026-12-04 18:30:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Desvelarse por la noche es la consecuencia del estrés, de las pantallas y de la fatiga mental </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/salud/20260805/nuria-roure-psicologa-sueno-dormir-mal-rendimiento-dv-et-128922506\">Nuria Roure, psicóloga experta en sueño: \"Dormir menos de seis horas de forma crónica reduce hasta un 30% tu capacidad cognitiva\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ser-feliz/20260326/sueno-habitos-saludables-psicologa-experta-nuria-roure-alarma-despertador-dv-127962089\">Nuria Roure, psicóloga experta en sueño, sobre por qué no posponer la alarma del despertador: \"Estás engañando al cerebro\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Rull visita a Puigdemont en Waterloo para preparar su regreso a Catalunya",
+    "link": "https://www.elperiodico.com/es/politica/20261204/rull-puigdemont-waterloo-reunion-preparacion-regreso-cataluna-137197885",
+    "pubDate": "2026-12-04 18:28:02",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261203/regreso-carles-puigdemont-agenda-acto-recibimiento-parlament-conferencia-reunion-salvador-illa-137129700\">¿Cómo será el regreso de Puigdemont? Del recibimiento en el Parlament a la reunión con Illa, todos los detalles y las fechas claves</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Голова Єврокомісії пообіцяла допомогти Україні з експортом зерна",
+    "link": "https://ua.korrespondent.net/ukraine/4934516-holova-yevrokomisii-poobitsiala-dopomohty-ukraini-z-eksportom-zerna",
+    "pubDate": "2026-12-04 18:24:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4668786.jpg\">Європейський Союз продовжить підтримувати альтернативні шляхи постачання українського зерна на світові ринки.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Los Reyes Magos volverán a llegar en helicóptero a Badalona: nuevo horario y cambios en el recorrido de la cabalgata de 2027",
+    "link": "https://www.elperiodico.com/es/barcelona/20261204/reyes-magos-volveran-llegar-helicoptero-badalona-nuevo-horario-cambios-recorrido-cabalgata-2027-137196267",
+    "pubDate": "2026-12-04 18:23:40",
+    "category": "",
+    "description": "<h2>Sus Majestades serán recibidas el 5 de enero al mediodía en el paseo Marítimo, mientras que la cabalgata modificará excepcionalmente su recorrido debido a las obras en la ciudad</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261110/arbol-albiol-volvera-competir-vigo-badalona-destinara-2-5-millones-navidad-136290094\" target=\"_blank\">El árbol de Albiol volverá a competir con Vigo: Badalona destinará 2,5 millones a la Navidad</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Volvo EX40: Un eléctrico familiar sensato",
+    "link": "https://www.elperiodico.com/es/motor/20261204/volvo-ex40-electrico-familiar-sensato-137133976",
+    "pubDate": "2026-12-04 18:17:31",
+    "category": "",
+    "description": "<h2>El Volvo EX40 destaca por su equilibrio entre tamaño manejable, maletero y respuesta eléctrica inmediata</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Росіяни атакували Кременчук, є загиблі",
     "link": "https://ua.korrespondent.net/ukraine/4934514-rosiiany-atakuvaly-kremenchuk-ye-zahybli",
     "pubDate": "2026-12-04 18:07:00",
@@ -88,6 +511,15 @@
     "description": "<h2 class=\"item\">El certamen que, inaugura este sábado su 32ª edición, espera recibir hasta el próximo martes cerca de 167.000 asistentes </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261204/junji-ito-maestro-manga-terror-entrevista-137184787\">Junji Ito, maestro del manga de terror: \"La realidad del mundo es mucho más aterradora que mis mangas\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20260404/gaudi-multiplica-novelas-comics-biografias-128619620\">Gaudí se multiplica en novelas, cómics y biografías para conmemorar el centenario de su muerte</a></h2>",
     "topic": null,
     "topic_match_probability": 0
+  },
+  {
+    "title": "Gaudí con ojos como platos, con ojos de manga: la huella del arquitecto en la cultura japonesa",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261204/manga-barcelona-gaudi-onachan-mangaudi-137106008",
+    "pubDate": "2026-12-04 17:44:01",
+    "category": "",
+    "description": "<h2 class=\"item\">El certamen que, inaugura este sábado su 32ª edición, espera recibir hasta el próximo martes cerca de 167.000 asistentes </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261204/junji-ito-maestro-manga-terror-entrevista-137184787\">Junji Ito, maestro del manga de terror: \"La realidad del mundo es mucho más aterradora que mis mangas\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20260404/gaudi-multiplica-novelas-comics-biografias-128619620\">Gaudí se multiplica en novelas, cómics y biografías para conmemorar el centenario de su muerte</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 75
   },
   {
     "title": "Endrick quiere irse al Milan y Dumfries y Alexander-Arnold están molestos con su irrelevancia en el Real Madrid",
@@ -267,6 +699,15 @@
     "category": "Новини науки",
     "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4667041.jpg\">Як зазначають фахівці з історії суднобудування, захист від проникнення морської води завжди був однією з найсерйозніших інженерних проблем для корабелів.",
     "topic": null,
+    "topic_match_probability": 0
+  },
+  {
+    "title": "ESPECIAL MULTIMEDIA | Foro España 360º: compartir un presente, construir un futuro",
+    "link": "https://www.elperiodico.com/es/economia/foro-espana-360-resumen-137194667-rm/index.html",
+    "pubDate": "2026-12-04 16:59:40",
+    "category": "",
+    "description": "",
+    "topic": "",
     "topic_match_probability": 0
   },
   {

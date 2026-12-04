@@ -1,8 +1,15 @@
-# News for 2026-12-04 18:09
+# News for 2026-12-04 22:38
 
 Previous day: [2026-12-03](./data/2026-12-03.md)
 
 ## ua.korrespondent.net
+22:13 [РФ атакувала Київ балістикою, є жертви](https://ua.korrespondent.net/city/kiev/4934564-rf-atakuvala-kyiv-balistykoui-ye-zhertvy)<br>
+20:49 [Телефонні номери та SMS: у Данії викрили масштабний витік даних](https://ua.korrespondent.net/world/4934550-telefonni-nomery-ta-SMS-u-danii-vykryly-masshtabnyi-vytik-danykh)<br>
+20:34 [Xiaomi показала смартфон Xiaomi 18 та розкрила характеристики камер](https://ua.korrespondent.net/lifestyle/gadgets/4934556-Xiaomi-pokazala-smartfon-Xiaomi-18-ta-rozkryla-kharakterystyky-kamer)<br>
+20:31 [Крістін Лагард запропонували очолити Всесвітній економічний форум](https://ua.korrespondent.net/business/4934545-kristin-lahard-zaproponuvaly-ocholyty-vsesvitnii-ekonomichnyi-forum)<br>
+19:37 [У центрі Києва впали уламки дрона: є постраждалий](https://ua.korrespondent.net/city/kiev/4934541-u-tsentri-kyieva-vpaly-ulamky-drona-ye-postrazhdalyi)<br>
+19:02 [Під час вибуху в ядерному центрі у РФ міг загинути розробник Орєшніка - ЗМІ](https://ua.korrespondent.net/world/russia/4934526-pid-chas-vybukhu-v-yadernomu-tsentri-u-rf-mih-zahynuty-rozrobnyk-orieshnika-zmi)<br>
+18:59 [Китайські дослідники створили шапку для мозку, яка прискорює навчання](https://ua.korrespondent.net/tech/science/4934530-kytaiski-doslidnyky-stvoryly-shapku-dlia-mozku-yaka-pryskoruiie-navchannia)<br>
 18:07 [Росіяни атакували Кременчук, є загиблі](https://ua.korrespondent.net/ukraine/4934514-rosiiany-atakuvaly-kremenchuk-ye-zahybli)<br>
 17:52 [Вкладення українців в ОВДП досягли нового історичного максимуму](https://ua.korrespondent.net/business/financial/4934510-vkladennia-ukraintsiv-v-ovdp-dosiahly-novoho-istorychnoho-maksymumu)<br>
 17:35 [Дрон атакував комунальників у Слов'янську: є загиблий і поранений](https://ua.korrespondent.net/ukraine/4934506-dron-atakuvav-komunalnykiv-u-sloviansku-ye-zahyblyi-i-poranenyi)<br>
@@ -71,6 +78,8 @@ Previous day: [2026-12-03](./data/2026-12-03.md)
 00:58 [США не блокують ракети Patriot для України - НАТО](https://ua.korrespondent.net/world/worldabus/4934269-ssha-ne-blokuuit-rakety-Patriot-dlia-ukrainy-nato)<br>
 
 ## as.com
+20:03 [La conmovedora carta de Shengelia que emociona al mundo del baloncesto](https://as.com/baloncesto/mas_baloncesto/la-conmovedora-carta-de-shengelia-que-emociona-al-mundo-del-baloncesto-f202612-n/)<br>
+19:30 [Sigue en directo el Euskaltax Bilbao Basket - UCAM Murcia CAR de la Liga U](https://as.com/videos/baloncesto/sigue-en-directo-el-euskaltax-bilbao-basket-ucam-murcia-car-de-la-liga-u-f202612-v/)<br>
 14:47 [McClung pega la espantada antes del Barça](https://as.com/baloncesto/acb/mcclung-pega-la-espantada-antes-del-barca-f202612-n/)<br>
 12:58 [Más lío en el Hapoel: Scariolo, en la lista de posibles sustitutos de Itoudis](https://as.com/baloncesto/euroliga/mas-lio-en-el-hapoel-scariolo-en-la-lista-de-posibles-sustitutos-de-itoudis-f202612-n/)<br>
 12:23 [La Liga Endesa rompe el marcador](https://as.com/baloncesto/acb/la-liga-endesa-rompe-el-marcador-f202612-n/)<br>
@@ -78,11 +87,20 @@ Previous day: [2026-12-03](./data/2026-12-03.md)
 08:19 [Resumen del Real Madrid vs Barcelona de la Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-barcelona-de-la-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+22:00 [El fotógrafo que retrató a las mujeres más famosas de España antes de la Guerra Civil: 114 imágenes que ahora salen a la luz en Madrid](https://www.elperiodico.com/es/ocio-y-cultura/20261204/fotografo-retrato-mujeres-famosas-espana-guerra-civil-137204509)<br>
+21:28 [Jonathan Nott, nuevo director musical del Liceu: "Un director ha de sorprender"](https://www.elperiodico.com/es/ocio-y-cultura/20261204/jonathan-nott-director-liceu-sorprender-137195676)<br>
+21:18 [Llegan a Baleares seis pateras con 144 inmigrantes en solo dos días](https://www.elperiodico.com/es/sociedad/20261204/llegan-baleares-seis-pateras-144-137203879)<br>
+20:36 [El vídeo que indigna al mundo del baloncesto: cuatro agresiones de un mismo jugador en un partido de categoría regional](https://www.elperiodico.com/es/deportes/20261204/video-indigna-mundo-baloncesto-cuatro-137202791)<br>
+20:00 [El fundador de Lululemon afirma que la baja natalidad de las mujeres canadienses lleva a algunos hombres a importar esposas de Tailandia](https://www.elperiodico.com/es/gente/20261204/fundador-lululemon-afirma-baja-natalidad-137190618)<br>
+19:35 ['La bola negra' consigue 11 nominaciones para los Critics Choice Awards](https://www.elperiodico.com/es/ocio-y-cultura/20261204/bola-negra-arrasa-nominaciones-critics-137201427)<br>
+19:19 [Mueren envenenados 13 militares de Ucrania con sustancias tóxicas enviadas por correo](https://www.elperiodico.com/es/internacional/20261204/militares-ucrania-muertos-envenenados-sustancias-toxicas-correo-137200806)<br>
+18:30 [¿Te despiertas a las 3 de la madrugada con la mente acelerada? Nuria Roure, psicóloga experta en sueño, revela por qué](https://www.elperiodico.com/es/vida-y-estilo/20261204/despertarse-madrugada-causa-nuria-roure-psicologa-experta-sueno-dv-129607461)<br>
 17:57 [Tiempo en Catalunya mañana sábado: llega una dana que hará descender los termómetros de forma pronunciada](https://www.elperiodico.com/es/tiempo/20261204/tiempo-cataluna-manana-sabado-5-de-diciembre-puente-temperaturas-lluvia-dv-loc-137193708)<br>
 17:44 [Gaudí con ojos como platos, con ojos de manga: la huella del arquitecto en la cultura japonesa](https://www.elperiodico.com/es/ocio-y-cultura/20261204/gaudi-ojos-platos-ojos-manga-137106008)<br>
 17:43 [La Ley de Propiedad Horizontal lo confirma: un solo vecino puede impedir que otro disfrute en exclusiva de la azotea del edificio](https://www.elperiodico.com/es/vivienda/20261204/ley-propiedad-horizontal-confirma-casos-vecino-usar-exclusiva-azotea-dv-128108437)<br>
 17:37 [La catalana MatHolding compra por 770 millones el gigante Netafim y se convierte en líder mundial del riego por goteo](https://www.elperiodico.com/es/economia/20261204/matholding-compra-netafim-lider-riego-goteo-137194799)<br>
 17:11 [El precio del euríbor hoy, 4 de diciembre: cierre de semana expectante en el mercado de las hipotecas](https://www.elperiodico.com/es/economia/20261204/precio-euribor-hoy-4-diciembre-dv-137195144)<br>
+16:59 [ESPECIAL MULTIMEDIA | Foro España 360º: compartir un presente, construir un futuro](https://www.elperiodico.com/es/economia/foro-espana-360-resumen-137194667-rm/index.html)<br>
 16:56 [Plus Ultra retrasa hasta la próxima semana la presentación del concurso de acreedores](https://www.elperiodico.com/es/economia/20261204/plus-ultra-retrasa-proxima-semana-137194517)<br>
 16:50 [Solo se puede esperar](https://www.elperiodico.com/es/deportes/20261204/esperar-barraca-tangana-ballester-137194036)<br>
 16:42 [Aena reorganiza la dirección de El Prat ante la futura ampliación](https://www.elperiodico.com/es/economia/20261204/aena-reorganiza-direccion-prat-futura-ampliacion-137193783)<br>
