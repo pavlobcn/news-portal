@@ -1,8 +1,14 @@
-# News for 2026-12-05 17:00
+# News for 2026-12-05 20:33
 
 Previous day: [2026-12-04](./data/2026-12-04.md)
 
 ## ua.korrespondent.net
+20:16 [Відключення світла 6 грудня: відомо графіки](https://ua.korrespondent.net/ukraine/4934706-vidkluichennia-svitla-6-hrudnia-vidomo-hrafiky)<br>
+19:50 [Удар по Івано-Франківську: відомо про наслідки](https://ua.korrespondent.net/ukraine/4934702-udar-po-ivano-frankivsku-vidomo-pro-naslidky)<br>
+18:52 [Рух дамбою поблизу Канева на Черкащині відновили](https://ua.korrespondent.net/ukraine/4934696-rukh-damboui-poblyzu-kaneva-na-cherkaschyni-vidnovyly)<br>
+18:27 [Операція Кит: у ДШВ пояснили, як обрали назву](https://ua.korrespondent.net/ukraine/4934694-operatsiia-kyt-u-dshv-poiasnyly-yak-obraly-nazvu)<br>
+17:45 [ЗАЕС відновила живлення від енергосистеми України](https://ua.korrespondent.net/ukraine/4934687-zaes-vidnovyla-zhyvlennia-vid-enerhosystemy-ukrainy)<br>
+17:21 [ППО знешкодила 82% російських дронів за тиждень](https://ua.korrespondent.net/ukraine/4934683-ppo-zneshkodyla-82-rosiiskykh-droniv-za-tyzhden)<br>
 16:49 [На Рівненщині зросла кількість загиблих через обстріли РФ](https://ua.korrespondent.net/ukraine/4934678-na-rivnenschyni-zrosla-kilkist-zahyblykh-cherez-obstrily-rf)<br>
 16:25 [РФ закупила чипи Nvidia на понад €100 млн](https://ua.korrespondent.net/business/economics/4934674-rf-zakupyla-chypy-Nvidia-na-ponad-100-mln)<br>
 15:57 [Укрзалізниця попередила про зміни в русі поїзда Київ - Варшава](https://ua.korrespondent.net/ukraine/4934672-ukrzaliznytsia-poperedyla-pro-zminy-v-rusi-poizda-kyiv-varshava)<br>
@@ -33,11 +39,16 @@ Previous day: [2026-12-04](./data/2026-12-04.md)
 01:46 [Поблизу Ормузької протоки розбився F-16](https://ua.korrespondent.net/world/4934582-poblyzu-ormuzkoi-protoky-rozbyvsia-F-16)<br>
 
 ## as.com
+20:26 [Kyle Guy sigue de dulce](https://as.com/baloncesto/kyle-guy-sigue-de-dulce-f202612-n/)<br>
 16:31 [El Barça, a vueltas con los pívots](https://as.com/baloncesto/el-barca-a-vueltas-con-los-pivots-f202612-n/)<br>
 12:05 [Tyrese Martin, en la cuerda floja](https://as.com/baloncesto/euroliga/tyrese-martin-en-la-cuerda-floja-f202612-n/)<br>
 08:45 [Una intervención salvadora del médico del PAO: “Evitamos un desenlace peor”](https://as.com/baloncesto/euroliga/una-intervencion-salvadora-del-medico-del-pao-evitamos-un-desenlace-peor-f202612-n/)<br>
 
 ## www.elperiodico.com
+19:16 [Canarias desplegará en dos años sus propios 'ojos' para observar la Tierra desde el espacio](https://www.elperiodico.com/es/sociedad/20261205/canarias-desplegara-anos-propios-ojos-137223849)<br>
+19:07 [TikTok retira contenidos sobre migración irregular y travesías hacia Canarias](https://www.elperiodico.com/es/sociedad/20261205/tiktok-retira-contenidos-migracion-irregular-canarias-137223567)<br>
+17:44 [El fenómeno de League of Legends reúne a miles de aficionados en Badalona](https://www.elperiodico.com/es/ocio-y-cultura/20261205/gritos-emocion-aficionados-convierten-olimpic-137220727)<br>
+17:06 [Red Bull League of its Own llega por primera vez a España](https://www.elperiodico.com/es/fotos/ocio-y-cultura/red-bull-league-of-its-137220591)<br>
 16:35 [El base Jalen Adams ficha por el Asisa Joventut hasta final de temporada](https://www.elperiodico.com/es/deportes/20261205/base-jalen-adams-ficha-asisa-137219652)<br>
 16:00 [Lacalle y los Ametller ganan por mayoría absoluta](https://www.elperiodico.com/es/opinion/20261205/lacalle-ametller-ganan-mayoria-absoluta-137192118)<br>
 15:19 [Tiempo en Catalunya mañana domingo: sol y lluvias durante el Día de la Constitución](https://www.elperiodico.com/es/tiempo/20261205/tiempo-cataluna-domingo-6-de-diciembre-constitucion-puente-barcelona-dv-loc-137216885)<br>
@@ -67,6 +78,7 @@ Previous day: [2026-12-04](./data/2026-12-04.md)
 09:23 [Estados Unidos se prepara para fusilar al autor de una masacre en un cuartel de Texas](https://www.elperiodico.com/es/internacional/20261205/estados-unidos-fusilar-autor-masacre-texas-137208832)<br>
 09:16 [La autopsia confirma que la niña sedada en la clínica dental de Valencia murió por una sepsis causada por el anestésico contaminado](https://www.elperiodico.com/es/sucesos/20261205/autopsia-confirma-nina-sedada-clinica-137208992)<br>
 08:21 [Guillermo Fesser y Juan Luis Cano: "Gomaespuma es más que un programa de radio, es una manera de ver la vida"](https://www.elperiodico.com/es/ocio-y-cultura/20261205/guillermo-fesser-juan-luis-cano-137208160)<br>
+08:00 [La lucha contra el tabaco va más allá de lograr una generación libre de humo: "Hay que reducir daños"](https://www.elperiodico.com/es/sociedad/20261205/tabaco-reducir-danos-generacion-libre-humo-137190036)<br>
 08:00 [La potencia internacional del Port y el comercio electrónico lanzan en Barcelona la contratación logística a un nivel récord desde 2021](https://www.elperiodico.com/es/barcelona/20261205/barcelona-anticipa-record-contratacion-logistica-2021-encarece-doble-europa-136795737)<br>
 08:00 [Bea y Ángel logran abrir una gasolinera en la España vaciada tras tres años de burocracia: "Ha sido muy duro"](https://www.elperiodico.com/es/sociedad/20261205/dificultades-abrir-gasolinera-espana-vaciada-guadalajara-137121466)<br>
 08:00 [Las empresas con más de 200 trabajadores deberán tener desde este sábado un plan para facilitar los desplazamientos “sostenibles”](https://www.elperiodico.com/es/economia/20261205/empresas-200-trabajadores-plan-movilidad-sostenible-5-diciembre-boe-137136785)<br>
