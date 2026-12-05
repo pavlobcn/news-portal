@@ -1,8 +1,12 @@
-# News for 2026-12-05 14:32
+# News for 2026-12-05 17:00
 
 Previous day: [2026-12-04](./data/2026-12-04.md)
 
 ## ua.korrespondent.net
+16:49 [На Рівненщині зросла кількість загиблих через обстріли РФ](https://ua.korrespondent.net/ukraine/4934678-na-rivnenschyni-zrosla-kilkist-zahyblykh-cherez-obstrily-rf)<br>
+16:25 [РФ закупила чипи Nvidia на понад €100 млн](https://ua.korrespondent.net/business/economics/4934674-rf-zakupyla-chypy-Nvidia-na-ponad-100-mln)<br>
+15:57 [Укрзалізниця попередила про зміни в русі поїзда Київ - Варшава](https://ua.korrespondent.net/ukraine/4934672-ukrzaliznytsia-poperedyla-pro-zminy-v-rusi-poizda-kyiv-varshava)<br>
+14:50 [Росіяни атакували сервісний центр у Рівному: є жертва](https://ua.korrespondent.net/ukraine/4934660-rosiiany-atakuvaly-servisnyi-tsentr-u-rivnomu-ye-zhertva)<br>
 14:15 [Нова атака на Запоріжжя: зруйновані будинки, є жертви](https://ua.korrespondent.net/city/zaporozhye/4934651-nova-ataka-na-zaporizhzhia-zruinovani-budynky-ye-zhertvy)<br>
 14:13 [NBA: Атланта і Сан-Антоніо виграли чвертьфінали](https://ua.korrespondent.net/sport/basketball/4934650-NBA-atlanta-i-san-antonio-vyhraly-chvertfinaly)<br>
 14:00 [Росіяни атакували об'єкти Нафтогазу в трьох областях](https://ua.korrespondent.net/ukraine/4934648-rosiiany-atakuvaly-obiekty-naftohazu-v-trokh-oblastiakh)<br>
@@ -29,10 +33,14 @@ Previous day: [2026-12-04](./data/2026-12-04.md)
 01:46 [Поблизу Ормузької протоки розбився F-16](https://ua.korrespondent.net/world/4934582-poblyzu-ormuzkoi-protoky-rozbyvsia-F-16)<br>
 
 ## as.com
+16:31 [El Barça, a vueltas con los pívots](https://as.com/baloncesto/el-barca-a-vueltas-con-los-pivots-f202612-n/)<br>
 12:05 [Tyrese Martin, en la cuerda floja](https://as.com/baloncesto/euroliga/tyrese-martin-en-la-cuerda-floja-f202612-n/)<br>
 08:45 [Una intervención salvadora del médico del PAO: “Evitamos un desenlace peor”](https://as.com/baloncesto/euroliga/una-intervencion-salvadora-del-medico-del-pao-evitamos-un-desenlace-peor-f202612-n/)<br>
 
 ## www.elperiodico.com
+16:35 [El base Jalen Adams ficha por el Asisa Joventut hasta final de temporada](https://www.elperiodico.com/es/deportes/20261205/base-jalen-adams-ficha-asisa-137219652)<br>
+16:00 [Lacalle y los Ametller ganan por mayoría absoluta](https://www.elperiodico.com/es/opinion/20261205/lacalle-ametller-ganan-mayoria-absoluta-137192118)<br>
+15:19 [Tiempo en Catalunya mañana domingo: sol y lluvias durante el Día de la Constitución](https://www.elperiodico.com/es/tiempo/20261205/tiempo-cataluna-domingo-6-de-diciembre-constitucion-puente-barcelona-dv-loc-137216885)<br>
 13:56 [El Vaticano investiga una denuncia por trato abusivo a una mujer en una entidad católica de Banyoles](https://www.elperiodico.com/es/sociedad/20261205/vaticano-investiga-trato-abusivo-mujer-entidad-catolica-137215783)<br>
 13:49 [Al menos 30 muertos y cientos de heridos en un ataque de individuos armados en el centro de Nigeria](https://www.elperiodico.com/es/internacional/20261205/30-muertos-ataque-nigeria-137216032)<br>
 13:45 [Facundo, seis meses viviendo en una tienda de campaña en Figueres: "Cuando todo falla, una mano tendida marca la diferencia"](https://www.elperiodico.com/es/sociedad/20261205/facundo-seis-meses-viviendo-tienda-campana-figueres-dv-137215073)<br>
