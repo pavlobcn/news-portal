@@ -1,8 +1,9 @@
-# News for 2026-12-05 22:29
+# News for 2026-12-05 23:41
 
 Previous day: [2026-12-04](./data/2026-12-04.md)
 
 ## ua.korrespondent.net
+22:45 [Атака на Запоріжжя: число постраждалих стрімко зросло](https://ua.korrespondent.net/city/zaporozhye/4934728-ataka-na-zaporizhzhia-chyslo-postrazhdalykh-strimko-zroslo)<br>
 22:23 [На Харківщині від атак РФ одна людина загинула, ще п'ятеро постраждали](https://ua.korrespondent.net/ukraine/4934724-na-kharkivschyni-vid-atak-rf-odna-luidyna-zahynula-sche-piatero-postrazhdaly)<br>
 21:57 [Росіяни завдали серії ударів по Запоріжжю](https://ua.korrespondent.net/city/zaporozhye/4934720-rosiiany-zavdaly-serii-udariv-po-zaporizhzhui)<br>
 20:46 [У Харкові зупинили ліфти через проблеми зі світлом](https://ua.korrespondent.net/city/kharkov/4934710-u-kharkovi-zupynyly-lifty-cherez-problemy-zi-svitlom)<br>
@@ -42,6 +43,7 @@ Previous day: [2026-12-04](./data/2026-12-04.md)
 01:46 [Поблизу Ормузької протоки розбився F-16](https://ua.korrespondent.net/world/4934582-poblyzu-ormuzkoi-protoky-rozbyvsia-F-16)<br>
 
 ## as.com
+22:06 [El Bilbao Basket se vuelve salvaje](https://as.com/baloncesto/el-bilbao-basket-se-vuelve-salvaje-f202612-n/)<br>
 20:26 [Kyle Guy sigue de dulce](https://as.com/baloncesto/kyle-guy-sigue-de-dulce-f202612-n/)<br>
 16:31 [El Barça, a vueltas con los pívots](https://as.com/baloncesto/el-barca-a-vueltas-con-los-pivots-f202612-n/)<br>
 12:05 [Tyrese Martin, en la cuerda floja](https://as.com/baloncesto/euroliga/tyrese-martin-en-la-cuerda-floja-f202612-n/)<br>
