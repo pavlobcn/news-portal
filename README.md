@@ -1,8 +1,16 @@
-# News for 2026-12-05 07:48
+# News for 2026-12-05 12:47
 
 Previous day: [2026-12-04](./data/2026-12-04.md)
 
 ## ua.korrespondent.net
+12:13 [Удари РФ: у шести областях України є відключення](https://ua.korrespondent.net/ukraine/4934636-udary-rf-u-shesty-oblastiakh-ukrainy-ye-vidkluichennia)<br>
+10:38 [МАГАТЕ заявило про локальне перемир'я на ЗАЕС](https://ua.korrespondent.net/ukraine/4934626-mahate-zaiavylo-pro-lokalne-peremyria-na-zaes)<br>
+10:09 [На Хмельниччині загинула жінка через російську атаку](https://ua.korrespondent.net/ukraine/4934623-na-khmelnychchyni-zahynula-zhinka-cherez-rosiisku-ataku)<br>
+09:46 [ППО знищила всі російські ракети Х-101](https://ua.korrespondent.net/ukraine/4934620-ppo-znyschyla-vsi-rosiiski-rakety-kh-101)<br>
+09:28 [Житомир потрапив під удар, є жертви](https://ua.korrespondent.net/ukraine/4934618-zhytomyr-potrapyv-pid-udar-ye-zhertvy)<br>
+09:06 [У Каневі перекрили греблю після ракетних ударів](https://ua.korrespondent.net/ukraine/4934615-u-kanevi-perekryly-hreblui-pislia-raketnykh-udariv)<br>
+08:44 [Атаковано чотири райони Дніпропетровщини, пошкоджено енергооб'єкт](https://ua.korrespondent.net/ukraine/4934613-atakovano-chotyry-raiony-dnipropetrovschyny-poshkodzheno-enerhoobiekt)<br>
+08:00 [Росіяни вбили двох цивільних у Мерефі](https://ua.korrespondent.net/ukraine/4934609-rosiiany-vbyly-dvokh-tsyvilnykh-u-merefi)<br>
 07:41 [Уночі на Закарпатті збили реактивні дрони](https://ua.korrespondent.net/ukraine/4934607-unochi-na-zakarpatti-zbyly-reaktyvni-drony)<br>
 07:23 [ЗСУ відбили штурми на дев'яти напрямках - Генштаб](https://ua.korrespondent.net/ukraine/4934605-zsu-vidbyly-shturmy-na-deviaty-napriamkakh-henshtab)<br>
 07:05 [Витрати Росії сягнули рекорду через простої танкерів у Босфорі - ЗМІ](https://ua.korrespondent.net/business/economics/4934603-vytraty-rosii-siahnuly-rekordu-cherez-prostoi-tankeriv-u-bosfori-zmi)<br>
@@ -15,7 +23,33 @@ Previous day: [2026-12-04](./data/2026-12-04.md)
 02:54 [У ДСНС показали наслідки атаки на Київ](https://ua.korrespondent.net/city/kiev/4934586-u-dsns-pokazaly-naslidky-ataky-na-kyiv)<br>
 01:46 [Поблизу Ормузької протоки розбився F-16](https://ua.korrespondent.net/world/4934582-poblyzu-ormuzkoi-protoky-rozbyvsia-F-16)<br>
 
+## as.com
+12:05 [Tyrese Martin, en la cuerda floja](https://as.com/baloncesto/euroliga/tyrese-martin-en-la-cuerda-floja-f202612-n/)<br>
+08:45 [Una intervención salvadora del médico del PAO: “Evitamos un desenlace peor”](https://as.com/baloncesto/euroliga/una-intervencion-salvadora-del-medico-del-pao-evitamos-un-desenlace-peor-f202612-n/)<br>
+
 ## www.elperiodico.com
+12:22 [Paco González regresa este fin de semana a 'Tiempo de Juego' con un nuevo rol en COPE tras dos meses apartado de los micrófonos](https://www.elperiodico.com/es/tele/yotele/20261205/paco-gonzalez-regresa-cope-fin-semana-tiempo-de-juego-dos-meses-paron-137213889)<br>
+12:15 [Alba, propietaria de un piso a los 25 años, sobre por qué no quiere alquilar a jubilados: "No me gusta porque quiero que sea un buen entorno"](https://www.elperiodico.com/es/vivienda/20261205/alba-25-anos-propietaria-piso-jubilados-dv-et-134515879)<br>
+12:09 [Precio de la gasolina y diésel hoy, 5 de diciembre en España: consulta el precio de los carburantes](https://www.elperiodico.com/es/economia/20261205/precio-gasolina-diesel-hoy-5-diciembre-dv-137213314)<br>
+12:00 ["Eres mía y vas a hacer lo que yo te diga": el fenómeno de los 'novios' "celosos y dominantes" creados con IA](https://www.elperiodico.com/es/sociedad/20261205/novios-ia-virtuales-fenomeno-apps-celoso-dominante-adolescentes-peligros-137195320)<br>
+12:00 [El ICE dispara en silencio las detenciones de mujeres embarazadas y niños en Estados Unidos](https://www.elperiodico.com/es/internacional/20261205/ice-detenciones-mujeres-embarazadas-ninos-eeuu-estados-unidos-137213179)<br>
+12:00 [Los novios de IA triunfan en plena epidemia de soledad: así es cómo los chatbots hacen negocio con el aislamiento de los jóvenes](https://www.elperiodico.com/es/sociedad/20261205/novios-ia-chatbots-soledad-jovenes-negocio-137058767)<br>
+12:00 [El área de Barcelona incrementa el gasto público en luces Navidad: sube más del 50% en la capital y en Badalona](https://www.elperiodico.com/es/barcelona/20261205/area-barcelona-incrementa-gasto-publico-luces-navidad-sube-50-capital-badalona-137150791)<br>
+12:00 [Bernat (40 años), de ganar más de 4.000 euros al mes a vivir en la montaña: "Yo puedo estar dos o tres meses sin ver ni un euro"](https://www.elperiodico.com/es/economia/20261205/vive-aislado-cabana-bosque-narcotrafico-supermercado-gasolinera-bernat-dv-et-133808630)<br>
+11:48 [La casa de Empuriabrava que parecía una nave espacial y acabó fascinando al 'New York Times'](https://www.elperiodico.com/es/catalunya/20261205/casa-empuriabrava-parecia-nave-espacial-girona-137212503)<br>
+11:04 [Una habitación propia](https://www.elperiodico.com/es/opinion/20261205/una-habitacion-propia-articulo-agnes-marques-137211133)<br>
+11:00 [Michael Caine, el Lord Golfillo](https://www.elperiodico.com/es/opinion/20261205/michael-caine-lord-golfillo-articulo-matias-valles-137203583)<br>
+10:40 [Aglomeraciones en los controles de seguridad del aeropuerto de Barcelona por la huelga de vigilantes en el segundo día de operación salida](https://www.elperiodico.com/es/videos/sociedad/aglomeraciones-controles-seguridad-aeropuerto-barcelona/137210892.shtml)<br>
+10:35 [Jonathan Nott, nuevo director musical del Liceu: "La misión de la ópera no es entretener. El arte no está para hacerte sentir mejor y confortable"](https://www.elperiodico.com/es/ocio-y-cultura/20261205/jonathan-nott-director-liceu-sorprender-137195676)<br>
+10:24 [Aglomeraciones en los controles de seguridad del aeropuerto de Barcelona por la huelga de vigilantes en el segundo día de operación salida](https://www.elperiodico.com/es/sociedad/20261205/aeropuerto-barcelona-huelga-aglomeraciones-controles-seguridad-137209552)<br>
+10:12 [Cataluña espera un invierno cálido con menos nevadas, sin descartar episodios imprevistos](https://www.elperiodico.com/es/videos/sociedad/cataluna-espera-invierno-calido-nevadas/137210221.shtml)<br>
+09:40 [Llegan a El Hierro y Lanzarote 380 migrantes a bordo de siete embarcaciones](https://www.elperiodico.com/es/sociedad/20261205/llegan-hierro-lanzarote-380-migrantes-137209557)<br>
+09:16 [La autopsia confirma que la niña sedada en la clínica dental de Valencia murió por una sepsis causada por el anestésico contaminado](https://www.elperiodico.com/es/sucesos/20261205/autopsia-confirma-nina-sedada-clinica-137208992)<br>
+08:21 [Guillermo Fesser y Juan Luis Cano: "Gomaespuma es más que un programa de radio, es una manera de ver la vida"](https://www.elperiodico.com/es/ocio-y-cultura/20261205/guillermo-fesser-juan-luis-cano-137208160)<br>
+08:00 [La potencia internacional del Port y el comercio electrónico lanzan en Barcelona la contratación logística a un nivel récord desde 2021](https://www.elperiodico.com/es/barcelona/20261205/barcelona-anticipa-record-contratacion-logistica-2021-encarece-doble-europa-136795737)<br>
+08:00 [Bea y Ángel logran abrir una gasolinera en la España vaciada tras tres años de burocracia: "Ha sido muy duro"](https://www.elperiodico.com/es/sociedad/20261205/dificultades-abrir-gasolinera-espana-vaciada-guadalajara-137121466)<br>
+08:00 [Las empresas con más de 200 trabajadores deberán tener desde este sábado un plan para facilitar los desplazamientos “sostenibles”](https://www.elperiodico.com/es/economia/20261205/empresas-200-trabajadores-plan-movilidad-sostenible-5-diciembre-boe-137136785)<br>
+08:00 [María José Navia regresa al camino de baldosas amarillas: "En Oz quienes tienen verdadero poder son las brujas; el mago, en cambio, es un charlatán"](https://www.elperiodico.com/es/ocio-y-cultura/20261205/maria-jose-navia-regresa-camino-136576192)<br>
 07:00 [Cuando el hogar es una trampa](https://www.elperiodico.com/es/opinion/20261205/hogar-trampa-137186090)<br>
 07:00 [Francesc Martín, maestro: "Cada vez hay más niños que llegan a la escuela con tres años y apenas hablan; parten de muy atrás"](https://www.elperiodico.com/es/sociedad/20261205/francesc-martin-director-escuela-sant-jordi-vilanova-i-la-geltru-ninos-infantil3-apenas-hablan-lenguaje-pobre-aprender-a-leer-137181228)<br>
 07:00 [La actriz malagueña Mónica Cervera, sobre lo peor de tener que vivir en la calle: "La intemperie, estás desolado y te ves devaluado socialmente: te conviertes en un andrajo"](https://www.elperiodico.com/es/sociedad/20261205/actriz-malaguena-monica-cervera-peor-vivir-calle-137207599)<br>
@@ -25,4 +59,7 @@ Previous day: [2026-12-04](./data/2026-12-04.md)
 06:00 [Las grandes empresas deberán reducir desde este sábado la contaminación de los desplazamientos de sus trabajadores](https://www.elperiodico.com/es/economia/20261205/empresas-200-trabajadores-obligacion-planes-movilidad-sostenible-137157457)<br>
 06:00 [Tres de cada cuatro reparaciones de emergencia en Barcelona por las lluvias de octubre siguen pendientes de empezar](https://www.elperiodico.com/es/barcelona/20261205/barcelona-lluvia-temporales-danos-obras-emergencia-137069472)<br>
 06:00 [Dos meses con media calle hundida sobre una casa del Carmel a causa de las lluvias: “Nos sentimos abandonados”](https://www.elperiodico.com/es/barcelona/20261205/barcelona-turo-rovira-carmel-obras-danos-lluvia-137039557)<br>
+06:00 [Los salarios crecerán razonablemente: causas y consecuencias](https://www.elperiodico.com/es/economia/20261205/salarios-creceran-razonablemente-causas-consecuencias-137207092)<br>
+04:50 [Alucinaciones de inteligencia artificial](https://www.elperiodico.com/es/ocio-y-cultura/libros/20261205/alucinaciones-inteligencia-artificial-137132150)<br>
+04:50 [Zonas abisales](https://www.elperiodico.com/es/ocio-y-cultura/libros/20261205/zonas-abisales-137072576)<br>
 01:22 [EEUU rescata al piloto de un caza que se estrelló cerca del estrecho de Ormuz](https://www.elperiodico.com/es/internacional/20261205/eeuu-rescata-piloto-caza-estrello-137206517)<br>
