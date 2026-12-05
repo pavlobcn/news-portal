@@ -1,5 +1,131 @@
 [
   {
+    "title": "На Харківщині від атак РФ одна людина загинула, ще п'ятеро постраждали",
+    "link": "https://ua.korrespondent.net/ukraine/4934724-na-kharkivschyni-vid-atak-rf-odna-luidyna-zahynula-sche-piatero-postrazhdaly",
+    "pubDate": "2026-12-05 22:23:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670619.jpg\">Росіяни били безпілотниками та ракетою. Атаковані кілька автомобілей. Експедитор, який перебував в одному з них, загинув.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Villarreal alza el vuelo ante una Real Sociedad que entra en barrena (3-1)",
+    "link": "https://www.elperiodico.com/es/deportes/futbol/20261205/villarreal-alza-vuelo-real-sociedad-entra-barrena-137226109",
+    "pubDate": "2026-12-05 22:06:15",
+    "category": "",
+    "description": "<h2>El conjunto castellonense impone su eficacia ofensiva en el tramo final del partido y agudiza la crisis de resultados de una Real Sociedad que no logra encadenar triunfos</h2>",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Росіяни завдали серії ударів по Запоріжжю",
+    "link": "https://ua.korrespondent.net/city/zaporozhye/4934720-rosiiany-zavdaly-serii-udariv-po-zaporizhzhui",
+    "pubDate": "2026-12-05 21:57:00",
+    "category": "Запоріжжя",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670591.jpg\">Пощкоджені житлові будинки та інфраструктура. Семеро людей поранені, зокрема шестирічна дитина.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Манчестер Юнайтед позбувся невдач перемогою над Ковентрі: 3:1",
+    "link": "https://ua.korrespondent.net/sport/football/4934722-manchester-yunaited-pozbuvsia-nevdach-peremohoui-nad-koventri-31",
+    "pubDate": "2026-12-05 21:53:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670528.jpg\">Команда Манчестер Юнайтед переграла Ковентрі на домашньому стадіоні в рамках 15-го туру англійської Прем'єр-ліги.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Irán informa de explosiones en cinco petroleros en Ormuz",
+    "link": "https://www.elperiodico.com/es/internacional/20261205/iran-informa-explosiones-cinco-petroleros-137226471",
+    "pubDate": "2026-12-05 21:49:20",
+    "category": "",
+    "description": "<h2>El Gobierno de Teherán ha declarado cerrado el estrecho de Ormuz a causa de la ofensiva lanzada en febrero por Estados Unidos e Israel</h2>",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "La Fiscalía del Supremo pide archivar la querella por falso testimonio contra Carlos Mazón en el Congreso de los Diputados",
+    "link": "https://www.elperiodico.com/es/politica/20261205/la-fiscalia-del-supremo-pide-archivar-la-querella-por-falso-testimonio-contra-carlos-mazon-en-el-congreso-de-los-diputados-137226440",
+    "pubDate": "2026-12-05 21:43:22",
+    "category": "",
+    "description": "<h2>El exfiscal Anticorrupción de Alicante, Felipe Briones, pide no admitir a trámite la querella contra el expresidente de la Generalitat que presentaron cuatro exdiputados del PSPV-PSOE por las supuestas falsedades en la comparecencia por la dana en el Congreso porque, si existieron, \"no indujeron a error\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 78
+  },
+  {
+    "title": "РФ вивозила українських дітей до табору в КНДР",
+    "link": "https://ua.korrespondent.net/world/4934716-rf-vyvozyla-ukrainskykh-ditei-do-taboru-v-kndr",
+    "pubDate": "2026-12-05 21:31:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670570.jpg\">У північнокорейському таборі Сондовон українським дітям нав'язували культ особи та антизахідну пропаганду.",
+    "topic": "політика",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Для Комо матч із Монцою виявився несподівано провальним: 0:2",
+    "link": "https://ua.korrespondent.net/sport/football/4934717-dlia-komo-match-iz-montsoui-vyiavyvsia-nespodivano-provalnym-02",
+    "pubDate": "2026-12-05 21:28:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670431.jpg\">У матчі 14-го туру італійської Серії А сезону-2026/27 Монца впевнено переграла Комо, забивши у ворота суперників два голи.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Військові кермуватимуть автобусами у прифронтових містах",
+    "link": "https://ua.korrespondent.net/ukraine/4934714-viiskovi-kermuvatymut-avtobusamy-u-pryfrontovykh-mistakh",
+    "pubDate": "2026-12-05 21:05:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670549.jpg\">До роботи водіями залучатимуться мобілізовані, які мають відповідні водійські категорії, зазначив прем'єр.",
+    "topic": "політика",
+    "topic_match_probability": 55
+  },
+  {
+    "title": "El PSOE escenifica un cierre de filas total tras Armengol y aplaza la decisión sobre el congreso: \"Hay líder para mucho tiempo\"",
+    "link": "https://www.elperiodico.com/es/politica/20261205/psoe-escenifica-cierre-filas-total-137223476",
+    "pubDate": "2026-12-05 21:00:56",
+    "category": "",
+    "description": "<h2 class=\"item\">La gestora propondrá la fecha del cónclave extraordinario de 2027 antes de fin de año</h2><h2 class=\"item\">La mayoría elogia y defiende el legado de Pedro Sánchez y los menos afines prefieren no hacer ahora \"una revisión crítica\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Українська фехтувальниця на Кубку світу-2026/27 у Ташкенті здобула бронзу",
+    "link": "https://ua.korrespondent.net/sport/4934712-ukrainska-fekhtuvalnytsia-na-kubku-svitu-202627-u-tashkenti-zdobula-bronzu",
+    "pubDate": "2026-12-05 20:47:00",
+    "category": "Новини спорту",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670436.jpg\">Українська фехтувальниця на шпагах Ганна Максименко змогла обійти чемпіонку Європи з РФ і зійти на третю сходинку п’єдесталу пошани.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "У Харкові зупинили ліфти через проблеми зі світлом",
+    "link": "https://ua.korrespondent.net/city/kharkov/4934710-u-kharkovi-zupynyly-lifty-cherez-problemy-zi-svitlom",
+    "pubDate": "2026-12-05 20:46:00",
+    "category": "Харків",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670527.jpg\">Через нестабільну напругу почастішали випадки, коли люди застрягають у ліфтах, а також виходу з ладу обладнання.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Muere el piloto de una avioneta tras despegar del aeródromo en Benabarre (Huesca)",
+    "link": "https://www.elperiodico.com/es/sucesos/20261205/muere-piloto-avioneta-despegar-aerodromo-benabarre-huesca-137225224",
+    "pubDate": "2026-12-05 20:39:41",
+    "category": "",
+    "description": "<h2>El puesto de control del campo de aviación habría dado la voz de alarma tras encontrar al ocupante fallecido y no poder localizar la estructura con la que se ha estrellado</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Controlado un aparatoso incendio en el Hotel Gran Sol de Alicante",
+    "link": "https://www.elperiodico.com/es/sucesos/20261205/aparatoso-incendio-piso-26-hotel-gran-sol-alicante-137225094",
+    "pubDate": "2026-12-05 20:33:52",
+    "category": "",
+    "description": "<h2> El fuego, ya apagado y sin heridos, se inició en la cocina de la planta 26 del edificio, obligando a desalojar varias habitaciones</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Kyle Guy sigue de dulce",
     "link": "https://as.com/baloncesto/kyle-guy-sigue-de-dulce-f202612-n/",
     "pubDate": "2026-12-05 20:26:30",
