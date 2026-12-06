@@ -1,5 +1,41 @@
 [
   {
+    "title": "¿Y si un videojuego pudiera ser el guardián de tu mente y tu memoria? IA con propósito para cuidar tu bienestar",
+    "link": "https://www.elperiodico.com/es/economia/20261205/videojuego-pudiera-guardian-mente-memoria-bc-137187737",
+    "pubDate": "2026-12-05 23:59:11",
+    "category": "",
+    "description": "<h2>¿Cómo puede la inteligencia artificial mejorar la vida de las personas? Esta fue una de las cuestiones abordadas en el V Fórum Europeo de Inteligencia Artificial en el que Samsung compartió su apuesta por una tecnología con propósito con iniciativas como The Mind Guardian, una aplicación digital gamificada, basada en inteligencia artificial, que permite explorar funciones cognitivas relevantes en personas mayores de 55 años y favorecer la sensibilización e identificación temprana de señales de alerta que aconsejen prestar atención al cuidado de nuestro cerebro.</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Манчестер Сіті перевів кінцівку матчу проти Брентфорда та втратив перемогу",
+    "link": "https://ua.korrespondent.net/sport/football/4934738-manchester-siti-pereviv-kintsivku-matchu-proty-brentforda-ta-vtratyv-peremohu",
+    "pubDate": "2026-12-05 23:59:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670721.jpg\">Манчестер Сіті завершив нічиєю матч із Брентфордом у рамках 14-го туру англійської Прем'єр-ліги на виїзді.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El City se frustra con un empate en Brentford antes de visitar el Camp Nou",
+    "link": "https://www.elperiodico.com/es/deportes/20261205/city-brentford-resultado-premier-137228242",
+    "pubDate": "2026-12-05 23:52:31",
+    "category": "",
+    "description": "<h2>El equipo de Maresca tenía el partido ganado pero se dejó igualar en la última jugada (1-1)</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Екскомбат Вовків Да Вінчі Сергій Філімонов очолив 59 ОШБр",
+    "link": "https://ua.korrespondent.net/ukraine/4934736-ekskombat-vovkiv-da-vinchi-serhii-filimonov-ocholyv-59-oshbr",
+    "pubDate": "2026-12-05 23:49:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670745.jpg\">Попередній комбриг 59 ОШБр, полковник Олександр Сак передав Філімонову бойовий прапор військової частини.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "La portada de EL PERIÓDICO del 6 de diciembre de 2026",
     "link": "https://www.elperiodico.com/es/sociedad/20261205/portada-periodico-6-diciembre-2026-137228031",
     "pubDate": "2026-12-05 23:31:13",
@@ -414,6 +450,15 @@
     "topic_match_probability": 100
   },
   {
+    "title": "Вторгнення Росії в Україну. Онлайн",
+    "link": "https://ua.korrespondent.net/ukraine/politics/4449684-vtorhnennia-rosii-v-ukrainu-onlain",
+    "pubDate": "2026-12-05 18:00:00",
+    "category": "Новини політики",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/2748609.jpg\">Володимир Путін почав повномасштабну війну проти України 24 лютого 2022 року. Не зумівши \"взяти Київ за три дні\", він сконцентрувався на захопленні Донбасу та південних областей України.",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
     "title": "ЗАЕС відновила живлення від енергосистеми України",
     "link": "https://ua.korrespondent.net/ukraine/4934687-zaes-vidnovyla-zhyvlennia-vid-enerhosystemy-ukrainy",
     "pubDate": "2026-12-05 17:45:00",
@@ -817,6 +862,15 @@
     "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4670075.jpg\">У рамках внутрішньосезонного турніру Національної баскетбольної асоціації відбулися два чвертьфінальні матчі.",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "Війна на Близькому Сході. Онлайн",
+    "link": "https://ua.korrespondent.net/world/4858866-viina-na-blyzkomu-skhodi-onlain",
+    "pubDate": "2026-12-05 14:05:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4473659.jpg\">США та Ізраїль проводять масштабну операцію проти Ірану. Тегеран у відповідь атакує військові об'єкти США майже у всіх країнах Перської затоки.",
+    "topic": "політика",
+    "topic_match_probability": 90
   },
   {
     "title": "Росіяни атакували об'єкти Нафтогазу в трьох областях",
