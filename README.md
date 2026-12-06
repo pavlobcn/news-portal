@@ -1,8 +1,9 @@
-# News for 2026-12-06 21:55
+# News for 2026-12-07 00:35
 
 Previous day: [2026-12-05](./data/2026-12-05.md)
 
 ## ua.korrespondent.net
+23:02 [Запоріжжя не змогло зіграти в Суперлізі через атаку: постраждав гравець](https://ua.korrespondent.net/sport/basketball/4934902-zaporizhzhia-ne-zmohlo-zihraty-v-superlizi-cherez-ataku-postrazhdav-hravets)<br>
 21:35 [РФ застосовує проти України близько 70 пускових Іскандер](https://ua.korrespondent.net/ukraine/4934894-rf-zastosovuie-proty-ukrainy-blyzko-70-puskovykh-iskander)<br>
 21:16 [Ворог ввечері вдари по Києву дронами](https://ua.korrespondent.net/kyiv/4934891-voroh-vvecheri-vdary-po-kyievu-dronamy)<br>
 20:15 [Драпатий розповів про втрати на фронті](https://ua.korrespondent.net/ukraine/4934880-drapatyi-rozpoviv-pro-vtraty-na-fronti)<br>
@@ -61,6 +62,10 @@ Previous day: [2026-12-05](./data/2026-12-05.md)
 07:27 [El nuevo sheriff del Movistar Estudiantes](https://as.com/baloncesto/mas_baloncesto/el-nuevo-sheriff-del-movistar-estudiantes-f202612-r/)<br>
 
 ## www.elperiodico.com
+22:21 [Kiev enciende el árbol de Navidad frente a la catedral de Santa Sofía](https://www.elperiodico.com/es/internacional/20261206/kiev-enciende-arbol-navidad-frente-137249690)<br>
+22:11 [Una mujer y dos niños, trasladados al hospital tras el incendio de un piso en Sevilla](https://www.elperiodico.com/es/sucesos/20261206/mujer-ninos-trasladados-hospital-incendio-piso-sevilla-137249661)<br>
+21:57 [¿Por qué a estas alturas aún no existe la píldora anticonceptiva masculina?](https://www.elperiodico.com/es/sociedad/20261206/por-que-no-existe-pildora-anticonceptiva-masculina-137055767)<br>
+21:56 [La carrera por la píldora anticonceptiva masculina se acelera: "En cinco años podría llegar a las farmacias"](https://www.elperiodico.com/es/sociedad/20261206/carrera-pildora-anticonceptiva-masculina-acelera-farmacias-136915446)<br>
 19:42 [La brecha de renta que alimenta la migración solo se cierra a largo plazo](https://www.elperiodico.com/es/sociedad/20261206/brecha-renta-alimenta-migracion-cierra-largo-plazo-137246715)<br>
 19:33 [El despertar farmacéutico de China agrava la pérdida de poder de Europa en el juego de tronos de la industria](https://www.elperiodico.com/es/economia/20261206/despertar-farmaceutico-biotecnologico-china-agrava-declive-europa-industria-farmaceutica-137135931)<br>
 19:20 [Se acabó olvidarse de un cumpleaños: WhatsApp ya te avisa cuándo es el día de tus contactos (y así puedes verlo)](https://www.elperiodico.com/es/economia/20261206/whatsapp-novedad-recordatorio-cumpleanos-notificacion-dv-137143300)<br>
