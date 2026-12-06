@@ -1,8 +1,10 @@
-# News for 2026-12-06 18:31
+# News for 2026-12-06 20:09
 
 Previous day: [2026-12-05](./data/2026-12-05.md)
 
 ## ua.korrespondent.net
+19:55 [Драпатий спрогнозував кінець "шахедного" терору](https://ua.korrespondent.net/ukraine/4934876-drapatyi-sprohnozuvav-kinets-shakhednoho-teroru)<br>
+18:58 [Укренерго оприлюднило графіки на 7 грудня](https://ua.korrespondent.net/ukraine/4934864-ukrenerho-opryluidnylo-hrafiky-na-7-hrudnia)<br>
 18:17 [Україна вже має три балістичні ракети - ЗМІ](https://ua.korrespondent.net/ukraine/4934858-ukraina-vzhe-maie-try-balistychni-rakety-zmi)<br>
 17:59 [Росія готує новий наступ на Харківщині - ЗСУ](https://ua.korrespondent.net/ukraine/4934856-rosiia-hotuie-novyi-nastup-na-kharkivschyni-zsu)<br>
 17:40 [Росія кількома хвилями атакувала одну із ТЕС](https://ua.korrespondent.net/ukraine/4934853-rosiia-kilkoma-khvyliamy-atakuvala-odnu-iz-tes)<br>
@@ -37,6 +39,7 @@ Previous day: [2026-12-05](./data/2026-12-05.md)
 00:50 [У Запоріжжі знову зросло число постраждалих](https://ua.korrespondent.net/city/zaporozhye/4934742-u-zaporizhzhi-znovu-zroslo-chyslo-postrazhdalykh)<br>
 
 ## as.com
+19:39 [Primer triunfo del Burgos en casa](https://as.com/baloncesto/primer-triunfo-del-burgos-en-casa-f202612-n/)<br>
 15:43 [Lio con el fichaje estrella del Barça: ni convocado en el último partido](https://as.com/videos/el-mejor-era-magic/lio-con-el-fichaje-estrella-del-barca-ni-convocado-en-el-ultimo-partido-f202612-v/)<br>
 15:36 [Resumen del Girona vs Barça, jornada 10 de la Liga Endesa](https://as.com/videos/acb/resumen-del-girona-vs-barca-jornada-10-de-la-liga-endesa-f202612-v/)<br>
 15:27 [Pedro Martínez: “Hay que seguir en modo supervivencia”](https://as.com/baloncesto/acb/pedro-martinez-hay-que-seguir-en-modo-supervivencia-f202612-n/)<br>
@@ -53,6 +56,11 @@ Previous day: [2026-12-05](./data/2026-12-05.md)
 07:27 [El nuevo sheriff del Movistar Estudiantes](https://as.com/baloncesto/mas_baloncesto/el-nuevo-sheriff-del-movistar-estudiantes-f202612-r/)<br>
 
 ## www.elperiodico.com
+19:42 [La brecha de renta que alimenta la migración solo se cierra a largo plazo](https://www.elperiodico.com/es/sociedad/20261206/brecha-renta-alimenta-migracion-cierra-largo-plazo-137246715)<br>
+19:33 [El despertar farmacéutico de China agrava la pérdida de poder de Europa en el juego de tronos de la industria](https://www.elperiodico.com/es/economia/20261206/despertar-farmaceutico-biotecnologico-china-agrava-declive-europa-industria-farmaceutica-137135931)<br>
+19:20 [Se acabó olvidarse de un cumpleaños: WhatsApp ya te avisa cuándo es el día de tus contactos (y así puedes verlo)](https://www.elperiodico.com/es/economia/20261206/whatsapp-novedad-recordatorio-cumpleanos-notificacion-dv-137143300)<br>
+19:15 [De Nebraska a Sudáfrica: los 14.600 kilómetros que separan las ciudades natales de Warren Buffett y Elon Musk](https://www.elperiodico.com/es/gente/20261206/warren-buffett-elon-musk-omahg-pretoria-raices-separadas-dv-137083205)<br>
+18:33 [Josep Carreras celebra su 80 aniversario con un concierto en Australia ante 40.000 personas](https://www.elperiodico.com/es/ocio-y-cultura/20261206/josep-carreras-celebra-80-aniversario-137243932)<br>
 18:21 [Los 8 destinos turísticos que los expertos recomiendan evitar en 2027, según la 'No List' de Fodor's](https://www.elperiodico.com/es/economia/20261206/destinos-turisticos-evitar-2027-albania-costa-amalfitana-corcega-bali-kioto-edimburgo-tanzania-sedona-dv-137034616)<br>
 18:13 [Detienen a Sito Miñanco en una macrooperación contra el narcotráfico en Cambados (Pontevedra)](https://www.elperiodico.com/es/sucesos/20261206/detienen-sito-minanco-macrooperacion-narcotrafico-cambados-pontevedra-137244792)<br>
 17:57 [Una avioneta portuguesa con tres personas a bordo se estrella en el mar en Pontevedra: localizan los primeros restos](https://www.elperiodico.com/es/sucesos/20261206/avioneta-portuguesa-tres-personas-bordo-estrella-pontevedra-137244445)<br>
