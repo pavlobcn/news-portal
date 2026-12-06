@@ -1,8 +1,12 @@
-# News for 2026-12-06 09:52
+# News for 2026-12-06 11:57
 
 Previous day: [2026-12-05](./data/2026-12-05.md)
 
 ## ua.korrespondent.net
+11:43 [У Росії звільнили командира за фейкові відео перемог - ISW](https://ua.korrespondent.net/world/russia/4934801-u-rosii-zvilnyly-komandyra-za-feikovi-video-peremoh-ISW)<br>
+10:55 [РФ обстріляла підприємства й енергетику Чернігівщини](https://ua.korrespondent.net/ukraine/4934791-rf-obstriliala-pidpryiemstva-y-enerhetyku-chernihivschyny)<br>
+10:33 [Росія вдарила по критичній інфраструктурі Києва](https://ua.korrespondent.net/kyiv/4934794-rosiia-vdaryla-po-krytychnii-infrastrukturi-kyieva)<br>
+10:09 [Зруйновано міст на маршруті постачання РФ до Криму](https://ua.korrespondent.net/ukraine/4934789-zruinovano-mist-na-marshruti-postachannia-rf-do-krymu)<br>
 09:24 [Стали відомі наслідки атаки на Львівщину](https://ua.korrespondent.net/city/lvov/4934784-staly-vidomi-naslidky-ataky-na-lvivschynu)<br>
 08:42 [РФ запустила по Україні сотні дронів: які наслідки](https://ua.korrespondent.net/ukraine/4934777-rf-zapustyla-po-ukraini-sotni-droniv-yaki-naslidky)<br>
 08:11 [У Кропивницькому РФ атакувала торговельні приміщення](https://ua.korrespondent.net/ukraine/4934773-u-kropyvnytskomu-rf-atakuvala-torhovelni-prymischennia)<br>
@@ -19,11 +23,21 @@ Previous day: [2026-12-05](./data/2026-12-05.md)
 00:50 [У Запоріжжі знову зросло число постраждалих](https://ua.korrespondent.net/city/zaporozhye/4934742-u-zaporizhzhi-znovu-zroslo-chyslo-postrazhdalykh)<br>
 
 ## as.com
+11:25 [El Río Breogán mira a la Copa](https://as.com/baloncesto/el-rio-breogan-mira-a-la-copa-f202612-n/)<br>
+11:16 [“Intento de asesinato”: la agresión en el baloncesto de instituto en Estados Unidos que ha indignado a 3M de personas](https://as.com/baloncesto/videos/intento-de-asesinato-la-agresion-en-el-baloncesto-de-instituto-en-estados-unidos-que-ha-indignado-a-3m-de-personas-f202612-v/)<br>
 07:30 [El Madrid quiere el 10](https://as.com/baloncesto/acb/el-madrid-quiere-el-10-f202612-n/)<br>
 07:30 [El peor recuerdo del Barça](https://as.com/baloncesto/acb/el-peor-recuerdo-del-barca-f202612-n/)<br>
 07:27 [El nuevo sheriff del Movistar Estudiantes](https://as.com/baloncesto/mas_baloncesto/el-nuevo-sheriff-del-movistar-estudiantes-f202612-r/)<br>
 
 ## www.elperiodico.com
+11:30 [Chemi dejó su trabajo de ingeniero para salvar la aldea de su abuela: "Ya tenemos más de 7.000 solicitudes de gente que se quiere venir aquí"](https://www.elperiodico.com/es/economia/20261206/vida-rural-pueblo-abuela-galicia-ingeniero-chemi-alcalde-dv-137015847)<br>
+11:29 [Un modelo de IA predice el riesgo de enfermedad usando únicamente la forma del cuerpo](https://www.elperiodico.com/es/sociedad/20261206/modelo-ia-predice-riesgo-enfermedad-137233420)<br>
+11:26 [Dos cayucos llegan en la noche del sábado a El Hierro](https://www.elperiodico.com/es/videos/internacional/cayucos-llegan-noche-sabado-hierro/137233203.shtml)<br>
+11:13 [Billie Holiday: por qué Trump ha indultado a la estrella del jazz casi 70 años después de su muerte](https://www.elperiodico.com/es/ocio-y-cultura/20261206/billie-holiday-trump-indultado-estrella-137232466)<br>
+11:10 [Ángela dejó su trabajo en un banco después de 14 años para ser pintora: "Yo iba todos los días llorando"](https://www.elperiodico.com/es/economia/20261206/angela-dejo-trabajo-banco-ser-pintora-llorando-dv-137156001)<br>
+10:51 [Salvamento Marítimo recupera dos de los cuerpos de los migrantes que busca en Gran Canaria](https://www.elperiodico.com/es/sociedad/20261206/sigue-busqueda-siete-migrantes-lanzaron-137232658)<br>
+10:36 [El Ayuntamiento de Barcelona traslada la puerta de acceso al edificio Novíssim por las obras de renovación de su vestíbulo](https://www.elperiodico.com/es/barcelona/20261206/ayuntamiento-barcelona-traslada-puerta-acceso-137232173)<br>
+10:00 [Idoia Salazar, experta en uso ético de la inteligencia artificial: "Vamos a necesitar un carnet por puntos para manejar la IA"](https://www.elperiodico.com/es/sociedad/20261206/idoia-salazar-experta-etica-inteligencia-artificial-137157168)<br>
 09:45 [Susanna Griso (57 años), sobre su infancia: "Al ser la pequeña, tenía a seis hermanos dispuestos a educarme a todas horas"](https://www.elperiodico.com/es/gente/20261206/susanna-griso-infancia-padres-hijos-mar-costa-brava-emporda-dv-135683588)<br>
 09:40 [John Leguizamo recibe una nominación a los Critics Choice Awards por su papel en 'La Odisea' y se postula para los Oscar](https://www.elperiodico.com/es/ocio-y-cultura/20261206/john-leguizamo-recibe-nominacion-critics-137231562)<br>
 09:31 [Precio de la gasolina y diésel hoy, 6 de diciembre en España: consulta el precio de los carburantes](https://www.elperiodico.com/es/economia/20261206/precio-gasolina-diesel-hoy-6-diciembre-constitucion-137231537)<br>
