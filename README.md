@@ -1,8 +1,11 @@
-# News for 2026-12-06 20:09
+# News for 2026-12-06 21:55
 
 Previous day: [2026-12-05](./data/2026-12-05.md)
 
 ## ua.korrespondent.net
+21:35 [РФ застосовує проти України близько 70 пускових Іскандер](https://ua.korrespondent.net/ukraine/4934894-rf-zastosovuie-proty-ukrainy-blyzko-70-puskovykh-iskander)<br>
+21:16 [Ворог ввечері вдари по Києву дронами](https://ua.korrespondent.net/kyiv/4934891-voroh-vvecheri-vdary-po-kyievu-dronamy)<br>
+20:15 [Драпатий розповів про втрати на фронті](https://ua.korrespondent.net/ukraine/4934880-drapatyi-rozpoviv-pro-vtraty-na-fronti)<br>
 19:55 [Драпатий спрогнозував кінець "шахедного" терору](https://ua.korrespondent.net/ukraine/4934876-drapatyi-sprohnozuvav-kinets-shakhednoho-teroru)<br>
 18:58 [Укренерго оприлюднило графіки на 7 грудня](https://ua.korrespondent.net/ukraine/4934864-ukrenerho-opryluidnylo-hrafiky-na-7-hrudnia)<br>
 18:17 [Україна вже має три балістичні ракети - ЗМІ](https://ua.korrespondent.net/ukraine/4934858-ukraina-vzhe-maie-try-balistychni-rakety-zmi)<br>
@@ -39,6 +42,8 @@ Previous day: [2026-12-05](./data/2026-12-05.md)
 00:50 [У Запоріжжі знову зросло число постраждалих](https://ua.korrespondent.net/city/zaporozhye/4934742-u-zaporizhzhi-znovu-zroslo-chyslo-postrazhdalykh)<br>
 
 ## as.com
+20:26 [Partido trepidante en el Buesa](https://as.com/baloncesto/acb/partido-trepidante-en-el-buesa-f202612-n/)<br>
+20:21 [Walker ha llegado](https://as.com/baloncesto/mas_baloncesto/walker-ha-llegado-f202612-n/)<br>
 19:39 [Primer triunfo del Burgos en casa](https://as.com/baloncesto/primer-triunfo-del-burgos-en-casa-f202612-n/)<br>
 15:43 [Lio con el fichaje estrella del Barça: ni convocado en el último partido](https://as.com/videos/el-mejor-era-magic/lio-con-el-fichaje-estrella-del-barca-ni-convocado-en-el-ultimo-partido-f202612-v/)<br>
 15:36 [Resumen del Girona vs Barça, jornada 10 de la Liga Endesa](https://as.com/videos/acb/resumen-del-girona-vs-barca-jornada-10-de-la-liga-endesa-f202612-v/)<br>
