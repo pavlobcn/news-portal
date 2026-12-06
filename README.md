@@ -1,8 +1,19 @@
-# News for 2026-12-06 13:33
+# News for 2026-12-06 18:31
 
 Previous day: [2026-12-05](./data/2026-12-05.md)
 
 ## ua.korrespondent.net
+18:17 [Україна вже має три балістичні ракети - ЗМІ](https://ua.korrespondent.net/ukraine/4934858-ukraina-vzhe-maie-try-balistychni-rakety-zmi)<br>
+17:59 [Росія готує новий наступ на Харківщині - ЗСУ](https://ua.korrespondent.net/ukraine/4934856-rosiia-hotuie-novyi-nastup-na-kharkivschyni-zsu)<br>
+17:40 [Росія кількома хвилями атакувала одну із ТЕС](https://ua.korrespondent.net/ukraine/4934853-rosiia-kilkoma-khvyliamy-atakuvala-odnu-iz-tes)<br>
+16:40 [Українським школярам оновлять свідоцтва](https://ua.korrespondent.net/ukraine/4934844-ukrainskym-shkoliaram-onovliat-svidotstva)<br>
+16:26 [Британія планує оголосити "полювання" на підводні човни РФ - ЗМІ](https://ua.korrespondent.net/world/4934840-brytaniia-planuie-oholosyty-poluivannia-na-pidvodni-chovny-rf-zmi)<br>
+15:36 [У Запоріжжі росіяни атакували цивільне авто](https://ua.korrespondent.net/city/zaporozhye/4934834-u-zaporizhzhi-rosiiany-atakuvaly-tsyvilne-avto)<br>
+15:18 [Індія створила свій аналог "шахеда"](https://ua.korrespondent.net/world/4934832-indiia-stvoryla-svii-analoh-shakheda)<br>
+14:56 [Росія накопичила 450 Калібрів - ГУР](https://ua.korrespondent.net/world/russia/4934829-rosiia-nakopychyla-450-kalibriv-hur)<br>
+14:19 [Свята 7 грудня 2026 року: історія, традиції](https://ua.korrespondent.net/lifestyle/4934821-sviata-7-hrudnia-2026-roku-istoriia-tradytsii)<br>
+14:15 [Пентагон заявив про стрімке скорочення  боєприпасів](https://ua.korrespondent.net/world/4934822-pentahon-zaiavyv-pro-strimke-skorochennia-boieprypasiv)<br>
+13:56 [Зеленський розповів, чого чекати від РФ на Різдво](https://ua.korrespondent.net/ukraine/4934818-zelenskyi-rozpoviv-choho-chekaty-vid-rf-na-rizdvo)<br>
 13:19 [На Полтавщині після удару РФ зникло світло у тисяч абонентів](https://ua.korrespondent.net/ukraine/4934812-na-poltavschyni-pislia-udaru-rf-znyklo-svitlo-u-tysiach-abonentiv)<br>
 12:31 [Ізраїль заявив про ліквідацію нового керівника військового крила ХАМАС](https://ua.korrespondent.net/world/4934808-izrail-zaiavyv-pro-likvidatsiui-novoho-kerivnyka-viiskovoho-kryla-khamas)<br>
 12:07 [РФ готується поновити наступ на Харківщині - ЗСУ](https://ua.korrespondent.net/ukraine/4934803-rf-hotuietsia-ponovyty-nastup-na-kharkivschyni-zsu)<br>
@@ -26,6 +37,13 @@ Previous day: [2026-12-05](./data/2026-12-05.md)
 00:50 [У Запоріжжі знову зросло число постраждалих](https://ua.korrespondent.net/city/zaporozhye/4934742-u-zaporizhzhi-znovu-zroslo-chyslo-postrazhdalykh)<br>
 
 ## as.com
+15:43 [Lio con el fichaje estrella del Barça: ni convocado en el último partido](https://as.com/videos/el-mejor-era-magic/lio-con-el-fichaje-estrella-del-barca-ni-convocado-en-el-ultimo-partido-f202612-v/)<br>
+15:36 [Resumen del Girona vs Barça, jornada 10 de la Liga Endesa](https://as.com/videos/acb/resumen-del-girona-vs-barca-jornada-10-de-la-liga-endesa-f202612-v/)<br>
+15:27 [Pedro Martínez: “Hay que seguir en modo supervivencia”](https://as.com/baloncesto/acb/pedro-martinez-hay-que-seguir-en-modo-supervivencia-f202612-n/)<br>
+15:02 [Sekulic: “Hemos dejado de jugar con una ventaja de 17 puntos”](https://as.com/baloncesto/sekulic-hemos-dejado-de-jugar-con-una-ventaja-de-17-puntos-f202612-n/)<br>
+14:50 [Ni el parón ni el Leyma frenan a un Manresa en plena escalada](https://as.com/baloncesto/acb/ni-el-paron-ni-el-leyma-frenan-a-un-manresa-en-plena-escalada-f202612-n/)<br>
+14:26 [Es oficial: el Barça está en crisis](https://as.com/baloncesto/es-oficial-el-barca-esta-en-crisis-f202612-n/)<br>
+14:18 [Ndiaye ha vuelto](https://as.com/baloncesto/acb/ndiaye-ha-vuelto-f202612-n/)<br>
 13:29 [Girona - Barcelona, en directo: Liga Endesa 2026-27 en vivo hoy](https://as.com/baloncesto/girona-barcelona-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-n/)<br>
 13:23 [Real Madrid - Andorra, en directo: ACB (Liga Endesa) 2026/27 hoy en vivo](https://as.com/baloncesto/acb/real-madrid-andorra-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/)<br>
 11:25 [El Río Breogán mira a la Copa](https://as.com/baloncesto/el-rio-breogan-mira-a-la-copa-f202612-n/)<br>
@@ -35,6 +53,18 @@ Previous day: [2026-12-05](./data/2026-12-05.md)
 07:27 [El nuevo sheriff del Movistar Estudiantes](https://as.com/baloncesto/mas_baloncesto/el-nuevo-sheriff-del-movistar-estudiantes-f202612-r/)<br>
 
 ## www.elperiodico.com
+18:21 [Los 8 destinos turísticos que los expertos recomiendan evitar en 2027, según la 'No List' de Fodor's](https://www.elperiodico.com/es/economia/20261206/destinos-turisticos-evitar-2027-albania-costa-amalfitana-corcega-bali-kioto-edimburgo-tanzania-sedona-dv-137034616)<br>
+18:13 [Detienen a Sito Miñanco en una macrooperación contra el narcotráfico en Cambados (Pontevedra)](https://www.elperiodico.com/es/sucesos/20261206/detienen-sito-minanco-macrooperacion-narcotrafico-cambados-pontevedra-137244792)<br>
+17:57 [Una avioneta portuguesa con tres personas a bordo se estrella en el mar en Pontevedra: localizan los primeros restos](https://www.elperiodico.com/es/sucesos/20261206/avioneta-portuguesa-tres-personas-bordo-estrella-pontevedra-137244445)<br>
+17:45 [Íñigo Mendia, sobre lo que ahorra viviendo en una camper: "Ahora todo es mucho más caro: hago menos kilómetros, porque la gasolina es más cara. Pero para mí sigue siendo un estilo de vida barato"](https://www.elperiodico.com/es/economia/20261206/gastos-vida-camper-ahorro-camion-acondicionado-inigo-mendia-dv-137138086)<br>
+17:30 [Inicio del invierno 2026 en España: el día y la hora exacta del solsticio y cuánto va a durar la estación](https://www.elperiodico.com/es/ciencia/20261206/cuando-empieza-invierno-2026-espana-fecha-dv-137043974)<br>
+16:35 [Fallece a los 79 años el periodista Carlos Elordi](https://www.elperiodico.com/es/politica/20261206/fallece-periodista-carlos-elordi-137241623)<br>
+16:30 [Que el ahorro de los mayores financie viviendas de alquiler asequible para los jóvenes: así es la propuesta de dos economistas ante la crisis de vivienda](https://www.elperiodico.com/es/vivienda/20261206/ahorro-mayores-financie-alquiler-jovenes-propuesta-economistas-crisis-vivienda-fedea-dv-137097690)<br>
+15:32 [Tiempo en Catalunya mañana lunes: tregua meteorológica y descenso de los termómetros](https://www.elperiodico.com/es/tiempo/20261206/tiempo-cataluna-hoy-lunes-7-diciembre-inmaculada-concepcion-puente-dv-loc-137239004)<br>
+14:52 [Canciones hechas con IA: ¿a quién aplaudimos si ya no hay nadie al otro lado?](https://www.elperiodico.com/es/ocio-y-cultura/20261206/canciones-hechas-ia-aplaudimos-hay-137236911)<br>
+14:40 [Crisis total en el Barça de baloncesto: suma ante el Girona su sexta derrota seguida el día en que Sekulic castiga a Tyrese Martin](https://www.elperiodico.com/es/deportes/20261206/crisis-total-barca-baloncesto-suma-137237588)<br>
+14:21 [Mura se llena de tions de todo tipo: del Barça a 'Monstruos S.A.' y un tió con ala delta](https://www.elperiodico.com/es/sociedad/20261206/mura-llena-tions-tipo-barca-137238228)<br>
+14:00 [Así es la nueva fábrica en la que Porsche seguirá haciendo relojes a medida](https://www.elperiodico.com/es/motor/20261206/porsche-seguira-haciendo-relojes-medida-nueva-fabrica-137095622)<br>
 12:05 [La escritora colombiana Piedad Bonnett estrenará la residencia literaria Narrar Barcelona en 2027](https://www.elperiodico.com/es/ocio-y-cultura/20261206/escritora-colombiana-piedad-bonnett-estrenara-137233929)<br>
 12:01 [Barcelona guarda la estrella de 145.000 euros que puso en la plaza Sant Jaume en 2024 "por si en el futuro se le encuentra ubicación"](https://www.elperiodico.com/es/barcelona/20261206/gran-estrella-luminosa-sustituyo-pesebre-plaza-sant-jaume-barcelona-resta-guardada-encontrar-otra-ubicacion-137193958)<br>
 12:00 [Hasta más de 1.000 euros: la factura de encender la calefacción este invierno se puede disparar](https://www.elperiodico.com/es/economia/ahorro/20261206/calefaccion-factura-luz-gas-bomba-calor-dv-137053924)<br>
@@ -68,5 +98,6 @@ Previous day: [2026-12-05](./data/2026-12-05.md)
 06:01 [Hyūganatsu, sobre 'Diarios de la boticaria': "Me gustaría que los lectores sufran el 'síndrome de abstinencia' de la historia tras el capítulo final"](https://www.elperiodico.com/es/ocio-y-cultura/20261206/hyuganatsu-diarios-boticaria-gustaria-lectores-maomao-manga-barcelona-137217787)<br>
 06:01 [Antonio Hernández, presidente de Ebro Foods: "Prefiero estar fuera del Ibex-35 que fuera de Mercadona"](https://www.elperiodico.com/es/economia/20261206/antonio-hernandez-ebro-foods-accionariado-marcas-137229436)<br>
 06:01 [Firmas a puerta cerrada, disfraces y fotografías prohibidas: por qué las estrellas del manga ocultan su identidad](https://www.elperiodico.com/es/ocio-y-cultura/20261206/firmas-puerta-cerrada-disfraces-fotografias-manga-137151049)<br>
+06:01 [Rusia y Ucrania recurren a las redes sociales para reclutar soldados de más de un centenar de países](https://www.elperiodico.com/es/internacional/20261206/rusia-ucrania-redes-sociales-reclutar-soldados-centenar-paises-137229395)<br>
 06:01 [Conectar regiones y barrios, sin demoras](https://www.elperiodico.com/es/economia/20261206/conectar-regiones-barrios-demoras-137229372)<br>
 06:00 [Luca Hugo Brucculeri, escaparatista de firmas de lujo: "Mi trabajo es imaginar mundos que no existen y hacerlos realidad sabiendo que desaparecerán"](https://www.elperiodico.com/es/gente/20261206/luca-hugo-brucculeri-escaparatista-lujo-hermes-santa-eulalia-navidad-barcelona-entrevista-137018094)<br>
