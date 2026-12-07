@@ -1,8 +1,14 @@
-# News for 2026-12-07 17:09
+# News for 2026-12-08 00:42
 
 Previous day: [2026-12-06](./data/2026-12-06.md)
 
 ## ua.korrespondent.net
+21:58 [Amazon, Nvidia та OpenAI вклалися у компанію Безоса](https://ua.korrespondent.net/business/companies/4935200-Amazon-Nvidia-ta-OpenAI-vklalysia-u-kompaniui-bezosa)<br>
+21:54 [Місяць може впливати на сон сильніше, ніж вважалося раніше - вчені](https://ua.korrespondent.net/tech/science/4935202-misiats-mozhe-vplyvaty-na-son-sylnishe-nizh-vvazhalosia-ranishe-vcheni)<br>
+20:10 [Nvidia уклала таємну угоду з Китаєм для обходу експортних обмежень США](https://ua.korrespondent.net/business/companies/4935184-Nvidia-uklala-taiemnu-uhodu-z-kytaiem-dlia-obkhodu-eksportnykh-obmezhen-ssha)<br>
+19:39 [Світло вимикатимуть усю добу: графіки на 8 грудня](https://ua.korrespondent.net/ukraine/4935171-svitlo-vymykatymut-usui-dobu-hrafiky-na-8-hrudnia)<br>
+18:14 [Офіційний курс долара впав на початку тижня](https://ua.korrespondent.net/business/financial/4935152-ofitsiinyi-kurs-dolara-vpav-na-pochatku-tyzhnia)<br>
+17:26 [У Росії три нафтові гіганти обмежили продаж бензину](https://ua.korrespondent.net/world/russia/4935133-u-rosii-try-naftovi-hihanty-obmezhyly-prodazh-benzynu)<br>
 17:01 [Збірна Швеції з футболу не прийматиме білорусів на своєму полі](https://ua.korrespondent.net/sport/football/4935130-zbirna-shvetsii-z-futbolu-ne-pryimatyme-bilorusiv-na-svoiemu-poli)<br>
 16:55 [Унікальну шаблю Наполеона виставлять на торги за мільйони євро](https://ua.korrespondent.net/showbiz/culture/4935094-unikalnu-shablui-napoleona-vystavliat-na-torhy-za-miliony-yevro)<br>
 16:49 [Шпигував за артилерією ЗСУ під Краматорськом: агент ФСБ сяде на 15 років](https://ua.korrespondent.net/ukraine/4935128-shpyhuvav-za-artyleriieui-zsu-pid-kramatorskom-ahent-fsb-siade-na-15-rokiv)<br>
@@ -65,12 +71,22 @@ Previous day: [2026-12-06](./data/2026-12-06.md)
 06:22 [Армія Росії за добу втратила 2667 військових](https://ua.korrespondent.net/ukraine/4934936-armiia-rosii-za-dobu-vtratyla-2667-viiskovykh)<br>
 
 ## as.com
+21:02 [Tabak, destituido en el Andorra](https://as.com/baloncesto/acb/tabak-destituido-en-el-andorra-f202612-n/)<br>
+20:48 [Sigue en directo el Burgos Grupo de Santiago - Real Madrid de la Jornada 12 de Liga U 2026-27](https://as.com/baloncesto/videos/sigue-en-directo-el-burgos-grupo-de-santiago-real-madrid-de-la-jornada-12-de-liga-u-2026-27-f202612-v/)<br>
 12:34 [D’Angelo Russell, un caramelo para la Euroliga](https://as.com/baloncesto/euroliga/dangelo-russell-un-caramelo-para-la-euroliga-f202612-n/)<br>
 12:19 [50 años del Unicaja bajo el objetivo de Mariano Pozo](https://as.com/baloncesto/50-anos-del-unicaja-bajo-el-objetivo-de-mariano-pozo-f202612-n/)<br>
 09:00 [Es el fail del año en la NBA: 12″ para el final, dos puntos abajo, va solo hacia la canasta y pasa esto](https://as.com/baloncesto/videos/es-el-fail-del-ano-en-la-nba-12-para-el-final-dos-puntos-abajo-va-solo-hacia-la-canasta-y-pasa-esto-f202612-v/)<br>
 07:51 [El Barça vuelve a la pesadilla: “Vivir esto es una mierda”](https://as.com/baloncesto/el-barca-vuelve-a-la-pesadilla-vivir-esto-es-una-mierda-f202612-n/)<br>
 
 ## www.elperiodico.com
+22:06 [El telescopio Roman abre una nueva ventana a las maravillas del cosmos con la publicación de sus primeras imágenes del universo](https://www.elperiodico.com/es/sociedad/20261207/telescopio-nasa-nancy-grace-roman-primeras-imagenes-universo-137267637)<br>
+21:52 [Banksy reaparece en Londres con una obra dedicada a Michael Caine tras su muerte](https://www.elperiodico.com/es/ocio-y-cultura/20261207/cultura-banksy-homenaje-michael-caine-londres-137274108)<br>
+20:00 [El turismo se vuelca en el puente de diciembre: las reservas hoteleras crecen un 15%](https://www.elperiodico.com/es/economia/20261207/turismo-vuelca-puente-diciembre-reservas-137261982)<br>
+20:00 ['Viajeras Bostonianas', el diario perdido que desvela cómo cuatro mujeres americanas recorrieron España en 1880](https://www.elperiodico.com/es/ocio-y-cultura/20261207/viajeras-bostonianas-cronica-espana-siglo-xix-valencia-137261886)<br>
+19:00 [La bronquitis infantil repunta en Catalunya y los pediatras prevén un aumento de casos antes de Navidad: "Hay más que otros años"](https://www.elperiodico.com/es/sanidad/20261207/bronquitis-infantil-repunta-cataluna-pediatras-aumento-casos-antes-navidad-137263792)<br>
+18:01 ['La lista de Schindler' también pasó en Budapest: un diplomático español salvó a miles de judíos pero, "¿por qué nadie habla de él?"](https://www.elperiodico.com/es/ocio-y-cultura/20261207/lista-schindler-paso-budapest-diplomatico-137262076)<br>
+17:56 [Francia anuncia la mayor inversión en educación "de los últimos 20 años" para aplacar el malestar de los estudiantes](https://www.elperiodico.com/es/internacional/20261207/francia-anuncia-mayor-inversion-educacion-protestas-estudiantiles-137269558)<br>
+17:52 [Tiempo en Catalunya mañana martes, Día de la Inmaculada Concepción: la Aemet activa el aviso por niebla](https://www.elperiodico.com/es/tiempo/20261207/tiempo-cataluna-hoy-martes-8-diciembre-inmaculada-concepcion-puente-niebla-dv-loc-137268354)<br>
 17:00 [El matemático que plantó cara a OpenAI por un problema de un millón de dólares, entre las diez figuras científicas del año](https://www.elperiodico.com/es/sociedad/20261207/personalidades-ciencia-2026-nature-matematico-tristan-buckmaster-desafio-openai-problema-millon-euros-ecuacion-navier-stokes-137264176)<br>
 17:00 [El horóscopo de mañana, martes 8 de diciembre: amor, trabajo, dinero y salud para todos los signos del zodíaco](https://www.elperiodico.com/es/vida-y-estilo/20261207/horoscopo-hoy-martes-8-diciembre-dv-137159978)<br>
 16:53 [Illa celebra que las exportaciones catalanas a EEUU recuperan niveles previos a Trump y pide blindar la relación ante cambios "coyunturales" de gobiernos](https://www.elperiodico.com/es/politica/20261207/illa-celebra-cataluna-recupera-exportaciones-antes-trump-mantener-lazos-gobiernos-coyunturales-137242062)<br>
@@ -142,7 +158,9 @@ Previous day: [2026-12-06](./data/2026-12-06.md)
 08:20 [Crisis en Oriente Medio: efectos de la guerra en Irán y tensión en Israel en directo](https://www.elperiodico.com/es/internacional/20261207/guerra-iran-israel-ultima-hora-directo-130265713)<br>
 08:15 [Guerra Ucrania - Rusia, última hora en directo](https://www.elperiodico.com/es/internacional/20261207/guerra-ucrania-rusia-ultima-hora-126605559)<br>
 07:54 [Amenaza cuántica: el CNI lanza un escudo de medidas para proteger comunicaciones, claves y secretos españoles en internet](https://www.elperiodico.com/es/politica/20261207/amenaza-cuantica-cni-lanza-escudo-137205058)<br>
+07:00 ["Nadal: ‘això està fred’"](https://www.elperiodico.com/es/entre-todos/participacion/nadal-consum-agressiu-model-economic-incendi-mortal-sant-boi-carta-lector-antonio-yus-137190839)<br>
 06:30 [De llevar pasajeros a apagar incendios, el avión que aspira a cargar 8.000 litros de agua en solo 12 segundos](https://www.elperiodico.com/es/motor/20261207/llevar-pasajeros-apagar-incendios-avion-137085164)<br>
+06:15 ["Casi nunca he visto baños adaptados en las discotecas"](https://www.elperiodico.com/es/entre-todos/participacion/adaptados-discotecas-banos-lavabos-discapacidad-conciertos-carta-lector-irian-morales-137165650)<br>
 06:01 [Catalunya estrecha lazos con Milán para desarrollar la industria química](https://www.elperiodico.com/es/economia/20261207/cataluna-alianza-milan-desarrollar-industria-quimica-137249555)<br>
 06:00 [Solo nos salvará el humor](https://www.elperiodico.com/es/tele/20261207/salvara-humor-137242697)<br>
 06:00 [Eva Morán, psicóloga: "Los pensamientos no son la realidad"](https://www.elperiodico.com/es/ser-feliz/20261207/eva-moran-psicologa-pensamientos-son-136758523)<br>
