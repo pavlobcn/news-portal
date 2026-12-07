@@ -1,8 +1,20 @@
-# News for 2026-12-07 10:57
+# News for 2026-12-07 12:46
 
 Previous day: [2026-12-06](./data/2026-12-06.md)
 
 ## ua.korrespondent.net
+12:29 [Атаковано об'єкти Нафтогазу в трьох областях](https://ua.korrespondent.net/ukraine/4935039-atakovano-obiekty-naftohazu-v-trokh-oblastiakh)<br>
+12:26 [В Ормузі підірвався танкер, який супроводжували військові США](https://ua.korrespondent.net/world/4935038-v-ormuzi-pidirvavsia-tanker-yakyi-suprovodzhuvaly-viiskovi-ssha)<br>
+12:23 [Китай показав новітнє озброєння на Airshow China](https://ua.korrespondent.net/world/4935036-kytai-pokazav-novitnie-ozbroiennia-na-Airshow-China)<br>
+12:01 [Роговцева зробила болісне зізнання про смерть сина](https://ua.korrespondent.net/lifestyle/4935002-rohovtseva-zrobyla-bolisne-ziznannia-pro-smert-syna)<br>
+11:59 [Україна погодила експорт молочної продукції з 35 країнами](https://ua.korrespondent.net/business/economics/4935027-ukraina-pohodyla-eksport-molochnoi-produktsii-z-35-krainamy)<br>
+11:58 [На кордоні зі Словаччиною вилучили 195 кг бурштину](https://ua.korrespondent.net/ukraine/4935026-na-kordoni-zi-slovachchynoui-vyluchyly-195-kh-burshtynu)<br>
+11:43 [Німеччина передаватиме Україні координати цілей у РФ - ЗМІ](https://ua.korrespondent.net/ukraine/4935019-nimechchyna-peredavatyme-ukraini-koordynaty-tsilei-u-rf-zmi)<br>
+11:30 [У Лівії закликали вислати всіх українців](https://ua.korrespondent.net/world/4935017-u-livii-zaklykaly-vyslaty-vsikh-ukraintsiv)<br>
+11:26 [Інвестор ШІ попередив про похмуре майбутнє людства](https://ua.korrespondent.net/tech/technews/4934855-investor-shi-poperedyv-pro-pokhmure-maibutnie-luidstva)<br>
+11:23 [Атаковано енергетику в п'яти областях України](https://ua.korrespondent.net/ukraine/4935015-atakovano-enerhetyku-v-piaty-oblastiakh-ukrainy)<br>
+11:11 [США уразили судно в Карибському морі: загинули двоє людей](https://ua.korrespondent.net/world/4935009-ssha-urazyly-sudno-v-karybskomu-mori-zahynuly-dvoie-luidei)<br>
+11:00 [Курс гривні стабілізувався на готівковому ринку](https://ua.korrespondent.net/business/financial/4935006-kurs-hryvni-stabilizuvavsia-na-hotivkovomu-rynku)<br>
 10:55 [У стрічці зі Шварценеггером не забули про Україну](https://ua.korrespondent.net/lifestyle/4934991-u-strichtsi-zi-shvartsenehherom-ne-zabuly-pro-ukrainu)<br>
 10:46 [Зарядна станція для дому – можливості та обмеження](https://ua.korrespondent.net/articles/4934996-zariadna-stantsiia-dlia-domu-mozhlyvosti-ta-obmezhennia)<br>
 10:33 [Атака на Ізюм: кількість постраждалих подвоїлась](https://ua.korrespondent.net/ukraine/4934998-ataka-na-izuim-kilkist-postrazhdalykh-podvoilas)<br>
@@ -19,10 +31,22 @@ Previous day: [2026-12-06](./data/2026-12-06.md)
 06:22 [Армія Росії за добу втратила 2667 військових](https://ua.korrespondent.net/ukraine/4934936-armiia-rosii-za-dobu-vtratyla-2667-viiskovykh)<br>
 
 ## as.com
+12:34 [D’Angelo Russell, un caramelo para la Euroliga](https://as.com/baloncesto/euroliga/dangelo-russell-un-caramelo-para-la-euroliga-f202612-n/)<br>
 09:00 [Es el fail del año en la NBA: 12″ para el final, dos puntos abajo, va solo hacia la canasta y pasa esto](https://as.com/baloncesto/videos/es-el-fail-del-ano-en-la-nba-12-para-el-final-dos-puntos-abajo-va-solo-hacia-la-canasta-y-pasa-esto-f202612-v/)<br>
 07:51 [El Barça vuelve a la pesadilla: “Vivir esto es una mierda”](https://as.com/baloncesto/el-barca-vuelve-a-la-pesadilla-vivir-esto-es-una-mierda-f202612-n/)<br>
 
 ## www.elperiodico.com
+12:28 [Yiyun Li, la Premio Pulitzer que escribió sobre el suicidio de sus dos hijos: «No quiero ser domesticada por la vida ni por la tragedia»](https://www.elperiodico.com/es/ocio-y-cultura/20261207/yiyun-li-premio-pulitzer-escribio-137259511)<br>
+12:27 [Sito Miñanco, cinco detenciones y más de cuatro décadas en el mundo del narcotráfico](https://www.elperiodico.com/es/sucesos/20261207/sito-minanco-cinco-detenciones-cuatro-decadas-mundo-narcotrafico-137259821)<br>
+12:24 [El puente de diciembre llena Girona y la Costa Brava y consolida el turismo en temporada baja](https://www.elperiodico.com/es/sociedad/20261207/puente-diciembre-navidad-llena-girona-costa-brava-cataluna-137259263)<br>
+12:13 [Manga Barcelona: Magos y fantasía céltica para 'otakus' con Koré Yamazaki](https://www.elperiodico.com/es/ocio-y-cultura/20261207/manga-barcelona-magos-fantasia-celtica-137249870)<br>
+12:10 [Mourinho es la derrota](https://www.elperiodico.com/es/deportes/20261207/mourinho-derrota-137258902)<br>
+12:00 [Criar un hijo en Catalunya marca un máximo histórico: este es el gasto mensual, el segundo más alto de España](https://www.elperiodico.com/es/economia/20261207/criar-hijo-cataluna-coste-economico-vivienda-save-the-children-dv-137130766)<br>
+11:55 [El frío, la niebla y las heladas nocturnas ganarán terreno en una semana marcada, pese a todo, por el tiempo estable](https://www.elperiodico.com/es/sociedad/20261207/frio-niebla-heladas-nocturnas-prevision-tiempo-espana-137257280)<br>
+11:53 [Una oleada de ciberataques provoca interrupciones en empresas de medio mundo](https://www.elperiodico.com/es/internacional/20261207/oleada-ciberataques-provoca-interrupciones-empresas-asia-ciberseguridad-apagon-137258392)<br>
+11:38 [Madres hartas del elfo travieso de Navidad: "Es una presión adicional, y ya tenemos demasiadas"](https://www.elperiodico.com/es/sociedad/20261207/madres-hartas-elfo-travieso-navidad-carga-mental-137184193)<br>
+11:32 [El rearme europeo dispara las ventas de armas hasta un récord de 707.700 millones de euros en 2025](https://www.elperiodico.com/es/internacional/20261207/rearme-europeo-dispara-las-ventas-armas-record-707-700-millones-de-euros-en-2025-sipri-137255817)<br>
+11:00 [¿Cuál ha sido la palabra en catalán del 2026? Abierta la votación para elegir el neologismo del año](https://www.elperiodico.com/es/vida-y-estilo/20261207/palabra-catalan-ganadora-2026-neologismo-cataluna-dv-137135090)<br>
 10:48 [Los Reyes felicitan la Navidad con un retrato familiar y los eméritos, con dos burros](https://www.elperiodico.com/es/politica/20261207/felicitaciones-navidenas-letizia-felipe-vi-emeritos-burros-137255985)<br>
 10:43 [La oleada de pintadas contra el turismo en la Cerdanya empuja al Consell Comarcal a pedir civismo](https://www.elperiodico.com/es/sucesos/20261207/oleada-pintadas-turismo-cerdanya-consell-comarcal-137255603)<br>
 10:39 [Aday Mara no es suficiente para evitar la derrota de los Thunder ante los Lakers de un fallón Luka Doncic](https://www.elperiodico.com/es/deportes/20261207/aday-mara-suficiente-evitar-derrota-137254887)<br>
