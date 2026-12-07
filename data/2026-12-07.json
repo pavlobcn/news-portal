@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Ibiza reduce un 16 % la entrada de vehículos y avanza hacia un turismo que devuelve más de lo que consume",
+    "link": "https://www.elperiodico.com/es/sociedad/20261207/ibiza-reduce-16-entrada-vehiculos-bc-137251533",
+    "pubDate": "2026-12-07 01:59:42",
+    "category": "",
+    "description": "<h2>La regulación impulsada por el Consell d’Eivissa ha evitado la llegada de 17.703 vehículos durante el verano de 2026. La isla combina límites y alternativas de transporte para proteger su territorio.</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Зеленський попередив Британію про плани Росії",
+    "link": "https://ua.korrespondent.net/ukraine/4934918-zelenskyi-poperedyv-brytaniui-pro-plany-rosii",
+    "pubDate": "2026-12-07 01:45:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4672413.jpg\">Заява президента України пролунала після попередження глави MI6 про підготовку нових російських атак проти Британії.",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Драпатий: СОУ мають 600 об'єктів РФ для ураження",
+    "link": "https://ua.korrespondent.net/ukraine/4934915-drapatyi-sou-mauit-600-obiektiv-rf-dlia-urazhennia",
+    "pubDate": "2026-12-07 00:58:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4672371.jpg\">Каталог цілей розробляли спільно ЗСУ, Головне управління розвідки, СБУ та Служба зовнішньої розвідки, пояснив головком.",
+    "topic": "політика",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Каллас розкритикувала заяви Кушнера і Трампа",
+    "link": "https://ua.korrespondent.net/world/4934913-kallas-rozkrytykuvala-zaiavy-kushnera-i-trampa",
+    "pubDate": "2026-12-07 00:43:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4672350.jpg\">Оцінки представників США суперечать принциповій позиції Європи щодо російської агресії, зауважила глава дипломатії ЄС.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  }
+]
