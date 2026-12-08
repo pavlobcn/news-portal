@@ -1,5 +1,14 @@
 [
   {
+    "title": "“El café es mucho más que el final de una comida. Es el último momento de una experiencia”",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261207/cafe-final-comida-ultimo-momento-bc-137275221",
+    "pubDate": "2026-12-07 23:59:27",
+    "category": "",
+    "description": "<h2>Javier Sanz y Juan Sahuquillo son los chefs del restaurante OBA, en Albacete, y de Cañitas Maite, un hotel gastronómico ubicado en el municipio de Casas-Ibáñez (Albacete) y que se ha convertido en un referente de la alta cocina. Hablamos con ellos para explorar el secreto del café de alta calidad con motivo de los cuarenta años de Nespresso</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Трамп і його посланці підтримують РФ - Зеленський",
     "link": "https://ua.korrespondent.net/ukraine/4935216-tramp-i-yoho-poslantsi-pidtrymuuit-rf-zelenskyi",
     "pubDate": "2026-12-07 23:58:00",
@@ -439,6 +448,15 @@
     "description": "<h2 class=\"item\"><a href=\"https://amp.elperiodico.com/es/barcelona/20261207/detenido-piromano-terrassa-incendiar-vehiculos-ciudad-137255400\">Policía Municipal y Mossos han detenido a un varón de 60 años como presunto autor de los incendios</a></h2><h2 class=\"item\">Fuentes próximas al caso no descartan que haya más personas implicadas</h2>",
     "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
     "topic_match_probability": 100
+  },
+  {
+    "title": "IKEA abrirá una nueva tienda en Catalunya 10 días antes de Navidad con 1.300 productos y un formato diferente",
+    "link": "https://www.elperiodico.com/es/economia/20261207/ikea-abrira-nueva-tienda-catalunya-137269780",
+    "pubDate": "2026-12-07 18:04:20",
+    "category": "",
+    "description": "<h2>El establecimiento contará con un espacio gastronómico denominado Swedish Bite</h2>",
+    "topic": "торгові центри, розпродажі",
+    "topic_match_probability": 95
   },
   {
     "title": "Стратегічне родовище літію знову під контролем України - ЗМІ",
