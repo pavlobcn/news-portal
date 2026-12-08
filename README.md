@@ -1,8 +1,10 @@
-# News for 2026-12-08 21:56
+# News for 2026-12-08 23:32
 
 Previous day: [2026-12-07](./data/2026-12-07.md)
 
 ## ua.korrespondent.net
+23:20 [Росіяни атакували центр Кропивницького](https://ua.korrespondent.net/ukraine/4935529-rosiiany-atakuvaly-tsentr-kropyvnytskoho)<br>
+22:24 [БПЛА атакували нафтобазу на Кубані](https://ua.korrespondent.net/world/russia/4935523-bpla-atakuvaly-naftobazu-na-kubani)<br>
 21:26 [Росія збільшила продаж нафти за кордон: хто купує сировину](https://ua.korrespondent.net/business/economics/4935514-rosiia-zbilshyla-prodazh-nafty-za-kordon-khto-kupuie-syrovynu)<br>
 20:36 [Інсайдери розкрили перші рендери Samsung Galaxy A58](https://ua.korrespondent.net/lifestyle/gadgets/4935501-insaidery-rozkryly-pershi-rendery-Samsung-Galaxy-A58)<br>
 20:28 [Україну накриють хуртовини: синоптики попередили про небезпеку](https://ua.korrespondent.net/ukraine/4935499-ukrainu-nakryuit-khurtovyny-synoptyky-poperedyly-pro-nebezpeku)<br>
@@ -67,6 +69,7 @@ Previous day: [2026-12-07](./data/2026-12-07.md)
 00:55 [Revolcón al Madrid donde tanto disfrutó](https://as.com/baloncesto/mas_baloncesto/revolcon-al-madrid-donde-tanto-disfruto-f202612-n/)<br>
 
 ## www.elperiodico.com
+22:17 [Hallan el cadáver de una mujer con quemaduras en una parcela de Badajoz](https://www.elperiodico.com/es/sucesos/20261208/hallan-cadaver-mujer-quemaduras-parcela-137297023)<br>
 20:21 [Carner, como una patria](https://www.elperiodico.com/es/opinion/20261208/carner-patria-articulo-josep-maria-fonalleras-137295367)<br>
 20:17 [El brote de ébola deja más de 6.300 muertos en menos de siete meses](https://www.elperiodico.com/es/internacional/20261208/brote-ebola-deja-6-300-137295394)<br>
 20:16 [Laprovittola juega con la palabra 'imbécil' en la camiseta en lugar de su nombre](https://www.elperiodico.com/es/deportes/20261208/imbecil-laprovittola-camiseta-joventut-liga-acb-137295000)<br>
