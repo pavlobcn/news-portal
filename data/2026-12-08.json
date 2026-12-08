@@ -1,5 +1,140 @@
 [
   {
+    "title": "Підсумки 7.12: пакет Storm Shadow і погроза Трампа",
+    "link": "https://ua.korrespondent.net/ukraine/4935226-pidsumky-712-paket-Storm-Shadow-i-pohroza-trampa",
+    "pubDate": "2026-12-08 05:55:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4674312.jpg\">Зеленський пригрозив знищенням кораблів Росії. Кремль не планує нових переговорів до кінця року. Трамп пригрозив залишити Україну без допомоги. Кореспондент.net виділяє головні події вчорашнього дня.",
+    "topic": "підсумки (за попередній день, наприклад)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "В Іспанії переможці виборів розслідують \"порушення під час голосувань\"",
+    "link": "https://ua.korrespondent.net/world/4935238-v-ispanii-peremozhtsi-vyboriv-rozsliduuit-porushennia-pid-chas-holosuvan",
+    "pubDate": "2026-12-08 05:34:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4674459.jpg\">Партії-переможці планують створити в Конгресі слідчу комісію для перевірки гарантій виборчої системи.",
+    "topic": "вибори (але не президента України чи США)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El nuevo Bosque Encantado, el gran protagonista de la Navidad en Gavà",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261208/nuevo-bosque-encantado-gran-protagonista-navidad-gava-bc-137130561",
+    "pubDate": "2026-12-08 05:30:37",
+    "category": "",
+    "description": "<h2>Este espacio mágico, ubicado en el parque de la Torre Lluc, ha ampliado su recorrido hasta el Jardí del Museu con más zonas iluminadas y nuevos elementos decorativos</h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Verónica Cirino (ATENS): “Sus beneficios empiezan en la raíz y llegan a la mesa”",
+    "link": "https://www.elperiodico.com/es/economia/20261208/veronica-cirino-atens-beneficios-empiezan-bc-137254522",
+    "pubDate": "2026-12-08 05:30:37",
+    "category": "",
+    "description": "<h2>ATENS utiliza los propios microorganismos del suelo para nutrir los cultivos y proteger al campo de enfermedades</h2>",
+    "topic": "0",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La huella de la represión franquista perdura en el cuerpo y el movimiento de las mujeres",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261208/huella-represion-franquista-perdura-cuerpo-bc-137064180",
+    "pubDate": "2026-12-08 05:00:14",
+    "category": "",
+    "description": "<h2 class=\"item\">La bailarina y coreógrafa Inka Romaní estudia la censura y la disciplina impuestas a las mujeres durante la dictadura en una propuesta que combina creación escénica y memoria histórica</h2><h2 class=\"item\">‘El demonio del cuerpo’ se alojará del 10 al 13 y del 17 al 18 de diciembre en el Mercat de les Flors, centro de referencia de la danza contemporánea y las artes de movimiento en Barcelona</h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Кремль не згоден з оцінкою війни з боку глави ЦРУ",
+    "link": "https://ua.korrespondent.net/world/russia/4935236-kreml-ne-zghoden-z-otsinkoui-viiny-z-boku-hlavy-tsru",
+    "pubDate": "2026-12-08 04:58:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4674418.jpg\">Хазяїну Кремля Володимиру Путіну надходить інформацію про перебіг бойових дій \"з різних джерел\", запевнив Дмитро Пєсков.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "'Querida Sharik': la 'Imitación de la vida' de Margarita García Robayo",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/libros/20261208/margarita-garcia-robayo-critica-libro-querida-sharik-premio-herralde-137072040",
+    "pubDate": "2026-12-08 04:50:49",
+    "category": "",
+    "description": "<h2>La escritora colombiana se ha llevado el Premio Herralde con esta novela sobre sus ancestros esclavos</h2>",
+    "topic": "0",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "‘Atlántida’, de Nieves Chillón: desde un estético ecofeminismo",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/libros/20261208/nieves-chillon-critica-libro-poemas-atlantida-136872009",
+    "pubDate": "2026-12-08 04:50:49",
+    "category": "",
+    "description": "<h2>Este poemario es un homenaje a la resiliencia y a la maternidad por fecundación ‘in vitro’</h2>",
+    "topic": "0",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Mi madre, mi gánster",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/libros/20261208/madre-ganster-137015593",
+    "pubDate": "2026-12-08 04:50:49",
+    "category": "",
+    "description": "<h2>Arundhati Roy ahonda en la intemperie de su autobiografía en 'Mi refugio y mi tormenta'</h2>",
+    "topic": "0",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Удар РФ по Запоріжжю: пошкоджено медзаклад",
+    "link": "https://ua.korrespondent.net/city/zaporozhye/4935234-udar-rf-po-zaporizhzhui-poshkodzheno-medzaklad",
+    "pubDate": "2026-12-08 04:28:00",
+    "category": "Запоріжжя",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4674375.jpg\">Будівля медичного закладу внаслідок ворожого удару була пошкоджена у Вознесенівському районі міста.",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Туреччина змінить безпекову політику через загрозу енергетиці",
+    "link": "https://ua.korrespondent.net/world/4935232-turechchyna-zminyt-bezpekovu-polityku-cherez-zahrozu-enerhetytsi",
+    "pubDate": "2026-12-08 03:57:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4674354.jpg\">Анкара виступає за мирні відносини з іншими країнами, але буде зміцнювати свою армію, заявив президент Ердоган.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Трамп оцінив шанс появи мирної угоди України й РФ",
+    "link": "https://ua.korrespondent.net/world/worldabus/4935230-tramp-otsinyv-shans-poiavy-myrnoi-uhody-ukrainy-y-rf",
+    "pubDate": "2026-12-08 03:43:00",
+    "category": "Огляд преси",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4674333.jpg\">Президент США вважає \"ворожнечу Путіна та Зеленського\" головною перешкодою для завершення війни.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Трамп назвав умову запрошення Зеленського на G20",
+    "link": "https://ua.korrespondent.net/world/worldabus/4935227-tramp-nazvav-umovu-zaproshennia-zelenskoho-na-G20",
+    "pubDate": "2026-12-08 02:56:00",
+    "category": "Огляд преси",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4674291.jpg\">Президент України має завершити війну з Росією, і тоді його \"запросять першим\", заявив американський лідер.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "У США доручили визначати, якою буде \"перемога\" над Іраном - CNN",
+    "link": "https://ua.korrespondent.net/world/4935224-u-ssha-doruchyly-vyznachaty-yakoui-bude-peremoha-nad-iranom-CNN",
+    "pubDate": "2026-12-08 02:18:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4674250.jpg\">Невизначеність щодо завершення війни поставили військове командування США у складне становище, пише CNN.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Шатдаун у США стане загрозою для України - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/worldabus/4935222-shatdaun-u-ssha-stane-zahrozoui-dlia-ukrainy-zmi",
+    "pubDate": "2026-12-08 01:42:00",
+    "category": "Огляд преси",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4674208.jpg\">США спробують припинити будь-яку підтримку України, якщо демократи та республіканці не узгодять законопроєкт про фінансування.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
     "title": "Норвегія виділить Україні $8,5 млрд - Зеленський",
     "link": "https://ua.korrespondent.net/ukraine/4935220-norvehiia-vydilyt-ukraini-85-mlrd-zelenskyi",
     "pubDate": "2026-12-08 00:59:00",
