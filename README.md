@@ -1,8 +1,20 @@
-# News for 2026-12-08 17:16
+# News for 2026-12-08 21:56
 
 Previous day: [2026-12-07](./data/2026-12-07.md)
 
 ## ua.korrespondent.net
+21:26 [Росія збільшила продаж нафти за кордон: хто купує сировину](https://ua.korrespondent.net/business/economics/4935514-rosiia-zbilshyla-prodazh-nafty-za-kordon-khto-kupuie-syrovynu)<br>
+20:36 [Інсайдери розкрили перші рендери Samsung Galaxy A58](https://ua.korrespondent.net/lifestyle/gadgets/4935501-insaidery-rozkryly-pershi-rendery-Samsung-Galaxy-A58)<br>
+20:28 [Україну накриють хуртовини: синоптики попередили про небезпеку](https://ua.korrespondent.net/ukraine/4935499-ukrainu-nakryuit-khurtovyny-synoptyky-poperedyly-pro-nebezpeku)<br>
+19:54 [У польському Інституті авіації стався вибух](https://ua.korrespondent.net/world/4935490-u-polskomu-instytuti-aviatsii-stavsia-vybukh)<br>
+19:42 [Франція побудує вісім нових реакторів: відомі терміни та місця](https://ua.korrespondent.net/business/4935479-frantsiia-pobuduie-visim-novykh-reaktoriv-vidomi-terminy-ta-mistsia)<br>
+19:38 [Глава TSMC назвав винних у світовому дефіциті чипів](https://ua.korrespondent.net/business/economics/4935484-hlava-TSMC-nazvav-vynnykh-u-svitovomu-defitsyti-chypiv)<br>
+19:34 [Металургія перебуває в режимі виживання - Метінвест](https://ua.korrespondent.net/business/economics/4935460-metalurhiia-perebuvaie-v-rezhymi-vyzhyvannia-metinvest)<br>
+19:18 [Мінфін продав нові держоблігації: на що вистачить залучених коштів](https://ua.korrespondent.net/business/financial/4935472-minfin-prodav-novi-derzhoblihatsii-na-scho-vystachyt-zaluchenykh-koshtiv)<br>
+18:50 [Вірменія відмовляється від російськомовних класів у школах](https://ua.korrespondent.net/world/4935465-virmeniia-vidmovliaietsia-vid-rosiiskomovnykh-klasiv-u-shkolakh)<br>
+18:39 [Росіяни обстріляли трасу Київ - Чоп на Житомирщині](https://ua.korrespondent.net/ukraine/4935463-rosiiany-obstrilialy-trasu-kyiv-chop-na-zhytomyrschyni)<br>
+17:51 [НБУ знизив офіційні курси долара і євро](https://ua.korrespondent.net/business/financial/4935448-nbu-znyzyv-ofitsiini-kursy-dolara-i-yevro)<br>
+17:31 [РФ атакувала американське підприємство на Сумщині](https://ua.korrespondent.net/ukraine/4935442-rf-atakuvala-amerykanske-pidpryiemstvo-na-sumschyni)<br>
 17:01 [Свята 9 грудня 2026 року: історія, традиції](https://ua.korrespondent.net/lifestyle/4935425-sviata-9-hrudnia-2026-roku-istoriia-tradytsii)<br>
 16:48 [Окупована Донеччина залишилась без світла і тепла](https://ua.korrespondent.net/ukraine/4935431-okupovana-donechchyna-zalyshylas-bez-svitla-i-tepla)<br>
 16:37 [Охороняв незаконно ув’язнених: тюремник РФ сяде на 12 років](https://ua.korrespondent.net/ukraine/4935429-okhoroniav-nezakonno-uviaznenykh-tuiremnyk-rf-siade-na-12-rokiv)<br>
@@ -33,6 +45,14 @@ Previous day: [2026-12-07](./data/2026-12-07.md)
 06:17 [Генштаб назвав втрати Росії станом на 8 грудня](https://ua.korrespondent.net/ukraine/4935240-henshtab-nazvav-vtraty-rosii-stanom-na-8-hrudnia)<br>
 
 ## as.com
+21:29 [El UCAM cae con el Peristeri y se complica la Champions](https://as.com/baloncesto/mas_baloncesto/el-ucam-cae-con-el-peristeri-y-se-complica-la-champions-f202612-n/)<br>
+21:09 [Laprovittola se suma a la campaña ACB contra el bullying](https://as.com/baloncesto/acb/laprovittola-se-suma-a-la-campana-contra-el-bullying-f202612-n/)<br>
+20:33 [Resumen del Leyma Coruña vs Real Madrid, jornada 11 de la Liga Endesa](https://as.com/videos/acb/resumen-del-leyma-coruna-vs-real-madrid-jornada-11-de-la-liga-endesa-f202612-v/)<br>
+20:27 [El Bilbao Basket se quita problemas](https://as.com/baloncesto/el-bilbao-basket-goza-hasta-sufriendo-f202612-n/)<br>
+19:57 [Pedro Martínez: “La diferencia de puntos igual no hace mucha justicia al partido del Coruña”](https://as.com/baloncesto/acb/pedro-martinez-la-diferencia-de-puntos-igual-no-hace-mucha-justicia-al-partido-del-coruna-f202612-n/)<br>
+19:29 [Ejim, de Lleida a Zaragoza](https://as.com/baloncesto/acb/ejim-de-lleida-a-zaragoza-f202612-n/)<br>
+18:56 [Otro paseo camino de París](https://as.com/baloncesto/acb/otro-paseo-camino-de-paris-f202612-n/)<br>
+17:18 [“¿La NBA? La competición que perdudará para siempre es la Euroliga. Punto"](https://as.com/baloncesto/la-nba-la-competicion-que-perdudara-para-siempre-es-la-euroliga-punto-f202612-n/)<br>
 17:13 [Coruña - Real Madrid, en directo: ACB (Liga Endesa) 2026/27 hoy en vivo](https://as.com/baloncesto/acb/coruna-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/)<br>
 15:13 [Sekulic: “Este partido manda un mensaje”](https://as.com/baloncesto/sekulic-f202612-n/)<br>
 14:17 [Nueva victoria baskonista y pasaporte virtual para la Copa del Rey](https://as.com/baloncesto/acb/nueva-victoria-baskonista-y-pasaporte-virtual-para-la-copa-del-rey-f202612-n/)<br>
@@ -47,6 +67,26 @@ Previous day: [2026-12-07](./data/2026-12-07.md)
 00:55 [Revolcón al Madrid donde tanto disfrutó](https://as.com/baloncesto/mas_baloncesto/revolcon-al-madrid-donde-tanto-disfruto-f202612-n/)<br>
 
 ## www.elperiodico.com
+20:21 [Carner, como una patria](https://www.elperiodico.com/es/opinion/20261208/carner-patria-articulo-josep-maria-fonalleras-137295367)<br>
+20:17 [El brote de ébola deja más de 6.300 muertos en menos de siete meses](https://www.elperiodico.com/es/internacional/20261208/brote-ebola-deja-6-300-137295394)<br>
+20:16 [Laprovittola juega con la palabra 'imbécil' en la camiseta en lugar de su nombre](https://www.elperiodico.com/es/deportes/20261208/imbecil-laprovittola-camiseta-joventut-liga-acb-137295000)<br>
+20:00 ['Las crónicas de Kamui' y 'Nippon Sangoku', las grandes bazas de Devir Manga para 2027](https://www.elperiodico.com/es/ocio-y-cultura/20261208/cronicas-kamui-nippon-sangoku-mangas-devir-barcelona-137291875)<br>
+19:44 [La obra de Frank Miller en tres cómics y dos películas, por Quim Casas](https://www.elperiodico.com/es/ocio-y-cultura/20261208/obra-frank-miller-tres-comics-137294236)<br>
+19:22 [La emocionante reacción de Penélope Cruz al conocer su nominación al Globo de Oro: "Estoy muy feliz y agradecida"](https://www.elperiodico.com/es/gente/20261208/emocionante-reaccion-penelope-cruz-conocer-137292287)<br>
+19:00 [Joel Joan (56 años), sobre sus hijas: "Ser padre no es quitar las piedras del camino a tus hijos"](https://www.elperiodico.com/es/gente/20261208/joel-joan-hijas-padre-familias-sobreprotector-dv-loc-137291285)<br>
+18:50 [Dictan prisión provisional para el histórico narcotraficante Sito Miñanco](https://www.elperiodico.com/es/sucesos/20261208/dictan-prision-provisional-historico-narcotraficante-137292975)<br>
+18:46 [El 32.º Manga Barcelona bate su récord histórico con 170.000 visitantes.](https://www.elperiodico.com/es/videos/ocio-y-cultura/32-o-manga-barcelona-bate/137292673.shtml)<br>
+18:34 [Una veintena de plátanos aparecen muertos en la Gran Via de Barcelona y el ayuntamiento los repondrá a principios de 2027](https://www.elperiodico.com/es/barcelona/20261208/barcelona-repondra-principios-ano-20-platanos-muertos-en-tramo-700-metros-gran-via-137275140)<br>
+18:21 [El Manga Barcelona bate un nuevo récord de asistencia con 170.000 visitantes, 3.000 más que el año pasado](https://www.elperiodico.com/es/ocio-y-cultura/20261208/manga-barcelona-nuevo-record-asistencia-137291032)<br>
+18:19 [El escándalo de Nvidia desplaza a Europa el tráfico ilegal de chips hacia China](https://www.elperiodico.com/es/internacional/20261208/europa-epicentro-red-contrabando-chips-ia-nvidia-china-restriccion-eeuu-huang-137292186)<br>
+18:13 [Escaso impacto en El Prat en el tercer día de huelga de los vigilantes](https://www.elperiodico.com/es/economia/20261208/escaso-impacto-prat-tercer-dia-137291356)<br>
+18:10 [Investigadores brasileños han documentado lo que aseguran que es el mayor bosque marino tropical del mundo](https://www.elperiodico.com/es/fotos/internacional/investigadores-brasilenos-han-documentado-aseguran-137291795)<br>
+18:00 [El lobo y el oso ya comparten hábitat en Catalunya: "Es un síntoma de buena salud del ecosistema"](https://www.elperiodico.com/es/sociedad/20261208/lobo-oso-comparte-habitat-pirineos-cataluna-137287215)<br>
+18:00 [El reto de De Cos: la mitad de la Eurozona supera el 60% de deuda que exige Bruselas](https://www.elperiodico.com/es/economia/20261208/reto-cos-trece-paises-eurozona-137286690)<br>
+18:00 [Europa quiere evitar que su ciencia cuántica acabe en manos ajenas, pero sus empresas no tienen dinero para crecer](https://www.elperiodico.com/es/economia/20261208/europa-quiere-evitar-ciencia-cuantica-137285890)<br>
+18:00 [Óscar Díez (Comisión Europea): “Si no hacemos nada en cuántica ahora, en diez años estaremos por detrás, como con la IA”](https://www.elperiodico.com/es/economia/20261208/oscar-diez-comision-europea-cuantica-137284983)<br>
+17:53 [Muere Frank Miller, el caballero oscuro del cómic que reinventó a Batman e hizo historia con 'Sin City' y '300'](https://www.elperiodico.com/es/ocio-y-cultura/20261208/muere-frank-miller-genio-comic-137291201)<br>
+17:40 [Tiempo en Catalunya mañana miércoles: la niebla, el viento y la inversión térmica marcarán la jornada](https://www.elperiodico.com/es/tiempo/20261208/tiempo-cataluna-hoy-miercoles-9-diciembre-niebla-frio-dv-loc-137289329)<br>
 17:08 [Separadas por miles de kilómetros, unidas por dos historias de éxito: así son las ciudades natales de Warren Buffett y Elon Musk](https://www.elperiodico.com/es/gente/20261208/warren-buffett-elon-musk-omahg-pretoria-raices-separadas-dv-137083205)<br>
 17:02 [Juanma Lorente, abogado laboralista, sobre los días de asuntos propios: "¿Sabes dónde está la respuesta a si los tienes o no? En tu convenio colectivo"](https://www.elperiodico.com/es/economia/20261208/juanma-lorente-abogado-laboralista-dias-asuntos-propios-dv-137288203)<br>
 17:00 [Una empresa familiar gallega levantará en España una de las primeras fábricas de acero renovable de Europa](https://www.elperiodico.com/es/economia/20261208/empresa-familiar-gallega-levantara-espana-137287882)<br>
