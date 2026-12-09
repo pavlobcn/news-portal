@@ -1,8 +1,9 @@
-# News for 2026-12-09 20:17
+# News for 2026-12-09 23:22
 
 Previous day: [2026-12-08](./data/2026-12-08.md)
 
 ## ua.korrespondent.net
+21:23 [Італія допоможе NASA побудувати житло для людей на Місяц](https://ua.korrespondent.net/tech/space/4935851-italiia-dopomozhe-NASA-pobuduvaty-zhytlo-dlia-luidei-na-misiats)<br>
 20:15 [Київ домовився про додаткові ракети та ППО](https://ua.korrespondent.net/ukraine/4935838-kyiv-domovyvsia-pro-dodatkovi-rakety-ta-ppo)<br>
 20:02 [У Таганрозі повідомили про наслідки масованої атаки](https://ua.korrespondent.net/world/russia/4935836-u-tahanrozi-povidomyly-pro-naslidky-masovanoi-ataky)<br>
 19:52 [Зеленський відреагував на удар по ТЦ у Чернігові](https://ua.korrespondent.net/ukraine/4935829-zelenskyi-vidreahuvav-na-udar-po-tts-u-chernihovi)<br>
@@ -55,6 +56,7 @@ Previous day: [2026-12-08](./data/2026-12-08.md)
 02:08 [РФ атакувала Запоріжжя, є поранені](https://ua.korrespondent.net/city/zaporozhye/4935549-rf-atakuvala-zaporizhzhia-ye-poraneni)<br>
 
 ## as.com
+23:01 [Bell-Haynes tumba al MoraBanc](https://as.com/baloncesto/acb/bell-haynes-tumba-al-morabanc-f202612-n/)<br>
 18:16 [Dwayne Bacon: “Giannakopoulos me ponía guardias para impedir que saliera de casa”](https://as.com/baloncesto/euroliga/dwayne-bacon-giannakopoulos-me-ponia-guardias-para-impedir-que-saliera-de-casa-f202612-n/)<br>
 17:48 [“No existe intención de mover el Mundial 2027”](https://as.com/baloncesto/mas_baloncesto/no-existe-intencion-de-mover-el-mundial-2027-f202612-n/)<br>
 16:31 [Euroliga: el lunes decisivo y el salto a un valor de más de 2.000 millones](https://as.com/baloncesto/euroliga/euroliga-el-lunes-decisivo-y-el-salto-a-un-valor-de-mas-de-2000-millones-f202612-n/)<br>
@@ -64,6 +66,9 @@ Previous day: [2026-12-08](./data/2026-12-08.md)
 06:36 [Surrealista: el Barça avisa a un canterano de que vaya al Palau con menos de una hora de antelación](https://as.com/baloncesto/surrealista-el-barca-avisa-a-un-canterano-de-que-vaya-al-palau-con-menos-de-una-hora-de-antelacion-f202612-n/)<br>
 
 ## www.elperiodico.com
+21:44 [Medicina bate récords: 42.573 universitarios optan a una de las 12.850 plazas de formación sanitaria](https://www.elperiodico.com/es/sociedad/20261209/universitarios-formacion-sanitaria-especializada-record-medicina-137332756)<br>
+21:30 [Jordi Mas y Sara López, de la funeraria de animales Cel Amic: "El duelo por una mascota es más intenso de lo que mucha gente piensa"](https://www.elperiodico.com/es/sociedad/20261209/jordi-sara-lopez-funeraria-animales-dv-137310235)<br>
+20:25 [Sito Miñanco como modelo de conducta](https://www.elperiodico.com/es/opinion/20261209/sito-minanco-modelo-conducta-articulo-miqui-otero-137330900)<br>
 20:09 [Warren Buffett, el valor del sentido común](https://www.elperiodico.com/es/opinion/20261209/warren-buffett-sentido-comun-obituario-oriol-amat-137330264)<br>
 20:01 [La Reserva Federal aguanta las presiones de Trump y vuelve a subir los tipos de interés](https://www.elperiodico.com/es/economia/20261209/reserva-federal-aguanta-presiones-trump-137330391)<br>
 20:00 ["Estoy cansada del sexo": la autora de '50 sombras de Grey' vuelve a librerías con un romance paranormal](https://www.elperiodico.com/es/gente/20261209/cansada-sexo-autora-50-sombras-137318360)<br>
