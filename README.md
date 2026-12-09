@@ -1,8 +1,11 @@
-# News for 2026-12-09 14:58
+# News for 2026-12-09 15:41
 
 Previous day: [2026-12-08](./data/2026-12-08.md)
 
 ## ua.korrespondent.net
+15:38 [Імпорт значно випередив експорт: що купує Україна](https://ua.korrespondent.net/business/4935737-import-znachno-vyperedyv-eksport-scho-kupuie-ukraina)<br>
+15:17 [Ім’я, приречене на забуття: вчені розкрили таємницю Колізею](https://ua.korrespondent.net/tech/science/4935469-imia-pryrechene-na-zabuttia-vcheni-rozkryly-taiemnytsui-kolizeui)<br>
+15:10 [Що українці найчастіше шукали в Google у 2026 році: рейтинг](https://ua.korrespondent.net/tech/technews/4935729-scho-ukraintsi-naichastishe-shukaly-v-Google-u-2026-rotsi-reitynh)<br>
 14:34 [Під Петербургом палає хімічне підприємство БалтХим](https://ua.korrespondent.net/world/russia/4935720-pid-peterburhom-palaie-khimichne-pidpryiemstvo-baltkhym)<br>
 14:24 [На Харківщині Лозова залишилася без опалення](https://ua.korrespondent.net/ukraine/4935717-na-kharkivschyni-lozova-zalyshylasia-bez-opalennia)<br>
 13:50 [У Путіна анонсували "операцію із захоплення Запоріжжя"](https://ua.korrespondent.net/world/russia/4935700-u-putina-anonsuvaly-operatsiui-iz-zakhoplennia-zaporizhzhia)<br>
@@ -32,11 +35,15 @@ Previous day: [2026-12-08](./data/2026-12-08.md)
 02:08 [РФ атакувала Запоріжжя, є поранені](https://ua.korrespondent.net/city/zaporozhye/4935549-rf-atakuvala-zaporizhzhia-ye-poraneni)<br>
 
 ## as.com
+15:22 [Ricky y el ‘dinero muerto’ en los Cavs](https://as.com/baloncesto/nba/ricky-y-el-dinero-muerto-en-los-cavs-f202612-n/)<br>
 12:30 [Lorenzo Brown, sobre Ataman: “No puedes hablar con alguien que no quiere escucharte”](https://as.com/baloncesto/lorenzo-brown-sobre-ataman-no-puedes-hablar-con-alguien-que-no-quiere-escucharte-f202612-n/)<br>
 09:03 [Shulga es la cuenta pendiente](https://as.com/baloncesto/acb/shulga-es-la-cuenta-pendiente-f202612-n/)<br>
 06:36 [Surrealista: el Barça avisa a un canterano de que vaya al Palau con menos de una hora de antelación](https://as.com/baloncesto/surrealista-el-barca-avisa-a-un-canterano-de-que-vaya-al-palau-con-menos-de-una-hora-de-antelacion-f202612-n/)<br>
 
 ## www.elperiodico.com
+15:23 [El Rey apela al "deber" de recordar las vidas truncadas por el terrorismo: "Es de justicia"](https://www.elperiodico.com/es/politica/20261209/rey-felipe-vi-premios-victimas-terrorismo-137319334)<br>
+15:07 [La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio](https://www.elperiodico.com/es/tendencias21/20261209/transicion-energetica-aumentar-riesgo-apagones-137318727)<br>
+15:05 [Rubén, pintor desde los 15 años: "Yo no metería en mi casa a un pintor de 400 euros, al final te cuesta el doble"](https://www.elperiodico.com/es/economia/20261209/ruben-pintor-15-anos-pintores-farola-400-euros-dv-137155979)<br>
 14:49 [Muere una mujer de 41 años en el incendio de una vivienda de Granada](https://www.elperiodico.com/es/sucesos/20261209/muere-mujer-41-anos-incendio-137317875)<br>
 14:15 [Eunice (111 años) revela el secreto de su longevidad: "Me acuesto y me levanto temprano, bebo mucha leche y solo comía lo que cultivaba en la tierra"](https://www.elperiodico.com/es/vida-y-estilo/20261209/mujer-vieja-mundo-brasil-eunice-111-anos-leche-dv-136048151)<br>
 14:12 [Hallan un cadáver en una planta de reciclaje de Murcia](https://www.elperiodico.com/es/sucesos/20261209/hallan-cadaver-planta-reciclaje-murcia-137315979)<br>
