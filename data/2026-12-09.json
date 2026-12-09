@@ -1,5 +1,230 @@
 [
   {
+    "title": "'Matar a un oso', la serie de los creadores de ‘Crematorio’ inspirada en un polémico caso real en la Vall d'Aran: \"Había un cierto rechazo a contar la historia\"",
+    "link": "https://www.elperiodico.com/es/tele/20261209/matar-oso-serie-movistar-137255836",
+    "pubDate": "2026-12-09 08:00:19",
+    "category": "",
+    "description": "<h2 class=\"item\">Eduard Fernández, Maria Rodríguez Soto, Miki Esparbé, Pol López, Nora Navas y Àlex Monner protagonizan el 'thriller' sobre la muerte del oso Cachou en el Pirineo</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20261130/series-estrenos-diciembre-2026-netflix-hbo-disney-movistar-apple-filmin-skyshowtime-prime-amazon-atresplayer-3cat-136796034\">Las 10 series que no te puedes perder este diciembre</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "No solo de 'panettone' vive la Navidad: propuestas para endulzar las sobremesas de estas fiestas",
+    "link": "https://www.elperiodico.com/es/gastronomia/20261209/mejores-dulces-navidad-137147299",
+    "pubDate": "2026-12-09 08:00:19",
+    "category": "",
+    "description": "<h2 class=\"item\">Aquí tienes múltiples propuestas: turrones artesanos, polvorones, bombones, tartas de queso, fruta, cafés, infusiones</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/20231126/recetas-navidad-tres-postres-navidenos-94990861\">Recetas de Navidad: 3 postres navideños para sorprender a tus invitados</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/20221219/mejores-postres-preparar-navidad-80163213\">Los mejores postres para preparar en Navidad</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Negociaciones del pacto PP-Vox, en directo | Última hora de Feijóo y Abascal para formar Gobierno",
+    "link": "https://www.elperiodico.com/es/politica/20261209/negociacion-gobierno-pp-vox-ultima-hora-136972340",
+    "pubDate": "2026-12-09 08:00:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261129/resultados-elecciones-generales-espana-noviembre-2026-municipios-provincias-136961803\" target=\"_blank\">Mapa de resultados de las elecciones, en directo: generales y por municipios, provincias y autonomías</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261130/senado-elecciones-generales-29n-como-queda-escanos-136980796\" target=\"_blank\">Cómo queda el Senado en las elecciones del 29N: así se reparten los escaños</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "En estos restaurantes gritarás ¡gol!: direcciones para comer dentro de los estadios de fútbol",
+    "link": "https://www.elperiodico.com/es/gastronomia/restaurantes/20261209/mejores-restaurantes-estadios-futbol-137282283",
+    "pubDate": "2026-12-09 07:59:14",
+    "category": "",
+    "description": "<h2 class=\"item\">Reservamos mesa en algunos de los campos españoles para descubrir qué se cuece a pie de césped</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20261130/mejores-restaurantes-cerca-camp-nou-barcelona-125673142\" target=\"_blank\">Los mejores restaurantes cerca del Camp Nou</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20250314/restaurante-gaudim-barcelona-favorito-lamine-yamal-camisetas-firmadas-mejores-jugadores-mundo-115207407\">El restaurante favorito de Lamine Yamal expone las camisetas firmadas de los mejores jugadores del mundo</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Dos turrones campeones de España: el mejor creativo y el mejor de yema tostada",
+    "link": "https://www.elperiodico.com/es/gastronomia/20261209/mejores-turrones-espana-2026-137158788",
+    "pubDate": "2026-12-09 07:57:05",
+    "category": "",
+    "description": "<h2 class=\"item\">Si tienes dudas a la hora de elegir turrón estas Navidades, con estos ejemplares ganarás seguro</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/20231215/turron-jijona-casero-posible-complicado-95781379\">Hacer turrón de Jijona casero es posible (y no es tan complicado)</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/recetas/20211221/receta-turron-facil-13011599\">Apunta esta receta de turrón casero sencillo y más saludable que los industriales</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Скандальне інтерв'ю може коштувати Світоліній участі в Ролан Гаррос",
+    "link": "https://ua.korrespondent.net/sport/tenis/4935579-skandalne-intervui-mozhe-koshtuvaty-svitolinii-uchasti-v-rolan-harros",
+    "pubDate": "2026-12-09 07:55:00",
+    "category": "Новини тенісу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676189.jpg\">Колишня зірка світового тенісу прокоментувала висловлювання українки та зазначила, що її шанси виступити на кортах у Парижі наразі оцінюються як дуже малі.",
+    "topic": "спорт",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Aquí podrás probar las mejores patatas fritas de Barcelona",
+    "link": "https://www.elperiodico.com/es/gastronomia/restaurantes/20261209/mejores-patatas-fritas-barcelona-123418472",
+    "pubDate": "2026-12-09 07:55:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Direcciones infalibles para volverse majareta con este bocado tan popular</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20221021/restaurantes-macarrones-barcelona-77545669\" >¡Macarrones! Los mejores restaurantes donde darse un festival</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20250704/mejores-restaurantes-de-barcelona-fideos-can-marlau-fonda-pirenaicas-al-kostat-119287677\" >En estos 3 sitios de Barcelona preparan unos fideos que convertirán tu fin de semana en una maravilla</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Tráfico y Rodalies en Barcelona y resto de Catalunya hoy 9 de diciembre, en directo | Incidencias, cortes y estado de las carreteras",
+    "link": "https://www.elperiodico.com/es/barcelona/20261209/trafico-rodalies-barcelona-cataluna-hoy-ultima-hora-directo-136600874",
+    "pubDate": "2026-12-09 07:53:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Consulta el estado de las carreteras, las incidencias en las rondas y los accesos a Barcelona y las afectaciones en Rodalies, metro, autobuses y FGC durante el día de hoy</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261129/transit-cobro-retirada-camiones-accidente-ap7-136886272\" >Trànsit empieza a cobrar por retirar los camiones accidentados en la AP-7: 43.000 euros en 54 días</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "РФ вдарила по Броварах: пошкоджені підприємства",
+    "link": "https://ua.korrespondent.net/ukraine/4935581-rf-vdaryla-po-brovarakh-poshkodzheni-pidpryiemstva",
+    "pubDate": "2026-12-09 07:52:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676208.jpg\">Пошкоджені кілька будівель, зокрема два виробничо-складські приміщення. Одне з них зазнало значних руйнувань.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Real Madrid se exhibe en Coruña y sigue intratable en la Liga Endesa",
+    "link": "https://www.elperiodico.com/es/deportes/20261209/real-madrid-exhibe-coruna-sigue-137293568",
+    "pubDate": "2026-12-09 07:34:50",
+    "category": "",
+    "description": "<h2>Los de Pedro Martínez superaron con facilidad y contundencia a un Leyma que tan solo aguantó el primer cuarto, incapaces de detener la inspiración ofensiva blanca</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Anthropic bloquea a Claude para evitar ataques contra el cifrado",
+    "link": "https://www.elperiodico.com/es/tecnologia/20261209/anthropic-bloquea-claude-evitar-ataques-137298423",
+    "pubDate": "2026-12-09 07:34:44",
+    "category": "",
+    "description": "<h2>La nueva Política de Uso prohibirá el uso de Claude para desarrollar métodos novedosos o mejorados para romper la criptografía de uso generalizado, o para resolver los problemas matemáticos en los que se basa su seguridad</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Росія атакувала балістикою та дронами: є влучання на 24 локаціях",
+    "link": "https://ua.korrespondent.net/ukraine/4935576-rosiia-atakuvala-balistykoui-ta-dronamy-ye-vluchannia-na-24-lokatsiiakh",
+    "pubDate": "2026-12-09 07:30:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676169.jpg\">Сили протиповітряної оборони знешкодили 50 безпілотників, якими російські загарбники атакували Україну.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Día de la Constitución, en directo | Última hora de Pedro Sánchez y Feijóo en los actos institucionales",
+    "link": "https://www.elperiodico.com/es/politica/20261209/sanchez-elecciones-generales-29-noviembre-directo-136960134",
+    "pubDate": "2026-12-09 07:30:00",
+    "category": "",
+    "description": "<h2 class=\"item\">El PP pide al Gobierno en funciones que no realice indultos e informe previamente de los temas del Consejo de Ministros</h2><h2 class=\"item\">El Gobierno en funciones reivindica sus competencias y no permitirá que el Partido Popular las recorte</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Ексгравець Ліверпуля і багаторічний лідер Спортінга завершив кар'єру",
+    "link": "https://ua.korrespondent.net/sport/football/4935573-ekshravets-liverpulia-i-bahatorichnyi-lider-sportinha-zavershyv-karieru",
+    "pubDate": "2026-12-09 07:27:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676167.jpg\">Себастьян Коатес оголосив про завершення кар'єри - досвідчений уругваєць офіційно вішає бутси на цвях.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "En marcha un dispositivo en Catalunya para detener a los implicados en un secuestro en la AP7 el 19 de septiembre",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/dispositivo-secuestro-policia-ap7-catalunya-septiembre-detenidos-137300185",
+    "pubDate": "2026-12-09 07:16:04",
+    "category": "",
+    "description": "<h2>Los Mossos y la Policía Nacional llevan a cabo entradas y registros en varios puntos de Catalunya</h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20260921/narcosecuestradores-autopista-ap7-desacomplejados-sin-miedo-riesgo-conductores-134532164\">Narcosecuestradores de la AP7: desacomplejados y sin miedo a poner en riesgo al resto de conductores</a></h2><h2><a href=\"https://www.elperiodico.com/es/sucesos/20260920/ap7-secuestro-barcelona-mossos-buscan-cinco-hombres-134499732\">Los Mossos buscan a cinco hombres vestidos de policías por llevarse a un individuo de un coche en la AP-7 en el Vallès</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "РФ анонсувала новий раунд переговорів із Україною",
+    "link": "https://ua.korrespondent.net/world/russia/4935574-rf-anonsuvala-novyi-raund-perehovoriv-iz-ukrainoui",
+    "pubDate": "2026-12-09 07:14:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676168.jpg\">Москва розраховує продовжити тристоронній переговорний формат до кінця цього року або на початку наступного.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Зірковому футболісту змінили умови відбування 9-річного терміну",
+    "link": "https://ua.korrespondent.net/sport/football/4935486-zirkovomu-futbolistu-zminyly-umovy-vidbuvannia-9-richnoho-terminu",
+    "pubDate": "2026-12-09 07:10:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4675471.jpg\">За новими умовами, ексзірка світового футболу має право залишати територію місця позбавлення волі.",
+    "topic": "спорт",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "'El foraster': un programa necesario",
+    "link": "https://www.elperiodico.com/es/tele/20261209/foraster-programa-necesario-137289117",
+    "pubDate": "2026-12-09 07:00:43",
+    "category": "",
+    "description": "",
+    "topic": "телебачення",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Àlex, cerrajero, sobre la seguridad de las llaves: \"Con este nivel el ladrón se lo pensará tres veces\"",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261209/alex-cerrajero-seguridad-llaves-nivel-puerta-dv-137263575",
+    "pubDate": "2026-12-09 07:00:39",
+    "category": "",
+    "description": "<h2 class=\"item\">Los niveles superiores de protección integran soluciones como los escudos magnéticos y los cilindros, diseñados para dificultar los intentos de manipulación de la cerradura</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20261013/cerrajero-puertas-cerraduras-radiografias-ocupacion-alex-dv-et-134924469\">Àlex, cerrajero, revela los secretos de las puertas y cerraduras: \"¿Cerrar solo de golpe es suficiente? Eso es un mito\"</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 60
+  },
+  {
+    "title": "Росія атакувала Чернівці: відомо про наслідки",
+    "link": "https://ua.korrespondent.net/ukraine/4935571-rosiia-atakuvala-chernivtsi-vidomo-pro-naslidky",
+    "pubDate": "2026-12-09 06:54:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676148.png\">Виникли пожежі на території торговельного центру та кількох підприємств у Чернівцях та селі Магала.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Забарний та ПСЖ не впоралися з Астон Віллою",
+    "link": "https://ua.korrespondent.net/sport/football/4935569-zabarnyi-ta-pszh-ne-vporalysia-z-aston-villoui",
+    "pubDate": "2026-12-09 06:51:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676129.jpg\">Бірмінгемський клуб нав'язав парижанам напружену боротьбу та змусив гостей попітніти, не дозволивши їм здобути перемогу.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Українців попередили про нову шахрайську схему",
+    "link": "https://ua.korrespondent.net/ukraine/4935566-ukraintsiv-poperedyly-pro-novu-shakhraisku-skhemu",
+    "pubDate": "2026-12-09 06:40:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676128.jpg\">Шахраї виманюють банківські дані під виглядом державних виплат, компенсації та допомоги від міжнародних організацій.",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Surrealista: el Barça avisa a un canterano de que vaya al Palau con menos de una hora de antelación",
+    "link": "https://as.com/baloncesto/surrealista-el-barca-avisa-a-un-canterano-de-que-vaya-al-palau-con-menos-de-una-hora-de-antelacion-f202612-n/",
+    "pubDate": "2026-12-09 06:36:59",
+    "category": "Baloncesto",
+    "description": "La baja de Balcerowski junto antes del partido ante el Lleida obligó a Sekulic a recurrir a Koné, que no se esperaba la convocatoria. El entrenador contó la situación en rueda de prensa.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Зупинка серця під час матчу забрала життя 26-річного гравця",
+    "link": "https://ua.korrespondent.net/sport/football/4935493-zupynka-sertsia-pid-chas-matchu-zabrala-zhyttia-26-richnoho-hravtsia",
+    "pubDate": "2026-12-09 06:36:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4675498.jpg\">Трагедія сталася під час футбольного матчу - спортсмен знепритомнів безпосередньо на полі.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Генштаб назвав втрати Росії станом на 9 грудня",
+    "link": "https://ua.korrespondent.net/ukraine/4935564-henshtab-nazvav-vtraty-rosii-stanom-na-9-hrudnia",
+    "pubDate": "2026-12-09 06:22:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676108.jpg\">Минулої доби ЗСУ ліквідували 1728 окупантів. Знищено два танки, 10 бронемашин, 22 артсистеми, дві РСЗО, один засіб ППО, п'ять НРК і 515 дронів.",
+    "topic": "підсумки",
+    "topic_match_probability": 90
+  },
+  {
     "title": "Pernat, mentor de Rossi: \"Si ‘Vale’ se encontrase hoy a Márquez en un bar, le soltaría un puñetazo\"",
     "link": "https://www.elperiodico.com/es/deportes/20261209/pernat-mentor-rossi-vale-encontrase-137298259",
     "pubDate": "2026-12-09 06:16:30",
@@ -248,6 +473,15 @@
     "pubDate": "2026-12-09 05:34:00",
     "category": "",
     "description": "<h2><a href=\"https://www.elperiodico.com/es/internacional/20260410/guerra-ucrania-rusia-ultima-hora-zelenski-trump-putin-directo-126605559\" >DIRECTO | Guerra Ucrania - Rusia, en directo: última hora</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Mollet del Vallès renueva barrios y prepara una ciudad más habitable",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/mollet-valles-renueva-barrios-prepara-bc-137182876",
+    "pubDate": "2026-12-09 05:30:34",
+    "category": "",
+    "description": "<h2>La mejora de las calles, el transporte y los espacios verdes se une a la vivienda protegida y la participación juvenil para construir una ciudad más cómoda y con oportunidades</h2>",
     "topic": "",
     "topic_match_probability": 0
   },
