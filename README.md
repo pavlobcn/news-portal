@@ -1,8 +1,28 @@
-# News for 2026-12-09 08:06
+# News for 2026-12-09 14:58
 
 Previous day: [2026-12-08](./data/2026-12-08.md)
 
 ## ua.korrespondent.net
+14:34 [Під Петербургом палає хімічне підприємство БалтХим](https://ua.korrespondent.net/world/russia/4935720-pid-peterburhom-palaie-khimichne-pidpryiemstvo-baltkhym)<br>
+14:24 [На Харківщині Лозова залишилася без опалення](https://ua.korrespondent.net/ukraine/4935717-na-kharkivschyni-lozova-zalyshylasia-bez-opalennia)<br>
+13:50 [У Путіна анонсували "операцію із захоплення Запоріжжя"](https://ua.korrespondent.net/world/russia/4935700-u-putina-anonsuvaly-operatsiui-iz-zakhoplennia-zaporizhzhia)<br>
+13:22 [Стало відомо, скільки українців захворіло на грип і ГРВІ за тиждень](https://ua.korrespondent.net/ukraine/4935689-stalo-vidomo-skilky-ukraintsiv-zakhvorilo-na-hryp-i-hrvi-za-tyzhden)<br>
+12:51 [Таганрог під ударом, влада заявила про "трагедію"](https://ua.korrespondent.net/ukraine/4935702-tahanroh-pid-udarom-vlada-zaiavyla-pro-trahediui)<br>
+12:42 [СБУ заявила про ураження нафтобази Роснефті](https://ua.korrespondent.net/ukraine/4935678-sbu-zaiavyla-pro-urazhennia-naftobazy-rosnefti)<br>
+12:39 [Операція Кит: ЗСУ відкрили новий напрямок фронту](https://ua.korrespondent.net/ukraine/4935676-operatsiia-kyt-zsu-vidkryly-novyi-napriamok-frontu)<br>
+12:16 [Житель Одещини отримав вирок за розстріл цуценят](https://ua.korrespondent.net/ukraine/4935670-zhytel-odeschyny-otrymav-vyrok-za-rozstril-tsutseniat)<br>
+12:10 [Запоріжсталь зазнала шостого балістичного удару](https://ua.korrespondent.net/business/companies/4935666-zaporizhstal-zaznala-shostoho-balistychnoho-udaru)<br>
+11:50 [Два дрони залетіли у повітряний простір Молдови](https://ua.korrespondent.net/world/4935661-dva-drony-zaletily-u-povitrianyi-prostir-moldovy)<br>
+11:45 [Як рутина бізнесу перетворюється на найкращі AI-рішення для бізнесу — досвід Wise IT](https://ua.korrespondent.net/business/4934981-yak-rutyna-biznesu-peretvoruiietsia-na-naikraschi-AI-rishennia-dlia-biznesu-dosvid-Wise-IT)<br>
+11:40 [Долар і євро додали в ціні на готівковому ринку](https://ua.korrespondent.net/business/financial/4935656-dolar-i-yevro-dodaly-v-tsini-na-hotivkovomu-rynku)<br>
+11:15 [Удар по Шостці: пошкоджено багатоповерхівки, частина міста без опалення](https://ua.korrespondent.net/ukraine/4935641-udar-po-shosttsi-poshkodzheno-bahatopoverkhivky-chastyna-mista-bez-opalennia)<br>
+10:37 [У DeepState заявили про паритет по лінії фронту](https://ua.korrespondent.net/ukraine/4935635-u-DeepState-zaiavyly-pro-parytet-po-linii-frontu)<br>
+10:24 [У Варшаві помер українець, який вчинив самопідпал у центрі міста](https://ua.korrespondent.net/world/4935621-u-varshavi-pomer-ukrainets-yakyi-vchynyv-samopidpal-u-tsentri-mista)<br>
+10:06 [Хусити влучили у відомий 99-поверховий хмарочос в Ер-Ріяді](https://ua.korrespondent.net/world/4935615-khusyty-vluchyly-u-vidomyi-99-poverkhovyi-khmarochos-v-er-riiadi)<br>
+09:52 [У семи областях нові знеструмлення - Укренерго](https://ua.korrespondent.net/ukraine/4935611-u-semy-oblastiakh-novi-znestrumlennia-ukrenerho)<br>
+09:43 [На Кіровоградщині пошкоджені два ліцеї та будинки](https://ua.korrespondent.net/ukraine/4935606-na-kirovohradschyni-poshkodzheni-dva-litsei-ta-budynky)<br>
+09:30 [Умєров заявив про публікацію нових фейків від його імені](https://ua.korrespondent.net/ukraine/4935600-umierov-zaiavyv-pro-publikatsiui-novykh-feikiv-vid-yoho-imeni)<br>
+08:33 [У трьох областях ввели аварійні відключення світла](https://ua.korrespondent.net/ukraine/4935588-u-trokh-oblastiakh-vvely-avariini-vidkluichennia-svitla)<br>
 07:52 [РФ вдарила по Броварах: пошкоджені підприємства](https://ua.korrespondent.net/ukraine/4935581-rf-vdaryla-po-brovarakh-poshkodzheni-pidpryiemstva)<br>
 07:30 [Росія атакувала балістикою та дронами: є влучання на 24 локаціях](https://ua.korrespondent.net/ukraine/4935576-rosiia-atakuvala-balistykoui-ta-dronamy-ye-vluchannia-na-24-lokatsiiakh)<br>
 06:54 [Росія атакувала Чернівці: відомо про наслідки](https://ua.korrespondent.net/ukraine/4935571-rosiia-atakuvala-chernivtsi-vidomo-pro-naslidky)<br>
@@ -12,9 +32,32 @@ Previous day: [2026-12-08](./data/2026-12-08.md)
 02:08 [РФ атакувала Запоріжжя, є поранені](https://ua.korrespondent.net/city/zaporozhye/4935549-rf-atakuvala-zaporizhzhia-ye-poraneni)<br>
 
 ## as.com
+12:30 [Lorenzo Brown, sobre Ataman: “No puedes hablar con alguien que no quiere escucharte”](https://as.com/baloncesto/lorenzo-brown-sobre-ataman-no-puedes-hablar-con-alguien-que-no-quiere-escucharte-f202612-n/)<br>
+09:03 [Shulga es la cuenta pendiente](https://as.com/baloncesto/acb/shulga-es-la-cuenta-pendiente-f202612-n/)<br>
 06:36 [Surrealista: el Barça avisa a un canterano de que vaya al Palau con menos de una hora de antelación](https://as.com/baloncesto/surrealista-el-barca-avisa-a-un-canterano-de-que-vaya-al-palau-con-menos-de-una-hora-de-antelacion-f202612-n/)<br>
 
 ## www.elperiodico.com
+14:49 [Muere una mujer de 41 años en el incendio de una vivienda de Granada](https://www.elperiodico.com/es/sucesos/20261209/muere-mujer-41-anos-incendio-137317875)<br>
+14:15 [Eunice (111 años) revela el secreto de su longevidad: "Me acuesto y me levanto temprano, bebo mucha leche y solo comía lo que cultivaba en la tierra"](https://www.elperiodico.com/es/vida-y-estilo/20261209/mujer-vieja-mundo-brasil-eunice-111-anos-leche-dv-136048151)<br>
+14:12 [Hallan un cadáver en una planta de reciclaje de Murcia](https://www.elperiodico.com/es/sucesos/20261209/hallan-cadaver-planta-reciclaje-murcia-137315979)<br>
+14:10 [Rubén, carpintero desde los 16 años: "Mi abuelo me decía siempre que para cada arquitecto se necesitan 60 obreros, sin ellos no se hace absolutamente nada"](https://www.elperiodico.com/es/economia/20261209/ruben-carpintero-16-anos-abuelo-arquitecto-necesita-60-obreros-dv-137088488)<br>
+13:56 [Toni Soler, bombero de Manresa: "Participar en campeonatos de excarcelación sirve para salvar vidas"](https://www.elperiodico.com/es/sociedad/20261209/toni-soler-bombero-manresa-participar-campeonatos-excarcelacion-salvar-vidas-dv-137313704)<br>
+13:50 [Reus inaugura la nueva plaza pública de la Riera y el aparcamiento subterráneo con 340 plazas](https://www.elperiodico.com/es/tarragona/20261209/reus-inaugura-nueva-plaza-publica-aparcamiento-riera-137313162)<br>
+13:37 ['Vengadores: Doomsday' supera las 240.000 entradas vendidas en España antes de su estreno](https://www.elperiodico.com/es/ocio-y-cultura/20261209/vengadores-doomsday-supera-240-000-137311520)<br>
+13:33 [Ricky Rubio y la nueva era del Joventut: "No seremos un Zalgiris B"](https://www.elperiodico.com/es/deportes/20261209/ricky-rubio-nueva-joventut-seremos-137310511)<br>
+13:30 [Agrupación Señor Serrano retrata la crisis de la clase media con ‘L’allau’](https://www.elperiodico.com/es/ocio-y-cultura/20261209/agrupacion-senor-serrano-retrara-crisis-137288846)<br>
+13:19 [El Súperniño deja grandes inundaciones y calor extremo en Latinoamérica y amenaza con ensañarse aún más en los próximos meses](https://www.elperiodico.com/es/internacional/20261209/supernino-deja-grandes-inundaciones-calor-amenaza-proximas-semanas-137313118)<br>
+13:18 [La T-mobilitat renueva su aplicación para integrar la cartera virtual y simplificar el uso de los títulos de transporte](https://www.elperiodico.com/es/barcelona/20261209/t-mobilitat-renueva-aplicacion-integrar-cartera-virtual-simplificar-uso-titulos-transporte-137311803)<br>
+13:09 [Aparecen tramos de la antigua Carretera de Tarragona en las obras de la ‘superilla’ de Sant Antoni](https://www.elperiodico.com/es/barcelona/20261209/aparecen-tramos-antigua-carretera-tarragona-obras-reforma-superilla-sant-antoni-barcelona-137273511)<br>
+12:48 [Alemania, primer país europeo en financiar el lecanemab, el fármaco que frena el alzhéimer: "Es un precedente muy importante para España"](https://www.elperiodico.com/es/sanidad/20261209/alemania-primer-pais-europeo-sanidad-publica-financia-lecanemab-farmaco-alzheimer-137308124)<br>
+12:31 [La escritora brasileña Ana Paula Maia gana el premio Pepe Carvalho](https://www.elperiodico.com/es/ocio-y-cultura/20261209/ana-paula-maia-premio-carvalho-bcnegra-137308107)<br>
+12:01 [Jubilarse seis meses antes puede dejar una diferencia de solo cinco euros al mes en 2027](https://www.elperiodico.com/es/economia/20261209/jubilarse-seis-meses-antes-diferencia-cinco-euros-mes-2027-dv-137308113)<br>
+11:46 [Spotify recortará unos 400 empleos, el 5% de su plantilla: "Nuestra industria está experimentando su mayor transformación desde la piratería"](https://www.elperiodico.com/es/ocio-y-cultura/20261209/spotify-recortara-400-empleos-plantilla-137307046)<br>
+11:22 [«La carretera tiene que dejar de ser un elemento pasivo»](https://www.elperiodico.com/es/sociedad/20261209/carretera-elemento-pasivo-bc-137306838)<br>
+11:18 [Después del ictus: el reto de evitar que vuelva a ocurrir](https://www.elperiodico.com/es/sociedad/20261209/despues-ictus-reto-evitar-vuelva-bc-137306435)<br>
+11:12 [FCCenviro: liderar la transformación ambiental con visión global](https://www.elperiodico.com/es/sociedad/20261209/fccenviro-liderar-transformacion-ambiental-vision-bc-137306084)<br>
+11:12 [El Banco de España, sobre las compras de Navidad: “Si pagas con tarjeta, intenta hacerlo a débito”](https://www.elperiodico.com/es/economia/20261209/banco-espana-compras-navidad-pagar-tarjeta-debito-dv-137305689)<br>
+08:36 [‘Conexión a Tierra’ te cuenta qué se exige a una planta solar para proteger la naturaleza](https://www.elperiodico.com/es/sociedad/20261209/conexion-tierra-cuenta-exige-planta-bc-137300819)<br>
 07:34 [El Real Madrid se exhibe en Coruña y sigue intratable en la Liga Endesa](https://www.elperiodico.com/es/deportes/20261209/real-madrid-exhibe-coruna-sigue-137293568)<br>
 07:34 [Anthropic bloquea a Claude para evitar ataques contra el cifrado](https://www.elperiodico.com/es/tecnologia/20261209/anthropic-bloquea-claude-evitar-ataques-137298423)<br>
 07:16 [En marcha un dispositivo en Catalunya para detener a los implicados en un secuestro en la AP7 el 19 de septiembre](https://www.elperiodico.com/es/sociedad/20261209/dispositivo-secuestro-policia-ap7-catalunya-septiembre-detenidos-137300185)<br>
