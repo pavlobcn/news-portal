@@ -1,5 +1,779 @@
 [
   {
+    "title": "Київ домовився про додаткові ракети та ППО",
+    "link": "https://ua.korrespondent.net/ukraine/4935838-kyiv-domovyvsia-pro-dodatkovi-rakety-ta-ppo",
+    "pubDate": "2026-12-09 20:15:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677061.jpg\">Україна домовилася з міжнародними партнерами про додаткові ракети та посилення протиповітряної оборони.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Warren Buffett, el valor del sentido común",
+    "link": "https://www.elperiodico.com/es/opinion/20261209/warren-buffett-sentido-comun-obituario-oriol-amat-137330264",
+    "pubDate": "2026-12-09 20:09:23",
+    "category": "",
+    "description": "<h2>El inversor no compraba acciones, compraba negocios. Antes de invertir quería entender qué vendía la empresa, cómo ganaba dinero y por qué los clientes la preferían frente a la competencia</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261202/muere-warren-buffett-oraculo-omaha-perfil-biografia-137079895\">Muere el legendario inversor Warren Buffett, el \"oráculo\" de las finanzas que erigió uno de los mayores negocios del mundo</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Barcelona pasará de 41 a 43 concejales tras las municipales de 2027 al superar la barrera de los 1,7 millones de habitantes",
+    "link": "https://www.elperiodico.com/es/barcelona/20261209/barcelona-elecciones-municipales-concejales-aumento-poblacion-137327520",
+    "pubDate": "2026-12-09 20:04:32",
+    "category": "",
+    "description": "<h2 class=\"item\">El Gobierno ha aprobado el padrón municipal actualizado a 1 de enero de 2026, que ratifica que la capital catalana ha rebasado el umbral de los 1,7 millones de habitantes, lo que le permite recuperar dos representantes con los que no cuenta desde que los perdiera en 1995</h2><h2 class=\"item\">MULTIMEDIA | <a href=\"https://www.elperiodico.com/es/barcelona/candidatos-alcalde-elecciones-municipales-2027-130470671-rm/index.html\">¿Quién se presentará a las elecciones municipales de 2027?</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los premiados con la Medalla d'Honor del Parlament reivindican la memoria histórica, la solidaridad y el asociacionismo",
+    "link": "https://www.elperiodico.com/es/politica/20261209/premiados-medalla-dhonor-parlament-137329945",
+    "pubDate": "2026-12-09 20:03:23",
+    "category": "",
+    "description": "<h2>Los premiados son la ilustradora Pilarin Bayés, al cineasta Pere Portabella, al Centre Excursionista de Catalunya, a la Associació Catalana de Persones Ex-preses Polítiques del Franquisme i a l'Associació Pro-Memòria als Immolats per la Llibertat a Catalunya</h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "У Таганрозі повідомили про наслідки масованої атаки",
+    "link": "https://ua.korrespondent.net/world/russia/4935836-u-tahanrozi-povidomyly-pro-naslidky-masovanoi-ataky",
+    "pubDate": "2026-12-09 20:02:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677060.jpg\">Таганрог зазнав комбінованої ракетно-дронової атаки. Російська влада визнала пошкодження промислових об’єктів, а місцевий губернатор заявив про вісьмох загиблих.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La Reserva Federal aguanta las presiones de Trump y vuelve a subir los tipos de interés",
+    "link": "https://www.elperiodico.com/es/economia/20261209/reserva-federal-aguanta-presiones-trump-137330391",
+    "pubDate": "2026-12-09 20:01:09",
+    "category": "",
+    "description": "<h2>El banco central ha encarecido el coste del dinero en un cuarto de punto porcentual, hasta situarlo en un rango de entre el 4 y el 4,25%</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Збірна України з хокею U-20 достроково стала учасником плейофу ЧС-2026",
+    "link": "https://ua.korrespondent.net/sport/hokey/4935834-zbirna-ukrainy-z-khokeui-U-20-dostrokovo-stala-uchasnykom-pleiofu-chs-2026",
+    "pubDate": "2026-12-09 20:01:00",
+    "category": "Новини хокею",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676970.jpg\">Національна збірна України U-20 гарантовано посідає друге місце в групі та зможе взяти участь у плейофі змагань.",
+    "topic": "спорт",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "De las discotecas fijas a las fiestas itinerantes: las promotoras redefinen el ocio nocturno de los jóvenes en Barcelona",
+    "link": "https://www.elperiodico.com/es/barcelona/20261209/discotecas-fijas-fiestas-itinerantes-promotoras-redefinen-ocio-nocturno-jovenes-barcelona-137281460",
+    "pubDate": "2026-12-09 20:00:46",
+    "category": "",
+    "description": "<h2>Compañías como Sudor Sudor y SHARK han encontrado en este cambio de paradigma una oportunidad para hacerse un hueco en la noche barcelonesa</h2><h2>CONTEXTO | <a href=\"https://www.elperiodico.com/es/barcelona/20250506/barcelona-extendera-opciones-ocio-nocturno-todos-distritos-117090515\" target=\"_blank\">Barcelona diversificará y extenderá las opciones de ocio nocturno a todos los distritos</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Un experimento a ciegas demuestra que los espectadores no diferencian entre fútbol femenino y masculino mirando solo los datos de juego",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/experimento-ciegas-demuestra-espectadores-diferencian-137267947",
+    "pubDate": "2026-12-09 20:00:46",
+    "category": "",
+    "description": "<h2 class=\"item\">El trabajo, liderado por un científico catalán, indica que ni siquiera los más expertos son capaces de distinguir con claridad entre partidos masculinos y femeninos cuando se oculta el género de los jugadores y solo se muestran sus movimientos sobre el terreno de juego</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ciencia/20180609/matematicas-que-ayudan-a-predecir-el-resultado-de-un-partido-de-futbol-6864533\">Divulgación científica: Las matemáticas que ayudan a predecir el resultado de un partido de fútbol</a></h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "\"Estoy cansada del sexo\": la autora de '50 sombras de Grey' vuelve a librerías con un romance paranormal",
+    "link": "https://www.elperiodico.com/es/gente/20261209/cansada-sexo-autora-50-sombras-137318360",
+    "pubDate": "2026-12-09 20:00:46",
+    "category": "",
+    "description": "<h2>Su nuevo libro es \"una novela romántica gótica\" entre una joven que ha perdido a su familia y un fantasma</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Qué hacer esta Navidad en los museos de Barcelona: talleres familiares, conciertos, un roscón gigante y experiencias para todas las edades",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261209/navidad-museos-barcelona-talleres-familiares-137315017",
+    "pubDate": "2026-12-09 20:00:45",
+    "category": "",
+    "description": "<h2 class=\"item\">El Museo de Historia de Barcelona ofrecerá casales infantiles, conciertos y una visita especial para conocer cómo se celebraba la Navidad en la ciudad en el año 1700</h2><h2 class=\"item\"> En el CosmoCaixa, los niños podrán convertirse en investigadores marinos con el taller 'Detectives del mar: los superpoderes de los tiburones'</h2><h2 class=\"item\">El Reial Monestir de Santa Maria de Pedralbes organizará un taller de elaboración de jabón en su huerto medieval, un concierto navideño y una visita a su belén</h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La fotógrafa Cristina García Rodero recibirá este viernes el Premio 'Joan Guerrero' en la Biblioteca Singuerlín de Santa Coloma de Gramenet",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261209/fotografa-cristina-garcia-rodero-recibira-137316751",
+    "pubDate": "2026-12-09 20:00:45",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cancelado el homenaje a Marc Márquez en Montmeló tras desbordar todas las previsiones de asistencia",
+    "link": "https://www.elperiodico.com/es/deportes/20261209/cancelado-homenaje-marc-marquez-montmelo-137330296",
+    "pubDate": "2026-12-09 20:00:32",
+    "category": "",
+    "description": "<h2>La celebración de los diez títulos mundiales y la despedida del piloto de MotoGP se trasladan al Gran Premi de Catalunya de 2027 por \"motivos de seguridad\"</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Зеленський відреагував на удар по ТЦ у Чернігові",
+    "link": "https://ua.korrespondent.net/ukraine/4935829-zelenskyi-vidreahuvav-na-udar-po-tts-u-chernihovi",
+    "pubDate": "2026-12-09 19:52:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677034.jpg\">У Чернігові після російського удару по торговому центру рятувальники шукають людину під завалами. Серед 20 поранених - четверо дітей, одна з них, чотирирічна, перебуває у важкому стані.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El PP de Catalunya promete mejorar la financiación y Rodalies con Feijóo como presidente del Gobierno",
+    "link": "https://www.elperiodico.com/es/politica/20261209/pp-cataluna-gobierno-feijoo-financiacion-rodalies-albiol-137323616",
+    "pubDate": "2026-12-09 19:46:12",
+    "category": "",
+    "description": "<h2>Alejandro Fernández tiende la mano a Illa para poner al día la agenda catalana, mientras Albiol reclama a las filas trabajar para retener el voto prestado en las elecciones generales</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261208/compromisos-albiol-catalunya-presionar-feijoo-tio-mas-pesado-elecciones-29n-137033442\">Los compromisos de Albiol con Catalunya que pondrán a prueba su influencia sobre Feijóo</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261206/feijoo-pp-gobierno-cataluna-planes-salvador-illa-137109287\">Los planes de Feijóo para marcar su agenda en la Catalunya de Illa</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261206/albiol-pp-entrevista-gobierno-feijoo-137171507\">Albiol: \"Del millón de viviendas que se tienen que construir, unas 150.000 tendrían que ser en Catalunya\"</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Barça cede a Dani Alves una sala del Camp Nou para una rueda de prensa tras su absolución",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/dani-alves-rueda-prensa-camp-nou-137329624",
+    "pubDate": "2026-12-09 19:42:51",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261209/tribunal-supremo-sentencia-tsjc-absolucion-dani-alves-violacion-joven-discoteca-sutton-barcelona-137268567\">El Supremo confirma la absolución de Dani Alves de un delito de agresión sexual por \"falta de pruebas suficientes\"</a></h2>",
+    "topic": "спорт",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Santi Almarcha, el catalán detenido por el ICE en EEUU: \"Me llevaron esposado de pies y manos hasta la puerta del avión\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/santi-almarcha-catalan-detenido-ice-inmigracion-ice-estados-unidos-137327513",
+    "pubDate": "2026-12-09 19:42:28",
+    "category": "",
+    "description": "<h2 class=\"item\">El joven, ya en casa tras 22 días retenido, atiende a EL PERIÓDICO en su domicilio de Vilassar de Mar</h2><h2 class=\"item\">\"Hay un indio que lleva encerrado unos 27 meses; otro lleva 15 y psicológicamente está muy mal\"</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261126/santi-almarcha-estudiante-futbolista-goleador-catalan-retenido-estados-unidos-visado-residencia-136850691\">Santi Almarcha, el talentoso goleador retenido en un centro de migrantes de EEUU</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "\"Переповнені лікарні\". Удар по заводу в Таганрозі",
+    "link": "https://ua.korrespondent.net/world/russia/4935827-perepovneni-likarni-udar-po-zavodu-v-tahanrozi",
+    "pubDate": "2026-12-09 19:42:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677033.jpg\">Україна атакувала завод з виробництва дронів Атлант Аеро та авіаційний комплекс імені Берієва.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sanidad lanza una alerta ante el incremento de las intoxicaciones por 'polvo de mono'",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/sanidad-alerta-incremento-intoxicaciones-polvo-de-mono-137329470",
+    "pubDate": "2026-12-09 19:39:10",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sanidad/20261209/espana-bate-record-consumo-hipnosedantes-analgesicos-opioides-137307174\">España bate récord de consumo de hipnosedantes y analgésicos opioides</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20231013/polvo-mono-droga-fabrica-pueblo-espana-117959173\">Polvo de mono, la droga que se fabrica en un pueblo español de 300 habitantes y ha envenenado a medio mundo</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Шкільний автобус із 19 дітьми злетів у кювет у Німеччині",
+    "link": "https://ua.korrespondent.net/world/4935826-shkilnyi-avtobus-iz-19-ditmy-zletiv-u-kuivet-u-nimechchyni",
+    "pubDate": "2026-12-09 19:36:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677012.jpg\">У Нижній Баварії шкільний автобус із дітьми з’їхав із дороги та перекинувся в кювет. За попередніми даними, деякі пасажири отримали серйозні травми.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Muere un hombre mientras trabajaba en una fábrica de embalaje en Casserres (Berguedà)",
+    "link": "https://www.elperiodico.com/es/economia/20261209/muere-hombre-trabajaba-fabrica-embalaje-bergueda-137329596",
+    "pubDate": "2026-12-09 19:34:51",
+    "category": "",
+    "description": "<h2>La víctima es un vecino de Gironella de 63 años que ha quedado atrapado en una máquina mientras realizaba una reposición</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Puigdemont recurrirá la decisión del Govern que rechaza pagar su conferencia como expresident en Barcelona",
+    "link": "https://www.elperiodico.com/es/politica/20261209/puigdemont-conferencia-dinero-publico-oficina-expresident-137328450",
+    "pubDate": "2026-12-09 19:34:41",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261209/carles-puigdemont-colaboradores-extranjero-belgica-waterloo-137086103\">¿Quién es quién en el círculo de Puigdemont en el extranjero?</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/puigdemont-periplo-judicial-fin-regreso-catalunya-rm/\">Puigdemont, el periplo judicial llega a su fin</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Philippe Clement, entrenador del Norwich de 52 años, diagnosticado de cáncer de páncreas",
+    "link": "https://www.elperiodico.com/es/deportes/20261209/philippe-clement-entrenador-norwich-52-137329598",
+    "pubDate": "2026-12-09 19:33:32",
+    "category": "",
+    "description": "<h2>El técnico belga ya ha comenzado la quimioterapia y pasará por el quirófano</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Директор ФБР таємно відвідав Москву - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/russia/4935824-dyrektor-fbr-taiemno-vidvidav-moskvu-zmi",
+    "pubDate": "2026-12-09 19:25:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677013.jpg\">Під час поїздки Кеш Патель зустрівся з керівником ФСБ, а США нібито просили Україну не завдавати ударів по російській столиці.",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Urtasun deja la primera línea de la política y no recogerá el acta de diputado",
+    "link": "https://www.elperiodico.com/es/politica/20261209/urtasun-deja-primera-linea-politica-acta-diputado-congreso-comuns-frente-amplio-137328899",
+    "pubDate": "2026-12-09 19:23:48",
+    "category": "",
+    "description": "<h2>\"Creo que es bueno que esta nueva etapa no la protagonicemos quienes lideramos la anterior desde el Gobierno\", asegura en un comunicado el ministro de Cultura en funciones</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261118/quien-es-ernest-urtasun-candidato-comuns-frente-amplio-elecciones-generales-perfil-136414033\" target=\"_blank\">Ernest Urtasun, el culé que negocia con Sánchez a ritmo de 'indie'</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261206/ada-colau-liderar-oposicion-reflotar-comuns-gobierno-elecciones-generales-137190840\" target=\"_blank\">Colau se propone liderar la oposición y reflotar a los Comuns tras perder el Gobierno</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Barcelona retira los contenedores de obras que tapaban desde septiembre el escaparate de una agencia de viajes",
+    "link": "https://www.elperiodico.com/es/barcelona/20261209/barcelona-retira-contenedores-obras-tapaban-septiembre-escaparate-agencia-viajes-137183831",
+    "pubDate": "2026-12-09 19:17:08",
+    "category": "",
+    "description": "<h2>La propietaria del negocio había denunciado la falta de información sobre las obras y reclamaba desde hacía semanas que los módulos se trasladaran a otra ubicación con menor impacto para el comercio</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20260219/barcelona-obras-poble-sec-comercios-afectados-colector-127026553\" target=\"_blank\">Las obras del colector del Poble-sec hunden a los negocios de la calle Vila i Vilà: \"Es peor que en el covid\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Інфляція в Україні прискорилася: що показав листопад",
+    "link": "https://ua.korrespondent.net/business/economics/4935808-infliatsiia-v-ukraini-pryskorylasia-scho-pokazav-lystopad",
+    "pubDate": "2026-12-09 19:13:00",
+    "category": "Новини економіки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676947.jpg\">У листопаді споживчі ціни в Україні зростали повільніше, ніж місяцем раніше. Водночас річна інфляція продовжила прискорюватися і сягнула 12%.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Користувачі Google найчастіше шукали Усика, Світоліна у топ-10",
+    "link": "https://ua.korrespondent.net/sport/4935820-korystuvachi-Google-naichastishe-shukaly-usyka-svitolina-u-top-10",
+    "pubDate": "2026-12-09 19:12:00",
+    "category": "Новини спорту",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676869.jpg\">Український боксер Олександр Усик та українська тенісистка Еліна Світоліна ввійшли до рейтингу найзапитуваніших фігур пошуковика Google.",
+    "topic": "спорт",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Antonio Alonso, genetista forense: \"El Supremo desacredita a la denunciante de Alves basándose en un hecho falso\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/antonio-alonso-genetista-forense-supremo-137328219",
+    "pubDate": "2026-12-09 19:11:43",
+    "category": "",
+    "description": "<h2 class=\"item\">El exdirector del Instituto Nacional de Toxicología Antonio Alonso critica que el Supremo haya validado un informe pericial privado sin acreditación científica para desacreditar el testimonio de la víctima</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261209/tribunal-supremo-sentencia-tsjc-absolucion-dani-alves-violacion-joven-discoteca-sutton-barcelona-137268567\">El Supremo confirma la absolución de Dani Alves de un delito de agresión sexual por \"falta de pruebas suficientes\"</a></h2>",
+    "topic": "спорт",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Los jueces del Supremo de EEUU expresan sus dudas sobre las deportaciones de inmigrantes a terceros países",
+    "link": "https://www.elperiodico.com/es/internacional/20261209/jueces-supremo-eeuu-dudas-trump-deportar-inmigrantes-terceros-paises-137328929",
+    "pubDate": "2026-12-09 19:11:09",
+    "category": "",
+    "description": "<h2 class=\"item\">Los magistrados deben decidir si los afectados pueden oponerse a que los trasladen a países como Sudán del Sur o Guinea Ecuatorial en caso de tener riesgo de sufrir torturas o persecución</h2><h2 class=\"item\">No se espera que el fallo del alto tribunal llegue antes de finales de junio o principios de julio</h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Греція зупиняє фінансування закупівель зброї США для України - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/4935818-hretsiia-zupyniaie-finansuvannia-zakupivel-zbroi-ssha-dlia-ukrainy-zmi",
+    "pubDate": "2026-12-09 19:02:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676991.jpg\">Минулого року Греція перерахувала до фонду PURL 23,5 млн доларів, однак тепер не планує нових внесків. Про це Афіни повідомили НАТО, попри тиск Вашингтона.",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Juristas sobre la absolución de Alves: \"No se han valorado pruebas que sí corroboran el relato de la denunciante\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/juristas-abogados-sentencia-alves-absolucion-pruebas-victima-137314206",
+    "pubDate": "2026-12-09 18:54:44",
+    "category": "",
+    "description": "<h2 class=\"item\">Especialistas en violencias machistas advierten que la resolución judicial puede desincentivar las denuncias al exigir una carga probatoria mayor a las víctimas de agresiones sexuales</h2><h2 class=\"item\">\"Hay un problema para acreditar la ausencia de consentimiento en espacios de intimidad\", afirman</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261209/tribunal-supremo-sentencia-tsjc-absolucion-dani-alves-violacion-joven-discoteca-sutton-barcelona-137268567\" target=\"_blank\">El Supremo confirma la absolución de Dani Alves por el delito de violación de una joven en una discoteca en Barcelona</a></h2>",
+    "topic": "спорт",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "У Чернігові РФ вдарила по торговельному об’єкту",
+    "link": "https://ua.korrespondent.net/ukraine/4935816-u-chernihovi-rf-vdaryla-po-torhovelnomu-obiektu",
+    "pubDate": "2026-12-09 18:50:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676972.jpg\">Російські війська атакували торговельний об’єкт у центрі Чернігова. Кількість постраждалих склала до 17, серед них троє дітей. Під завалами рятувальники продовжують шукати людей.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La carpeta catalana (2027)",
+    "link": "https://www.elperiodico.com/es/opinion/20261209/carpeta-catalana-2027-alberto-nunez-feijoo-salvador-illa-articulo-joan-tapia-137327232",
+    "pubDate": "2026-12-09 18:44:21",
+    "category": "",
+    "description": "<h2>Un grave choque entre la Catalunya de Illa (y ERC) y el Gobierno de Feijóo es lo que menos conviene a la estabilidad política y a la marcha de la economía</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261209/govern-avisa-feijoo-utilizara-marco-legal-defender-traspaso-rodalies-catalan-congreso-137309607\">El Govern avisa a Feijóo de que utilizará el marco legal para defender el traspaso de Rodalies y el catalán en el Congreso</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "У Швейцарії обрали президента на 2027 рік",
+    "link": "https://ua.korrespondent.net/world/4935814-u-shveitsarii-obraly-prezydenta-na-2027-rik",
+    "pubDate": "2026-12-09 18:43:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676967.jpg\">Ігнаціо Кассіс, який керує зовнішньополітичним відомством Швейцарії з 2017 року, стане президентом країни у 2027-му. Для його кантону Тічино це буде вже п’ятий представник на цій посаді.",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Росія вдарила ФАБами по Слов’янську: є жертва",
+    "link": "https://ua.korrespondent.net/ukraine/4935800-rosiia-vdaryla-fabamy-po-sloviansku-ye-zhertva",
+    "pubDate": "2026-12-09 18:34:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676918.jpg\">Ранкова російська атака на Слов’янськ забрала життя 48-річної жінки. Ще двоє людей дістали поранення, пошкоджені та зруйновані десятки приватних будинків.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Мессі знявся в рекламі серіалу про Гаррі Поттера",
+    "link": "https://ua.korrespondent.net/sport/football/4935809-messi-zniavsia-v-reklami-serialu-pro-harri-pottera",
+    "pubDate": "2026-12-09 18:30:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676867.jpg\">Аргентинський футболіст був запрошений на зйомки проморолика до майбутнього серіалу про чаклунство, вихід якого планується на Різдво.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El movimiento feminista, tras la absolución de Dani Alves: \"La sentencia del Supremo hará que otras mujeres no se atrevan a denunciar\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/absolucion-dani-alves-tribunal-supremo-movimiento-feminista-avisa-muchas-mujeres-no-se-atreveran-a-denunciar-137318900",
+    "pubDate": "2026-12-09 18:26:30",
+    "category": "",
+    "description": "<h2 class=\"item\">Las entidades denuncian que el fallo del Tribunal Supremo cuestiona la credibilidad de la víctima y supone una regresión en el concepto de consentimiento</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261209/tribunal-supremo-sentencia-tsjc-absolucion-dani-alves-violacion-joven-discoteca-sutton-barcelona-137268567\" >El Supremo confirma la absolución de Dani Alves por el delito de violación de una joven en una discoteca en Barcelona</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261201/dani-alves-absolucion-violacion-tsjc-antonio-alonso-exdirector-instituto-nacional-ciencias-forenses-jueces-interpretaron-erroneamente-pruebas-biologicas-137044123\" >Antonio Alonso, científico forense: \"Los jueces que absolvieron a Dani Alves interpretaron erróneamente las pruebas biológicas\"</a></h2>",
+    "topic": "спорт",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "La antigua sede del Banco de España acogerá un polo de innovación 'fintech' para empresas y universidades",
+    "link": "https://www.elperiodico.com/es/barcelona/20261209/banco-espana-ayuntamiento-barcelona-fintech-tecnologia-financiera-137323169",
+    "pubDate": "2026-12-09 18:24:19",
+    "category": "",
+    "description": "<h2>La iniciativa cuenta con el impulso del Ayuntamiento de Barcelona y de la propia institución financiera</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261013/fintech-id-finance-cierra-mayor-ronda-inversion-135275238\">La 'fintech' ID Finance cierra la mayor ronda de inversión del año en Catalunya: casi 550 millones de euros para su 'app' Plazo</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "За героїзм під час війни: Запоріжжя отримало особливе звання",
+    "link": "https://ua.korrespondent.net/city/zaporozhye/4935806-za-heroizm-pid-chas-viiny-zaporizhzhia-otrymalo-osoblyve-zvannia",
+    "pubDate": "2026-12-09 18:23:00",
+    "category": "Запоріжжя",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676945.jpg\">За масовий героїзм і стійкість у протистоянні російській агресії Запоріжжю присвоїли звання міста-героя України. Указ оприлюднили на сайті президента.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La UDEF apunta a Líbano como posible origen de las joyas intervenidas a Zapatero",
+    "link": "https://www.elperiodico.com/es/politica/20261209/udef-apunta-libano-posible-origen-137327182",
+    "pubDate": "2026-12-09 18:22:42",
+    "category": "",
+    "description": "<h2>Los agentes han encontrado en internet \"un sello de fabricante coincidente con el identificado por Yanes\" en la empresa Tufenkjian Freres, que dispone de otra sede en Jordania</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Las Fuerzas Armadas reciben nuevos aviones para transporte, salto de paracaidistas y guerra antisubmarina",
+    "link": "https://www.elperiodico.com/es/politica/20261209/fuerzas-armadas-reciben-nuevos-aviones-137326934",
+    "pubDate": "2026-12-09 18:18:56",
+    "category": "",
+    "description": "<h2>El bimotor multimisión C295 dotará al Ejército del Aire por un contrato de 1.500 millones de euros de Defensa con Airbus </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Шахтар назвав склад на матч Ліги чемпіонів проти Слована",
+    "link": "https://ua.korrespondent.net/sport/football/4935803-shakhtar-nazvav-sklad-na-match-lihy-chempioniv-proty-slovana",
+    "pubDate": "2026-12-09 18:17:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676915.jpg\">Донецька команда визначила гравців, які вийдуть на футбольне поле у протистоянні в рамках Ліги чемпіонів проти братиславського Слована.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Dwayne Bacon: “Giannakopoulos me ponía guardias para impedir que saliera de casa”",
+    "link": "https://as.com/baloncesto/euroliga/dwayne-bacon-giannakopoulos-me-ponia-guardias-para-impedir-que-saliera-de-casa-f202612-n/",
+    "pubDate": "2026-12-09 18:16:11",
+    "category": "Baloncesto",
+    "description": "El estadounidense recordó una temporada marcada por la presión, el aislamiento y varias polémicas que terminaron precipitando su salida de Atenas.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Умєров розповів про новий раунд переговорів",
+    "link": "https://ua.korrespondent.net/ukraine/4935802-umierov-rozpoviv-pro-novyi-raund-perehovoriv",
+    "pubDate": "2026-12-09 18:15:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676925.jpg\">Обговорювались прогрес у підготовці документів щодо гарантій безпеки для України та Ukraine Prosperity Plan.",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "¿Qué es más barato, comprar un coche al contado o financiarlo con la marca?",
+    "link": "https://www.elperiodico.com/es/motor/20261209/comprar-coche-mejor-contado-financiacion-oferta-mensualidad-barato-137305953",
+    "pubDate": "2026-12-09 18:09:38",
+    "category": "",
+    "description": "<h2>Analizamos cinco ofertas de financiación para comprobar cuánto acaba pagando el comprador de un coche y hasta qué punto las ventajas que ofrecen algunas marcas pueden compensar el coste del crédito</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Отруєння військових в Україні: 68 потерпілих та 23 підозри",
+    "link": "https://ua.korrespondent.net/ukraine/4935797-otruiennia-viiskovykh-v-ukraini-68-poterpilykh-ta-23-pidozry",
+    "pubDate": "2026-12-09 18:09:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676916.jpg\">Отруєння під час побачень і посилки з отрутою - такі методи диверсій проти українських військових описали в Нацполіції. У межах 77 кримінальних проваджень потерпілими визнали 68 військовослужбовців.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "La psicología explica por qué compramos lotería aunque sepamos que es muy difícil que nos toque",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261209/psicologia-navidad-loteria-dificil-dv-137320791",
+    "pubDate": "2026-12-09 18:07:18",
+    "category": "",
+    "description": "<h2>Las expectativas que se hacen las personas no son reales: \"El cerebro tiende a pensar que las cosas buenas son más probables de lo que realmente son\"</h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20251220/profesor-matematicas-explica-cinco-errores-gordo-loteria-navidad-124341765\">Un profesor de Matemáticas explica los cinco errores que cometemos con el Gordo de la Lotería de Navidad</a></h2><h2><a href=\"https://www.elperiodico.com/es/loteria-navidad/20251114/personas-alta-inteligencia-emocional-no-compran-loteria-navidad-112703901\">¿Por qué las personas con alta inteligencia emocional no compran Lotería de Navidad? Hay una explicación</a></h2>",
+    "topic": "лотереї",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El vestido de la venganza de la princesa Diana supera todas las expectativas y se vende por 5,8 millones de dólares",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261209/vestido-venganza-princesa-diana-bate-records-millones-euros-137325505",
+    "pubDate": "2026-12-09 18:02:54",
+    "category": "",
+    "description": "<h2 class=\"item\">La creación de la diseñadora de origen griego Christina Stambolian, que Diana de Gales guardó durante tres años en su armario por considerarla demasiado atrevida, tenía una estimación oficial entre los 150.000 y los 300.000 dólares</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261207/vestido-venganza-lady-di-subasta-kim-kardashian-137263764\" target=\"_blank\">El vestido de la venganza de Lady Di, a subasta: el deseo de Kim Kardashian, una colecta popular y puja que podría alcanzar los dos millones de dólares</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Despedido por enrollarse con una becaria en la cena de Navidad: el Supremo confirma el despido aunque la causa penal fue archivada",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/despedido-enrollarse-becaria-cena-navidad-dv-137321307",
+    "pubDate": "2026-12-09 18:00:57",
+    "category": "",
+    "description": "<h2 class=\"item\">El abogado Ignacio de la Calzada explica por qué un archivo penal no impide  que una conducta sea motivo de despido</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "У ПС назвали кількість знищених цілей у листопаді",
+    "link": "https://ua.korrespondent.net/ukraine/4935796-u-ps-nazvaly-kilkist-znyschenykh-tsilei-u-lystopadi",
+    "pubDate": "2026-12-09 17:59:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676917.jpg\">Серед знищених повітряних цілей – 6 балістичних ракет Іскандер-М/KN-23 і більше сотні крилатих ракет різних типів.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "¿Qué han buscado los españoles en Google en 2026?: 'six seven', farmear aura y por qué Francisco es Paco",
+    "link": "https://www.elperiodico.com/es/gente/20261209/han-buscado-espanoles-google-2026-137325571",
+    "pubDate": "2026-12-09 17:58:39",
+    "category": "",
+    "description": "<h2>Entre las búsquedas relacionadas con el significado de nuevas expresiones han destacado «farmear aura», «six seven (67)», «what the fav?», «nepo baby», «therian» y «caballas»</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Nick Cave agota en 20 minutos las entradas de su primer concierto en Barcelona y anuncia un segundo",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261209/nick-cave-agota-entradas-auditori-barcelona-concierto-137324749",
+    "pubDate": "2026-12-09 17:49:38",
+    "category": "",
+    "description": "",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "“No existe intención de mover el Mundial 2027”",
+    "link": "https://as.com/baloncesto/mas_baloncesto/no-existe-intencion-de-mover-el-mundial-2027-f202612-n/",
+    "pubDate": "2026-12-09 17:48:14",
+    "category": "Baloncesto",
+    "description": "Andreas Zagklis, secretario general de FIBA, repasó la actualidad del baloncesto en una videoconferencia ante medios de comunicación de todo el mundo.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los vínculos, supuestos o confirmados, entre la CDU y el ascenso al poder de la AfD lastran al canciller Merz",
+    "link": "https://www.elperiodico.com/es/internacional/20261209/vinculos-supuestos-confirmados-cdu-afd-sajonia-anhalt-canciller-merz-137325342",
+    "pubDate": "2026-12-09 17:47:29",
+    "category": "",
+    "description": "<h2>El mandatario rechaza que \"votos cómplices\" conservadores posibilitaran la elección de Siegmund, pero se ve confrontado a la presencia en el Ejecutivo regional de miembros o exmiembros de su partido</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El vestido de la venganza de la princesa Diana supera todas las expectativas y se vende por 5,8 millones de dólares",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261209/vestido-venganza-lady-di-subasta-millones-dolares-137325094",
+    "pubDate": "2026-12-09 17:44:17",
+    "category": "",
+    "description": "<h2>La casa de subastas esperaba recaudar entre 150.000 y 300.000 dólares</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Europastry invierte 10 millones de euros en una de sus fábricas de EEUU para elaborar su pan Cristallino",
+    "link": "https://www.elperiodico.com/es/economia/20261209/europastry-invierte-10-millones-fabricas-estados-unidos-cristallino-137322185",
+    "pubDate": "2026-12-09 17:42:12",
+    "category": "",
+    "description": "<h2>La inversión en la planta de Ronkonkoma, en Nueva York, permitirá ampliar la capacidad de fabricación de este producto desarrollado en Barcelona, cuyo consumo crece a nivel mundial</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261207/illa-celebra-cataluna-recupera-exportaciones-antes-trump-mantener-lazos-gobiernos-coyunturales-137242062\" target=\"_blank\">Illa celebra que las exportaciones catalanas a EEUU recuperan niveles previos a Trump y pide blindar la relación ante cambios \"coyunturales\" de gobiernos</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "На Кубані під ударами дві нафтобази - Міноборони",
+    "link": "https://ua.korrespondent.net/ukraine/4935786-na-kubani-pid-udaramy-dvi-naftobazy-minoborony",
+    "pubDate": "2026-12-09 17:33:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676866.jpg\">Під удар потрапили ємності з дизельним пальним на нафтобазі Едельвейс-95 у станиці Новотитарівська.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Joan, fontanero, revela el truco para ahorrar en calefacción: \"Deja que entre el sol por las mañanas y cierra las persianas por la noche\"",
+    "link": "https://www.elperiodico.com/es/economia/20261209/calefaccion-ahorro-energetico-calor-joan-pascual-fontanero-dv-136051236",
+    "pubDate": "2026-12-09 17:30:00",
+    "category": "",
+    "description": "<h2>El experto da cuatro indicaciones para hacer un buen uso de los radiadores</h2><h2><a href=\"https://www.elperiodico.com/es/economia/ahorro/20260127/temperatura-calefaccion-casa-ahorro-eficiencia-energetica-dv-125835925\">La OCU lo determina: la temperatura ideal para estar cómodo en casa y ahorrar en la factura mensual</a></h2><h2><a href=\"https://www.elperiodico.com/es/vida-y-estilo/20251211/frio-calefaccion-ahorro-truco-dv-111390861\">El truco de los fontaneros que hace que tu calefacción caliente más y gaste menos</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Вірменія готує референдум щодо вибору між ЄС та ЄАЕС",
+    "link": "https://ua.korrespondent.net/world/4935784-virmeniia-hotuie-referendum-schodo-vyboru-mizh-yes-ta-yeaes",
+    "pubDate": "2026-12-09 17:27:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676864.jpg\">У Вірменії одночасно планують провести два референдуми у 2027 році: щодо інтеграції з Євросоюзом або членства в ЄАЕС та ухвалення нової Конституції.",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Ejemplar respuesta del Athletic a los vídeos de Real Madrid Televisión: \"Cuidar a los árbitros también es cuidar el fútbol\"",
+    "link": "https://www.elperiodico.com/es/deportes/20261209/ejemplar-respuesta-athletic-videos-real-137324355",
+    "pubDate": "2026-12-09 17:25:47",
+    "category": "",
+    "description": "<h2>El vídeo de dos minutos y medios del club de Ibaegane recuerda a los blancos que \"la grandeza de un club no solo se mide por sus títulos. También por el respeto a la competición y al adversario\".</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Акціонер Nvidia подав в суд на компанію через повернення Хуанга",
+    "link": "https://ua.korrespondent.net/business/companies/4935782-aktsioner-Nvidia-podav-v-sud-na-kompaniui-cherez-povernennia-khuanha",
+    "pubDate": "2026-12-09 17:18:00",
+    "category": "Новини компаній",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676863.jpg\">Позивач звинувачує керівника компанії та раду директорів у порушенні фідуціарних обов'язків, приховуванні особистих стосунків із жінкою та передчасному завершенні внутрішнього розслідування.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "YouTube зачистив український простір від 15 проросійських каналів",
+    "link": "https://ua.korrespondent.net/ukraine/4935779-YouTube-zachystyv-ukrainskyi-prostir-vid-15-prorosiiskykh-kanaliv",
+    "pubDate": "2026-12-09 17:14:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676845.jpg\">YouTube обмежив доступ в Україні ще до 15 каналів, пов’язаних із російськими та проросійськими діячами. Серед них - ресурси відомих артистів, музикантів і телеведучих",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Hezbolá escala sus protestas en todo el Líbano por el caso de sus explosivos y el Gobierno se niega a dar marcha atrás",
+    "link": "https://www.elperiodico.com/es/internacional/20261209/hezbola-escala-protestas-libano-caso-explosivos-gobierno-firme-137323422",
+    "pubDate": "2026-12-09 17:08:21",
+    "category": "",
+    "description": "<h2>Desde hace una semana, cada vez que caía el sol, cientos de manifestantes enmascarados bloqueaban la carretera que conecta el centro con el único aeropuerto del país, pero este miércoles, en cambio, el llamamiento ha sido nacional con movilizaciones que han paralizado el país</h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Los genes de tu perro se forjaron en la Edad Media: un estudio genético desvela el origen de los linajes que han dado lugar a las razas actuales",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/origen-linajes-razas-perro-genes-edad-media-estudio-137320867",
+    "pubDate": "2026-12-09 17:05:09",
+    "category": "",
+    "description": "<h2 class=\"item\">Un trabajo internacional liderado por científicos catalanes desvela que estos animales, aunque nos han acompañado desde la prehistoria, no comenzaron a diferenciarse genéticamente hasta la Edad Media, siglos antes de la aparición de las razas modernas</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ciencia/20240316/efectos-abrazar-perro-mascota-cerebro-99535305\">Estudio científico: esto es lo que ocurre en tu cerebro cuando abrazas a tu perro</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Lucía Rivera se mantiene al margen de las polémicas de Cayetano Rivera y Blanca Romero: \"No soy responsable de lo que hagan mis padres”",
+    "link": "https://www.elperiodico.com/es/gente/20261209/lucia-rivera-mantiene-margen-polemicas-padres-cayetano-rivera-blanca-romero-mamarazzis-137313623",
+    "pubDate": "2026-12-09 17:00:54",
+    "category": "",
+    "description": "<h2 class=\"item\">La hija del torero y la modelo se dejó de seguir mutuamente con su madre, aunque asegura que \"todo está bien\" entre ellas</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261202/blanca-romero-quique-sanchez-flores-ruptura-mamarazzis-137087945\" >Blanca Romero y Quique Sánchez Flores, una ruptura marcada por la guerra de versiones y los celos</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Bonos, mercados navideños e innovación: así buscan las ciudades del área de Barcelona preservar el comercio de proximidad",
+    "link": "https://www.elperiodico.com/es/barcelona/20261209/bonos-mercados-navidenos-innovacion-buscan-ciudades-area-barcelona-salvar-comercio-de-proximidad-137268658",
+    "pubDate": "2026-12-09 17:00:12",
+    "category": "",
+    "description": "<h2>Municipios como Viladecans, Igualada, Sant Boi o Mataró impulsan dinámicas para salvaguardar la salud sus negocios locales</h2><h2>CONTEXTO | <a href=\"https://www.elperiodico.com/es/barcelona/20261021/barcelona-bonus-consum-descuentos-tiendas-primera-semana-135601593\" target=\"_blank\">Más de 14.000 vecinos de Barcelona usan los descuentos en compras durante la primera semana de los ‘Bonus Consum’</a></h2>",
+    "topic": "торгові центри, розпродажі",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "El SEPE permite cobrar hasta 480 euros al mes de paro aunque se encuentre un trabajo a jornada completa",
+    "link": "https://www.elperiodico.com/es/economia/20261209/sepe-permite-cobrar-480-euros-mes-paro-trabajo-jornada-completa-137309715",
+    "pubDate": "2026-12-09 17:00:11",
+    "category": "",
+    "description": "<h2>El complemento de apoyo al empleo permite compatibilizar el salario con una parte de la prestación durante un máximo de 180 días, siempre que se cumplan determinados requisitos</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261202/paro-empleo-noviembre-2026-espana-137081408\" target=\"_blank\">El empleo pierde 11.000 ocupados en noviembre lastrado por los despidos en la hostelería</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Albiol rechaza un acuerdo con el vecino que le pide 15.000 euros por acusarlo en un vídeo de haber venido a España a delinquir",
+    "link": "https://www.elperiodico.com/es/barcelona/20261209/albiol-badalona-okupas-video-demanda-juzgado-137321860",
+    "pubDate": "2026-12-09 16:59:48",
+    "category": "",
+    "description": "<h2 class=\"item\">El alcalde opina que la reclamación carece de fundamento y desecha acudir al acto de conciliación instado por un ciudadano anónimo, que prevé presentar una demanda contra el popular</h2><h2 class=\"item\">CONTEXTO | <a href=\"https://www.elperiodico.com/es/barcelona/20260926/badalona-albiol-demanda-vecino-video-okupas-134607872\">Un vecino de Badalona reclama 15.000 euros a Albiol y que retire un vídeo en que lo acusa de haber venido a España a delinquir</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Україна отримала додаткові літаки Mirage",
+    "link": "https://ua.korrespondent.net/ukraine/4935775-ukraina-otrymala-dodatkovi-litaky-Mirage",
+    "pubDate": "2026-12-09 16:59:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676834.jpg\">Євгеній Хмара подякував французькій стороні за суттєвий внесок у захист українського неба.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Leo Messi conoce a Harry Potter: el argentino protagoniza una campaña de la nueva serie del mago en HBO Max",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261209/leo-messi-harry-potter-anuncio-serie-hbo-137322163",
+    "pubDate": "2026-12-09 16:53:26",
+    "category": "",
+    "description": "",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Західний бізнес заплатив Росії понад $80 млрд податків",
+    "link": "https://ua.korrespondent.net/world/russia/4935771-zakhidnyi-biznes-zaplatyv-rosii-ponad-80-mlrd-podatkiv",
+    "pubDate": "2026-12-09 16:51:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676815.jpg\">Попри повномасштабну війну проти України, західні компанії, які продовжили працювати в Росії, за чотири роки перерахували до її бюджету понад $80 млрд податків.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Зливав координати росіянам: у Миколаєві засудили інформатора",
+    "link": "https://ua.korrespondent.net/ukraine/4935767-zlyvav-koordynaty-rosiianam-u-mykolaievi-zasudyly-informatora",
+    "pubDate": "2026-12-09 16:37:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676810.jpg\">У Миколаєві засудили чоловіка, який передавав російській воєнній розвідці дані про переміщення української військової техніки. Наступні 10 років він проведе за ґратами.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Euroliga: el lunes decisivo y el salto a un valor de más de 2.000 millones",
+    "link": "https://as.com/baloncesto/euroliga/euroliga-el-lunes-decisivo-y-el-salto-a-un-valor-de-mas-de-2000-millones-f202612-n/",
+    "pubDate": "2026-12-09 16:31:08",
+    "category": "Baloncesto",
+    "description": "El próximo board se considera fundamental para la conversión de las licencias fijas y la ampliación de plazas mientras las NBA busca acuerdos individuales con equipos.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Києві понад 1300 будинків без тепла - Зеленський",
+    "link": "https://ua.korrespondent.net/ukraine/4935763-u-kyievi-ponad-1300-budynkiv-bez-tepla-zelenskyi",
+    "pubDate": "2026-12-09 16:26:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676792.jpg\">Також складна ситуація з електропостачанням залишається у Запоріжжі, Чернігівській, Дніпропетровській та Харківській областях.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Польщі із болота врятували стадо зубрів",
+    "link": "https://ua.korrespondent.net/world/4935745-u-polschi-iz-bolota-vriatuvaly-stado-zubriv",
+    "pubDate": "2026-12-09 16:25:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676767.jpg\">У Польщі успішно завершилася складна та масштабна рятувальна операція, під час якої вдалося визволити з болотяної пастки стадо з дев'яти диких зубрів.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Armengol reclama silencio al PSOE y \"no trasladar públicamente\" el debate de la fecha del congreso",
+    "link": "https://www.elperiodico.com/es/videos/politica/armengol-reclama-silencio-psoe-trasladar/137321021.shtml",
+    "pubDate": "2026-12-09 16:20:47",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "230 тисяч посад і 150 нових підрозділів: Німеччина розширює Бундесвер",
+    "link": "https://ua.korrespondent.net/world/4935758-230-tysiach-posad-i-150-novykh-pidrozdiliv-nimechchyna-rozshyruiie-bundesver",
+    "pubDate": "2026-12-09 16:15:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676786.jpg\">До 2035 року Німеччина може задіяти 65 військових об'єктів у 49 населених пунктах. Це частина плану розширення Бундесверу, для якого передбачили близько 230 тисяч штатних посад.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "\"Дизельна угода\": США не отримали ні краплі палива з Росії",
+    "link": "https://ua.korrespondent.net/business/4935751-dyzelna-uhoda-ssha-ne-otrymaly-ni-krapli-palyva-z-rosii",
+    "pubDate": "2026-12-09 16:11:00",
+    "category": "Новини бізнесу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676766.jpg\">Попри обіцянки Дональда Трампа про масштабні поставки російського дизелю, за два місяці до американських портів не прибуло жодного судна з цим пальним.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Llegan las peleas clandestinas de peces exóticos a Barcelona: 12 investigados en un local de Sant Martí",
+    "link": "https://www.elperiodico.com/es/barcelona/20261209/llegan-peleas-clandestinas-peces-exoticos-barcelona-sant-marti-137320495",
+    "pubDate": "2026-12-09 16:06:25",
+    "category": "",
+    "description": "<h2>Los agentes de la Guardia Urbana requisaron 23 peces vivos y dos muertos con lesiones en las aletas</h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20170610/pequenos-matones-peces-beta-libran-6096563\">Pequeños pero matones, los peces beta libran épicas peleas en Tailandia</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Indra, Telefónica y Accenture irrumpen en la pugna por gestionar el sistema de seguridad del área metropolitana de Barcelona",
+    "link": "https://www.elperiodico.com/es/barcelona/20261209/indra-telefonica-irrumpen-pugna-gestionar-sistema-seguridad-area-metropolitana-barcelona-137306308",
+    "pubDate": "2026-12-09 16:04:29",
+    "category": "",
+    "description": "<h2>Competirán con DXC Technology y Einsmer para impulsar una nueva plataforma tecnológica destinada a mejorar la coordinación de las policías locales de la conurbación barcelonesa</h2><h2>LICITACIÓN | <a href=\"https://www.elperiodico.com/es/barcelona/20261118/amb-lanza-44-millones-plataforma-coordinar-policias-locales-area-barcelona-136539427\" target=\"_blank\">El AMB lanza por 44 millones su plataforma de seguridad para coordinar las Policías Locales del área de Barcelona</a></h2><h2>CONTEXTO | <a href=\"https://www.elperiodico.com/es/barcelona/cornella/20250226/inteligencia-artificial-aplicada-seguridad-irrumpira-area-barcelona-sistema-metropolitano-114676708\" target=\"_blank\">La inteligencia artificial aplicada a la seguridad irrumpirá en el área de Barcelona con el nuevo sistema metropolitano</a></h2><h2>EMPRESA | <a href=\"https://www.elperiodico.com/es/barcelona/cornella/20240726/amb-creara-empresa-mixta-gestionar-sistema-seguridad-metropolitana-publico-privada-105514644\" target=\"_blank\">El AMB creará una empresa mixta para gestionar su sistema de seguridad y replicará el modelo público-privado del agua</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Бронь під загрозою: коли її можуть скасувати",
+    "link": "https://ua.korrespondent.net/ukraine/4935744-bron-pid-zahrozoui-koly-yii-mozhut-skasuvaty",
+    "pubDate": "2026-12-09 16:02:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676764.jpg\">20 грудня завершується перехідний період для введення нового механізму погодження критеріїв критичності підприємств.",
+    "topic": "політика",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Un alto consumo de ultraprocesados y bebidas azucaradas podría acelerar el envejecimiento biológico",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/ultraprocesados-bebidas-azucaradas-acelera-envejecimiento-biologico-estudio-137307328",
+    "pubDate": "2026-12-09 16:00:14",
+    "category": "",
+    "description": "<h2 class=\"item\">Un estudio de la Universidad Virginia Tech señala a los embutidos, las sachichas y los snacks salados como los alimentos que más rápido envejecen a nuestras células</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20250924/secreto-longevidad-supercentenaria-maria-branyas-reloj-biologico-microbiota-estudio-121914892\">El secreto de la supercentenaria Maria Branyas: \"Tenía la microbiota de una adolescente y su reloj biológico marcaba 23 años menos\"</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "El 'annus horribilis' del Bitcoin: ¿ha pasado de moda la criptomoneda reina?",
+    "link": "https://www.elperiodico.com/es/economia/20261209/annus-horribilis-bitcoin-pasado-moda-137308905",
+    "pubDate": "2026-12-09 16:00:13",
+    "category": "",
+    "description": "<h2>Ha perdido la mitad de su valor en poco más de un año, y la popularidad de las acciones vinculadas a la IA, junto a la ola inflacionista derivada del conflicto en Oriente Medio, son algunos factores que lo explican</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Частина Рівного залишилася без електроенергії",
+    "link": "https://ua.korrespondent.net/ukraine/4935747-chastyna-rivnoho-zalyshylasia-bez-elektroenerhii",
+    "pubDate": "2026-12-09 15:59:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676763.jpg\">У Рівному тимчасово зникла електроенергія в кількох районах. Енергетики вже усувають аварію, однак терміни відновлення світла поки не назвали.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Генштаб ЗСУ похвалив Герасимова за саботаж",
+    "link": "https://ua.korrespondent.net/ukraine/4935746-henshtab-zsu-pokhvalyv-herasymova-za-sabotazh",
+    "pubDate": "2026-12-09 15:58:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676765.jpg\">Валерій Герасимов систематично та послідовно вводить в оману верховного головнокомандувача ЗС РФ, зазначили в Генштабі.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Імпорт значно випередив експорт: що купує Україна",
     "link": "https://ua.korrespondent.net/business/4935737-import-znachno-vyperedyv-eksport-scho-kupuie-ukraina",
     "pubDate": "2026-12-09 15:38:00",
@@ -702,6 +1476,15 @@
     "topic_match_probability": 0
   },
   {
+    "title": "Con Sarabia, la revolución",
+    "link": "https://www.elperiodico.com/es/deportes/20261209/sarabia-revolucion-137310205",
+    "pubDate": "2026-12-09 12:28:25",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
     "title": "Collboni descarta cesar al concejal de Cultura por la polémica beca literaria de 80.000 euros concedida sin concurso público",
     "link": "https://www.elperiodico.com/es/barcelona/20261209/collboni-beca-narrar-barcelona-xavier-marce-137309794",
     "pubDate": "2026-12-09 12:25:32",
@@ -1260,6 +2043,15 @@
     "topic_match_probability": 100
   },
   {
+    "title": "\"El futbol base també educa\"",
+    "link": "https://www.elperiodico.com/es/entre-todos/participacion/futbol-base-tambe-educa-carta-elisabet-berges-137231712",
+    "pubDate": "2026-12-09 06:45:36",
+    "category": "",
+    "description": "",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Українців попередили про нову шахрайську схему",
     "link": "https://ua.korrespondent.net/ukraine/4935566-ukraintsiv-poperedyly-pro-novu-shakhraisku-skhemu",
     "pubDate": "2026-12-09 06:40:00",
@@ -1285,6 +2077,15 @@
     "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4675498.jpg\">Трагедія сталася під час футбольного матчу - спортсмен знепритомнів безпосередньо на полі.",
     "topic": "спорт",
     "topic_match_probability": 100
+  },
+  {
+    "title": "\"Disfrutar de la ciudad sin gastar dinero\"",
+    "link": "https://www.elperiodico.com/es/entre-todos/participacion/disfrutar-ciudad-gastar-dinero-carta-alba-montes-soler-137220670",
+    "pubDate": "2026-12-09 06:30:25",
+    "category": "",
+    "description": "",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 85
   },
   {
     "title": "Генштаб назвав втрати Росії станом на 9 грудня",
@@ -1474,6 +2275,15 @@
     "description": "<h2 class=\"item\">La Oficina Antifrau de Catalunya sostiene que la actuación de la edil fue \"arbitraria\" y que el interventor y la secretaria municipal informaron desfavorablemente a los pagos </h2>",
     "topic": "політика",
     "topic_match_probability": 95
+  },
+  {
+    "title": "\"Apostar es más fácil que ver el partido\"",
+    "link": "https://www.elperiodico.com/es/entre-todos/participacion/apostar-facil-ver-partido-carta-daniel-gonzalez-crespo-137214703",
+    "pubDate": "2026-12-09 06:01:01",
+    "category": "",
+    "description": "",
+    "topic": "спорт",
+    "topic_match_probability": 100
   },
   {
     "title": "Los docentes exigen apoyo emocional a las familias de menores con necesidades especiales",
