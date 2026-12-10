@@ -279,6 +279,15 @@
     "topic_match_probability": 100
   },
   {
+    "title": "“El Clásico ha dejado perdido al Barça”",
+    "link": "https://as.com/baloncesto/euroliga/el-clasico-ha-dejado-perdido-al-barca-f202612-n/",
+    "pubDate": "2026-12-09 20:55:47",
+    "category": "El mejor era Magic",
+    "description": "Racha de derrotas histórica para el conjunto blaugrana, que empieza a plantearse si deben tomar decisiones drásticas para enderezar el proyecto sin Sekulic.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "У Дніпрі пролунав вибух біля супермаркету",
     "link": "https://ua.korrespondent.net/city/dnepr/4935843-u-dnipri-prolunav-vybukh-bilia-supermarketu",
     "pubDate": "2026-12-09 20:46:00",
@@ -330,6 +339,15 @@
     "category": "Новини боксу",
     "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4676968.jpg\">Британські боксери почали допікати один одному кпинами в невдалості проведених ними боїв.",
     "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Piden 25 años de cárcel para José Luis Moreno por una presunta estafa de más de 35 millones de euros en la serie sobre San Francisco de Asís",
+    "link": "https://www.elperiodico.com/es/tele/yotele/20261209/jose-luis-moreno-piden-25-anos-carcel-137331138",
+    "pubDate": "2026-12-09 20:28:45",
+    "category": "",
+    "description": "<h2>Alejandro Roemmers acusa al productor en el marco del caso Titella de desviar los fondos de 'Glow & Darkness' para costear viajes de lujo a Maldivas</h2>",
+    "topic": "пограбування, афера",
     "topic_match_probability": 100
   },
   {
@@ -2723,6 +2741,42 @@
     "pubDate": "2026-12-09 05:30:34",
     "category": "",
     "description": "<h2>La mejora de las calles, el transporte y los espacios verdes se une a la vivienda protegida y la participación juvenil para construir una ciudad más cómoda y con oportunidades</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Rubí impulsa dos grandes proyectos de transformación urbana",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/impulsa-grandes-proyectos-transformacion-urbana-rubi-municipalismo-bc-137185322",
+    "pubDate": "2026-12-09 05:30:34",
+    "category": "",
+    "description": "<h2>El municipio apuesta por renovar Les Torres y transformar el eje de la avenida Estatut y el parque de Ca n’Oriol con actuaciones que combinan sostenibilidad, movilidad, accesibilidad y bienestar ciudadano</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Avanza el Espai Central, símbolo de la transformación de Parets",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/parets-valles-avanza-espai-central-bc-137192412",
+    "pubDate": "2026-12-09 05:30:34",
+    "category": "",
+    "description": "<h2>La localidad vallesana apuesta por la regeneración urbana y la sostenibilidad para mejorar la calidad de vida, además de situar una educación de calidad y el apoyo a la cultura popular como prioridades </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sabadell, una ciudad con poder de atracción",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/sabadell-ciudad-atraccion-bc-137192084",
+    "pubDate": "2026-12-09 05:30:32",
+    "category": "",
+    "description": "<h2>Salud, universidad, cultura, oportunidades y calidad de vida refuerzam en atractivo de una ciudad que cada vez acoge a más personas procedentes del resto de Catalunya.</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Vilanova i la Geltrú regenerará dos de sus barrios de más arraigo vecinal",
+    "link": "https://www.elperiodico.com/es/sociedad/20261209/vilanova-geltru-regenerara-barrios-arraigo-bc-137191469",
+    "pubDate": "2026-12-09 05:30:32",
+    "category": "",
+    "description": "<h2>La propuesta municipal de rehabilitación desde una perspectiva integral de las zonas de Sant Joan y el Molí de Vent ha sido seleccionada por el Pla de Barris i Viles de Catalunya 2025-2029</h2>",
     "topic": "",
     "topic_match_probability": 0
   },
