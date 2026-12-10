@@ -1,5 +1,23 @@
 [
   {
+    "title": "У ФРН погодили закупівлю сотень ракет Patriot, частина піде Києву",
+    "link": "https://ua.korrespondent.net/world/4935878-u-frn-pohodyly-zakupivlui-soten-raket-Patriot-chastyna-pide-kyievu",
+    "pubDate": "2026-12-09 23:52:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677313.jpg\">Угода була під загрозою зриву, а погодити її вдалося лише в останній момент. Боєприпаси для Patriot отримають й інші партнери, зокрема Україна.",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Мбаппе в Лізі чемпіонів забив на рівні з Роналду",
+    "link": "https://ua.korrespondent.net/sport/football/4935876-mbappe-v-lizi-chempioniv-zabyv-na-rivni-z-ronaldu",
+    "pubDate": "2026-12-09 23:33:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677276.jpg\">Французький нападник Реала Кіліан Мбаппе відзначився у восьми матчах поспіль у рамках розіграшу Ліги чемпіонів.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Зеленський відповів на петицію про відкриту пресконференцію",
     "link": "https://ua.korrespondent.net/ukraine/4935872-zelenskyi-vidpoviv-na-petytsiui-pro-vidkrytu-preskonferentsiui",
     "pubDate": "2026-12-09 23:20:00",
@@ -51,6 +69,15 @@
     "category": "ACB",
     "description": "Cameron McGriff anotó un triple, pero Radosevic le dio dos tiros libres a Bell-Haynes que llevaron el partido a la prórroga. El base acabó con 30 puntos y 7 asistencias (44 de valoración).",
     "topic": "0",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Вигадки Герасімова. Паперова атака на Запоріжжя",
+    "link": "https://ua.korrespondent.net/ukraine/4935884-vyhadky-herasimova-paperova-ataka-na-zaporizhzhia",
+    "pubDate": "2026-12-09 22:59:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677334.jpg\">Відверта невідповідність доповіді реальності спричинила вибух роздратування навіть у провійськових російських телеграм-каналах.",
+    "topic": "",
     "topic_match_probability": 0
   },
   {
@@ -160,6 +187,15 @@
     "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677131.jpg\">Заплановані на 10 грудня переговори президентів України та Франції перенесли. Водночас дипломатичні джерела назвали ймовірну нову дату візиту Володимира Зеленського до Парижа.",
     "topic": "політика",
     "topic_match_probability": 100
+  },
+  {
+    "title": "Відносини з США. Суперечка Зеленського і Рубіо",
+    "link": "https://ua.korrespondent.net/ukraine/4935880-vidnosyny-z-ssha-superechka-zelenskoho-i-rubio",
+    "pubDate": "2026-12-09 21:42:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4677314.jpg\">Попри жорстку риторику останніх днів, Володимир Зеленський під час візиту до Фінляндії знову підкреслив, що розраховує на здатність США змусити Росію до миру.",
+    "topic": "політика",
+    "topic_match_probability": 95
   },
   {
     "title": "Лукаку розраховує покинути Фенербахче в січні",
@@ -779,6 +815,15 @@
     "pubDate": "2026-12-09 17:58:39",
     "category": "",
     "description": "<h2>Entre las búsquedas relacionadas con el significado de nuevas expresiones han destacado «farmear aura», «six seven (67)», «what the fav?», «nepo baby», «therian» y «caballas»</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Війна на Близькому Сході. Онлайн",
+    "link": "https://ua.korrespondent.net/world/4858866-viina-na-blyzkomu-skhodi-onlain",
+    "pubDate": "2026-12-09 17:51:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4473659.jpg\">США та Ізраїль проводять масштабну операцію проти Ірану. Тегеран у відповідь атакує військові об'єкти США майже у всіх країнах Перської затоки.",
     "topic": "",
     "topic_match_probability": 0
   },
