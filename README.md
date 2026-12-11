@@ -1,8 +1,17 @@
-# News for 2026-12-11 18:20
+# News for 2026-12-11 21:14
 
 Previous day: [2026-12-10](./data/2026-12-10.md)
 
 ## ua.korrespondent.net
+20:39 [На узбережжі Балтійського моря знову знайшли фрагмент дрона](https://ua.korrespondent.net/world/4936554-na-uzberezhzhi-baltiiskoho-moria-znovu-znaishly-frahment-drona)<br>
+20:21 [ШІ в медицині: в Україні стартує новий проєкт MedTech](https://ua.korrespondent.net/tech/technews/4936551-shi-v-medytsyni-v-ukraini-startuie-novyi-proiekt-MedTech)<br>
+20:03 [На Мальдівах вирує потужний циклон - вперше за майже 150 років](https://ua.korrespondent.net/world/4936546-na-maldivakh-vyruie-potuzhnyi-tsyklon-vpershe-za-maizhe-150-rokiv)<br>
+19:50 [Росія втратила дев’ять літаків за листопад](https://ua.korrespondent.net/world/russia/4936549-rosiia-vtratyla-deviat-litakiv-za-lystopad)<br>
+19:40 [Лукашенко готовий "пропустити" українське зерно через Білорусь](https://ua.korrespondent.net/business/economics/4936539-lukashenko-hotovyi-propustyty-ukrainske-zerno-cherez-bilorus)<br>
+19:29 [Запоріжжя оголосило День жалоби після удару по автобусу](https://ua.korrespondent.net/city/zaporozhye/4936541-zaporizhzhia-oholosylo-den-zhaloby-pislia-udaru-po-avtobusu)<br>
+19:16 [Росіяни ризикують залишитися без легального статусу у Вірменії](https://ua.korrespondent.net/world/4936533-rosiiany-ryzykuuit-zalyshytysia-bez-lehalnoho-statusu-u-virmenii)<br>
+18:36 [Нідерланди збільшили фінансову підтримку енергосистеми України](https://ua.korrespondent.net/business/financial/4936535-niderlandy-zbilshyly-finansovu-pidtrymku-enerhosystemy-ukrainy)<br>
+18:23 [ЗСУ випробували нову тактику застосування дронів](https://ua.korrespondent.net/ukraine/4936530-zsu-vyprobuvaly-novu-taktyku-zastosuvannia-droniv)<br>
 17:59 [Ціна нафти впала до мінімуму за чотири місяці](https://ua.korrespondent.net/business/economics/4936526-tsina-nafty-vpala-do-minimumu-za-chotyry-misiatsi)<br>
 17:35 [Опалювальний сезон у Києві: Кабмін виділить нові мільярди](https://ua.korrespondent.net/business/financial/4936523-opaluivalnyi-sezon-u-kyievi-kabmin-vydilyt-novi-miliardy)<br>
 17:14 [Таємниця замка із затонулого корабля: вчені нарешті розгадали код](https://ua.korrespondent.net/tech/science/4935823-taiemnytsia-zamka-iz-zatonuloho-korablia-vcheni-nareshti-rozghadaly-kod)<br>
@@ -63,6 +72,10 @@ Previous day: [2026-12-10](./data/2026-12-10.md)
 02:48 [У Запоріжжі перекрили рух через греблю ДніпроГЕС](https://ua.korrespondent.net/city/zaporozhye/4936257-u-zaporizhzhi-perekryly-rukh-cherez-hreblui-dniprohes)<br>
 
 ## as.com
+21:13 [Partizán – Barcelona, en directo: Euroliga 2026-27 en vivo hoy](https://as.com/baloncesto/euroliga/partizan-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/)<br>
+19:29 [Sigue en directo el Unicaja Alhaurín de la Torre vs. Joventut Badalona de la Liga U22](https://as.com/videos/baloncesto/sigue-en-directo-el-unicaja-alhaurin-de-la-torre-vs-joventut-badalona-de-la-liga-u22-f202612-v/)<br>
+19:19 [Kutluay silencia el Palau](https://as.com/baloncesto/mas_baloncesto/kutluay-silencia-el-palau-f202612-n/)<br>
+18:54 [Baloncesto a la carrera](https://as.com/opinion/baloncesto-a-la-carrera-f202612-n/)<br>
 18:14 [Barcelona - Real Madrid, en directo: Clásico en la Liga U 2026/27 hoy en vivo](https://as.com/baloncesto/mas_baloncesto/barcelona-real-madrid-en-directo-clasico-en-la-liga-u-202627-hoy-en-vivo-f202612-n/)<br>
 16:40 [Sigue en directo el FC Barcelona - Real Madrid de la Liga U](https://as.com/videos/baloncesto/sigue-en-directo-el-fc-barcelona-real-madrid-de-la-liga-u-f202612-v/)<br>
 09:51 [“Ganar la Copa del Mundo es una locura”](https://as.com/baloncesto/mas_baloncesto/ganar-la-copa-del-mundo-es-una-locura-f202612-r/)<br>
@@ -70,12 +83,21 @@ Previous day: [2026-12-10](./data/2026-12-10.md)
 06:21 [Territorio Peñarroya](https://as.com/baloncesto/territorio-penarroya-f202612-n/)<br>
 
 ## www.elperiodico.com
+20:55 [Medio millón de clientes de Ryanair afectados por una filtración de datos personales](https://www.elperiodico.com/es/economia/20261211/medio-millon-clientes-ryanair-afectados-137410250)<br>
+20:51 [Tras las huellas de Inés Fernández-Ordóñez, la primera mujer que dirigirá la RAE: "Siempre ha sido brillante, te hace la vida fácil"](https://www.elperiodico.com/es/ocio-y-cultura/20261211/huellas-ines-fernandez-ordonez-primera-mujer-directora-rae-137410178)<br>
+20:10 [Los científicos elevan a 49 los 'puntos críticos' del planeta más vulnerables para la biodiversidad](https://www.elperiodico.com/es/sociedad/20261211/cientificos-elevan-puntos-criticos-planeta-137408909)<br>
+20:00 [Cristina Páez, trabajadora social: "El voluntariado es una cadena humana en la que dar y recibir”](https://www.elperiodico.com/es/sociedad/20261211/cristina-paez-trabajadora-social-voluntariado-137385508)<br>
+19:51 [Black Sabbath y Ozzy Osbourne, el crepúsculo de los dioses en el sobrecogedor álbum en vivo 'Back to the beginning'](https://www.elperiodico.com/es/ocio-y-cultura/20261211/disco-postumo-black-sabbath-critica-back-to-the-beginning-137404742)<br>
+19:18 [La plaza de Catalunya de Barcelona enciende las luces de Navidad tras dos semanas de espera](https://www.elperiodico.com/es/videos/ocio-y-cultura/plaza-catalunya-barcelona-enciende-luces/137407683.shtml)<br>
+19:04 [La AP-7 prepara límites de velocidad de entre 60 y 120 km/h según el número de camiones](https://www.elperiodico.com/es/motor/20261211/ap-7-prepara-limites-velocidad-137380681)<br>
+18:27 [El paracetamol, imbatible en los botiquines españoles: 61 millones de envases dispensados en 2025](https://www.elperiodico.com/es/sanidad/20261211/paracetamol-imbatible-botiquines-espanoles-envases-dispensados-lidera-137404278)<br>
 18:00 [Gaudí ya diseñó casas para combatir el calor y el ruido un siglo antes de la arquitectura sostenible: "No les hacía falta aire acondicionado"](https://www.elperiodico.com/es/sociedad/20261211/antoni-gaudi-adelantado-arquitectura-sostenible-casas-preparadas-calor-ruido-136291866)<br>
 17:55 [Los usuarios con movilidad reducida exigen más taxis adaptados en Barcelona: “Nunca han llegado al 5% de la flota”](https://www.elperiodico.com/es/barcelona/20261211/barcelona-falta-taxis-adaptados-discapacidad-sobrecostes-ley-taxi-135314538)<br>
 17:51 [Iberdrola lanza Energy AI Marketplace, una plataforma de inteligencia artificial para impulsar la transformación del sector eléctrico](https://www.elperiodico.com/es/economia/20261211/iberdrola-lanza-energy-ai-marketplace-137404733)<br>
 17:38 [Cómo quitar Muse de Whatsapp: estas son las dos maneras de desconectar el nuevo asistente personal de Meta](https://www.elperiodico.com/es/tecnologia/20261211/desactivar-muse-whatsapp-asistente-personal-meta-dv-137400406)<br>
 17:37 [Los medicamentos como Ozempic disparan el gasto farmacéutico de la sanidad pública: 496 millones en un año](https://www.elperiodico.com/es/sanidad/20261211/medicamentos-ozempic-disparan-gasto-farmaceutico-sanidad-publica-semaglutida-137401791)<br>
 17:31 [Jacob Elordi, Margot Robbie y Magic Johnson serán anfitriones de la próxima Met Gala junto a Anna Wintour](https://www.elperiodico.com/es/ocio-y-cultura/20261211/jacob-elordi-margot-robbie-magic-137403799)<br>
+17:30 [La plaza de Catalunya de Barcelona enciende las luces de Navidad tras dos semanas de espera](https://www.elperiodico.com/es/barcelona/20261211/barcelona-navidad-luces-plaza-catalunya-alumbrado-137382931)<br>
 17:18 [Los Mossos se quedan sin helicópteros hasta enero y sustituyen el servicio el servicio de control aéreo con drones](https://www.elperiodico.com/es/sucesos/20261211/mossos-quedan-helicopteros-enero-sustituyen-drones-137402695)<br>
 16:47 [El Gremi d'Hotels reelegirá a Jordi Clos como presidente hasta 2030, tras más de dos décadas al mando](https://www.elperiodico.com/es/barcelona/20261211/barcelona-gremi-hotels-jordi-clos-137399560)<br>
 16:35 [El dedo de Xavier Marcé](https://www.elperiodico.com/es/opinion/20261211/dedo-xavier-marce-cultura-ayuntamiento-de-barcelona-articulo-jordi-punti-137400751)<br>

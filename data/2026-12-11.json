@@ -1,5 +1,401 @@
 [
   {
+    "title": "Partizán – Barcelona, en directo: Euroliga 2026-27 en vivo hoy",
+    "link": "https://as.com/baloncesto/euroliga/partizan-barcelona-en-directo-euroliga-2026-27-en-vivo-hoy-f202612-d/",
+    "pubDate": "2026-12-11 21:13:16",
+    "category": "Baloncesto",
+    "description": "Sigue la retransmisión en directo de la decimosexta jornada de la Euroliga, entre el Partizán y el Barcelona hoy, a las 20:45, en As.com.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Lopetegui cierra su etapa como seleccionador de Qatar: \"Me llevo un recuerdo imborrable\"",
+    "link": "https://www.elperiodico.com/es/deportes/20261211/lopetegui-cierra-etapa-seleccionador-qatar-137410336",
+    "pubDate": "2026-12-11 21:11:58",
+    "category": "",
+    "description": "<h2 class=\"item\">El extécnico del Madrid y el Sevilla dirigía al combinado asiático desde mayo de 2025.</h2>",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Alicia Gálvez (BMW Motorrad), elegida presidenta de ANESDOR, la primera en 72 años de historia",
+    "link": "https://www.elperiodico.com/es/motor/20261211/alicia-galvez-bmw-motorrad-presidenta-anesdor-137399506",
+    "pubDate": "2026-12-11 21:09:49",
+    "category": "",
+    "description": "<h2>La directora general de BMW Motorrad Iberia fija entre sus prioridades revisar las etiquetas medioambientales de las motos.</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Maserati показала концепт-купе Tridente",
+    "link": "https://ua.korrespondent.net/lifestyle/motors/4936570-Maserati-pokazala-kontsept-kupe-Tridente",
+    "pubDate": "2026-12-11 21:05:00",
+    "category": "Автомобілі",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680195.jpg\">Чотиримісне купе демонструє майбутню дизайнерську мову бренду. У 2028 році компанія також планує випустити ексклюзивну модель із новим V8 тиражем менш ніж 50 екземплярів.",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Comprobar Euromillones: resultados y números premiados en el sorteo del viernes, 11 de diciembre, en directo",
+    "link": "https://www.elperiodico.com/es/sociedad/20261211/comprobar-euromillones-resultados-numeros-premiados-11-diciembre-directo-137410268",
+    "pubDate": "2026-12-11 21:02:49",
+    "category": "",
+    "description": "",
+    "topic": "лотереї",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Puigdemont regresa a Catalunya dispuesto a \"reactualizar\" el 'procés', pero sin definir aún su papel",
+    "link": "https://www.elperiodico.com/es/politica/20261211/puigdemont-regresa-cataluna-amnistia-parlament-137180165",
+    "pubDate": "2026-12-11 21:00:11",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261209/carles-puigdemont-colaboradores-extranjero-belgica-waterloo-137086103\">¿Quién es quién en el círculo de Puigdemont en el extranjero?</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/puigdemont-periplo-judicial-fin-regreso-catalunya-rm/\">Puigdemont, el periplo judicial llega a su fin</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Зеленський поставив послам три важливі завдання",
+    "link": "https://ua.korrespondent.net/ukraine/4936560-zelenskyi-postavyv-poslam-try-vazhlyvi-zavdannia",
+    "pubDate": "2026-12-11 20:57:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680168.jpg\">Президент провів нараду з українськими послами та окреслив ключові напрями дипломатичної роботи. Від дипломатів очікують конкретних результатів уже до кінця грудня.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Medio millón de clientes de Ryanair afectados por una filtración de datos personales",
+    "link": "https://www.elperiodico.com/es/economia/20261211/medio-millon-clientes-ryanair-afectados-137410250",
+    "pubDate": "2026-12-11 20:55:14",
+    "category": "",
+    "description": "<h2>La brecha de seguridad no habría afectado a los datos de pago</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Норвегія не проведе два міжнародні тенісні турніри через росіян",
+    "link": "https://ua.korrespondent.net/sport/tenis/4936567-norvehiia-ne-provede-dva-mizhnarodni-tenisni-turniry-cherez-rosiian",
+    "pubDate": "2026-12-11 20:54:00",
+    "category": "Новини тенісу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680125.jpg\">Норвегія відмовила росіянам і білорусам у в'їзді. Це стало причиною неможливості провести турніри категорії M25 і W15 на своїй території.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Tras las huellas de Inés Fernández-Ordóñez, la primera mujer que dirigirá la RAE: \"Siempre ha sido brillante, te hace la vida fácil\"",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261211/huellas-ines-fernandez-ordonez-primera-mujer-directora-rae-137410178",
+    "pubDate": "2026-12-11 20:51:20",
+    "category": "",
+    "description": "<h2>Discípulos y colegas reconstruyen la trayectoria de una filóloga que lleva décadas recorriendo los pueblos de España para documentar la riqueza y la diversidad de nuestro idioma</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "На узбережжі Балтійського моря знову знайшли фрагмент дрона",
+    "link": "https://ua.korrespondent.net/world/4936554-na-uzberezhzhi-baltiiskoho-moria-znovu-znaishly-frahment-drona",
+    "pubDate": "2026-12-11 20:39:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680167.jpg\">На польському узбережжі Балтійського моря вже третій день поспіль виявляють фрагменти безпілотників.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Палата представників США схвалила законопроєкт про заборону китайських авто",
+    "link": "https://ua.korrespondent.net/business/auto/4936562-palata-predstavnykiv-ssha-skhvalyla-zakonoproiekt-pro-zaboronu-kytaiskykh-avto",
+    "pubDate": "2026-12-11 20:39:00",
+    "category": "Авто новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680188.jpg\">Документ передбачає заборону на імпорт і продаж автомобілів, пов’язаних із Китаєм та іншими країнами-суперниками США, до 2042 року. Однак 10 грудня сенатор Ренд Пол заблокував його прискорений розгляд у верхній палаті Конгресу.",
+    "topic": "автомобілі",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Mazda оновила кросовер CX-50",
+    "link": "https://ua.korrespondent.net/lifestyle/motors/4936558/",
+    "pubDate": "2026-12-11 20:29:00",
+    "category": "Автомобілі",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680169.jpg\">Гібридний кросовер став потужнішим на 17 к.с., отримав виконання Meridian Edition, а бензинова лінійка поповнилася доступнішою версією Turbo Premium.",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Ф’юрі-молодший вийшов переможцем за чотири раунди",
+    "link": "https://ua.korrespondent.net/sport/boks/4936556-fuiri-molodshyi-vyishov-peremozhtsem-za-chotyry-raundy",
+    "pubDate": "2026-12-11 20:24:00",
+    "category": "Новини боксу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680166.jpg\">Молодший брат Тайсона Ф’юрі - Роман Ф’юрі - одноголосним рішенням суддів визнаний переможцем бою в Кардіффі.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "ШІ в медицині: в Україні стартує новий проєкт MedTech",
+    "link": "https://ua.korrespondent.net/tech/technews/4936551-shi-v-medytsyni-v-ukraini-startuie-novyi-proiekt-MedTech",
+    "pubDate": "2026-12-11 20:21:00",
+    "category": "Технології",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680147.png\">Українські та іноземні компанії зможуть випробовувати цифрові медичні рішення, програмне забезпечення та розробки зі штучним інтелектом у реальних клінічних умовах.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los científicos elevan a 49 los 'puntos críticos' del planeta más vulnerables para la biodiversidad",
+    "link": "https://www.elperiodico.com/es/sociedad/20261211/cientificos-elevan-puntos-criticos-planeta-137408909",
+    "pubDate": "2026-12-11 20:10:29",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Europa ante el avance de las derechas radicales",
+    "link": "https://www.elperiodico.com/es/opinion/20261211/europa-avance-derechas-radicales-editorial-137408754",
+    "pubDate": "2026-12-11 20:07:29",
+    "category": "",
+    "description": "<h2>La cuestión no es elegir entre soberanía nacional e integración europea, sino asumir que actuar conjuntamente es indispensable para preservar su influencia</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261211/vox-senala-23-diciembre-tipo-137381470\">La negociación con PP avanza pero Vox sostiene que el acuerdo programático “no está ni siquiera cerca de estar redactado”</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "На Мальдівах вирує потужний циклон - вперше за майже 150 років",
+    "link": "https://ua.korrespondent.net/world/4936546-na-maldivakh-vyruie-potuzhnyi-tsyklon-vpershe-za-maizhe-150-rokiv",
+    "pubDate": "2026-12-11 20:03:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680124.jpg\">Циклон Каані сформувався майже одночасно з циклоном Бертран по інший бік екватора. Подібного явища раніше не документували в Індійському океані.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Vox pone Exteriores y la política exterior en su punto de mira",
+    "link": "https://www.elperiodico.com/es/politica/20261211/vox-pone-exteriores-politica-exterior-137406188",
+    "pubDate": "2026-12-11 20:00:19",
+    "category": "",
+    "description": "<h2>Abascal -en su primer acto público tras el 29N- participa este sábado en el foro anual Atreju en Roma, donde acude como invitado de la primera ministra italiana Giorgia Meloni </h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Cristina Páez, trabajadora social: \"El voluntariado es una cadena humana en la que dar y recibir”",
+    "link": "https://www.elperiodico.com/es/sociedad/20261211/cristina-paez-trabajadora-social-voluntariado-137385508",
+    "pubDate": "2026-12-11 20:00:19",
+    "category": "",
+    "description": "<h2>Especialista en el acompañamiento de personas en la fase final de su vida, remarca que puede ser duro, pero también gratificante: \"Muchos voluntarios se marchan mejor de como habían llegado, con el alma más nutrida\"</h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20261002/miriam-marco-salud-mental-mayores-134913307\">Miriam Marco, doctora en Psicología Social: \"Hay que acercar la salud mental al colectivo de 60 a 75 años\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Black Sabbath y Ozzy Osbourne, el crepúsculo de los dioses en el sobrecogedor álbum en vivo 'Back to the beginning'",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261211/disco-postumo-black-sabbath-critica-back-to-the-beginning-137404742",
+    "pubDate": "2026-12-11 19:51:34",
+    "category": "",
+    "description": "<h2 class=\"item\">El concierto de despedida del influyente grupo de rock duro, el año pasado en Birmingham, 17 días antes de la muerte del cantante, queda inmortalizado en un álbum imperfecto pero conmovedor</h2><h2 class=\"item\">Los nuevos elepés de La Nouvelle Musique y La Casa Azul, también reseñados</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Росія втратила дев’ять літаків за листопад",
+    "link": "https://ua.korrespondent.net/world/russia/4936549-rosiia-vtratyla-deviat-litakiv-za-lystopad",
+    "pubDate": "2026-12-11 19:50:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680123.jpg\">У листопаді Росія втратила дев’ять літаків і вертольотів. Серед причин - українські удари безпілотників, помилки пілотів, технічні несправності та вогонь власних сил ППО.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Santi Pedraz o el ‘excusatio non petita' del juez instructor a cuenta de la UCO",
+    "link": "https://www.elperiodico.com/es/opinion/20261211/santi-pedraz-o-excusatio-non-articulo-ernesto-ekaizer-137408115",
+    "pubDate": "2026-12-11 19:47:13",
+    "category": "",
+    "description": "<h2>¿Por qué si nadie en el sumario del 'Leiregate' ha elevado escrito en relación con el informe de la Unidad Central Operativa de la Guardia Civil el magistrado de la Audiencia Nacional responde en una providencia a preguntas y críticas del ámbito político y periodístico?</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261211/pedraz-acepta-psoe-exento-presentar-137393623\">El juez Pedraz acepta que el PSOE está exento de presentar documentación que pueda incriminarle en el caso Leire</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Від РФ вимагають закрити автоспортивні союзи на територіях під окупацією",
+    "link": "https://ua.korrespondent.net/sport/4936545-vid-rf-vymahauit-zakryty-avtosportyvni-souizy-na-terytoriiakh-pid-okupatsiieui",
+    "pubDate": "2026-12-11 19:41:00",
+    "category": "Новини спорту",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680065.jpg\">Росіянам дали три місяці, щоб їхні автоспортивні організації закрили свої представництва на окупованих територіях України.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Лукашенко готовий \"пропустити\" українське зерно через Білорусь",
+    "link": "https://ua.korrespondent.net/business/economics/4936539-lukashenko-hotovyi-propustyty-ukrainske-zerno-cherez-bilorus",
+    "pubDate": "2026-12-11 19:40:00",
+    "category": "Новини економіки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680103.jpg\">Мінськ готовий відкрити коридор для української агропродукції, якщо це \"не суперечитиме інтересам Москви\".",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Ayuso afirma que el Gobierno del PP pondrá fin a las \"broncas estériles\" entre Catalunya y Madrid",
+    "link": "https://www.elperiodico.com/es/politica/20261211/isabel-diaz-ayuso-libro-intimo-presentacion-barcelona-catalunya-broncas-madrid-137391123",
+    "pubDate": "2026-12-11 19:35:28",
+    "category": "",
+    "description": "<h2 class=\"item\">La presidenta madrileña presenta su libro en Barcelona: \"Ser catalán es una forma de ser español\"</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261211/ayuso-llama-vox-rebajar-tono-137380262\">Ayuso llama a Vox a rebajar el tono en Madrid mientras se negocia el Gobierno: \"Su actitud es desleal\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261209/pp-cataluna-gobierno-feijoo-financiacion-rodalies-albiol-137323616\" target=\"_blank\">El PP de Catalunya tiende la mano a Illa para mejorar la financiación y Rodalies con Feijóo en la Moncloa</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261206/albiol-pp-entrevista-gobierno-feijoo-137171507\" target=\"_blank\">Albiol (PP): \"Del millón de viviendas que se tienen que construir, unas 150.000 tendrían que ser en Catalunya\"</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Sigue en directo el Unicaja Alhaurín de la Torre vs. Joventut Badalona de la Liga U22",
+    "link": "https://as.com/videos/baloncesto/sigue-en-directo-el-unicaja-alhaurin-de-la-torre-vs-joventut-badalona-de-la-liga-u22-f202612-v/",
+    "pubDate": "2026-12-11 19:29:55",
+    "category": "Baloncesto",
+    "description": "Vive en directo el partido entre el Unicaja Alhaurín de la Torre y el Joventut Badalona. Ambos equipos se enfrentan en la decimotercera jornada del Grupo B de la Liga U 2026-27, en un encuentro clave para sus aspiraciones antes del cierre de la primera fase.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Barcelona endulza la Navidad con cuatro grandes chocolatadas populares",
+    "link": "https://www.elperiodico.com/es/barcelona/20261211/barcelona-navidad-cuatro-chocolatadas-populares-137407147",
+    "pubDate": "2026-12-11 19:29:26",
+    "category": "",
+    "description": "<h2>Los distritos de Sant Andreu, Nou Barris, Sants-Montjuïc y Sant Martí acogerán estas citas navideñas el sábado 12 y el domingo 13 de diciembre</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Запоріжжя оголосило День жалоби після удару по автобусу",
+    "link": "https://ua.korrespondent.net/city/zaporozhye/4936541-zaporizhzhia-oholosylo-den-zhaloby-pislia-udaru-po-avtobusu",
+    "pubDate": "2026-12-11 19:29:00",
+    "category": "Запоріжжя",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680102.jpg\">У Запоріжжі 12 грудня вшанують пам’ять загиблих унаслідок російської атаки на муніципальний автобус.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Kutluay silencia el Palau",
+    "link": "https://as.com/baloncesto/mas_baloncesto/kutluay-silencia-el-palau-f202612-n/",
+    "pubDate": "2026-12-11 19:19:00",
+    "category": "Baloncesto",
+    "description": "El Real Madrid recupera tono en el mejor escenario: un Clásico ante un Barça que llegaba al mismo como líder. Ömer Kutluay (26 puntos) anotó el triple matador.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La plaza de Catalunya de Barcelona enciende las luces de Navidad tras dos semanas de espera",
+    "link": "https://www.elperiodico.com/es/videos/ocio-y-cultura/plaza-catalunya-barcelona-enciende-luces/137407683.shtml",
+    "pubDate": "2026-12-11 19:18:10",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Росіяни ризикують залишитися без легального статусу у Вірменії",
+    "link": "https://ua.korrespondent.net/world/4936533-rosiiany-ryzykuuit-zalyshytysia-bez-lehalnoho-statusu-u-virmenii",
+    "pubDate": "2026-12-11 19:16:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680044.jpg\">Після запуску нової системи 1 листопада росіяни втратили можливість оформлювати посвідки на проживання за внутрішніми паспортами.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Farrés reivindica el “impulso” económico de Sabadell: “Somos la segunda ciudad que más crece y demuestra que las políticas son acertadas”",
+    "link": "https://www.elperiodico.com/es/barcelona/20261211/farres-reivindica-impulso-economico-sabadell-segunda-ciudad-crece-137400936",
+    "pubDate": "2026-12-11 19:11:24",
+    "category": "",
+    "description": "<h2>La alcaldesa destaca que el PIB local ha aumentado un 34,5% desde 2019 y que el empleo ha crecido por encima de la población, aunque admite retos pendientes como la vivienda y la vulnerabilidad</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261103/presupuesto-sabadell-2027-303-millones-seguridad-limpieza-136040584\" target=\"_blank\">Sabadell presenta un presupuesto de 303,3 millones para 2027 con más inversión en seguridad, limpieza y zonas verdes</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "La AP-7 prepara límites de velocidad de entre 60 y 120 km/h según el número de camiones",
+    "link": "https://www.elperiodico.com/es/motor/20261211/ap-7-prepara-limites-velocidad-137380681",
+    "pubDate": "2026-12-11 19:04:42",
+    "category": "",
+    "description": "<h2>Trànsit comenzará en enero de 2027 las pruebas de un nuevo sistema de señalización en 44 kilómetros de la autopista a su paso por Tarragona</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sorteo benévolo para España en la fase de grupos del Mundial: Australia, Argentina y Malaui",
+    "link": "https://www.elperiodico.com/es/deportes/20261211/sorteo-benevolo-espana-fase-grupos-137402231",
+    "pubDate": "2026-12-11 19:01:40",
+    "category": "",
+    "description": "<h2>El conjunto de Sonia Bermúdez ya conoce su camino para el inicio del Mundial de este próximo verano. </h2>",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Baloncesto a la carrera",
+    "link": "https://as.com/opinion/baloncesto-a-la-carrera-f202612-n/",
+    "pubDate": "2026-12-11 18:54:52",
+    "category": "Real Madrid baloncesto",
+    "description": "La última víctima del París en la Euroliga fue el Real Madrid, que aceptó el envite, que está también en su ADN, pero sucumbió al final en el intercambio de golpes.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los tres municipios de Barcelona donde más crece la delincuencia en 2026: Les Franqueses, Ripollet y Olesa",
+    "link": "https://www.elperiodico.com/es/barcelona/20261211/barcelona-delitos-delincuencia-municipios-aumento-137406217",
+    "pubDate": "2026-12-11 18:54:26",
+    "category": "",
+    "description": "<h2 class=\"item\">En contraste con la caída del 9,1% de la criminalidad en el conjunto de la provincia, las infracciones penales han crecido en 11 localidades barcelonesas de más de 20.000 habitantes </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20261211/delitos-caen-catalunya-aumentan-delitos-violaciones-asesinatos-barcelona-137383863\">Los delitos caen un 8% en Catalunya pero aumentan los asesinatos: un 62% más en Barcelona</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Pere Navarro se despide del Consorci de la Zona Franca de Barcelona ante la llegada del nuevo Gobierno",
+    "link": "https://www.elperiodico.com/es/economia/20261211/pere-navarro-deja-consorci-zona-franca-barcelona-137406862",
+    "pubDate": "2026-12-11 18:52:54",
+    "category": "",
+    "description": "<h2>El presidente ejecutivo y delegado especial del estado en el CZFB cierra ocho años al frente de la institución con \"gratitud inmensa\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Трамп домовився з Путіним про \"святкове\" перемир'я",
+    "link": "https://ua.korrespondent.net/world/4936537-tramp-domovyvsia-z-putinym-pro-sviatkove-peremyria",
+    "pubDate": "2026-12-11 18:43:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680064.jpg\">Попередньо, припинення вогню має діяти з 31 грудня до 2 січня та з 6 до 8 січня. Тоді як американський президент запропонував поширити його на 24-26 грудня.",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Нідерланди збільшили фінансову підтримку енергосистеми України",
+    "link": "https://ua.korrespondent.net/business/financial/4936535-niderlandy-zbilshyly-finansovu-pidtrymku-enerhosystemy-ukrainy",
+    "pubDate": "2026-12-11 18:36:00",
+    "category": "Новини фінансів",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680063.jpg\">Гроші допоможуть закупити обладнання та матеріали для відновлення пошкодженої інфраструктури.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Illa se reúne con la gobernadora de Massachussets y lanza un plan para que Catalunya gane influencia en la ONU",
+    "link": "https://www.elperiodico.com/es/politica/20261211/illa-reune-gobernadora-massachusetts-anuncia-plan-reforzar-cataluna-onu-137403850",
+    "pubDate": "2026-12-11 18:28:18",
+    "category": "",
+    "description": "<h2 class=\"item\">El Govern aprobará el martes una estrategia para reforzar su papel en el sistema multilateral y ganar peso en las decisiones internacionales</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261210/illa-defiende-harvard-receta-economica-pide-reflexion-humilde-elecciones-29n-pp-vox-137334382\" target=\"_blank\">Illa reclama desde Harvard una \"reflexión seria y humilde\" en las filas socialistas tras el 29N</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "El paracetamol, imbatible en los botiquines españoles: 61 millones de envases dispensados en 2025",
+    "link": "https://www.elperiodico.com/es/sanidad/20261211/paracetamol-imbatible-botiquines-espanoles-envases-dispensados-lidera-137404278",
+    "pubDate": "2026-12-11 18:27:13",
+    "category": "",
+    "description": "<h2 class=\"item\">El analgésico lidera el ranking de medicamentos dispensados con receta por delante del omeprazol y el metamizol, con datos de un informe de Sanidad</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sanidad/20261027/mes-tratamiento-hipertension-centimos-precio-medicamentos-genericos-135798846\">Un mes de tratamiento para la hipertensión por 36 céntimos: el precio de algunos medicamentos genéricos cae un 75% en cinco años</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "ЗСУ випробували нову тактику застосування дронів",
+    "link": "https://ua.korrespondent.net/ukraine/4936530-zsu-vyprobuvaly-novu-taktyku-zastosuvannia-droniv",
+    "pubDate": "2026-12-11 18:23:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680025.jpg\">Рій безпілотників під керуванням одного оператора успішно виконав перше бойове завдання, попри протидію російського РЕБ.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Putin y Zelenski acceden a una tregua navideña y un canje de prisioneros",
+    "link": "https://www.elperiodico.com/es/internacional/20261211/trump-afirma-putin-accedido-tregua-navidad-ucrania-137405873",
+    "pubDate": "2026-12-11 18:20:57",
+    "category": "",
+    "description": "<h2>Los mandatarios de Rusia y Estados Unidos mantuvieron el viernes una conversación telefónica, calificada por el estadounidense  como \"muy productiva\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
     "title": "Barcelona - Real Madrid, en directo: Clásico en la Liga U 2026/27 hoy en vivo",
     "link": "https://as.com/baloncesto/mas_baloncesto/barcelona-real-madrid-en-directo-clasico-en-la-liga-u-202627-hoy-en-vivo-f202612-n/",
     "pubDate": "2026-12-11 18:14:01",
@@ -194,6 +590,15 @@
     "pubDate": "2026-12-11 17:31:58",
     "category": "",
     "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La plaza de Catalunya de Barcelona enciende las luces de Navidad tras dos semanas de espera",
+    "link": "https://www.elperiodico.com/es/barcelona/20261211/barcelona-navidad-luces-plaza-catalunya-alumbrado-137382931",
+    "pubDate": "2026-12-11 17:30:00",
+    "category": "",
+    "description": "<h2>El alumbrado se ha encendido este viernes en la céntrica plaza, dos semanas después que al resto de Barcelona</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261202/navidad-mapping-plaza-rei-barcelona-diciembre-2026-137106824\" >Barcelona iluminará una de sus plazas más emblemáticas con los dibujos de más de 1.000 niños</a></h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261210/fabrica-reyes-magos-barcelona-entradas-alternativa-hospitalet-137345420\" target=\"_blank\">¿Sin entradas para la Fábrica de los Reyes Magos de Barcelona? Esta otra abre reservas en unos días</a></h2>",
     "topic": "",
     "topic_match_probability": 0
   },
@@ -781,6 +1186,15 @@
     "description": "<h2>Desde zapatillas deportivas y auriculares con cancelación de ruido hasta perfumes o decoración navideña: repasamos los chollos que hoy estás a timpo de conseguir</h2>",
     "topic": "торгові центри, розпродажі",
     "topic_match_probability": 100
+  },
+  {
+    "title": "Marc Ribas ('Joc de cartes'), 50 años, sobre sus tres hijas: \"Hacer una cosa bien es muy difícil, hacer tres es imposible\"",
+    "link": "https://www.elperiodico.com/es/gente/20261211/marc-ribas-joc-de-cartes-hijas-paternidad-familia-dv-loc-137390463",
+    "pubDate": "2026-12-11 13:58:41",
+    "category": "",
+    "description": "<h2 class=\"item\">El chef ha concedido una entrevista para el canal infantil SX3 de 3Cat donde habla abiertamente de su faceta como padre</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261208/joel-joan-hijas-padre-familias-sobreprotector-dv-loc-137291285\" >Joel Joan (56 años), sobre sus hijas: \"Ser padre no es quitar las piedras del camino a tus hijos\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20261207/marc-ribas-joc-cartes-arnau-paris-tv3-137254095\" >Marc Ribas, sobre su relevo en 'Joc de cartes': \"Yo soy cocinero profesional y él es un comunicador que se ha puesto a cocinar\"</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 85
   },
   {
     "title": "España recurre ante la justicia europea el recorte de días de pesca en el Mediterráneo",
