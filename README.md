@@ -1,8 +1,12 @@
-# News for 2026-12-12 11:36
+# News for 2026-12-12 19:55
 
 Previous day: [2026-12-11](./data/2026-12-11.md)
 
 ## ua.korrespondent.net
+15:44 [Загроза нової детонації: у Сербії повідомили про 11 загиблих](https://ua.korrespondent.net/world/4936686-zahroza-novoi-detonatsii-u-serbii-povidomyly-pro-11-zahyblykh)<br>
+13:41 [Вибухи в Сербії: сім загиблих і 1000 постраждалих](https://ua.korrespondent.net/world/4936665-vybukhy-v-serbii-sim-zahyblykh-i-1000-postrazhdalykh)<br>
+12:25 [В Британії померла найстаріша людина на Землі](https://ua.korrespondent.net/world/4936659-v-brytanii-pomerla-naistarisha-luidyna-na-zemli)<br>
+11:58 [У Сербії спалахнув другий оборонний завод за добу](https://ua.korrespondent.net/world/4936652-u-serbii-spalakhnuv-druhyi-oboronnyi-zavod-za-dobu)<br>
 11:24 [Росія атакувала Київщину крилатими ракетами](https://ua.korrespondent.net/ukraine/4936650-rosiia-atakuvala-kyivschynu-krylatymy-raketamy)<br>
 10:29 [В Україні почали проєктувати завод ядерного палива](https://ua.korrespondent.net/business/economics/4936646-v-ukraini-pochaly-proiektuvaty-zavod-yadernoho-palyva)<br>
 07:47 [У Сербії сталися вибухи на оборонному заводі](https://ua.korrespondent.net/world/4936627-u-serbii-stalysia-vybukhy-na-oboronnomu-zavodi)<br>
@@ -13,6 +17,10 @@ Previous day: [2026-12-11](./data/2026-12-11.md)
 07:55 [Breogán - Real Madrid: horario, TV y dónde ver la ACB 2026-27](https://as.com/baloncesto/acb/breogan-real-madrid-horario-tv-y-donde-ver-la-acb-2026-27-f202612-n/)<br>
 
 ## www.elperiodico.com
+18:00 [Las escuelas catalanas convierten a Gaudí en un aliado para enseñar matemáticas, arte y creatividad](https://www.elperiodico.com/es/sociedad/20261212/escuelas-cataluna-antoni-gaudi-aprender-matematicas-arte-creatividad-arquitectura-educacion-135795128)<br>
+17:46 [Tiempo en Catalunya mañana domingo: vuelven las nieblas y bajan las temperaturas](https://www.elperiodico.com/es/tiempo/20261212/tiempo-cataluna-hoy-domingo-13-diciembre-temperatura-frio-dv-loc-137423634)<br>
+14:59 [Una explosión de una planta industrial en Serbia causa más de mil heridos](https://www.elperiodico.com/es/videos/sociedad/explosion-planta-industrial-serbia-heridos-video/137421771.shtml)<br>
+14:00 [Barcelona recibe al año 2,5 millones de excursionistas alojados en el resto de la provincia](https://www.elperiodico.com/es/barcelona/20261212/barcelona-recibe-2-5-millones-anuales-excursionistas-alojados-municipios-resto-provincia-137338352)<br>
 11:30 [La ciencia está cada vez más cerca de crear una "célula virtual" que reproduzca la vida en un ordenador](https://www.elperiodico.com/es/tendencias21/20261212/ciencia-vez-cerca-crear-celula-137147266)<br>
 11:20 [Amanda, psicóloga experta en recursos humanos: "¿Y si no fuera normal estar así por tu trabajo?"](https://www.elperiodico.com/es/vida-y-estilo/20261212/trabajo-estres-ansiedad-malestar-psicologia-amanda-recursos-humanos-dv-137288610)<br>
 11:00 [Sant Ildefons y Esplugues gozarán de una conexión más verde y accesible tras una reforma de cuatro millones de euros](https://www.elperiodico.com/es/barcelona/20261212/sant-ildefons-montesa-gozaran-conexion-conexion-mas-verde-accesible-reforma-cuatro-millones-euros-137364824)<br>
