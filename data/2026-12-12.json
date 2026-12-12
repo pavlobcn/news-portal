@@ -1,5 +1,617 @@
 [
   {
+    "title": "Los Celtics completan su vitrina con la Copa NBA, el único trofeo que les faltaba (94-84)",
+    "link": "https://www.elperiodico.com/es/deportes/20261212/celtics-completan-vitrina-copa-nba-137415503",
+    "pubDate": "2026-12-12 09:52:00",
+    "category": "",
+    "description": "<h2 class=\"item\">El conjunto de Boston superó a los Spurs con una gran actuación de Paul George (22 puntos) y Jayson Tatum (14 puntos y 18 rebotes).</h2><h2 class=\"item\">El español Hugo González no jugó ni un minuto en la final disputada en Indianápolis.</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El presidente de Nicaragua, Daniel Ortega, está grave de salud, según la prensa nicaragüense",
+    "link": "https://www.elperiodico.com/es/internacional/20261212/presidente-nicaragua-daniel-ortega-grave-salud-137415325",
+    "pubDate": "2026-12-12 09:34:21",
+    "category": "",
+    "description": "<h2>El mandatario de 81 años, en el poder desde 2007, se encuentra hospitalizado muy grave según la plataforma periodística nicaragüense en el exilio Nicaragua Investiga.</h2>",
+    "topic": "політика",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Muere a los 117 años la británica Ethel Caterham, la persona más longeva del mundo",
+    "link": "https://www.elperiodico.com/es/sociedad/20261212/muere-117-anos-britanica-ethel-137415197",
+    "pubDate": "2026-12-12 09:32:49",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20250924/secreto-longevidad-supercentenaria-maria-branyas-reloj-biologico-microbiota-estudio-121914892\" target=\"_blank\">El secreto de la supercentenaria Maria Branyas: \"Tenía la microbiota de una adolescente y su reloj biológico marcaba 23 años menos\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "США запустили розвідувальний супутник NROL-53",
+    "link": "https://ua.korrespondent.net/tech/space/4936640-ssha-zapustyly-rozviduvalnyi-suputnyk-NROL-53",
+    "pubDate": "2026-12-12 09:32:00",
+    "category": "Космос",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680956.jpg\">Запуск ракети Falcon 9 здійснено з бази американських Космічних сил Ванденберг у Каліфорнії.",
+    "topic": "політика",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Carles Puigdemont regresa a Catalunya hoy, en directo | Última hora de la vuelta del expresident, recibimiento y reacciones",
+    "link": "https://www.elperiodico.com/es/politica/20261212/carles-puigdemont-regresa-cataluna-hoy-ultima-hora-directo-137386492",
+    "pubDate": "2026-12-12 09:23:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/regreso-puigdemont-catalunya-rm/\" target=\"_blank\">MULTIMEDIA | La Catalunya que dejó Puigdemont y la que se encontrará</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Senado de EEUU evita el cierre y deja para marzo las grandes negociaciones",
+    "link": "https://www.elperiodico.com/es/internacional/20261212/senado-eeuu-evita-cierre-marzo-grandes-negociaciones-137415116",
+    "pubDate": "2026-12-12 09:21:15",
+    "category": "",
+    "description": "<h2>Una votación celebrada a pocas horas de que venciera el presupuesto vigente ha evitado una nueva interrupción de los servicios federales, pero aplaza las principales disputas sobre el gasto público, la defensa y otras prioridades legislativas </h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "¿Llevamos toda la vida comiendo los bombones mal? Una experta en protocolo tiene la respuesta",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261212/bombones-comer-mal-protocolo-etiqueta-dv-137259789",
+    "pubDate": "2026-12-12 09:15:00",
+    "category": "",
+    "description": "<h2 class=\"item\">La especialista en etiqueta ha explicado cinco reglas a las que está sujeto el consumo de este dulce y que la mayoría de comensales pasan por alto</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20250706/experta-protocolo-maria-jose-gomez-verdu-invitan-cena-no-lleves-vino-entrevista-118499534\">María José Gómez, experta en protocolo: \"Si te invitan a una cena, no lleves vino si no quieres molestar a los anfitriones\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/vida-y-estilo/20261104/colocar-servilleta-protocolo-etiqueta-maria-jose-gomez-dv-et-135015845\">María José Gómez, experta en protocolo, advierte del error que muchos cometen con la servilleta al terminar de comer: \"Doblarla perfecta es decir que no se ha usado\"</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Танкер зазнав атаки біля берегів Оману",
+    "link": "https://ua.korrespondent.net/world/4936637-tanker-zaznav-ataky-bilia-berehiv-omanu",
+    "pubDate": "2026-12-12 09:10:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680917.jpg\">Водночас Іран заявив про підриви двох \"танкерів-порушників\" на мінах в Ормузі. На кораблях нібито спалахнули сильні пожежі.",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Ella, corresponsal de guerra",
+    "link": "https://www.elperiodico.com/es/opinion/20261212/corresponsal-guerra-angela-graupera-137414942",
+    "pubDate": "2026-12-12 09:03:27",
+    "category": "",
+    "description": "<h2>Àngela Graupera contribuyó a inaugurar una nueva manera de contar el mundo desde el periodismo catalán</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Presupuesto 2027: una respuesta democrática",
+    "link": "https://www.elperiodico.com/es/opinion/20261212/presupuesto-2027-respuesta-democratica-137411264",
+    "pubDate": "2026-12-12 09:00:49",
+    "category": "",
+    "description": "<h2>Barcelona ha construido un modelo propio y ahora toca reforzarlo, a través de acuerdos entre las fuerzas de progreso</h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "El consejo de una experta en protocolo para estas Navidades: \"En una comida formal, las gambas se comen con los cubiertos\"",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261212/experta-protocolo-comer-gambas-cubiertos-navidades-comida-dv-137343054",
+    "pubDate": "2026-12-12 09:00:47",
+    "category": "",
+    "description": "<h2 class=\"item\">La creadora de contenido María José Gómez explica detalladamente cómo debe comerse este marisco: \"La cabeza no se chupa\"</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/vida-y-estilo/20261104/colocar-servilleta-protocolo-etiqueta-maria-jose-gomez-dv-et-135015845\">María José Gómez, experta en protocolo, advierte del error que muchos cometen con la servilleta al terminar de comer: \"Doblarla perfecta es decir que no se ha usado\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/vida-y-estilo/20261208/bombones-comer-mal-protocolo-etiqueta-dv-137259789\">¿Llevamos toda la vida comiendo mal los bombones? Una experta en protocolo tiene la respuesta</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La Seguridad Social confirma un cambio de tendencia en la jubilación: cada vez más trabajadores retrasan su retiro",
+    "link": "https://www.elperiodico.com/es/economia/20261212/seguridad-social-confirma-cambio-tendencia-trabajadores-retrasan-retiro-pensiones-137398847",
+    "pubDate": "2026-12-12 09:00:46",
+    "category": "",
+    "description": "<h2>Las jubilaciones demoradas ya representan el 11,4% de las nuevas altas, más del doble que en 2019, mientras disminuyen las retiradas anticipadas</h2>",
+    "topic": "політика",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "45 años de la matanza de El Mozote, la mayor masacre de civiles en El Salvador",
+    "link": "https://www.elperiodico.com/es/internacional/20261212/45-anos-matanza-mozote-mayor-masacre-civiles-el-salvador-137349081",
+    "pubDate": "2026-12-12 09:00:46",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Con el Gordo compras 85 metros cuadrados en Vielha y más de 400 en Tremp: así está la vivienda en Lleida",
+    "link": "https://www.elperiodico.com/es/vivienda/20261212/gordo-loteria-navidad-lleida-vivienda-pisos-vielha-tremp-pirineo-bellver-cerdanya-mollerussa-idealista-precio-2026-dv-loc-137152707",
+    "pubDate": "2026-12-12 09:00:46",
+    "category": "",
+    "description": "<h2 class=\"item\">Vielha es el único municipio leridano donde un piso de 90 metros supera el premio sin impuestos, mientras Tremp es el único donde el precio baja entre los analizados en los informes de noviembre de 2025 y 2026</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/vivienda/20261209/gordo-loteria-navidad-catalunya-vivienda-pisos-idealista-precio-metro-cuadrado-2026-comprar-premio-itp-dv-loc-137151205\">El Gordo de la Lotería de Navidad compra 16 metros cuadrados menos de piso en Catalunya que hace un año</a></h2><h2 class=\"item\">CONTEXTO 2025 | <a href=\"https://www.elperiodico.com/es/vivienda/20251222/donde-puedes-comprar-piso-lleida-toca-gordo-loteria-navidad-dv-124812528\" >El mapa inmobiliario de Lleida si te ha tocado premio en la Lotería de Navidad: oportunidades y límites</a></h2>",
+    "topic": "лотереї",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Sajonia-Anhalt, un escaparate para el ascenso de Alice Weidel a la Cancillería alemana",
+    "link": "https://www.elperiodico.com/es/internacional/20261212/sajonia-anhalt-escaparate-ascenso-alice-weidel-afd-cancilleria-alemania-137414983",
+    "pubDate": "2026-12-12 09:00:46",
+    "category": "",
+    "description": "<h2>La ultraderecha de Alternativa para Alemania (AfD) activa un programa de acción a escala regional, como parte del plan para acceder al poder en el país más poblado de la UE</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La polarización política ya impacta en las relaciones de los jóvenes: \"Si una chica se declara feminista en Tinder, paso de ella\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261212/polarizacion-politica-impacta-relaciones-jovenes-137398621",
+    "pubDate": "2026-12-12 09:00:46",
+    "category": "",
+    "description": "<h2 class=\"item\">Los estudios postelectorales apuntan a la luz la fuerte brecha ideológica que se ha instalado entre los menores de 30 años, con los hombres escorados hacia la extrema derecha y las mujeres fieles a la socialdemocracia</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261202/cambio-voto-elecciones-generales-2026-pp-psoe-vox-29n-137088421\" target=\"_blank\">Así cambió el voto en las elecciones generales: la derecha ganó la batalla por los jóvenes</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "'La Marató' de 3Cat 'escala' a la Torre de Collserola con Raquel Sans y Miki Núñez por las enfermedades neurodegenerativas y neuromusculares",
+    "link": "https://www.elperiodico.com/es/tele/20261212/marato-3cat-tv3-2026-raquel-sans-miki-nunez-136264071",
+    "pubDate": "2026-12-12 09:00:00",
+    "category": "",
+    "description": "<h2 class=\"item\">El programa solidario de TV3, que contará con Roger Escapa en Catalunya Ràdio, se celebra este domingo</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20261211/miki-nunez-marato-2026-raquel-sans-3cat-tv3-137045809\">Miki Núñez desvela su vínculo más personal con 'La Marató' de 3Cat: \"Me acordaré de él, voy a llorar seguro\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20261110/disco-marato-3cat-tv3-joan-dausa-the-tyets-laxnbusto-136290610\">Joan Dausà, The Tyets y Lax'n'Busto cantan en el disco de 'La Marató'</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los tres municipios de Barcelona donde más cae la delincuencia en 2026: El Prat, Sitges y Vilassar de Mar",
+    "link": "https://www.elperiodico.com/es/barcelona/20261212/tres-municipios-barcelona-cae-delincuencia-137414810",
+    "pubDate": "2026-12-12 08:59:52",
+    "category": "",
+    "description": "<h2 class=\"item\">La criminalidad disminuye más de un 15% en las tres localidades, en buena medida por la caída de los hurtos</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261211/barcelona-delitos-delincuencia-municipios-aumento-137406217\">Los tres municipios de Barcelona donde más crece la delincuencia en 2026: Les Franqueses, Ripollet y Olesa</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20261211/delitos-caen-catalunya-aumentan-delitos-violaciones-asesinatos-barcelona-137383863\">Los delitos caen un 8% en Catalunya pero aumentan los asesinatos: un 62% más en Barcelona</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El rincón de Vilafranca del Penedès que ha saltado a la pantalla internacional gracias a Coca-Cola: un cine histórico convertido en plató",
+    "link": "https://www.elperiodico.com/es/catalunya/20261212/vilafranca-penedes-cinema-anuncio-coca-cola-barcelona-dv-loc-137310793",
+    "pubDate": "2026-12-12 08:50:13",
+    "category": "",
+    "description": "<h2 class=\"item\">El Cinema Kubrick, que cerró sus puertas en 2021 por la pandemia, se ha convertido en uno de los espacios culturales más reconocibles del municipio</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20260509/sant-boi-busca-consolidar-futuro-cines-can-castellet-nueva-concesion-130010535\">Sant Boi busca consolidar el futuro de sus icónicos cines Can Castellet con una nueva concesión</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/catalunya/20261208/cataluna-rupit-i-pruit-mejor-pueblo-turismo-omt-dv-loc-136917446\">Tiene 277 habitantes y está en Catalunya: este es el pueblo elegido entre los más bonitos del mundo</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Атаки на Запоріжжя: загинули 27 людей",
+    "link": "https://ua.korrespondent.net/city/zaporozhye/4936635-ataky-na-zaporizhzhia-zahynuly-27-luidei",
+    "pubDate": "2026-12-12 08:46:00",
+    "category": "Запоріжжя",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680897.jpg\">Серед загиблих одна дитина. Ще 50 людей отримали поранення, серед постраждалих п’ятеро дітей.",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Al menos un muerto y 700 heridos en Serbia en una serie de fuertes explosiones en una fábrica de armamento",
+    "link": "https://www.elperiodico.com/es/internacional/20261212/300-heridos-serbia-serie-fuertes-137414890",
+    "pubDate": "2026-12-12 08:43:02",
+    "category": "",
+    "description": "<h2>Las potentes detonaciones han destruido casas cercanas a la factoría, ubicada a unos 30 kilómetros de la capital del país, Belgrado</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Gemma Robles, periodista: \"El problema fundamental que va a tener Feijóo con Vox es el propio respeto a las instituciones\"",
+    "link": "https://www.elperiodico.com/es/politica/20261212/gemma-robles-periodista-problema-fundamental-137414699",
+    "pubDate": "2026-12-12 08:27:33",
+    "category": "",
+    "description": "<h2>La directora de la Red de Contenidos de Prensa Ibérica advierte de posibles choques entre PP y Vox por su diferente visión de la democracia y analiza el proceso de sucesión abierto en el PSOE señalando que a los socialistas les espera ahora “algo que no es sanchismo”</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "У Полтаві пожежа в гіпермаркеті після атаки дрона",
+    "link": "https://ua.korrespondent.net/world/4936633-u-poltavi-pozhezha-v-hipermarketi-pislia-ataky-drona",
+    "pubDate": "2026-12-12 08:25:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680889.jpg\">Наразі інформація про загиблих і постраждалих не надходила. Уточнюються масштаби пошкоджень.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Así crean Biel y Jan Gálvez los vídeos que les han llevado al éxito: \"Podemos tardar desde cinco minutos hasta dos horas en preparar un tiktok\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261212/asi-crean-videos-hermanos-galvez-exito-redes-dv-137282112",
+    "pubDate": "2026-12-12 08:10:26",
+    "category": "",
+    "description": "<h2>EL PERIÓDICO acompaña a los gemelos de 17 años durante una sesión de grabación para descubrir cómo trabajan antes de publicar su contenido: \"Es complicado encontrar un momento en el que los dos estemos libres\"</h2><h2><a>Dos hermanos catalanes se abren paso como creadores de contenido a los 17 años: \"Cuando éramos más pequeños recibíamos bastante odio\"</a></h2>",
+    "topic": "блогери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los gemelos catalanes Jan y Biel Gálvez se abren paso como creadores de contenido a los 17 años: \"Cuando éramos más pequeños recibíamos bastante odio, sobre todo relacionado con nuestro físico\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261212/jan-biel-galvez-hermanos-influencers-creadores-contenido-tiktok-bailes-dv-137278890",
+    "pubDate": "2026-12-12 08:10:25",
+    "category": "",
+    "description": "<h2>Los hermanos, que acumulan millones de visualizaciones con sus vídeos de baile en TikTok, explican a EL PERIÓDICO cómo han vivido su crecimiento en las redes sociales </h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20261212/asi-crean-videos-hermanos-galvez-exito-redes-dv-137282112\">Así crean Biel y Jan Gálvez los vídeos que les han llevado al éxito: \"Podemos tardar desde cinco minutos hasta dos horas en preparar un tiktok\"</a></h2>",
+    "topic": "блогери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Dio positivo en drogas tras un accidente mortal pero la aseguradora no se libra de pagarle 13.000 euros",
+    "link": "https://www.elperiodico.com/es/sucesos/20261212/dio-positivo-drogas-accidente-mortal-aseguradora-paga-13000-euros-dv-137398815",
+    "pubDate": "2026-12-12 08:05:02",
+    "category": "",
+    "description": "<h2 class=\"item\">La compañía se negó a cubrir los daños de la furgoneta pese a que el conductor fallecido, que invadió el carril contrario, fue el responsable de la colisión</h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "España volverá a vender tantos coches como antes de la pandemia en 2027, pero su parque seguirá envejeciendo",
+    "link": "https://www.elperiodico.com/es/motor/20261212/espana-volvera-vender-coches-pandemia-137399985",
+    "pubDate": "2026-12-12 08:02:52",
+    "category": "",
+    "description": "<h2>GANVAM prevé que las matriculaciones alcancen los 1,25 millones de unidades el próximo año y que este 2026 se cierre con 1.224.701 turismos matriculados.</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Edgar Allan Poe contra Papá Noel, una experiencia de miedo en Barcelona",
+    "link": "https://www.elperiodico.com/es/que-hacer/planes/20261212/poe-experiencia-miedo-barcelona-fabrica-moritz-fever-137412787",
+    "pubDate": "2026-12-12 08:00:37",
+    "category": "",
+    "description": "<h2> La Fábrica Moritz marida al genio del terror gótico con cuatro cócteles </h2><h2><a href=\"https://www.elperiodico.com/es/que-hacer/planes/20261209/cocteleria-inmersiva-regreso-futuro-barcelona-flashback-nostalgia-80-137311895\" target=\"_blank\">Abre en Barcelona una coctelería inmersiva de ‘Regreso al futuro’</a></h2><h2><a href=\"https://www.elperiodico.com/es/que-hacer/planes/20261211/tienda-viral-barcelona-conviertes-panuelo-carta-astral-cosmos-lab-workshop-astrologia-137388245\" target=\"_blank\">La tienda viral de Barcelona donde conviertes tu carta astral en un pañuelo</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "¿Máquinas que piensan?",
+    "link": "https://www.elperiodico.com/es/opinion/20261212/maquinas-piensan-inteligencia-artificial-francesc-torralba-137410725",
+    "pubDate": "2026-12-12 08:00:35",
+    "category": "",
+    "description": "<h2>Como los parásitos que se nutren de un árbol, los sistemas de Inteligencia Artificial crean respuestas a partir de las informaciones que encuentran en la nube, sin poner en cuestión su credibilidad</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El hueso de la Unión Europea",
+    "link": "https://www.elperiodico.com/es/opinion/20261212/hueso-union-europea-pp-vox-articulo-joan-tapia-137410396",
+    "pubDate": "2026-12-12 08:00:34",
+    "category": "",
+    "description": "<h2>Abascal y Feijóo ya están chocando. Vox, con Marine Le Pen y Meloni, quiere devolver poderes a los estados nacionales, mientras que el PPE -con liberales y socialistas- apuesta por reforzar el proyecto comunitario</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261211/vox-pone-exteriores-politica-exterior-137406188\">Vox pone Exteriores y la política exterior en su punto de mira</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Robert Macfarlane, escritor: \"Todos los gobiernos deberían tener un Ministerio de las Generaciones Futuras dirigido por una persona joven\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261212/robert-macfarlane-escritor-derechos-naturaleza-cambio-climatico-entrevista-137402588",
+    "pubDate": "2026-12-12 08:00:29",
+    "category": "",
+    "description": "<h2 class=\"item\">El autor británico, experto en derechos de la naturaleza, ha sido galardonado con el Premio Biophilia de la Fundación BBVA por defender el reconocimiento de personalidad jurídica para entidades naturales como ríos, bosques y montañas</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/medio-ambiente/20251108/javier-pena-hope-entrevista-esperanza-cambio-climatico-123459798\" >Javier Peña: \"No podemos anclarnos en el catastrofismo, el combustible para salvar el planeta es la esperanza\"</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 60
+  },
+  {
+    "title": "Luli Pampín y los secretos detrás de la superheroína de la trenza rosa",
+    "link": "https://www.elperiodico.com/es/gente/20261212/luli-pampin-137406171",
+    "pubDate": "2026-12-12 08:00:29",
+    "category": "",
+    "description": "<h2>La artista hispano-argentina huyó siendo niña de la pobreza de su país de nacimiento, sirvió en la artillería antiaérea del Ejército español durante diez años y grabó sus primeros vídeos con una caja de cartón y la luz del patio. Ahora es un ídolo del entretenimiento infantil </h2>",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Los Chicos Maravilla: 29 años, 2 restaurante con estrella, 12 negocios, 200 empleados y 150.000 croquetas al año",
+    "link": "https://www.elperiodico.com/es/gastronomia/restaurantes/20261212/restaurante-cebo-madrid-hotel-urban-137260889",
+    "pubDate": "2026-12-12 08:00:23",
+    "category": "",
+    "description": "<h2 class=\"item\">Javier Sanz y Juan Sahuquillo dirigen el Cebo del Hotel Urban, en Madrid, y el Oba- de Casas Ibáñez, en Albacete </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20250211/mejores-restaurantes-madrid-personalidad-113357067\">Estos restaurantes de Madrid tienen una personalidad única</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20261121/asador-las-esparteras-mejor-restaurante-carretera-136510321\">Las Esparteras: el asador de carretera donde puedes comer un bocata de lomo de 6 euros y beber un vino de 21.000</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Joe Hill: \"Los dragones son como nuestros gatos: esperan que el mundo esté a su servicio y disfrutan cometiendo homicidios\"",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261212/joe-hill-dragones-gatos-novela-rey-dolor-137397200",
+    "pubDate": "2026-12-12 08:00:23",
+    "category": "",
+    "description": "<h2>El guionista de cómic y escritor publica su primera novela en casi una década, 'Rey Dolor', sobre las consecuencias de esperar que un dragón solucione tus problemas y con varios 'huevos de Pascua' que remiten a la obra de su padre, Stephen King</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Pepe Cuenca, el racismo y la transcripción automática",
+    "link": "https://www.elperiodico.com/es/gente/20261212/pepe-cuenca-racismo-transcripcion-automatica-137373352",
+    "pubDate": "2026-12-12 08:00:23",
+    "category": "",
+    "description": "<h2>Una polémica ajedrecística, los ultras alemanes y un narco legendario, protagonistas de la semana en las redes</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los demócratas se preparan para volver a la Casa Blanca después de Trump: \"Necesitamos que una nueva generación tome las riendas en 2028\"",
+    "link": "https://www.elperiodico.com/es/internacional/20261212/partido-democratas-preparan-volver-casa-blanca-despues-trump-necesitamos-nueva-generacion-2028-videopodcast-bienvenidos-a-eeuu-137347816",
+    "pubDate": "2026-12-12 08:00:22",
+    "category": "",
+    "description": "<h2>Alana Moceri, fundadora de Democrats Abroad en España, analiza el relevo generacional del partido, sus debates ideológicos y los posibles candidatos a la Casa Blanca en 2028</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Генштаб зафіксував затишшя на половині напрямків",
+    "link": "https://ua.korrespondent.net/ukraine/4936630-henshtab-zafiksuvav-zatyshshia-na-polovyni-napriamkiv",
+    "pubDate": "2026-12-12 08:00:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680850.jpg\">Найбільш активно рашисти діяли на Покровському напрямку, де зафіксовано 13 боїв у районах семи населених пунктів.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Bolton: “La bondad con los demás vale más que un récord”",
+    "link": "https://as.com/baloncesto/acb/bolton-la-bondad-con-los-demas-vale-mas-que-un-record-f202612-n/",
+    "pubDate": "2026-12-12 07:59:33",
+    "category": "Deportes",
+    "description": "El base norteamericano del Breogán saltó a la fama por hacer 50 de valoración hace un mes. Le atrae jugar ante el Madrid.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Сербії сталися вибухи на оборонному заводі",
+    "link": "https://ua.korrespondent.net/world/4936627-u-serbii-stalysia-vybukhy-na-oboronnomu-zavodi",
+    "pubDate": "2026-12-12 07:47:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680849.jpg\">Завод Prva Iskra виробляє промислові та військові вибухові речовини, у тому числі тротил, гексоген, октоген та пентрит.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Las autoridades serbias ordenan evacuar la población de la localidad de Baric, cerca de Belgrado, tras fuertes explosiones en una fábrica de explosivos",
+    "link": "https://www.elperiodico.com/es/internacional/20261212/ordenan-evacuaciones-detonacion-cerca-fabrica-explosivos-serbia-137414335",
+    "pubDate": "2026-12-12 07:28:46",
+    "category": "",
+    "description": "<h2>Por el momento no se ha informado de víctimas</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "\"Шахеди\" з трьох напрямків: як відпрацювала ППО",
+    "link": "https://ua.korrespondent.net/ukraine/4936625-shakhedy-z-trokh-napriamkiv-yak-vidpratsuivala-ppo",
+    "pubDate": "2026-12-12 07:23:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680812.jpg\">Зафіксовано влучання безпілотнків на дев’яти локаціях, а також падіння уламків ще в 11 місцях.",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Росіяни зранку атакували Дніпро, є поранені",
+    "link": "https://ua.korrespondent.net/city/dnepr/4936623-rosiiany-zranku-atakuvaly-dnipro-ye-poraneni",
+    "pubDate": "2026-12-12 07:02:00",
+    "category": "Дніпро",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680811.jpg\">Пошкоджено адмінбудівлю, спортивний об’єкт, гараж та автомобіль. Вибило вікна у багатоповерхівках. Також загорілися чотири вантажівки.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Генштаб назвав втрати Росії станом на 12 грудня",
+    "link": "https://ua.korrespondent.net/ukraine/4936621-henshtab-nazvav-vtraty-rosii-stanom-na-12-hrudnia",
+    "pubDate": "2026-12-12 06:44:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680769.jpg\">Українські військові знищили понад 1600 одиниць російської техніки, серед якої 26 танків і бронемашини, 30 гармат, одна РСЗВ і один засіб ППО.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "РФ вивела на орбіту партію військових супутників",
+    "link": "https://ua.korrespondent.net/world/russia/4936619-rf-vyvela-na-orbitu-partiui-viiskovykh-suputnykiv",
+    "pubDate": "2026-12-12 06:28:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680768.jpg\">Про кількість космічних апаратів та їхню мету на орбіті росіяни традиційно не повідомляють.",
+    "topic": "політика",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "El Barça visita como líder al colista Málaga: el mismo cuadro de hace ocho años en el último partido azulgrana en La Rosaleda",
+    "link": "https://www.elperiodico.com/es/deportes/20261212/colista-lider-malaga-barcelona-rosaleda-137407030",
+    "pubDate": "2026-12-12 06:05:14",
+    "category": "",
+    "description": "<h2>Si en el curso 2017-18 faltó Messi, que se quedó en Barcelona por su tercera paternidad, esta vez no viaja Lamine Yamal, que permanece lesionado hasta el inicio de 2027. </h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Illa cierra su viaje a EEUU dispuesto a relanzar su agenda internacional ante un Gobierno del PP y Vox: \"Queremos que nuestra voz se escuche\"",
+    "link": "https://www.elperiodico.com/es/politica/20261212/illa-cierra-viaje-eeuu-relanzar-agenda-internacional-gobierno-pp-vox-voz-cataluna-137406595",
+    "pubDate": "2026-12-12 06:00:59",
+    "category": "",
+    "description": "<h2 class=\"item\">El president revindica que Catalunya tiene sus \"competencias\" en acción exterior y espera que esto no genere \"tensión\" con el cambio en la Moncloa: \"Debemos estar presentes en el mundo\" </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261208/illa-reivindica-onu-fuerza-moral-pau-casals-lengua-cultura-catalana-peligro-137269901\" target=\"_blank\">Illa apela en la ONU la \"fuerza moral\" de Pau Casals: \"Defendió la cultura y la lengua catalana cuando hacerlo era peligroso\"</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La potencia creativa de Barcelona",
+    "link": "https://www.elperiodico.com/es/opinion/20261212/potencia-creativa-barcelona-137409943",
+    "pubDate": "2026-12-12 06:00:59",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La cultura ya genera 2.486 millones de euros en Barcelona y crece un 18,2% desde 2018",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261212/cultura-genera-2-486-millones-137357992",
+    "pubDate": "2026-12-12 06:00:48",
+    "category": "",
+    "description": "<h2 class=\"item\">Las artes escénicas y la música ayudan a superar el impacto de la crisis sanitaria de 2020 con una facturación conjunta de 768,2 millones de euros, mientras la industria editorial encabeza la aportación económica con 792,7 millones de euros</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Real Madrid pone en venta a Vinicius",
+    "link": "https://www.elperiodico.com/es/deportes/20261212/real-madrid-pone-venta-vinicius-137406281",
+    "pubDate": "2026-12-12 06:00:46",
+    "category": "",
+    "description": "<h2>Con un sueldo anual de 25 millones netos y cinco temporadas de contrato, los blancos lo ponen en el mercado meses después de que Arabia perdiera el interés por él y el Arsenal lo descartase</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Govern reservará por primera vez una partida fija de los presupuestos para financiar las políticas del agua",
+    "link": "https://www.elperiodico.com/es/sociedad/20261212/govern-reservara-por-primera-vez-partida-fija-presupuestos-inversiones-agua-137389432",
+    "pubDate": "2026-12-12 06:00:43",
+    "category": "",
+    "description": "<h2 class=\"item\">El Ejecutivo cifra en 250 millones anuales la cantidad necesaria para que las inversiones hídricas no dependan solo del canon que pagan los usuarios</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261209/cataluna-reduce-perdidas-de-agua-tuberias-fibrocemento-137304047\" target=\"_blank\">Catalunya reduce un 18% las pérdidas de agua pero una de cada cuatro tuberías aún contiene fibrocemento</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Javier de Oña, en silla de ruedas desde hace 25 años: “Tener taxis adaptados en Barcelona es un derecho”",
+    "link": "https://www.elperiodico.com/es/barcelona/20261212/javier-ona-silla-ruedas-25-137159485",
+    "pubDate": "2026-12-12 06:00:37",
+    "category": "",
+    "description": "<h2 class=\"item\">En silla de ruedas desde los 25 años tras sufrir un accidente de moto, el barcelonés denuncia a EL PERIÓDICO la escasez de vehículos adaptados, los sobrecostes y la falta de autonomía en sus desplazamientos</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261211/barcelona-falta-taxis-adaptados-discapacidad-sobrecostes-ley-taxi-135314538\">Los usuarios con movilidad reducida exigen más taxis adaptados en Barcelona: “Nunca han llegado al 5% de la flota\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Aún hay partido",
+    "link": "https://www.elperiodico.com/es/opinion/20261212/hay-partido-137401534",
+    "pubDate": "2026-12-12 06:00:36",
+    "category": "",
+    "description": "<h2>La última sentencia sobre <a href=\"https://www.elperiodico.com/es/videos/politica/abogada-victima-alves-hay-batalla/137380060.shtml\" target=\"_blank\">Daniel Alves </a>genera dudas en el proceso judicial mientras la parte denunciante considera llevar el caso ante el Tribunal Constitucional por desamparo legal</h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20261209/tribunal-supremo-sentencia-tsjc-absolucion-dani-alves-violacion-joven-discoteca-sutton-barcelona-137268567\" >El Supremo confirma la absolución de Dani Alves de un delito de agresión sexual por \"falta de pruebas suficientes\"</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "La industria publicitaria genera más de mil millones de euros en Barcelona",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261212/industria-publicitaria-genera-mil-millones-barcelona-137370581",
+    "pubDate": "2026-12-12 06:00:35",
+    "category": "",
+    "description": "<h2 class=\"item\">La digitalización y la democratización del acceso publicitario sitúan al sector como la actividad con mayor peso dentro de la actividad cultural de la ciudad, que representa ya el 31,4% del valor añadido bruto cultural</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Catalunya acumula un déficit de 10.000 millones de euros en saneamiento de aguas residuales",
+    "link": "https://www.elperiodico.com/es/sociedad/20261212/catalunya-deficit-millones-euros-saneamiento-aguas-residuales-137385717",
+    "pubDate": "2026-12-12 06:00:34",
+    "category": "",
+    "description": "<h2 class=\"item\">El Govern admite que la transición hídrica y la garantía de tener agua sin depender de la lluvia costará mucho dinero</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261209/cataluna-reduce-perdidas-de-agua-tuberias-fibrocemento-137304047\" target=\"_blank\">Catalunya reduce un 18% las pérdidas de agua pero una de cada cuatro tuberías aún contiene fibrocemento</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 60
+  },
+  {
+    "title": "El Medio Maratón de Gaudí: descubre corriendo los lugares más emblemáticos en Barcelona del genio catalán",
+    "link": "https://www.elperiodico.com/es/deportes/20261212/medio-maraton-gaudi-descubre-corriendo-137343855",
+    "pubDate": "2026-12-12 06:00:32",
+    "category": "",
+    "description": "",
+    "topic": "спорт",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Dos sillas vacías",
+    "link": "https://www.elperiodico.com/es/economia/20261212/sillas-vacias-137413807",
+    "pubDate": "2026-12-12 06:00:32",
+    "category": "",
+    "description": "<h2>Warren Buffett tenía el don de hacer comprensibles las cosas complicadas: Charlie Munger, el de hacer parecer ridículas las innecesariamente complicadas. Mano a mano convirtieron una firma textil en quiebra en un gigante mundial: Berkshire Hathaway  </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El espejo italiano: ni la \"remigración\" ha funcionado ni los jóvenes italianos han dejado de emigrar",
+    "link": "https://www.elperiodico.com/es/internacional/20261212/espejo-italiano-extrema-derecha-europa-discurso-giorgia-meloni-remigracion-emigracion-jovenes-137413756",
+    "pubDate": "2026-12-12 06:00:30",
+    "category": "",
+    "description": "<h2>Los datos desmontan el modelo que inspira a Vox y Agrupación Nacional: cuatro años de Gobierno de Meloni se saldan con una sangría de ciudadanos que siguen marchándose a trabajar fuera del país, cifras poco significativas en las repatriaciones y un aumento de permisos a ciudadanos extracomunitarios</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Vídeo | Sigue en directo la llegada de Carles Puigdemont a Barcelona, acto en el Parlament y su visita a Amer, en Girona",
+    "link": "https://www.elperiodico.com/es/politica/20261212/video-directo-carles-puigdemont-barcelona-parlament-amer-girona-137390050",
+    "pubDate": "2026-12-12 06:00:29",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261212/catalunya-dejo-puigdemont-encontrara-137348065\">MULTIMEDIA | La Catalunya que dejó Puigdemont y la que se encontrará</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261212/carles-puigdemont-regresa-cataluna-hoy-ultima-hora-directo-137386492\">DIRECTO | Carles Puigdemont regresa a Catalunya hoy, en directo | Última hora de la vuelta del expresident, recibimiento y reacciones</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261211/puigdemont-regresa-cataluna-amnistia-parlament-137180165\">Puigdemont regresa a Catalunya dispuesto a \"reactualizar\" el 'procés', pero sin definir aún su papel</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La Europa que quiere construir la extrema derecha: más soberanía sin renunciar a las ventajas de la UE",
+    "link": "https://www.elperiodico.com/es/internacional/20261212/la-europa-que-quiere-construir-la-extrema-derecha-mas-soberania-sin-renunciar-a-las-ventajas-de-la-ue-le-pen-abascal-meloni-137413728",
+    "pubDate": "2026-12-12 06:00:29",
+    "category": "",
+    "description": "<h2>Una eventual alianza entre Francia e Italia alteraría el equilibrio de fuerzas de la Unión, pero las reglas comunitarias y los mercados limitan su margen de actuación</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Culinarium, la empresa de menaje de cocina y mesas 'boutique' que empezó con la venta de porrones y ollas de barro",
+    "link": "https://www.elperiodico.com/es/economia/20261212/culinarium-empresa-menaje-cocina-mesas-137267589",
+    "pubDate": "2026-12-12 06:00:22",
+    "category": "",
+    "description": "<h2>La compañía, fundada en Tàrrega hace 163 años y a la que ahora se está incorporando la sexta generación, facturó el año pasado 16,7 millones de euros y aspira a alcanzar este 2026 los 18,8 millones</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20201126/culinarium-abre-una-tienda-en-rambla-catalunya-de-barcelona-8222993\" target=\"_blank\">Culinarium abre una tienda en Rambla Catalunya de Barcelona</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Así era la Catalunya que dejó Puigdemont y esta es la que se encontrará",
+    "link": "https://www.elperiodico.com/es/politica/20261212/catalunya-dejo-puigdemont-encontrara-137348065",
+    "pubDate": "2026-12-12 06:00:21",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Підсумки 11.12: перемир'я Трампа і теракт у Києві",
+    "link": "https://ua.korrespondent.net/ukraine/4936605-pidsumky-1112-peremyria-trampa-i-terakt-u-kyievi",
+    "pubDate": "2026-12-12 05:58:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680644.jpeg\">Росіяни атакували автобус у Запоріжжі: 20 загиблих. Трамп домовився з Путіним про \"святкове\" перемир'я. СБУ встановила організатора теракту - Зеленський. Кореспондент.net виділяє головні події вчорашнього дня.",
+    "topic": "підсумки (за попередній день, наприклад)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Новий чемпіон світу: Ф'юрі не встояв перед Джошуа",
+    "link": "https://ua.korrespondent.net/sport/boks/4936616-novyi-chempion-svitu-fuiri-ne-vstoiav-pered-dzhoshua",
+    "pubDate": "2026-12-12 05:52:00",
+    "category": "Новини боксу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680730.jpg\">Ентоні Джошуа переміг Тайсона Ф'юрі в історичному поєдинку та здобув титул чемпіона світу.",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Путін пригрозив Трампу через Калінінград - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/4936615-putin-pryhrozyv-trampu-cherez-kalininhrad-zmi",
+    "pubDate": "2026-12-12 05:50:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680729.jpg\">Російський диктатор попередив лідера США про \"круту відповідь\" Москви в разі небезпеки для російського есклава.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Трамп підвищував голос на Зеленського - ЗМІ",
+    "link": "https://ua.korrespondent.net/world/worldabus/4936613-tramp-pidvyschuvav-holos-na-zelenskoho-zmi",
+    "pubDate": "2026-12-12 05:36:00",
+    "category": "Огляд преси",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680710.jpg\">Лідер США вчергове звинувачував президента України в тому, що той \"не хоче завершити війну\".",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "У США сталася стрілянина під ісламським центром: є жертва",
+    "link": "https://ua.korrespondent.net/world/4936611-u-ssha-stalasia-strilianyna-pid-islamskym-tsentrom-ye-zhertva",
+    "pubDate": "2026-12-12 05:10:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680683.jpg\">Нападник мав при собі вогнепальну зброю, патрони й бронежилет зі свастикою; його ліквідував один з очевидців.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Messi admite que la muerte de su padre le ha alejado de su mejor fútbol",
+    "link": "https://www.elperiodico.com/es/deportes/20261212/messi-admite-muerte-padre-le-137408197",
+    "pubDate": "2026-12-12 04:52:38",
+    "category": "",
+    "description": "<h2 class=\"item\">Tras ser eliminado hace algunas semanas de la MLS Cup, la última competición del 'soccer', Leo Messi concedió una entrevista a la televisión deportiva ESPN en la que reconoció que la muerte de su padre le afectó, tanto a nivel personal como deportivo. \"Debo descansar y prepararme bien para la próxima temporada. Ahora, ya solo pienso de año en año\", reconoció la 'Pulga'.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "МВФ вважає, що Україна більш не може брати зовнішні кредити - ЗМІ",
+    "link": "https://ua.korrespondent.net/business/economics/4936609-mvf-vvazhaie-scho-ukraina-bilsh-ne-mozhe-braty-zovnishni-kredyty-zmi",
+    "pubDate": "2026-12-12 04:39:00",
+    "category": "Новини економіки",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4680663.jpg\">Основну частину фінансових потреб України в цей період мають покривати гранти та інші джерела, заявляють у Фонді.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
     "title": "Сенат США схвалив законопроєкт про фінансування",
     "link": "https://ua.korrespondent.net/world/4936606-senat-ssha-skhvalyv-zakonoproiekt-pro-finansuvannia",
     "pubDate": "2026-12-12 03:53:00",
