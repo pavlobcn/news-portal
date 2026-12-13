@@ -1,8 +1,20 @@
-# News for 2026-12-13 17:16
+# News for 2026-12-14 00:16
 
 Previous day: [2026-12-12](./data/2026-12-12.md)
 
 ## ua.korrespondent.net
+23:50 [РФ атакувала парковку в Сумах, є поранені](https://ua.korrespondent.net/ukraine/4936929-rf-atakuvala-parkovku-v-sumakh-ye-poraneni)<br>
+23:19 [У РФ палає завод, задіяний у виробництві ракет](https://ua.korrespondent.net/world/russia/4936926-u-rf-palaie-zavod-zadiianyi-u-vyrobnytstvi-raket)<br>
+22:45 [У передмісті Дніпра атаковано будівлю логістичної компанії](https://ua.korrespondent.net/city/dnepr/4936921-u-peredmisti-dnipra-atakovano-budivlui-lohistychnoi-kompanii)<br>
+22:12 [У Запоріжжі прильоти у двох районах, є поранені](https://ua.korrespondent.net/city/zaporozhye/4936919-u-zaporizhzhi-pryloty-u-dvokh-raionakh-ye-poraneni)<br>
+21:57 [Найяскравіший зорепад грудня: коли спостерігати Гемініди](https://ua.korrespondent.net/tech/space/4936909-naiiaskravishyi-zorepad-hrudnia-koly-sposterihaty-heminidy)<br>
+21:38 [Росія захоплює менше територій: оцінка Reuters](https://ua.korrespondent.net/ukraine/4936916-rosiia-zakhopluiie-menshe-terytorii-otsinka-Reuters)<br>
+20:25 [У Греції знайшли уламок дрона з написом кирилицею](https://ua.korrespondent.net/world/4936902-u-hretsii-znaishly-ulamok-drona-z-napysom-kyrylytseui)<br>
+19:31 [В Індії спіймали тигра-втікача: його шукали цілий тиждень](https://ua.korrespondent.net/world/4936892-v-indii-spiimaly-tyhra-vtikacha-yoho-shukaly-tsilyi-tyzhden)<br>
+19:13 [Між Німеччиною та Нідерландами на залізниці сталась диверсія](https://ua.korrespondent.net/world/4936887-mizh-nimechchynoui-ta-niderlandamy-na-zaliznytsi-stalas-dyversiia)<br>
+18:54 [Відключення світла 14 грудня: де діятимуть графіки](https://ua.korrespondent.net/ukraine/4936884-vidkluichennia-svitla-14-hrudnia-de-diiatymut-hrafiky)<br>
+18:00 [Укрзалізниця змінила розклад поїздів: що нового з 13 грудня](https://ua.korrespondent.net/business/companies/4936874-ukrzaliznytsia-zminyla-rozklad-poizdiv-scho-novoho-z-13-hrudnia)<br>
+17:42 [Вибух на заводі під Белградом: Сербія не відкидає диверсію](https://ua.korrespondent.net/world/4936872-vybukh-na-zavodi-pid-belhradom-serbiia-ne-vidkydaie-dyversiui)<br>
 16:47 [Російські удари по ТЕЦ залишили Херсон без тепла](https://ua.korrespondent.net/ukraine/4936864-rosiiski-udary-po-tets-zalyshyly-kherson-bez-tepla)<br>
 16:29 [116-річна американка стала найстаршою у світі](https://ua.korrespondent.net/world/4936862-116-richna-amerykanka-stala-naistarshoui-u-sviti)<br>
 16:11 [РФ знищила унікальний Музей на Хортиці](https://ua.korrespondent.net/ukraine/4936860-rf-znyschyla-unikalnyi-muzei-na-khortytsi)<br>
@@ -31,6 +43,15 @@ Previous day: [2026-12-12](./data/2026-12-12.md)
 00:46 [У Полтаві після прильоту сталася пожежа](https://ua.korrespondent.net/ukraine/4936774-u-poltavi-pislia-prylotu-stalasia-pozhezha)<br>
 
 ## as.com
+21:58 [Sekulic: “Era importante demostrar cómo queremos jugar después de una semana complicada”](https://as.com/baloncesto/acb/sekulic-era-importante-demostrar-como-queremos-jugar-despues-de-una-semana-complicada-f202612-n/)<br>
+21:13 [Resumen del Recoletas Salud Burgos vs Barça , jornada 12 de la Liga Endesa](https://as.com/videos/acb/resumen-del-recoletas-salud-burgos-vs-barca-jornada-12-de-la-liga-endesa-f202612-v/)<br>
+21:10 [El Valencia reacciona, aplasta y afianza la segunda posición](https://as.com/baloncesto/acb/el-valencia-reacciona-aplasta-y-afianza-la-segunda-posicion-f202612-n/)<br>
+20:54 [Burgos – Barcelona, Liga Endesa 26/27 resumen y resultado (82-112)](https://as.com/baloncesto/acb/burgos-barcelona-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-d/)<br>
+20:49 [El Barça se desquita a base de bien](https://as.com/baloncesto/el-barca-se-desquita-a-base-de-bien-f202612-n/)<br>
+20:40 [Segunda caída seguida de La Laguna Tenerife en casa](https://as.com/baloncesto/acb/segunda-caida-seguida-de-la-laguna-tenerife-en-casa-f202612-n/)<br>
+20:04 [Victoria con susto en Palma](https://as.com/baloncesto/mas_baloncesto/victoria-con-susto-en-palma-f202612-n/)<br>
+19:13 [El Andorra no reacciona](https://as.com/baloncesto/acb/el-andorra-no-reacciona-f202612-n/)<br>
+17:17 [Barcelona - Real Madrid: resumen y resultado, Liga U (83-88)](https://as.com/baloncesto/mas_baloncesto/barcelona-real-madrid-en-directo-clasico-en-la-liga-u-202627-hoy-en-vivo-f202612-n/)<br>
 16:04 [Scariolo, “cerca” de ser nuevo entrenador del Hapoel](https://as.com/baloncesto/euroliga/scariolo-cinco-millones-por-dirigir-al-hapoel-f202612-n/)<br>
 15:14 [El Joventut, en problemas](https://as.com/baloncesto/acb/el-joventut-en-problemas-f202612-n/)<br>
 15:08 [El Unicaja pone la Copa en serio peligro](https://as.com/baloncesto/acb/el-unicaja-pone-la-copa-en-serio-peligro-f202612-n/)<br>
@@ -41,6 +62,13 @@ Previous day: [2026-12-12](./data/2026-12-12.md)
 08:40 [Partido de urgencias](https://as.com/baloncesto/partido-de-urgencias-f202612-n/)<br>
 
 ## www.elperiodico.com
+23:59 [«Facilitamos la puesta en marcha de nuevos negocios con una solución digital»](https://www.elperiodico.com/es/economia/20261213/facilitamos-puesta-marcha-nuevos-negocios-bc-137453406)<br>
+23:59 [«La tecnología nos ha permitido agilizar los trámites para crear una empresa»](https://www.elperiodico.com/es/economia/20261213/tecnologia-permitido-agilizar-tramites-crear-bc-137453345)<br>
+23:59 [«El tiempo necesario para los trámites bancarios iniciales se reduce un 90%»](https://www.elperiodico.com/es/economia/20261213/tiempo-necesario-tramites-bancarios-iniciales-bc-137453361)<br>
+23:19 [Una fundación para investigar el alzhéimer: el "último acto político" de Pasqual Maragall](https://www.elperiodico.com/es/sanidad/20261213/fundacion-investigar-alzheimer-ultimo-acto-politico-pasqual-maragall-121505048)<br>
+21:00 [El Barça toma aire en otra visita al sótano de la tabla](https://www.elperiodico.com/es/deportes/20261213/barca-toma-aire-visita-sotano-137449493)<br>
+19:15 [Omella se despide de Barcelona tras once años al frente de la archidiócesis: "Gracias, perdón, paz y adiós"](https://www.elperiodico.com/es/sociedad/20261213/omella-despide-barcelona-once-anos-archidiocesis-137447547)<br>
+18:00 [La gerundense Elha supera los 200 centros de depilación láser en plena expansión por Europa](https://www.elperiodico.com/es/sociedad/20261213/gerundense-elha-supera-200-centros-depilacion-laser-plena-expansion-europa-dv-137419026)<br>
 16:30 [Helen Lindes (45 años) revela la norma que aplica a sus hijos con las redes sociales y el móvil: "Hasta los 16, nada"](https://www.elperiodico.com/es/gente/20261213/modelo-helen-lindes-educacion-hijos-adolescentes-crianza-dv-137312284)<br>
 16:10 [María José Gómez y Verdú, experta en protocolo, sobre cómo sentarse correctamente: "Posición libro, con una rodilla besando a la otra y los pies paralelos al suelo"](https://www.elperiodico.com/es/vida-y-estilo/20261213/forma-sentarse-silla-experta-protocolo-maria-jose-gomez-y-verdu-dv-et-134137762)<br>
 16:00 [Mariël Koerhuis, directiva universitaria internacional: "Barcelona necesita encontrar el equilibrio entre turismo y calidad de vida"](https://www.elperiodico.com/es/barcelona/20261213/mariel-koerhuis-barcelona-equilibrio-turismo-calidad-vida-137393148)<br>

@@ -1,5 +1,536 @@
 [
   {
+    "title": "«Facilitamos la puesta en marcha de nuevos negocios con una solución digital»",
+    "link": "https://www.elperiodico.com/es/economia/20261213/facilitamos-puesta-marcha-nuevos-negocios-bc-137453406",
+    "pubDate": "2026-12-13 23:59:31",
+    "category": "",
+    "description": "<h2>El nuevo servicio de BBVA, 100% en remoto, simplifica y agiliza las gestiones bancarias necesarias para constituir una empresa, reduciendo el tiempo para completar los trámites bancarios iniciales, explica Gabi Iglesias, Directora de Pymes de la Territorial Noroeste de BBVA</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "«La tecnología nos ha permitido agilizar los trámites para crear una empresa»",
+    "link": "https://www.elperiodico.com/es/economia/20261213/tecnologia-permitido-agilizar-tramites-crear-bc-137453345",
+    "pubDate": "2026-12-13 23:59:30",
+    "category": "",
+    "description": "<h2>La nueva solución digital de BBVA guía al emprendedor desde los primeros trámites bancarios, explica Alberto Carretón, director de Pymes de la Territorial Este de BBVA</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "«El tiempo necesario para los trámites bancarios iniciales se reduce un 90%»",
+    "link": "https://www.elperiodico.com/es/economia/20261213/tiempo-necesario-tramites-bancarios-iniciales-bc-137453361",
+    "pubDate": "2026-12-13 23:59:29",
+    "category": "",
+    "description": "<h2>La nueva solución digital de BBVA facilita a los emprendedores la creación de su empresa, Gabi Iglesias, Directora de Pymes de la Territorial Noroeste de BBVA</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un aparatoso incendio en la cuarta planta de un edificio de la plaza Tetuan de Barcelona corta la Gran Via",
+    "link": "https://www.elperiodico.com/es/barcelona/20261213/aparatoso-incendio-plaza-tetuan-corta-granvia-137453113",
+    "pubDate": "2026-12-13 23:57:15",
+    "category": "",
+    "description": "<h2> La Guàrdia Urbana hace desvíos de tráfico en la plaza, según informan fuentes municipales</h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "РФ атакувала парковку в Сумах, є поранені",
+    "link": "https://ua.korrespondent.net/ukraine/4936929-rf-atakuvala-parkovku-v-sumakh-ye-poraneni",
+    "pubDate": "2026-12-13 23:50:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683405.jpg\">Після влучання безпілотника у вкрай важкому стані госпіталізували 70-річну жінку. Також був поранений чоловік.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Pasqual Maragall, un alcalde en 5 deportes olímpicos",
+    "link": "https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-alcalde-5-deportes-137418922",
+    "pubDate": "2026-12-13 23:44:00",
+    "category": "",
+    "description": "",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "La capilla ardiente de Pasqual Maragall estará abierta a la ciudadanía el miércoles en el Palau de la Generalitat",
+    "link": "https://www.elperiodico.com/es/politica/20261213/maragall-pasqual-muere-capilla-ardiente-palau-de-la-generalitat-cataluna-137452871",
+    "pubDate": "2026-12-13 23:40:58",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261213/maragall-pasqual-muere-catalunya-reacciones-barcelona-govern-gobierno-137451804\">Catalunya llora la pérdida de Pasqual Maragall, \"un apasionado de su querida Barcelona\"</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261213/muere-pasqual-maragall-88329500\">Muere Pasqual Maragall, el alcalde de la Barcelona olímpica y el president del Estatut</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Інтер тричі опинявся на межі поразки, але врятував нічию",
+    "link": "https://ua.korrespondent.net/sport/football/4936900-inter-trychi-opyniavsia-na-mezhi-porazky-ale-vriatuvav-nichyui",
+    "pubDate": "2026-12-13 23:27:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683161.jpg\">По ходу зустрічі \"нерадзуррі\" тричі відігрувалися, а також діяли у чисельній більшості, проте так і не змогли вирвати перемогу.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Una fundación para investigar el alzhéimer: el \"último acto político\" de Pasqual Maragall",
+    "link": "https://www.elperiodico.com/es/sanidad/20261213/fundacion-investigar-alzheimer-ultimo-acto-politico-pasqual-maragall-121505048",
+    "pubDate": "2026-12-13 23:19:31",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-muere-ultima-hora-directo-137435191\" target=\"_blank\">DIRECTO | Muere Pasqual Maragall: última hora de la muerte del expresident de la Generalitat a los 85 años y reacciones, en directo</a></h2><h2><a href=\"https://www.elperiodico.com/es/sanidad/20250409/alzheimer-detectar-analisis-sangre-enfermos-sintomas-precoz-116203539\" target=\"_blank\">El diagnóstico del alzhéimer a través de un análisis de sangre llega a los hospitales de Catalunya</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У РФ палає завод, задіяний у виробництві ракет",
+    "link": "https://ua.korrespondent.net/world/russia/4936926-u-rf-palaie-zavod-zadiianyi-u-vyrobnytstvi-raket",
+    "pubDate": "2026-12-13 23:19:00",
+    "category": "Росія новини",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683384.jpg\">Синтетичний каучук, який виготовляється на заводі Воронежсинтезкаучук, є компонентом палива, що використовується в балістичних ракетах.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Catalunya llora la pérdida de Pasqual Maragall, \"un apasionado de su querida Barcelona\"",
+    "link": "https://www.elperiodico.com/es/politica/20261213/maragall-pasqual-muere-catalunya-reacciones-barcelona-govern-gobierno-137451804",
+    "pubDate": "2026-12-13 23:12:23",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261213/muere-pasqual-maragall-88329500\">Muere Pasqual Maragall, el alcalde de la Barcelona olímpica y el president del Estatut</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Las 10 frases de Pasqual Maragall: de \"soy un modesto barcelonés\" a \"su problema se llama 3%\"",
+    "link": "https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-frases-trayectoria-muerte-112460874",
+    "pubDate": "2026-12-13 23:07:24",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-muere-ultima-hora-directo-137435191\" target=\"_blank\">DIRECTO | Muere Pasqual Maragall: última hora de la muerte del expresident de la Generalitat a los 85 años y reacciones, en directo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Арсенал розібрався з Борнмутом у матчі АПЛ",
+    "link": "https://ua.korrespondent.net/sport/football/4936896-arsenal-rozibravsia-z-bornmutom-u-matchi-apl",
+    "pubDate": "2026-12-13 23:05:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683140.jpg\">Завдяки здобутому успіху \"канонірам\" вдалося перервати свою шестиматчеву безвиграшну серію.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Bernabéu se reconcilia con Vinicius en una goleada incontestable",
+    "link": "https://www.elperiodico.com/es/deportes/20261213/real-madrid-osasuna-resultado-goles-resumen-137451998",
+    "pubDate": "2026-12-13 22:56:47",
+    "category": "",
+    "description": "<h2>Un Real Madrid serio, intenso y concentrado desde el saque inicial arrolla a Osasuna en el último partido en casa de 2026</h2><h2>El discutido brasileño firmó un golazo en una noche que arrancó con un 'penaltito' transformado por Mbappé</h2>",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Pasqual Maragall, el president del 'tripartit' que antepuso su sueño federal a las siglas del PSC",
+    "link": "https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-president-tripartit-federalista-siglas-psc-125311697",
+    "pubDate": "2026-12-13 22:53:44",
+    "category": "",
+    "description": "<h2>La negociación del Estatut y el choque con el PSOE supuso para el dirigente el distanciamiento definitivo con el partido del que fue fundador</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-muere-ultima-hora-directo-137435191\" target=\"_blank\">Muere Pasqual Maragall: última hora de la muerte del expresident de la Generalitat a los 85 años y reacciones, en directo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El United pierde con el Crystal Palace y los dos comparten la cola",
+    "link": "https://www.elperiodico.com/es/deportes/20261213/united-pierde-crystal-palace-comparten-137451565",
+    "pubDate": "2026-12-13 22:53:07",
+    "category": "",
+    "description": "<h2>El 2-1 supone el cuarto partido que pierde Mauricio Pochettino de los cinco que ha dirigido a los 'diablos rojos'</h2>",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Maragall contra Pujol: la batalla por el poder en Catalunya que se libró desde Barcelona",
+    "link": "https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-jordi-pujol-batalla-catalunya-barcelona-psc-convergencia-137417008",
+    "pubDate": "2026-12-13 22:52:27",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-muere-ultima-hora-directo-137435191\" target=\"_blank\">Muere Pasqual Maragall: última hora de la muerte del expresident de la Generalitat a los 85 años y reacciones, en directo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Pasqual Maragall, el alcalde que transformó Barcelona",
+    "link": "https://www.elperiodico.com/es/barcelona/20261213/pasqual-maragall-perfil-biografia-quien-es-113487026",
+    "pubDate": "2026-12-13 22:51:27",
+    "category": "",
+    "description": "<h2>Pilotó el salto de la capital catalana al futuro con los Juegos Olímpicos de 1992 como base y fue el primer presidente de la Generalitat después de Pujol</h2><h2><a href=\"https://www.elperiodico.com/es/juegos-olimpicos/20220801/pasqual-maragall-alcalde-hechicero-olimpiadas-barcelona-92-13964438\">Pasqual Maragall, el gran hechicero</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-muere-ultima-hora-directo-137435191\" target=\"_blank\">DIRECTO | Última hora de la muerte de Pasqual Maragall a los 85 años y reacciones, en directo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Muere Pasqual Maragall, el alcalde de la Barcelona olímpica y el president del Estatut",
+    "link": "https://www.elperiodico.com/es/politica/20261213/muere-pasqual-maragall-88329500",
+    "pubDate": "2026-12-13 22:48:11",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261213/pasqual-maragall-muere-ultima-hora-directo-137435191\" target=\"_blank\">DIRECTO | Última hora de la muerte de Pasqual Maragall a los 85 años y reacciones, en directo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "У передмісті Дніпра атаковано будівлю логістичної компанії",
+    "link": "https://ua.korrespondent.net/city/dnepr/4936921-u-peredmisti-dnipra-atakovano-budivlui-lohistychnoi-kompanii",
+    "pubDate": "2026-12-13 22:45:00",
+    "category": "Дніпро",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683339.jpg\">Внаслідок російських ударів у приміщенні однієї з логістичник компаній сталася пожежа. На місці працювали рятувальники.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Запоріжжі прильоти у двох районах, є поранені",
+    "link": "https://ua.korrespondent.net/city/zaporozhye/4936919-u-zaporizhzhi-pryloty-u-dvokh-raionakh-ye-poraneni",
+    "pubDate": "2026-12-13 22:12:00",
+    "category": "Запоріжжя",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683318.jpg\">Російські військові продовжують атакувати житлові будинки. Внаслідок вечірніх атак поранення дістали п'ятеро людей.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Barcelona vibra con los triunfos de Lebrón-Augsburger y González- Josemaría en unas Padel Finals para la historia",
+    "link": "https://www.elperiodico.com/es/deportes/20261213/barcelona-vibra-triunfos-lebron-augsburger-137451408",
+    "pubDate": "2026-12-13 22:04:20",
+    "category": "",
+    "description": "<h2 class=\"item\">El gaditano y el argentino tumbaron a los números uno Coello-Tapia, mientras Bea y Paula arrollaron a Martina Calvo y Claudia Fernández.</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/deportes/20261212/barcelona-bate-record-mundial-asistencia-137428166\" target=\"_blank\">Barcelona bate el récord mundial de asistencia en el pádel:</a> 17.448 espectadores revientan el Sant Jordi.</h2>",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Sekulic: “Era importante demostrar cómo queremos jugar después de una semana complicada”",
+    "link": "https://as.com/baloncesto/acb/sekulic-era-importante-demostrar-como-queremos-jugar-despues-de-una-semana-complicada-f202612-n/",
+    "pubDate": "2026-12-13 21:58:43",
+    "category": "Baloncesto",
+    "description": "El técnico azulgrana elogió el esfuerzo de sus jugadores y destacó la importancia de recuperar las buenas sensaciones y la identidad del equipo.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Найяскравіший зорепад грудня: коли спостерігати Гемініди",
+    "link": "https://ua.korrespondent.net/tech/space/4936909-naiiaskravishyi-zorepad-hrudnia-koly-sposterihaty-heminidy",
+    "pubDate": "2026-12-13 21:57:00",
+    "category": "Космос",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683227.jpg\">У грудні на українців чекає одне з найвидовищніших астрономічних явищ року - метеорний потік Гемініди.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Росія захоплює менше територій: оцінка Reuters",
+    "link": "https://ua.korrespondent.net/ukraine/4936916-rosiia-zakhopluiie-menshe-terytorii-otsinka-Reuters",
+    "pubDate": "2026-12-13 21:38:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683252.jpg\">Попри посилення російських атак на українські міста, ЗСУ входять у зиму з найкращими позиціями на полі бою за останні роки.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Відні чоловік бив перехожих палкою, є постраждалі",
+    "link": "https://ua.korrespondent.net/world/4936914-u-vidni-cholovik-byv-perekhozhykh-palkoui-ye-postrazhdali",
+    "pubDate": "2026-12-13 21:20:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683251.jpg\">У столиці Австрії чоловік із дерев’яною балкою напав на перехожих, а згодом - на поліцейського. Правоохоронець відкрив вогонь, нападник помер на місці.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Resumen del Recoletas Salud Burgos vs Barça , jornada 12 de la Liga Endesa",
+    "link": "https://as.com/videos/acb/resumen-del-recoletas-salud-burgos-vs-barca-jornada-12-de-la-liga-endesa-f202612-v/",
+    "pubDate": "2026-12-13 21:13:24",
+    "category": "Liga ACB",
+    "description": "El Barça conquista el Coliseum en un partido que dominó con olgura de principio a fin. Nkamhoua fue el mejor de los blaugranas.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Valencia reacciona, aplasta y afianza la segunda posición",
+    "link": "https://as.com/baloncesto/acb/el-valencia-reacciona-aplasta-y-afianza-la-segunda-posicion-f202612-n/",
+    "pubDate": "2026-12-13 21:10:18",
+    "category": "Baloncesto",
+    "description": "El equipo taronja sacó 40 puntos al Manresa en los tres últimos cuartos. De perder por 10 a ganar por 30. TJ Shorts y Cárdenas sobresalen.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "\"Ви втягуєте нас у війну\": в Італії виступили проти Києва",
+    "link": "https://ua.korrespondent.net/world/4936912-vy-vtiahuiete-nas-u-viinu-v-italii-vystupyly-proty-kyieva",
+    "pubDate": "2026-12-13 21:02:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683229.jpg\">Колишній прем’єр-міністр Італії Джузеппе Конте заявив, що Рим має припинити постачання зброї Україні. Політик звинуватив Київ у втягуванні країни у війну.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "El Barça toma aire en otra visita al sótano de la tabla",
+    "link": "https://www.elperiodico.com/es/deportes/20261213/barca-toma-aire-visita-sotano-137449493",
+    "pubDate": "2026-12-13 21:00:43",
+    "category": "",
+    "description": "<h2>Seis jugadores azulgranas superaron la decena de puntos y ocho la decena de valoración, con Joel Parra liderando las dos estadísticas</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Burgos – Barcelona, Liga Endesa 26/27 resumen y resultado (82-112)",
+    "link": "https://as.com/baloncesto/acb/burgos-barcelona-en-directo-liga-endesa-2026-27-en-vivo-hoy-f202612-d/",
+    "pubDate": "2026-12-13 20:54:22",
+    "category": "Baloncesto",
+    "description": "Tras un inicio dubitativo, el Barça reaccionó de inmediato, tomó el control del partido y acabó imponiéndose con claridad en Burgos.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Barça se desquita a base de bien",
+    "link": "https://as.com/baloncesto/el-barca-se-desquita-a-base-de-bien-f202612-n/",
+    "pubDate": "2026-12-13 20:49:04",
+    "category": "Baloncesto",
+    "description": "Los azulgranas conquistan el Coliseum gracias a un segundo cuarto espectacular (13-28) y encadenan su segunda victoria en la ACB para olvidarse de la crisis en la Euroliga. Nkamhoua, Parra y Umude, muy bien. Minaya, enésima lesión.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "ДТП у Німеччині: в автобусі були українці",
+    "link": "https://ua.korrespondent.net/world/4936904-dtp-u-nimechchyni-v-avtobusi-buly-ukraintsi",
+    "pubDate": "2026-12-13 20:43:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683185.jpg\">Серед пасажирів автобуса FlixBus, який потрапив у смертельну ДТП на півночі Німеччини, були троє громадян України. Їхній стан наразі з’ясовують правоохоронці.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Segunda caída seguida de La Laguna Tenerife en casa",
+    "link": "https://as.com/baloncesto/acb/segunda-caida-seguida-de-la-laguna-tenerife-en-casa-f202612-n/",
+    "pubDate": "2026-12-13 20:40:00",
+    "category": "Baloncesto",
+    "description": "Los de Lakovic han perdido dos veces consecutivas en pocos días en el Santiago Martín. Ahora, ante el Girona. Ni un buen Guy lo pudo evitar. El Girona piensa en la Copa.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los documentos del archivo de Mitterrand  desmienten que Felipe González no \"tolerase\"  ni \"consintiera\" la guerra sucia del GAL",
+    "link": "https://www.elperiodico.com/es/opinion/20261213/documentos-archivo-mitterrand-desmienten-felipe-gonzalez-gal-137449917",
+    "pubDate": "2026-12-13 20:39:36",
+    "category": "",
+    "description": "<h2>Un telegrama del antiguo embajador de Francia en Madrid, ya fallecido, y un documento del que fuera director de gabinete adjunto del presidente francés, también ya muerto, contradicen las versiones del expresidente español según las cuales no sabía \"absolutamente nada\" sobre la autoría de los asesinatos extrajudiciales durante la guerra sucia durante 1983-1987 contra la banda terrorista</h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "У Греції знайшли уламок дрона з написом кирилицею",
+    "link": "https://ua.korrespondent.net/world/4936902-u-hretsii-znaishly-ulamok-drona-z-napysom-kyrylytseui",
+    "pubDate": "2026-12-13 20:25:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683169.jpg\">На грецькому острові Міконос виявили предмет, схожий на частину морського дрона. На ньому помітили напис кирилицею, а його походження тепер з'ясовують військові.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Кам’янському сталась стрілянина: загинув чоловік",
+    "link": "https://ua.korrespondent.net/ukraine/4936898-u-kamianskomu-stalas-strilianyna-zahynuv-cholovik",
+    "pubDate": "2026-12-13 20:07:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683162.jpg\">У Кам’янському на Дніпропетровщині сталася стрілянина, яка забрала життя 54-річного місцевого жителя. Після звуку пострілу один чоловік упав на землю, а інший утік.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Victoria con susto en Palma",
+    "link": "https://as.com/baloncesto/mas_baloncesto/victoria-con-susto-en-palma-f202612-n/",
+    "pubDate": "2026-12-13 20:04:56",
+    "category": "Baloncesto",
+    "description": "El Movistar Estudiantes saca la novena victoria de la temporada en un partido que llegó a ganar de 31 puntos, pero que se lio en el último cuarto.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "‘Meditar’: cómo Pablo d’Ors y Lluís Homar relatan los beneficios de la meditación",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261213/meditar-pablo-d-ors-lluis-homar-137449349",
+    "pubDate": "2026-12-13 19:56:35",
+    "category": "",
+    "description": "<h2 class=\"item\">Sara G. Cortijo retrata una red de más de 2.000 personas abierta a creyentes y ateos</h2><h2 class=\"item\">El documental se ha proyectado en el Festival de Málaga y en centros penitenciarios</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Мерц підніме питання війни в Україні на саміті G20",
+    "link": "https://ua.korrespondent.net/world/4936890-merts-pidnime-pytannia-viiny-v-ukraini-na-samiti-G20",
+    "pubDate": "2026-12-13 19:49:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683114.jpg\">Фрідріх Мерц планує порушити питання російської агресії проти України під час саміту G20 у Маямі. Канцлер Німеччини також обговорюватиме підтримку Києва з іншими світовими лідерами.",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Agresión a un periodista catalán en Granada al grito de \"Puigdemont a la cárcel\"",
+    "link": "https://www.elperiodico.com/es/deportes/20261213/agresion-periodista-catalan-granada-grito-puigdemont-137449267",
+    "pubDate": "2026-12-13 19:47:20",
+    "category": "",
+    "description": "<h2>Un aficionado local ha agarrado del cuello a Miquel Agut, de RAC1</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Hallan muerto en la Cañada Real a José Hernández, de 'Los Calis', el hombre que cantaba contra la heroína",
+    "link": "https://www.elperiodico.com/es/sociedad/20261213/hallan-muerto-canada-real-jose-137448950",
+    "pubDate": "2026-12-13 19:46:14",
+    "category": "",
+    "description": "<h2 class=\"item\">Apareció inconsciente en el interior de un Seat Toledo</h2><h2 class=\"item\">Los sanitarios del Samur no pudieron hacer nada por salvar su vida3</h2>",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "В Індії спіймали тигра-втікача: його шукали цілий тиждень",
+    "link": "https://ua.korrespondent.net/world/4936892-v-indii-spiimaly-tyhra-vtikacha-yoho-shukaly-tsilyi-tyzhden",
+    "pubDate": "2026-12-13 19:31:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683116.jpg\">На його пошуки залучили незвичайні ресурси, а після інциденту влада пообіцяла переглянути систему безпеки закладу.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Omella se despide de Barcelona tras once años al frente de la archidiócesis: \"Gracias, perdón, paz y adiós\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261213/omella-despide-barcelona-once-anos-archidiocesis-137447547",
+    "pubDate": "2026-12-13 19:15:33",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/sociedad/20261111/juan-jose-omella-perfil-relevo-arzobispado-barcelona-134685133\">Juan José Omella, el párroco del Matarraña que acabó susurrando al Papa</a></h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20261213/omella-despide-barcelona-entranable-tierra-catalunya-iglesia-137435422\">Omella se despide de Barcelona: \"Esta entrañable tierra de Catalunya ha sabido robarme el corazón\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Italia se impone a una España a la que se le resiste el Mundial sub-17 (1-3)",
+    "link": "https://www.elperiodico.com/es/deportes/20261213/italia-impone-espana-le-resiste-137446271",
+    "pubDate": "2026-12-13 19:13:05",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/deportes/20261213/lamine-rocafonda-tunkara-cerdanyola-calles-137426709\" >Del Lamine de Rocafonda al Tunkara de Cerdanyola, las calles de Mataró siguen alumbrando estrellas</a></h2><h2>Se le volvió a escapar a ‘La Rojita’ el único título que le falta a la RFEF en fútbol masculino.</h2>",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Andorra no reacciona",
+    "link": "https://as.com/baloncesto/acb/el-andorra-no-reacciona-f202612-n/",
+    "pubDate": "2026-12-13 19:13:05",
+    "category": "Baloncesto",
+    "description": "La salida de Tabak no sirve, de momento, para que el Andorra reaccione en la ACB. UCAM Murcia se llevó el triunfo del Principado con bastante facilidad.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Між Німеччиною та Нідерландами на залізниці сталась диверсія",
+    "link": "https://ua.korrespondent.net/world/4936887-mizh-nimechchynoui-ta-niderlandamy-na-zaliznytsi-stalas-dyversiia",
+    "pubDate": "2026-12-13 19:13:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683091.jpg\">Німецька поліція розслідує можливу диверсію на новій залізничній лінії, що з'єднує Нідерланди та Німеччину. Через втручання в технічні системи рух поїздів зазнав затримок.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Dos años sin Andic: la investigación pone el foco en la fundación, pero las incógnitas siguen abiertas",
+    "link": "https://www.elperiodico.com/es/sociedad/20261213/dos-anos-muerte-isak-andic-investigacion-foco-fundacion-incognitas-abiertas-137402038",
+    "pubDate": "2026-12-13 19:00:56",
+    "category": "",
+    "description": "<h2 class=\"item\">Los Mossos tienen pendiente la reconstrucción de la caída del magnate, aclarar la vinculación de la terapeuta con el caso y entregar informes sobre los móviles del empresario y de su hijo, Jonathan  </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261118/audiencia-barcelona-mantiene-prision-fianza-andic-fianza-martorell-mango-136584525\">La Audiencia de Barcelona mantiene en libertad bajo fianza a Jonathan Andic aunque no excluye que la caída fuese accidental</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Відключення світла 14 грудня: де діятимуть графіки",
+    "link": "https://ua.korrespondent.net/ukraine/4936884-vidkluichennia-svitla-14-hrudnia-de-diiatymut-hrafiky",
+    "pubDate": "2026-12-13 18:54:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683088.jpg\">У понеділок, 14 грудня, більшість областей України житиме за графіками погодинних відключень електроенергії. Обмеження діятимуть протягом усієї доби.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Німеччині перекинувся автобус FlixBus: двоє загиблих",
+    "link": "https://ua.korrespondent.net/world/4936881-u-nimechchyni-perekynuvsia-avtobus-FlixBus-dvoie-zahyblykh",
+    "pubDate": "2026-12-13 18:36:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683047.jpg\">На півночі Німеччини перекинувся пасажирський автобус, який прямував із Вільнюса до Парижа. Двоє людей загинули, ще 20 отримали травми, серед них - вагітна жінка.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Три країни запускають нові розвідслужби через РФ",
+    "link": "https://ua.korrespondent.net/world/4936877-try-krainy-zapuskauit-novi-rozvidsluzhby-cherez-rf",
+    "pubDate": "2026-12-13 18:18:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683046.jpg\">Швеція, Канада та Японія створюють нові розвідувальні агентства на тлі зростання загроз з боку Росії. Тим часом європейські країни посилюють спецслужби та розширюють їхні повноваження.",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Полісся переломило хід матчу та здолало Чорноморець",
+    "link": "https://ua.korrespondent.net/sport/football/4936879-polissia-perelomylo-khid-matchu-ta-zdolalo-chornomorets",
+    "pubDate": "2026-12-13 18:13:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683025.jpg\">Поступаючись Чорноморцю після першого тайму, Полісся видало потужний камбек на власному полі й вирвало важливу перемогу.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Si tienes un patinete eléctrico, esta es la fecha que no debes olvidar si no quieres recibir una multa",
+    "link": "https://www.elperiodico.com/es/motor/20261213/tienes-patinete-electrico-fecha-debes-saber-133635003",
+    "pubDate": "2026-12-13 18:05:16",
+    "category": "",
+    "description": "<h2>La DGT fija en enero de 2027 la fecha límite para los VMP no certificados</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Varapalo a Abogados Cristianos en Terrassa: el TSJC niega que el Ayuntamiento imponga su ideología por organizar un taller drag para menores",
+    "link": "https://www.elperiodico.com/es/barcelona/20261213/varapalo-abogados-cristianos-terrassa-tsjc-137271505",
+    "pubDate": "2026-12-13 18:00:55",
+    "category": "",
+    "description": "<h2>La asociación de letrados considera que el consistorio vulneró su deber de neutralidad a con la actividad 'Drag Kids!', adjudicada a la artista Sara Manubens en 2022</h2><h2>La Sala concluye que el evento estaba encaminado a \"educar\" en los principios de igualdad y no discriminación</h2><h2>CONTEXTO | <a href=\"https://www.elperiodico.com/es/barcelona/terrasa/20220922/terrassa-programa-taller-transvestismo-sensibilizar-ninos-flexibilidad-genero-75766114\">Terrassa programa un taller de travestismo para sensibilizar los niños sobre la flexibilidad de género</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "La gerundense Elha supera los 200 centros de depilación láser en plena expansión por Europa",
+    "link": "https://www.elperiodico.com/es/sociedad/20261213/gerundense-elha-supera-200-centros-depilacion-laser-plena-expansion-europa-dv-137419026",
+    "pubDate": "2026-12-13 18:00:55",
+    "category": "",
+    "description": "<h2 class=\"item\">La compañía ha abierto 17 establecimientos en Italia y seis en Francia durante 2026 y estrena en La Jonquera el centro más grande de toda su red</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Укрзалізниця змінила розклад поїздів: що нового з 13 грудня",
+    "link": "https://ua.korrespondent.net/business/companies/4936874-ukrzaliznytsia-zminyla-rozklad-poizdiv-scho-novoho-z-13-hrudnia",
+    "pubDate": "2026-12-13 18:00:00",
+    "category": "Новини компаній",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683002.jpg\">Пасажирів чекають додаткові маршрути, частіші рейси за кордон і скорочення часу в дорозі на окремих напрямках.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Вибух на заводі під Белградом: Сербія не відкидає диверсію",
+    "link": "https://ua.korrespondent.net/world/4936872-vybukh-na-zavodi-pid-belhradom-serbiia-ne-vidkydaie-dyversiui",
+    "pubDate": "2026-12-13 17:42:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683000.jpg\">Після вибуху на заводі з виробництва вибухових речовин, унаслідок якого загинули 13 людей, Сербія посилює охорону військових об'єктів.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "У Мадриді тисячі людей вийшли на захист освіти",
+    "link": "https://ua.korrespondent.net/world/4936869-u-madrydi-tysiachi-luidei-vyishly-na-zakhyst-osvity",
+    "pubDate": "2026-12-13 17:24:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4682979.jpg\">У Мадриді 13 грудня відбулася масштабна акція на підтримку державної освіти. Учителі, медики та інші працівники вимагали кращих умов праці й збільшення фінансування.",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Barcelona - Real Madrid: resumen y resultado, Liga U (83-88)",
+    "link": "https://as.com/baloncesto/mas_baloncesto/barcelona-real-madrid-en-directo-clasico-en-la-liga-u-202627-hoy-en-vivo-f202612-n/",
+    "pubDate": "2026-12-13 17:17:07",
+    "category": "Baloncesto",
+    "description": "Pasión turca en el Palau Blaugrana en el Clásico de la Liga U entre Barcelona y Madrid. Un tiro de Ömer Kutluay selló un gran partido de los blancos, que al fin resurgen.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "El Atlético no puede con el Valencia y se descuelga de la lucha por la Liga",
     "link": "https://www.elperiodico.com/es/deportes/futbol/20261213/laliga-directo-atletico-madrid-valencia-137440804",
     "pubDate": "2026-12-13 17:00:26",
@@ -646,6 +1177,15 @@
     "description": "<h2>Los agentes rescatan a los animales con ayuda de una protectora de Amposta, y conecta al hombre que los tenía con la ayuda social</h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "La Fiscalía ya elabora con IA las acusaciones por conducir bajo efectos de drogas y alcohol: \"Los hechos nunca los valorará un robot\"",
+    "link": "https://www.elperiodico.com/es/politica/20261213/fiscalia-elabora-ia-acusaciones-conducir-137386399",
+    "pubDate": "2026-12-13 10:00:09",
+    "category": "",
+    "description": "<h2>La nueva herramienta, elaborada por el Ministerio de Justicia, estudia ampliarse a casos de conductores que circulan sin carnet vigente y otros delitos</h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
   },
   {
     "title": "В Еквадорі наркобанда могла використовувати крокодилів для знищення тіл",
