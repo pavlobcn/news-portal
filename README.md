@@ -1,8 +1,11 @@
-# News for 2026-12-13 15:00
+# News for 2026-12-13 17:16
 
 Previous day: [2026-12-12](./data/2026-12-12.md)
 
 ## ua.korrespondent.net
+16:47 [Російські удари по ТЕЦ залишили Херсон без тепла](https://ua.korrespondent.net/ukraine/4936864-rosiiski-udary-po-tets-zalyshyly-kherson-bez-tepla)<br>
+16:29 [116-річна американка стала найстаршою у світі](https://ua.korrespondent.net/world/4936862-116-richna-amerykanka-stala-naistarshoui-u-sviti)<br>
+16:11 [РФ знищила унікальний Музей на Хортиці](https://ua.korrespondent.net/ukraine/4936860-rf-znyschyla-unikalnyi-muzei-na-khortytsi)<br>
 14:51 [Свята 14 грудня 2026 року: історія, традиції](https://ua.korrespondent.net/lifestyle/4936849-sviata-14-hrudnia-2026-roku-istoriia-tradytsii)<br>
 13:13 [Українські закони публікуватимуть новим шрифтом](https://ua.korrespondent.net/ukraine/4936839-ukrainski-zakony-publikuvatymut-novym-shryftom)<br>
 12:37 [Кількість загиблих унаслідок вибуху на заводі в Сербії зросла до 13](https://ua.korrespondent.net/world/4936837-kilkist-zahyblykh-unaslidok-vybukhu-na-zavodi-v-serbii-zrosla-do-13)<br>
@@ -28,11 +31,20 @@ Previous day: [2026-12-12](./data/2026-12-12.md)
 00:46 [У Полтаві після прильоту сталася пожежа](https://ua.korrespondent.net/ukraine/4936774-u-poltavi-pislia-prylotu-stalasia-pozhezha)<br>
 
 ## as.com
+16:04 [Scariolo, “cerca” de ser nuevo entrenador del Hapoel](https://as.com/baloncesto/euroliga/scariolo-cinco-millones-por-dirigir-al-hapoel-f202612-n/)<br>
+15:14 [El Joventut, en problemas](https://as.com/baloncesto/acb/el-joventut-en-problemas-f202612-n/)<br>
+15:08 [El Unicaja pone la Copa en serio peligro](https://as.com/baloncesto/acb/el-unicaja-pone-la-copa-en-serio-peligro-f202612-n/)<br>
+15:06 [Duarte toma el Coliseum](https://as.com/baloncesto/acb/duarte-toma-el-coliseum-f202612-n/)<br>
+14:21 [Bilbao Basket, hasta el infinito y más allá](https://as.com/baloncesto/bilbao-basket-hasta-el-infinito-y-mas-alla-f202612-n/)<br>
 13:37 [Messina: “La integridad de la competición está comprometida en la Euroliga”](https://as.com/baloncesto/euroliga/messina-la-integridad-de-la-competicion-esta-comprometida-en-la-euroliga-f202612-n/)<br>
 08:41 [Burgos - Barcelona: horario, TV y dónde ver la ACB 2026-27](https://as.com/baloncesto/burgos-barcelona-horario-tv-y-donde-ver-la-acb-2026-27-f202612-n/)<br>
 08:40 [Partido de urgencias](https://as.com/baloncesto/partido-de-urgencias-f202612-n/)<br>
 
 ## www.elperiodico.com
+16:30 [Helen Lindes (45 años) revela la norma que aplica a sus hijos con las redes sociales y el móvil: "Hasta los 16, nada"](https://www.elperiodico.com/es/gente/20261213/modelo-helen-lindes-educacion-hijos-adolescentes-crianza-dv-137312284)<br>
+16:10 [María José Gómez y Verdú, experta en protocolo, sobre cómo sentarse correctamente: "Posición libro, con una rodilla besando a la otra y los pies paralelos al suelo"](https://www.elperiodico.com/es/vida-y-estilo/20261213/forma-sentarse-silla-experta-protocolo-maria-jose-gomez-y-verdu-dv-et-134137762)<br>
+16:00 [Mariël Koerhuis, directiva universitaria internacional: "Barcelona necesita encontrar el equilibrio entre turismo y calidad de vida"](https://www.elperiodico.com/es/barcelona/20261213/mariel-koerhuis-barcelona-equilibrio-turismo-calidad-vida-137393148)<br>
+15:42 [Tiempo en Catalunya mañana lunes: persisten las nieblas en el interior y vuelve el viento al litoral](https://www.elperiodico.com/es/tiempo/20261213/tiempo-cataluna-hoy-lunes-14-de-diciembre-nubes-temperatura-dv-loc-137442998)<br>
 14:35 [Un contenedor de vino se raja y riega con miles de litros el puerto de Valencia: "¿Alguien quiere un chupito?"](https://www.elperiodico.com/es/sociedad/20261213/contenedor-vino-riega-revienta-miles-litros-valencia-137440996)<br>
 13:34 [La orquesta sinfónica OBC lleva sus reivindicaciones laborales a un concierto improvisado en la calle: "Estamos en un punto muerto"](https://www.elperiodico.com/es/ocio-y-cultura/20261213/orquesta-sinfonica-obc-lleva-reivindicaciones-137440778)<br>
 13:15 [El municipio catalán donde vive Karra Elejalde (66 años): "Me han abierto todas las puertas y es el lugar donde nació mi hija"](https://www.elperiodico.com/es/gente/20261213/municipio-catalan-vive-karra-elejalde-molins-de-rei-dv-137363021)<br>
