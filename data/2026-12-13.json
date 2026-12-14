@@ -108,6 +108,15 @@
     "topic_match_probability": 95
   },
   {
+    "title": "Lo mejor de Barcelona y de Catalunya",
+    "link": "https://www.elperiodico.com/es/opinion/20261213/mejor-barcelona-catalunya-137431169",
+    "pubDate": "2026-12-13 23:06:33",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Арсенал розібрався з Борнмутом у матчі АПЛ",
     "link": "https://ua.korrespondent.net/sport/football/4936896-arsenal-rozibravsia-z-bornmutom-u-matchi-apl",
     "pubDate": "2026-12-13 23:05:00",
@@ -835,6 +844,15 @@
     "description": "<h2>La huelga de los músicos obliga a suspender el concierto de 'El Cascanueces de Chaikovski' de este domingo</h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "Війна на Близькому Сході. Онлайн",
+    "link": "https://ua.korrespondent.net/world/4858866-viina-na-blyzkomu-skhodi-onlain",
+    "pubDate": "2026-12-13 13:33:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4473659.jpg\">США та Ізраїль проводять масштабну операцію проти Ірану. Тегеран у відповідь атакує військові об'єкти США майже у всіх країнах Перської затоки.",
+    "topic": "політика",
+    "topic_match_probability": 75
   },
   {
     "title": "Cuba se toma en serio la posibilidad de una intervención militar de EEUU",
