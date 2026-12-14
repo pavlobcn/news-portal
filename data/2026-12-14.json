@@ -1,5 +1,365 @@
 [
   {
+    "title": "Muere un joven de 19 años en un tiroteo en un centro comercial cerca de la Universidad de Indiana",
+    "link": "https://www.elperiodico.com/es/internacional/20261214/muere-joven-19-anos-tiroteo-137455700",
+    "pubDate": "2026-12-14 07:32:18",
+    "category": "",
+    "description": "<h2>Localizaron a la víctima con una herida de bala en el interior de un establecimiento de la cadena Foot Locker</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Війська Росії атакували Дніпро: є жертва",
+    "link": "https://ua.korrespondent.net/city/dnepr/4936968-viiska-rosii-atakuvaly-dnipro-ye-zhertva",
+    "pubDate": "2026-12-14 07:30:00",
+    "category": "Дніпро",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683890.jpg\">Атаковано транспортну інфраструктуру у Дніпрі. За попередніми даними, загинула одна людина.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "П'ять м'ячів без відповіді: Осасуна потрапила під каток Реала",
+    "link": "https://ua.korrespondent.net/sport/football/4936965-piat-miachiv-bez-vidpovidi-osasuna-potrapyla-pid-katok-reala",
+    "pubDate": "2026-12-14 07:27:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683867.jpg\">На своєму полі Реал без шансів розібрався з Осасуною, відвантаживши гостям п'ять голів і оформивши впевнену \"суху\" перемогу.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Un terremoto de magnitud 5,8 en China deja al menos 61 muertos",
+    "link": "https://www.elperiodico.com/es/internacional/20261214/terremoto-magnitud-5-8-china-137455037",
+    "pubDate": "2026-12-14 07:09:50",
+    "category": "",
+    "description": "<h2>El sismo sorprendió a los habitantes de madrugada, cuando todavía era noche cerrada</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Принципове протистояння Серії А завершилося без переможця",
+    "link": "https://ua.korrespondent.net/sport/football/4936962-pryntsypove-protystoiannia-serii-a-zavershylosia-bez-peremozhtsia",
+    "pubDate": "2026-12-14 07:08:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683866.jpg\">Суперники влаштували швидкий обмін голами на старті другого тайму, проте виявити переможця у матчі так і не зуміли.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "У роботі Facebook, Instagram, Threads та WhatsApp стався збій",
+    "link": "https://ua.korrespondent.net/world/4936964-u-roboti-Facebook-Instagram-Threads-ta-WhatsApp-stavsia-zbii",
+    "pubDate": "2026-12-14 07:05:00",
+    "category": "Новини світу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683868.jpg\">Проблеми спостерігаються з доступом як до мобільних застосунків, так і до вебверсій соцмереж і месенджера.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Llega a Barcelona desde Japón la terapia viral del matcha (y con jacuzzi privado)",
+    "link": "https://www.elperiodico.com/es/que-hacer/planes/20261214/barcelona-terapia-viral-japon-matcha-jacuzzi-privado-kitsunes-house-137397323",
+    "pubDate": "2026-12-14 07:01:20",
+    "category": "",
+    "description": "<h2 style=\"text-align: justify;\">En apenas un par de meses ya han cosechado miles de ‘likes’. Es la nueva experiencia inmersiva de spa que se ha hecho tendencia en Barcelona: un ritual exportado de Japón que usa ‘matcha’ por todo tu cuerpo</h2><h2 style=\"text-align: justify;\"><a href=\"https://www.elperiodico.com/es/que-hacer/planes/20260508/primer-jacuzzi-inmersivo-barcelona-pantalla-gigante-dj-spa-sls-129963033\">El primer jacuzzi inmersivo de España está en Barcelona: con lluvia, pantalla gigante y hasta DJ</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Bundó y Del Amor, o la pasión y la desgana",
+    "link": "https://www.elperiodico.com/es/tele/20261214/television-y-mas-bundo-amor-pasion-desgana-sergi-mas-el-ano-en-que-naciste-137447291",
+    "pubDate": "2026-12-14 07:01:13",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Джошуа ризикує залишитися без чемпіонського пояса",
+    "link": "https://ua.korrespondent.net/sport/boks/4936894-dzhoshua-ryzykuie-zalyshytysia-bez-chempionskoho-poiasa",
+    "pubDate": "2026-12-14 06:52:00",
+    "category": "Новини боксу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683137.jpg\">Джошуа ризикує втратити чемпіонський титул WBA у надважкій вазі, який виборов у принциповому поєдинку проти Тайсона Ф'юрі.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "На Дніпропетровщині чоловік застрелив двох поліцейських",
+    "link": "https://ua.korrespondent.net/ukraine/4936960-na-dnipropetrovschyni-cholovik-zastrelyv-dvokh-politseiskykh",
+    "pubDate": "2026-12-14 06:46:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683845.jpg\">За наявною інформацією,  зловмисник озброєний  автоматичною зброєю  та може  мати спільників.",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Битва невдах: Манчестер Юнайтед примудрився програти Крістал Пелас",
+    "link": "https://ua.korrespondent.net/sport/football/4936958-bytva-nevdakh-manchester-yunaited-prymudryvsia-prohraty-kristal-pelas",
+    "pubDate": "2026-12-14 06:35:00",
+    "category": "Новини футболу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683844.jpg\">Манчестер Юнайтед поступився Крістал Пелас - остання команда першості обіграла передостанню, ще більше загостривши кризу навколо \"червоних дияволів\".",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Gigantes con pies de barro",
+    "link": "https://as.com/baloncesto/euroliga/gigantes-con-pies-de-barro-f202612-n/",
+    "pubDate": "2026-12-14 06:27:28",
+    "category": "Baloncesto",
+    "description": "La desaparición del AS Mónaco recuerda a la de otros grandes proyectos (Montepaschi Siena, Khimki, Benetton Treviso...) que se desmoronaron en poco tiempo.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Бій Джошуа та Ф’юрі \"заколисав\" колишнього чемпіона світу",
+    "link": "https://ua.korrespondent.net/sport/boks/4936889-bii-dzhoshua-ta-fuiri-zakolysav-kolyshnoho-chempiona-svitu",
+    "pubDate": "2026-12-14 06:26:00",
+    "category": "Новини боксу",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683093.jpg\">Тоні Беллью зізнався, що заснув під час поєдинку між британцями Ентоні Джошуа та Тайсоном Ф'юрі.",
+    "topic": "спорт (футбол, бокс, олімпійські ігри, Ліга Чемпіонів, Barça; але не баскетбол і не з сайту as.com)",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "За добу РФ втратила понад 2700 тисячі військових",
+    "link": "https://ua.korrespondent.net/ukraine/4936955/",
+    "pubDate": "2026-12-14 06:21:00",
+    "category": "Новини України",
+    "description": "<img align=\"left\" vspace=\"5\" hspace=\"10\" src=\"https://kor.ill.in.ua/m/190x120/4683822.jpg\">Сили оборони України системно знищують особовий склад, озброєння, техніку та засоби забезпечення російських військ.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Las ofertas de fin de año y el auge de los vehículos electrificados marcan la compra de coche antes de un 2027 incierto",
+    "link": "https://www.elperiodico.com/es/economia/20261214/ofertas-fin-ano-auge-electrificados-marcan-compra-coche-137159400",
+    "pubDate": "2026-12-14 06:02:51",
+    "category": "",
+    "description": "<h2>La fuerte competencia comercial entre las marcas, la incertidumbre sobre las ayudas públicas y el ahorro que puede comportar el salto al eléctrico son algunos de los factores que conviene valorar antes de cambiar de vehículo</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261214/comprar-coche-comprometer-economia-familiar-137284168\">¿Qué coche te puedes permitir? Las cuentas que debes hacer antes de comprar un vehículo, según los expertos en finanzas personales</a></h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El imperio inmobiliario de Messi supera los 250 millones de euros y sigue creciendo con nuevas compras",
+    "link": "https://www.elperiodico.com/es/economia/20261214/pendiente-publicar-imperio-inmobiliario-messi-137181466",
+    "pubDate": "2026-12-14 06:01:26",
+    "category": "",
+    "description": "<h2>Edificio Rostower, la inmobiliaria del futbolista argentino, suma a una cartera de viviendas de lujo, oficinas y locales comerciales en España y el extranjero</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "España exporta su aversión al pacto",
+    "link": "https://www.elperiodico.com/es/opinion/20261214/espana-exporta-aversion-pacto-137447684",
+    "pubDate": "2026-12-14 06:01:19",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Nino Buscató: \"Decían que jugaba mejor a fútbol que a baloncesto\"",
+    "link": "https://www.elperiodico.com/es/deportes/20261214/nino-buscato-decian-jugaba-mejor-137426655",
+    "pubDate": "2026-12-14 06:01:16",
+    "category": "",
+    "description": "<h2>El base del Joventut de Badalona es una leyenda que ganó dos Ligas y dos Copas, participó en tres Juegos Olímpicos y en ochos Eurobáskets</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La histórica marca Simón Coll Xocolaters acerca la experiencia del cacao al público y estrena productos por Navidad",
+    "link": "https://www.elperiodico.com/es/barcelona/20261214/simon-coll-xocolaters-acerca-experiencia-cacao-publico-estrena-productos-navidad-tiendas-137279470",
+    "pubDate": "2026-12-14 06:01:08",
+    "category": "",
+    "description": "<h2 class=\"item\">A su Espai Xocolata de Sant Sadurní suman establecimientos propios en Barcelona y Madrid, donde acaban de abrir su segunda tienda</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/20261126/mejores-tiendas-chocolate-barcelona-99413374\">Las mejores tiendas de chocolate de Barcelona (y una fuera de la ciudad)</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los Mossos d'Esquadra estrenan su Comisaría Virtual: ya se podrán denunciar hurtos y ciberestafas por internet",
+    "link": "https://www.elperiodico.com/es/sociedad/20261214/comisaria-virtual-mossos-esquadra-tramites-internet-denuncias-hurtos-ciberestafas-137361423",
+    "pubDate": "2026-12-14 06:01:06",
+    "category": "",
+    "description": "<h2 class=\"item\">La nueva plataforma, que buscar evitar desplazamientos innecesarios, también permitirá comunicar la pérdida de objetos y tramitar autorizaciones de viaje para menores</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20240317/ciberpatrullaje-denuncias-mossos-comisaria-virtual-99388593\">Ciberpatrullaje, denuncias telemáticas y rastreo en internet: los Mossos aceleran la región policial virtual</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20260305/mossos-control-tiempo-real-redes-sociales-emergencias-inteligencia-artificial-mwc-2026-127463234\">Los Mossos recurrirán a las redes sociales para detectar emergencias en tiempo real: \"Son una puerta abierta a lo que ocurre\"</a></h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Vodafone y Telefónica se reparten el gran contrato de telecomunicaciones del Ayuntamiento de Barcelona",
+    "link": "https://www.elperiodico.com/es/economia/20261214/vodafone-telefonica-contrato-telecomunicaciones-ayuntamiento-barcelona-137405816",
+    "pubDate": "2026-12-14 06:01:05",
+    "category": "",
+    "description": "<h2 class=\"item\">La teleco controlada por el grupo británico Zegona se hace con tres lotes de la licitación del consistorio por 15 millones de euros y el grupo español se adjudica los otros dos por 2,3 millones para los próximos cuatro años</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La Diputación de Barcelona impulsará una prueba piloto para descarbonizar y climatizar cuatro escuelas, un centro de día y un ayuntamiento",
+    "link": "https://www.elperiodico.com/es/barcelona/20261214/diputacion-barcelona-impulsara-prueba-piloto-137399032",
+    "pubDate": "2026-12-14 06:01:04",
+    "category": "",
+    "description": "<h2>Sustituirá las calderas con combustibles fósiles por bombas de calor para reducir las emisiones de gases de efecto invernadero</h2><h2>La iniciativa se desarrollará en seis edificios públicos de Centelles, Sant Llorenç d'Hortons, L'Ametlla del Vallès, Caserres, Montornès del Vallès y Manlleu</h2><h2>RELACIONADO | <a href=\"https://www.elperiodico.com/es/barcelona/20261214/diputacion-barcelona-marca-fortalecer-turismo-competitividad-empresarial-provincia-137335617\">La Diputación de Barcelona se marca fortalecer el turismo y la competitividad empresarial en la provincia</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Cinco inversores pugnan por construir 670 viviendas protegidas sobre suelo público en Madrid",
+    "link": "https://www.elperiodico.com/es/economia/20261214/programada-cinco-inversores-pugnan-construir-137405084",
+    "pubDate": "2026-12-14 06:01:04",
+    "category": "",
+    "description": "<h2>La Agencia de Vivienda Social de la Comunidad de Madrid ha sacado a concurso seis parcelas en los barrios de Los Berrocales, San Blas y Hortaleza para la construcción y explotación de viviendas de alquiler asequible durante 75 años</h2>",
+    "topic": "політика",
+    "topic_match_probability": 60
+  },
+  {
+    "title": "Lluïsa Moret: “No puede ser que personas con salarios muy bajos no puedan acceder a una vivienda”",
+    "link": "https://www.elperiodico.com/es/barcelona/20261214/entrevista-lluisa-moret-no-puede-ser-personas-salarios-muy-bajos-no-puedan-acceder-vivienda-diputacion-barcelona-psc-137387351",
+    "pubDate": "2026-12-14 06:01:04",
+    "category": "",
+    "description": "<h2>La presidenta de la Diputación de Barcelona y alcaldesa de Sant Boi de Llobregat, Lluïsa Moret (Barbastro, 1965), repasa los ejes de su gestión institucional tras más de tres años al frente de la administración supramunicipal y remarca el apoyo económico a los municipios, su apuesta por una política de consenso y habla sobre las crisis de la vivienda y la emergencia climática. Además, la también viceprimera secretaria y portavoz del PSC destaca los principales retos tras la victoria de las derechas en las elecciones generales.</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Dos directivos de Mango declaran este lunes como albaceas sobre la herencia de Andic y la relación entre padre e hijo",
+    "link": "https://www.elperiodico.com/es/sociedad/20261214/caso-andic-declaraciones-albaceas-directivos-mango-toni-ruiz-jose-creuheras-miquel-roca-jonathan-andic-herencia-padre-hijo-relaciones-137285268",
+    "pubDate": "2026-12-14 06:01:03",
+    "category": "",
+    "description": "<h2 class=\"item\">La jueza interrogará hasta el jueves a testigos clave; entre ellos el presidente del Grupo Planeta, José Creuheras, y Miquel Roca, abogado y expolítico</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261205/jonathan-isak-andic-pide-personarse-reconstruccion-caida-137176966\">La jueza autoriza reconstruir la caída mortal de Andic en Collbató: sin Jonathan, pero con la defensa como \"observadora\"</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "La innovación se estanca en España: solo el 27% de las empresas españolas la practican, frente al 50% de la media europea",
+    "link": "https://www.elperiodico.com/es/economia/20261214/innovacion-estanca-espana-27-empresas-137454780",
+    "pubDate": "2026-12-14 06:01:03",
+    "category": "",
+    "description": "<h2>La apuesta por la innovación en España lleva 20 años en declive, una realidad que no responde a factores coyunturales, sino más bien a un estancamiento estructural, según los autores del estudio</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Ahora que has cambiado, déjame acostumbrarme",
+    "link": "https://www.elperiodico.com/es/opinion/20261214/ahora-has-cambiado-dejame-acostumbrarme-137398140",
+    "pubDate": "2026-12-14 06:01:03",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Mango cumple (casi) todos los planes de Isak Andic, dos años después de su muerte",
+    "link": "https://www.elperiodico.com/es/economia/20261214/mango-cumple-planes-isak-andic-dos-anos-muerte-137282767",
+    "pubDate": "2026-12-14 06:01:02",
+    "category": "",
+    "description": "<h2>La única tarea pendiente es constituir una fundación benéfica y confirmar que la cadena termina el año con los 4.000 millones de euros en ventas que marca el último plan estratégico supervisado por el empresario</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los traspasos de poder más polémicos: del formateo de ordenadores de Aznar a los indultos de Felipe González",
+    "link": "https://www.elperiodico.com/es/politica/20261214/traspasos-polemicos-formateo-ordenadores-aznar-indultos-gonzalez-137401989",
+    "pubDate": "2026-12-14 06:01:01",
+    "category": "",
+    "description": "<h2 class=\"item\">Los relevos en Moncloa entre el PP y el PSOE siempre han estado inmersos en fricciones y polémicas</h2><h2 class=\"item\">Ocultación de información, ordenadores borrados o las medidas de gracia de los gobiernos en funciones enturbiaron los cambios</h2><h2 class=\"item\">Sánchez, que se reúne este lunes con Feijóo, no fue recibido por Rajoy cuando fue elegido presidente y se encontró los despachos y los archivadores vacíos</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La Diputación de Barcelona se marca fortalecer el turismo y la competitividad empresarial en la provincia",
+    "link": "https://www.elperiodico.com/es/barcelona/20261214/diputacion-barcelona-marca-fortalecer-turismo-competitividad-empresarial-provincia-137335617",
+    "pubDate": "2026-12-14 06:01:01",
+    "category": "",
+    "description": "<h2>El nuevo presupuesto de la administración prioriza el posicionamiento turístico de la provincia y la modernización de polígonos industriales</h2><h2>La red provincial de carreteras, de más de 1.500 kilómetros, supone una inversión de 89 millones de euros en las cuentas de 2027</h2><h2>CONTEXTO | <a href=\"https://www.elperiodico.com/es/barcelona/20260310/area-barcelona-impulsa-destino-cicloturistico-paso-tour-francia-verano-127737714\" target=\"_blank\">El área de Barcelona se impulsa como destino cicloturístico a raíz del paso del Tour de Francia este verano</a></h2><h2>POLÍGONOS | <a href=\"https://www.elperiodico.com/es/barcelona/rubi/20250404/govern-analiza-poligonos-industriales-catalunya-vistas-ley-sectorial-115674749\">El Govern analiza los polígonos industriales de Catalunya con vistas a una ley sectorial</a></h2><h2>CARRETERAS | <a href=\"https://www.elperiodico.com/es/barcelona/20260310/quincena-ciudades-barcelonesas-afianzan-carreteras-paso-tour-de-francia-inversion-700000-euros-127595019\" target=\"_blank\">Una quincena de ciudades barcelonesas afianzan sus carreteras para el paso del Tour con una inversión de 700.000 euros</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "El Gaudí 'internacional' que no acabó de ser: del Hotel Attraction de Nueva York a la Porciúncula en Chile",
+    "link": "https://www.elperiodico.com/es/barcelona/20261214/gaudi-internacional-acabo-hotel-attraction-135884170",
+    "pubDate": "2026-12-14 06:01:00",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Comprar coche sin comprometer la economía familiar: las cuentas que hay que hacer",
+    "link": "https://www.elperiodico.com/es/economia/20261214/comprar-coche-comprometer-economia-familiar-137284168",
+    "pubDate": "2026-12-14 06:01:00",
+    "category": "",
+    "description": "<h2>El encarecimiento de los automóviles hace especialmente importante ajustar el presupuesto familiar y comparar las distintas opciones de compra, financiación y renting</h2><h2>Las ofertas de fin de año y el auge de los electrificados marcan la compra de coche</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Lo que los empresarios catalanes esperan de Feijóo",
+    "link": "https://www.elperiodico.com/es/economia/20261214/empresarios-catalanes-esperan-feijoo-137389445",
+    "pubDate": "2026-12-14 06:00:59",
+    "category": "",
+    "description": "<h2>La relación del empresariado con el futuro presidente del Gobierno no ha sido estrecha pero ven con optimismo su llegada a La Moncloa</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261026/abadia-montserrat-fageda-insolito-fan-135666042\">De la abadía de Montserrat a La Fageda y un insólito fan de Oques Grasses</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "El cuento 'Gaudí en Manhattan' de Zafón revive en la Sagrada Familia con un puñado de escritores y artistas en una visita de EL PERIÓDICO",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261214/cuento-gaudi-manhattan-zafon-revive-137390173",
+    "pubDate": "2026-12-14 06:00:59",
+    "category": "",
+    "description": "<h2>EL PERIÓDICO lanza hoy una edición especial sobre el legado del arquitecto para culminar el recorrido informativo iniciado en junio con la Sagrada Família</h2><h2>Un selecto grupo del mundo literario visita la Sagrada Família de Barcelona para explora los rincones emblemáticos del templo que evocan la conexión entre la arquitectura del genio de Reus y la ficción de Ruiz Zafón</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los traspasos de poder en Europa y EEUU: entre reuniones de cortesía y cronogramas fijados por ley",
+    "link": "https://www.elperiodico.com/es/internacional/20261214/traspasos-poder-europa-eeuu-reuniones-cortesia-cronograma-fijado-ley-137454766",
+    "pubDate": "2026-12-14 06:00:58",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261214/asesores-altos-cargos-gobierno-sanchez-137385964\" target=\"_blank\">Un millar de asesores y más de 800 altos cargos saltarán del Gobierno con el relevo de Pedro Sánchez</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Un millar de asesores y más de 800 altos cargos saltarán del Gobierno con el relevo de Pedro Sánchez",
+    "link": "https://www.elperiodico.com/es/politica/20261214/asesores-altos-cargos-gobierno-sanchez-137385964",
+    "pubDate": "2026-12-14 06:00:57",
+    "category": "",
+    "description": "<h2 class=\"item\">Presidencia concentra la mitad del personal eventual del Ejecutivo, mientras que Política Territorial es el segundo departamento con más empleados de confianza</h2><h2 class=\"item\">Feijóo se compromete a reducir los 22 ministerios actuales a entre 14 y 15 y a recortar el número de asesores y altos cargos</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Law Roach, de vender ropa usada y ser ninguneado por las firmas de lujo a convertirse en el genio detrás de los 'looks' de Zendaya y el estilista más poderoso de Hollywood",
+    "link": "https://www.elperiodico.com/es/gente/20261214/law-roach-estilista-zendaya-biografia-moda-hollywood-quien-es-137385581",
+    "pubDate": "2026-12-14 06:00:57",
+    "category": "",
+    "description": "<h2>El autoproclamado \"arquitecto de imagen\", cuyos servicios reclama ahora también Kim Kardashian, ha convertido las alfombras rojas en un espectáculo de culto para los amantes de la moda</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "De Aena a Telefónica: la pérdida de influencia del PSC en Madrid anticipa relevos en cargos estratégicos",
+    "link": "https://www.elperiodico.com/es/politica/20261214/perdida-influencia-psc-madrid-relevos-cargos-estrategicos-aena-telefonica-salvador-illa-137328108",
+    "pubDate": "2026-12-14 06:00:56",
+    "category": "",
+    "description": "<h2>El partido de Salvador Illa no solo ha influido en la agenda política de los últimos años, sino que dirigentes y personas de su órbita han asumido puestos de mando en empresas estratégicas </h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Solo el 57% de los jóvenes europeos tienen un buen bienestar psicológico, según un estudio de la OCDE",
+    "link": "https://www.elperiodico.com/es/ser-feliz/20261214/57-jovenes-europeos-buen-bienestar-137029185",
+    "pubDate": "2026-12-14 06:00:55",
+    "category": "",
+    "description": "<h2 class=\"item\">Las jóvenes registran un resultado notablemente peor, con una media de bienestar del 46%, frente al 68% que tienen los chicos</h2><h2 class=\"item\">Dedican 4,5 horas diarias a las pantallas, en días lectivos, y más de 6 los fines de semana</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Barcelona cerrará cuatro noches el túnel de Glòries para \"mejorar la seguridad\" del pavimento cinco años después de colocarlo",
+    "link": "https://www.elperiodico.com/es/barcelona/20261214/barcelona-cerrara-cuatro-noches-tunel-glories-mejorar-seguridad-pavimento-inaugurado-2021-137395063",
+    "pubDate": "2026-12-14 06:00:00",
+    "category": "",
+    "description": "<h2>El 14 y el 15 se cerrará el tubo de salida, en dirección Besòs; y el 16 y 17 el de entrada, en dirección Llobregat</h2><h2>EN 2021 | <a href=\"https://www.elperiodico.com/es/barcelona/20211106/tunel-glories-barcelona-abre-trafico-12722472\">Así han sido las primeras horas del túnel de Glòries</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Підсумки 13.12: Позиції ЗСУ і погрози Путіна",
     "link": "https://ua.korrespondent.net/ukraine/4936855-pidsumky-1312-pozytsii-zsu-i-pohrozy-putina",
     "pubDate": "2026-12-14 05:58:00",
