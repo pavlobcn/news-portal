@@ -10,7 +10,7 @@ const scripts = [
   '50-generate-news-markdown.js',
   '60-promote-today-news-json.js',
   '65-delete-old-data-files.js',
-  '70-push-json-md-to-main.js',
+  ...(process.argv.includes('--no-push') ? [] : ['70-push-json-md-to-main.js']),
 ];
 
 for (const script of scripts) {
