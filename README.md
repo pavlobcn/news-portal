@@ -1,8 +1,9 @@
-# News for 2026-12-23 21:51
+# News for 2026-12-23 22:49
 
 Previous day: [2026-12-22](./data/2026-12-22.md)
 
 ## as.com
+22:16 [Fin a la racha triunfal de nueve partidos consecutivos](https://as.com/baloncesto/euroliga/fin-a-la-racha-triunfal-de-nueve-partidos-consecutivos-f202612-n/)<br>
 21:43 [Estrella Roja - Baskonia, en directo: Euroliga de baloncesto 2026 en vivo hoy](https://as.com/baloncesto/euroliga/estrella-roja-baskonia-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-n/)<br>
 21:32 [Taylor también es una superestrella](https://as.com/baloncesto/euroliga/taylor-tambien-es-una-superestrella-f202612-n/)<br>
 20:47 [Malo para el Madrid](https://as.com/opinion/malo-para-el-madrid-f202612-n/)<br>
@@ -14,6 +15,7 @@ Previous day: [2026-12-22](./data/2026-12-22.md)
 09:39 [Otra oportunidad para reivindicarse](https://as.com/baloncesto/euroliga/otra-oportunidad-para-reivindicarse-f202612-n/)<br>
 
 ## www.elperiodico.com
+21:51 [El nuevo arzobispo de Barcelona bendice la culminación del Año Gaudí en la Sagrada Família: "Es una alegría compartir con todos vosotros este concierto"](https://www.elperiodico.com/es/barcelona/20261223/nuevo-arzobispo-barcelona-bendice-culminacion-ano-gaudi-sagrada-familia-alegria-concierto-137801921)<br>
 20:33 [El diseñador André Ricard, Premio Amic d'Eina 2026](https://www.elperiodico.com/es/ocio-y-cultura/20261223/disenador-andre-ricard-premio-amic-137802461)<br>
 20:00 [El Cercle d'Economia advierte que mejorar Rodalies también es aumentar la productividad](https://www.elperiodico.com/es/economia/20261223/cercle-deconomia-advierte-mejorar-rodalies-137760463)<br>
 19:49 [Badalona termina sin acuerdo la reunión por el conflicto de las basuras y los trabajadores amenazan con una huelga indefinida](https://www.elperiodico.com/es/barcelona/badalona/20261223/badalona-huelga-basuras-sin-acuerdo-amenaza-huelga-indefinida-137801578)<br>
