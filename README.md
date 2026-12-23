@@ -1,4 +1,4 @@
-# News for 2026-12-23 13:56
+# News for 2026-12-23 14:52
 
 Previous day: [2026-12-22](./data/2026-12-22.md)
 
@@ -8,6 +8,12 @@ Previous day: [2026-12-22](./data/2026-12-22.md)
 
 ## www.elperiodico.com
 18:01 [¿A qué hora es la Luna llena de diciembre 2026? Hora y cómo ver la Superluna fría](https://www.elperiodico.com/es/ciencia/20261223/luna-llena-diciembre-2026-superluna-fria-dv-137104940)<br>
+14:32 [Beatriz Fernández-Aucejo, primera mujer que asume la dirección de la Banda Municipal de Barcelona](https://www.elperiodico.com/es/ocio-y-cultura/20261223/beatriz-fernandez-aucejo-primera-mujer-137780067)<br>
+14:30 [El sector de los trabajos aéreos expresa su "profundo pesar" por el accidente de helicóptero de la Bonaigua](https://www.elperiodico.com/es/sociedad/20261223/accidente-asociacion-trabajadores-aereos-ataire-pesame-muertos-accidente-helicoptero-bonaigua-137790903)<br>
+14:26 [Barcelona transforma Serveis Socials para poner a las personas en el centro](https://www.elperiodico.com/es/mas-barcelona/20261223/barcelona-transforma-serveis-socials-poner-personas-centro-bc-137630856)<br>
+14:24 [El enganche de la campana antialudes con unos árboles, posible causa del accidente mortal de helicóptero en la Bonaigua](https://www.elperiodico.com/es/sociedad/20261223/helicoptero-accidente-caido-bonaigua-campana-aludes-enganchada-arboles-137789852)<br>
+14:15 [La bodega Familia Torres cierra la reestructuración de su deuda](https://www.elperiodico.com/es/economia/20261223/bodega-familia-torres-cierra-reestructuracion-137789642)<br>
+14:07 [La basura se acumula en las calles de Badalona mientras FCC y CCOO negocian para poner fin a la huelga](https://www.elperiodico.com/es/barcelona/20261223/basura-acumula-calles-badalona-fcc-ccoo-negocian-poner-fin-huelga-137787418)<br>
 13:52 [Banca March compra a Colonial la sede de Vocento en Madrid](https://www.elperiodico.com/es/economia/20261223/banca-march-compra-colonial-sede-vocento-137789418)<br>
 13:30 [Las Navidades con menos poder adquisitivo de los franceses](https://www.elperiodico.com/es/internacional/20261223/navidades-menos-poder-adquisitivo-franceses-137788270)<br>
 13:17 [Ocho hijos, nueve nietos y un imperio discreto: así es el clan que deja Clint Eastwood en California](https://www.elperiodico.com/es/gente/20261223/clint-eastwood-familia-hijos-mujeres-dv-137780485)<br>
@@ -17,6 +23,7 @@ Previous day: [2026-12-22](./data/2026-12-22.md)
 12:46 [Florentino Pérez rediseña su centro de datos en Zaragoza para reducir un 94% la retirada de tierra](https://www.elperiodico.com/es/economia/20261223/florentino-perez-redisena-centro-datos-137777685)<br>
 12:43 [El socavón del Putxet fue causado por una sobreexcavación de tierras y un error en los controles](https://www.elperiodico.com/es/barcelona/20261223/causa-socavon-putxet-sobreexcavacion-137784462)<br>
 12:41 [Eduardo, albañil de 46 años: "No hay gente, y la gente que hay quiere ganar más de lo que ganas tú, sin saber"](https://www.elperiodico.com/es/economia/20261223/eduardo-roldan-albanil-46-anos-construccion-machaca-fisicamente-dv-137646214)<br>
+12:40 [El Govern reconstruye en 14 meses el puente de la Ràpita que fue destruido por las lluvias torrenciales de 2025: "Es un tiempo récord"](https://www.elperiodico.com/es/tarragona/20261223/govern-reconstruye-puente-rapita-destruido-lluvias-2025-tiempo-record-tarragona-137785775)<br>
 12:20 [El líder de la mafia turca ejecutado en el hospital de Tarragona estaba investigado por tráfico de armas en Catalunya](https://www.elperiodico.com/es/tarragona/20261223/lider-mafia-turca-ejecutado-hospital-tarragona-investigado-trafico-armas-137780259)<br>
 12:13 [Mueren tres personas en un accidente de helicóptero en el Port de la Bonaigua](https://www.elperiodico.com/es/videos/sociedad/mueren-tres-personas-accidente-helicoptero-port-bonaigua-video/137782010.shtml)<br>
 12:10 [Las 5 zapatillas Skechers más cómodas para caminar durante horas: ideales para hacer 10.000 pasos al día](https://www.elperiodico.com/es/shopping/20261223/skechers-zapatillas-rebajadas-comodas-caminar-137779912)<br>
@@ -53,6 +60,9 @@ Previous day: [2026-12-22](./data/2026-12-22.md)
 08:11 [Maria José Valiente, psicóloga: "Por Navidad, no debemos decir a nuestros hijos 'si me quisieras, vendrías'; el chantaje emocional no es una actitud generosa"](https://www.elperiodico.com/es/ser-feliz/20261223/maria-jose-valiente-psicologa-navidad-137704531)<br>
 07:45 [Muere Clint Eastwood a los 96 años](https://www.elperiodico.com/es/videos/ocio-y-cultura/muere-clint-eastwood-96-anos/137772645.shtml)<br>
 07:28 [La vida de Clint Eastwood, en imágenes](https://www.elperiodico.com/es/fotos/ocio-y-cultura/vida-clint-eastwood-imagenes-137772425)<br>
+06:45 ["Ahora las mentiras vienen en alta definición"](https://www.elperiodico.com/es/entre-todos/participacion/mentira-alta-definicion-ia-inteligencia-artificial-fake-news-carta-lector-gisela-sanchez-137710399)<br>
+06:30 ["He tornat a néixer gràcies a l'Hospital Josep Trueta"](https://www.elperiodico.com/es/entre-todos/participacion/tornat-neixer-72-anys-agraiment-hospital-josep-trueta-carta-lector-jose-luis-guerrero-137704065)<br>
 06:00 [Las diez grandes tendencias que marcarán la economía y la sociedad española en 2027](https://www.elperiodico.com/es/economia/20261223/diez-grandes-tendencias-marcaran-economia-2027-137750084)<br>
 06:00 [Clipper’s cumple 75 años gestionando dos millones de ‘copyrights’ y vendiendo 700.000 entradas: “Pero ser independiente es un milagro”](https://www.elperiodico.com/es/ocio-y-cultura/20261223/clipper-s-cumple-75-anos-137757207)<br>
+06:00 ["Faltan pastores en nuestro Belén"](https://www.elperiodico.com/es/entre-todos/participacion/faltan-pastores-oficios-desaparicion-ano-de-los-pastizales-carta-lector-javier-gonzalez-137702992)<br>
 05:36 [Muere Clint Eastwood, un grande del cine, el director sin etiquetas](https://www.elperiodico.com/es/ocio-y-cultura/20261223/muere-clint-eastwood-actor-director-137770627)<br>
