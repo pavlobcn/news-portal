@@ -1,4 +1,4 @@
-# News for 2026-12-23 14:52
+# News for 2026-12-23 15:56
 
 Previous day: [2026-12-22](./data/2026-12-22.md)
 
@@ -8,6 +8,10 @@ Previous day: [2026-12-22](./data/2026-12-22.md)
 
 ## www.elperiodico.com
 18:01 [¿A qué hora es la Luna llena de diciembre 2026? Hora y cómo ver la Superluna fría](https://www.elperiodico.com/es/ciencia/20261223/luna-llena-diciembre-2026-superluna-fria-dv-137104940)<br>
+15:53 [Internamiento cerrado para el menor que mató de una cuchillada a un joven en Bolbaite por no darle un cigarro](https://www.elperiodico.com/es/sucesos/20261223/internamiento-menor-mato-cuchillada-joven-bolbaite-137794706)<br>
+15:52 [Una Navidad sin temor a la factura de la luz](https://www.elperiodico.com/es/economia/20261223/navidad-temor-factura-luz-bc-137700898)<br>
+15:50 [Un estudio gerundense con más de mil participantes aporta nuevas claves para entender la obesidad](https://www.elperiodico.com/es/sanidad/20261223/estudio-gerundense-mil-participantes-aporta-137794790)<br>
+15:34 [El déficit público sube al 0,77 del PIB hasta octubre y el del Estado crece al 2,27% hasta noviembre](https://www.elperiodico.com/es/economia/20261223/deficit-publico-sube-0-77-137794122)<br>
 14:32 [Beatriz Fernández-Aucejo, primera mujer que asume la dirección de la Banda Municipal de Barcelona](https://www.elperiodico.com/es/ocio-y-cultura/20261223/beatriz-fernandez-aucejo-primera-mujer-137780067)<br>
 14:30 [El sector de los trabajos aéreos expresa su "profundo pesar" por el accidente de helicóptero de la Bonaigua](https://www.elperiodico.com/es/sociedad/20261223/accidente-asociacion-trabajadores-aereos-ataire-pesame-muertos-accidente-helicoptero-bonaigua-137790903)<br>
 14:26 [Barcelona transforma Serveis Socials para poner a las personas en el centro](https://www.elperiodico.com/es/mas-barcelona/20261223/barcelona-transforma-serveis-socials-poner-personas-centro-bc-137630856)<br>
@@ -31,6 +35,7 @@ Previous day: [2026-12-22](./data/2026-12-22.md)
 11:59 [Terremoto en la pasarela de Madrid: Ifema deja fuera a Ágatha Ruiz de la Prada, Custo y Lola Casademunt](https://www.elperiodico.com/es/gente/20261223/ifema-pasarela-madrid-agatha-ruiz-prada-custo-lola-casademunt-137779941)<br>
 11:58 [Clint Eastwood, un director que puso las emociones humanas al límite](https://www.elperiodico.com/es/ser-feliz/20261223/clint-eastwood-director-puso-emociones-137776078)<br>
 11:57 [¿Dónde ha ocurrido el accidente de helicóptero en el que han muerto sus tres tripulantes? Mapa de la zona](https://www.elperiodico.com/es/sociedad/20261223/donde-sido-accidente-helicoptero-aludes-muerto-tres-tripulantes-137781152)<br>
+11:54 [El Cártel del Puerto de Valencia hacía la vista gorda en test antidroga de la estiba: "Se puede tapar pero no se puede enterar nadie"](https://www.elperiodico.com/es/sociedad/20261223/cartel-puerto-valencia-vista-gorda-137781261)<br>
 11:43 [Primera estampa invernal en el Montseny: el Pirineo también amanece cubierto de nieve](https://www.elperiodico.com/es/tiempo/20261223/nieve-cataluna-montseny-pirineo-lleida-frio-viento-dv-137775343)<br>
 11:41 [Los hogares españoles apuestan por la domótica y la reparación para ganar tiempo en 2027](https://www.elperiodico.com/es/tecnologia/20261223/hogares-espanoles-apuestan-domotica-reparacion-137779963)<br>
 11:28 [El Cint Eastwood director, en 5 películas: estas son sus obras maestras](https://www.elperiodico.com/es/ocio-y-cultura/20261223/clint-eastwood-muere-director-peliculas-137778778)<br>
