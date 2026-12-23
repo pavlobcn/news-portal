@@ -1,8 +1,11 @@
-# News for 2026-12-23 20:52
+# News for 2026-12-23 21:51
 
 Previous day: [2026-12-22](./data/2026-12-22.md)
 
 ## as.com
+21:43 [Estrella Roja - Baskonia, en directo: Euroliga de baloncesto 2026 en vivo hoy](https://as.com/baloncesto/euroliga/estrella-roja-baskonia-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-n/)<br>
+21:32 [Taylor también es una superestrella](https://as.com/baloncesto/euroliga/taylor-tambien-es-una-superestrella-f202612-n/)<br>
+20:47 [Malo para el Madrid](https://as.com/opinion/malo-para-el-madrid-f202612-n/)<br>
 20:00 [El Joventut cae en un partido intrascendente](https://as.com/baloncesto/mas_baloncesto/el-joventut-cae-en-un-partido-intrascendente-f202612-n/)<br>
 19:50 [Tavares: “Nunca vi a nadie meter tantas canastas seguidas como a Carroll”](https://as.com/baloncesto/euroliga/tavares-nunca-vi-a-nadie-meter-tantas-canastas-seguidas-como-a-carroll-f202612-n/)<br>
 19:42 [Zalgiris Kaunas - Valencia, en directo: Euroliga de baloncesto 2026 en vivo hoy](https://as.com/baloncesto/euroliga/zalgiris-kaunas-valencia-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-n/)<br>
