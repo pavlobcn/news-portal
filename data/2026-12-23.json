@@ -1,5 +1,68 @@
 [
   {
+    "title": "Un robo en el puerto de Barcelona desencadena una pelea con arma blanca que se salda con un joven detenido y otro herido",
+    "link": "https://www.elperiodico.com/es/barcelona/20261223/detenido-herido-arma-blanca-robo-pelea-puerto-barcelona-137802632",
+    "pubDate": "2026-12-23 20:45:40",
+    "category": "",
+    "description": "<h2>La víctima ha sido atendida por efectivos del Sistema d'Emergències Mèdiques (SEM) y trasladada a un centro hospitalario</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El diseñador André Ricard, Premio Amic d'Eina 2026",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261223/disenador-andre-ricard-premio-amic-137802461",
+    "pubDate": "2026-12-23 20:33:16",
+    "category": "",
+    "description": "<h2 class=\"item\">La Fundación Eina ha reconocido su trayectoria profesional y su contribución académica al centro</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Rey recibirá a los partidos los próximos lunes y martes para proponer un candidato a presidente del Gobierno",
+    "link": "https://www.elperiodico.com/es/politica/20261223/rey-convoca-proximos-lunes-martes-137802385",
+    "pubDate": "2026-12-23 20:27:37",
+    "category": "",
+    "description": "<h2>Felipe VI recibirá a los representantes de las formaciones los días 28 y 29 para sondear los apoyos del previsible aspirante, Alberto Núñez Feijóo</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Detenidos tres menores con 22 antecedentes por el presunto robo de una moto en Manresa",
+    "link": "https://www.elperiodico.com/es/sucesos/20261223/detenidos-menores-robo-moto-antecedentes-137802241",
+    "pubDate": "2026-12-23 20:23:57",
+    "category": "",
+    "description": "",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Eldelmar: cuando los hermanos Torres se aseguran el triunfo con pescado, marisco y arroces de alto nivel",
+    "link": "https://www.elperiodico.com/es/gastronomia/restaurantes/20261223/eldelmar-restaurante-barcelona-hermanos-torres-137566484",
+    "pubDate": "2026-12-23 20:00:30",
+    "category": "",
+    "description": "<h2 class=\"item\">Los gemelos bordan una carta a base de pescado, marisco y arroces de alto nivel en el Balcó Gastronòmic del Port Olímpic</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20261217/bar-dels-torres-boqueria-barcelona-137588529\">Así será Bar dels Torres, la barra \"cachonda\" que los hermanos Torres abrirán el 1 de febrero en la Boqueria</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20250322/entrevista-hermanos-torres-por-pau-arenos-115505482\">Javier y Sergio Torres, chefs y gemelos: \"Imposible estar separados. Hasta nuestras mujeres nos dicen: ‘Que corra un poco el aire’\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20250508/balcon-gastronomico-barcelona-mejores-restaurantes-115887563\">Los restaurantes del Balcó Gastronòmic que no te puedes perder</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Cercle d'Economia advierte que mejorar Rodalies también es aumentar la productividad",
+    "link": "https://www.elperiodico.com/es/economia/20261223/cercle-deconomia-advierte-mejorar-rodalies-137760463",
+    "pubDate": "2026-12-23 20:00:28",
+    "category": "",
+    "description": "<h2>Teresa Garcia-Milà, presidenta de la entidad, sitúa el transporte público, la vivienda y el tamaño de las empresas como palancas clave para cerrar la brecha con Europa</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Joventut cae en un partido intrascendente",
+    "link": "https://as.com/baloncesto/mas_baloncesto/el-joventut-cae-en-un-partido-intrascendente-f202612-n/",
+    "pubDate": "2026-12-23 20:00:04",
+    "category": "Baloncesto",
+    "description": "La Penya pierde frente al Bnei Herzliya israelí (106-98) sin nada en juego al tener el pase directo al Top-16 ya garantizado.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Estos son los documentos que tienes que llevar en tu coche esta Navidad según la DGT",
     "link": "https://www.elperiodico.com/es/motor/20261223/documentos-obligatorios-coche-navidad-137632996",
     "pubDate": "2026-12-23 19:53:02",
@@ -7,6 +70,15 @@
     "description": "<h2>Si no llevas estos documentos en el coche te pondrán una multa, ya que son obligatorios</h2>",
     "topic": "автомобілі",
     "topic_match_probability": 100
+  },
+  {
+    "title": "Tavares: “Nunca vi a nadie meter tantas canastas seguidas como a Carroll”",
+    "link": "https://as.com/baloncesto/euroliga/tavares-nunca-vi-a-nadie-meter-tantas-canastas-seguidas-como-a-carroll-f202612-n/",
+    "pubDate": "2026-12-23 19:50:55",
+    "category": "Baloncesto",
+    "description": "El pívot caboverdiano habla tras superar a Jaycee Carroll como el extranjero con más partidos en la historia del Real Madrid.",
+    "topic": "",
+    "topic_match_probability": 0
   },
   {
     "title": "Badalona termina sin acuerdo la reunión por el conflicto de las basuras y los trabajadores amenazan con una huelga indefinida",
