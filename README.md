@@ -1,4 +1,4 @@
-# News for 2026-12-24 10:53
+# News for 2026-12-24 11:52
 
 Previous day: [2026-12-23](./data/2026-12-23.md)
 
@@ -6,6 +6,11 @@ Previous day: [2026-12-23](./data/2026-12-23.md)
 09:19 [La mayor exhibición de Aday Mara en la NBA hasta la fecha con la que todo EEUU alucina: apunta a ser una superestrella](https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/)<br>
 
 ## www.elperiodico.com
+11:51 [El fabricante de cerveza de Mercadona, Lidl y Aldi prepara su primera fábrica en España en un pueblo de Sevilla: creará 60 empleos y producirá 75 millones de litros al año](https://www.elperiodico.com/es/economia/20261224/fabricante-cerveza-mercadona-lidl-aldi-abre-utrera-137810564)<br>
+11:33 [Las víctimas de la dana bajan a 233 tras estimar un recurso la Audiencia de Valencia](https://www.elperiodico.com/es/sociedad/20261224/victimas-dana-bajan-233-estimar-137810089)<br>
+11:31 [De operarse de una hernia a acabar en coma en la UCI: una familia pide ayuda para costear la rehabilitación de Estanislao](https://www.elperiodico.com/es/sociedad/20261224/operarse-hernia-acabar-coma-uci-137806919)<br>
+11:14 [Andrés Velencoso (48 años): "Barcelona era una ciudad viva, con una vida nocturna muy activa, muy potente, con clubs, bares…"](https://www.elperiodico.com/es/barcelona/20261224/andres-velencoso-barcelona-estudiante-joventud-modelo-actor-dv-135796976)<br>
+11:02 [Crítica de 'Sucederá esta noche': un relato romántico, algo desencantado, en tres espacios temporales y con un concierto de Bruce Sprinsteen en San Sebastián](https://www.elperiodico.com/es/ocio-y-cultura/20261224/critica-sucedera-noche-pelicula-137797801)<br>
 10:49 [Finaliza el vaciado de las 7.000 toneladas de gasóleo de los tanques del barco naufragado en Ibiza](https://www.elperiodico.com/es/sucesos/20261224/finaliza-vaciado-7-000-toneladas-137808750)<br>
 10:46 [LeBron James seguirá con Nike tras la ruptura de la marca con Kevin Durant: "Ha estado conmigo desde el primer día"](https://www.elperiodico.com/es/deportes/20261224/lebron-james-seguira-nike-ruptura-137808248)<br>
 10:39 [Antonio Ruiz, el niño malagueño que rodó con Clint Eastwood: "Jugábamos entre tomas y comíamos juntos el bocadillo"](https://www.elperiodico.com/es/ocio-y-cultura/20261224/antonio-ruiz-nino-malagueno-rodo-137808378)<br>
