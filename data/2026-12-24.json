@@ -1,5 +1,32 @@
 [
   {
+    "title": "La portada de EL PERIÓDICO del 25 de diciembre de 2026",
+    "link": "https://www.elperiodico.com/es/sociedad/20261224/portada-periodico-25-diciembre-2026-137818745",
+    "pubDate": "2026-12-24 21:20:13",
+    "category": "",
+    "description": "",
+    "topic": "portada de EL PERIÓDICO",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Un dron entre Borbones: la trastienda del discurso de Navidad de Felipe VI",
+    "link": "https://www.elperiodico.com/es/politica/20261224/dron-borbones-trastienda-discurso-navidad-137818949",
+    "pubDate": "2026-12-24 21:10:44",
+    "category": "",
+    "description": "<h2 class=\"item\">La Zarzuela conjuga tecnología, tradición y simbología dinástica en un mensaje grabado en dos salones del Palacio Real y precedido por un recorrido aéreo entre esculturas de sus antepasados</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 88
+  },
+  {
+    "title": "Felipe VI reclama \"respeto y concordia\" ante el cambio de ciclo político y llama a \"superar las divisiones\"",
+    "link": "https://www.elperiodico.com/es/politica/20261224/felipe-rey-respeto-concordia-cambio-ciclo-divisiones-137818925",
+    "pubDate": "2026-12-24 21:09:20",
+    "category": "",
+    "description": "<h2 class=\"item\">El Monarca recuerda a las víctimas de las tragedias ferroviarias de Adamuz y Urda, el \"asalto masivo\" a Ceuta y los incendios</h2><h2 class=\"item\">El Rey reivindica que España es \"una tierra con sensibilidades diferentes\" ante la mayoría absoluta que suman el PP y la ultraderecha de Vox</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Los chatbots de IA dejan de dar consejos médicos seguros cuando los pacientes los rebaten",
     "link": "https://www.elperiodico.com/es/sanidad/20261224/chatbots-ia-disenados-adulacion-consejos-medicos-137818670",
     "pubDate": "2026-12-24 20:28:45",
