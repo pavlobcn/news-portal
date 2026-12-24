@@ -1,4 +1,4 @@
-# News for 2026-12-24 12:57
+# News for 2026-12-24 13:50
 
 Previous day: [2026-12-23](./data/2026-12-23.md)
 
@@ -6,12 +6,18 @@ Previous day: [2026-12-23](./data/2026-12-23.md)
 09:19 [La mayor exhibición de Aday Mara en la NBA hasta la fecha con la que todo EEUU alucina: apunta a ser una superestrella](https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/)<br>
 
 ## www.elperiodico.com
+13:47 [La Fiscalía propone campañas de protección infantil con figuras como Mbappé o Bellingham para llegar a los jóvenes](https://www.elperiodico.com/es/sociedad/20261224/fiscalia-campanas-proteccion-infantil-futbolistas-137813139)<br>
+13:46 [Las hermanas Berjón pedirán su puesta en libertad de la cárcel: dicen que no van a huir](https://www.elperiodico.com/es/sucesos/20261224/hermanas-berjon-pediran-puesta-libertad-137807841)<br>
+13:38 [Singapur adelanta a Estados Unidos y presentará cargos criminales contra la empresa que traficó chips de Nvidia](https://www.elperiodico.com/es/internacional/20261224/singapur-adelanta-eeuu-cargos-criminales-megaspeed-contrabando-chips-nvidia-ia-china-137813303)<br>
+13:33 [CGT denuncia el despido de un maquinista por expresar su miedo tras el accidente de Adamuz](https://www.elperiodico.com/es/economia/20261224/cgt-denuncia-despido-maquinista-expresar-miedo-accidente-adamuz-137813212)<br>
+13:20 [El precio del euríbor hoy, 24 de diciembre: leve repunte hipotecario antes de Navidad](https://www.elperiodico.com/es/economia/20261224/precio-euribor-hoy-24-diciembre-dv-137807167)<br>
 12:53 [L'Hospitalet se consolida como segundo motor económico de Catalunya al superar por primera vez los 8.000 millones de PIB](https://www.elperiodico.com/es/barcelona/hospitalet/20261224/hospitalet-consolida-segundo-motor-economico-catalunya-superar-8-000-millones-pib-137811264)<br>
 12:46 [Encarcelado un policía local de Coria por presunta tenencia y distribución de pornografía infantil](https://www.elperiodico.com/es/sociedad/20261224/encarcelado-policia-local-coria-presunta-137807750)<br>
 12:46 [La primera Navidad sin un ser querido: "Se trata de construir unas fiestas acordes al nuevo momento emocional"](https://www.elperiodico.com/es/sociedad/20261224/primera-navidad-querido-trata-construir-137807035)<br>
 12:42 [La herencia de Clint Eastwood: 400 millones de dólares, ocho posibles herederos y un imperio inmobiliario que va de un hotel con ovejas a una urbanización para millonarios](https://www.elperiodico.com/es/gente/20261224/clint-eastwood-herencia-fortuna-hijos-imperio-inmobiliario-137811156)<br>
 12:34 [La Comunidad Valenciana investiga la muerte de la niña que se suicidó en el Hospital La Fe](https://www.elperiodico.com/es/sociedad/20261224/comunidad-valenciana-investiga-muerte-nina-137811486)<br>
 12:32 [Nacho Vidal está ingresado en la unidad psiquiátrica de la cárcel Brians 1](https://www.elperiodico.com/es/sucesos/20261224/nacho-vidal-ingresado-unidad-psiquiatrica-brians-1-137811395)<br>
+12:30 [El Arzobispado de Tarragona iniciará en 2027 la rehabilitación de la iglesia de Constantí tras casi once años cerrada por la aparición de grietas](https://www.elperiodico.com/es/tarragona/20261224/arzobispado-tarragona-iniciara-2027-obras-rehabilitacion-iglesia-constanti-cerrada-grietas-137811099)<br>
 12:23 [Los hematólogos apelan a la solidaridad ante el desplome del 50% de las donaciones de sangre en Navidad](https://www.elperiodico.com/es/sanidad/20261224/hematologos-apelan-solidaridad-desplome-donaciones-sangre-navidad-137810249)<br>
 12:08 [SpaceX confiesa por primera vez que perjudicó las comunicaciones por satélite de Ucrania](https://www.elperiodico.com/es/internacional/20261224/spacex-confiesa-primera-vez-perjudico-comunicaciones-ucrania-guerra-rusia-musk-137811028)<br>
 12:00 [El Govern reparte 124.000 euros entre la Cerdanya, el Alt Urgell y el Berguedà para retirar la nieve](https://www.elperiodico.com/es/sociedad/20261224/govern-reparte-124-000-euros-cerdanya-alt-urgell-bergueda-retirar-nieve-dv-137787842)<br>

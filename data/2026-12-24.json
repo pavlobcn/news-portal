@@ -1,5 +1,86 @@
 [
   {
+    "title": "La Fiscalía propone campañas de protección infantil con figuras como Mbappé o Bellingham para llegar a los jóvenes",
+    "link": "https://www.elperiodico.com/es/sociedad/20261224/fiscalia-campanas-proteccion-infantil-futbolistas-137813139",
+    "pubDate": "2026-12-24 13:47:15",
+    "category": "",
+    "description": "<h2 class=\"item\">La Fiscal de Menores reflexiona sobre la saturación en las aulas con el feminismo: \"No sé si las campañas han sido inadecuadas o quizá ha sido excesivo [el bombardeo con la igualdad]\"</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20230128/machismo-aulas-adolescentes-profesoras-violencia-instituto-82029810\" target=\"_blank\">Machismo en el instituto: ¿por qué los adolescentes se atreven más con las profesoras mujeres?</a></h2>",
+    "topic": "спорт",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "Las hermanas Berjón pedirán su puesta en libertad de la cárcel: dicen que no van a huir",
+    "link": "https://www.elperiodico.com/es/sucesos/20261224/hermanas-berjon-pediran-puesta-libertad-137807841",
+    "pubDate": "2026-12-24 13:46:43",
+    "category": "",
+    "description": "<h2>El atestado indica que la víctima agonizó durante largo tiempo sin que las sospechosas llamasen a los servicios de emergencias</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Álvarez de Toledo habla con su homólogo ucraniano en defensa de una paz justa y duradera y la cooperación entre ambas Cámaras",
+    "link": "https://www.elperiodico.com/es/politica/20261224/alvarez-toledo-habla-homologo-ucraniano-137813412",
+    "pubDate": "2026-12-24 13:43:27",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Singapur adelanta a Estados Unidos y presentará cargos criminales contra la empresa que traficó chips de Nvidia",
+    "link": "https://www.elperiodico.com/es/internacional/20261224/singapur-adelanta-eeuu-cargos-criminales-megaspeed-contrabando-chips-nvidia-ia-china-137813303",
+    "pubDate": "2026-12-24 13:38:47",
+    "category": "",
+    "description": "<h2 class=\"item\">La fiscalía de Singapur presentará el lunes cargos penales contra Megaspeed, la empresa de centros de datos implicada en la trama de espionaje que afecta al magnate Jensen Huang</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20261110/cuernos-crisis-eeuu-jensen-huang-espia-nvidia-china-espionaje-ia-trump-136289704\" target=\"_blank\">De infidelidad a crisis nacional: cronología del escándalo sexual y político que acecha al director de Nvidia</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Barcelona logra la prisión provisional para un sexto ladrón multirreincidente, con 86 antecedentes policiales",
+    "link": "https://www.elperiodico.com/es/barcelona/20261224/barcelona-logra-prision-provisional-ladron-multirreincidente-86-antecedentes-policiales-137812504",
+    "pubDate": "2026-12-24 13:35:10",
+    "category": "",
+    "description": "<h2>El Ayuntamiento se ha personado como acusación particular y ha solicitado el encarcelamiento temporal para evitar el riesgo de reiteración delictiva</h2><h2>La decisión se produce tras la personación como acusación particular del consistorio, una nueva vía que avala la Ley de Multirreincidencia</h2><h2>CONTEXTO | <a href=\"https://www.elperiodico.com/es/barcelona/20260902/decision-pionera-multirreincidencia-barcelona-logra-prision-provisional-ladron-acumula-34-condenas-133868555\">Decisión pionera sobre multirreincidencia: Barcelona logra la prisión provisional para un ladrón que acumula 34 condenas</a></h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "CGT denuncia el despido de un maquinista por expresar su miedo tras el accidente de Adamuz",
+    "link": "https://www.elperiodico.com/es/economia/20261224/cgt-denuncia-despido-maquinista-expresar-miedo-accidente-adamuz-137813212",
+    "pubDate": "2026-12-24 13:33:16",
+    "category": "",
+    "description": "<h2>El sindicato califica la decisión de Renfe como un despido indiscriminado que busca silenciar las voces críticas de los trabajadores del sector ferroviario ante los recientes accidentes</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "De caminar bajo los coches a pasear sobre ellos: Almeida inaugura el nuevo túnel que le da la vuelta a la A-5",
+    "link": "https://www.elperiodico.com/es/sociedad/20261224/almeida-inaugura-nuevo-tunel-a5-137807747",
+    "pubDate": "2026-12-24 13:32:53",
+    "category": "",
+    "description": "<h2>El alcalde ha estrenado en moto la obra estrella de su mandato, un soterramiento de 3,8 kilómetros que califica de “acto de justicia” con los vecinos de Latina tras décadas de división entre barrios</h2>",
+    "topic": "політика",
+    "topic_match_probability": 35
+  },
+  {
+    "title": "El precio del euríbor hoy, 24 de diciembre: leve repunte hipotecario antes de Navidad",
+    "link": "https://www.elperiodico.com/es/economia/20261224/precio-euribor-hoy-24-diciembre-dv-137807167",
+    "pubDate": "2026-12-24 13:20:28",
+    "category": "",
+    "description": "<h2 class=\"item\">El euríbor hoy: este es el índice en el que se sitúa</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20261130/euribor-cierra-noviembre-3-314-137020678\" >El Euríbor cierra noviembre en el 3,314%, su valor más alto desde julio de 2024</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Barcelona premiará a las empresas que paguen sueldos altos con un sello de calidad que dará preferencia para subvenciones y contratos",
+    "link": "https://www.elperiodico.com/es/barcelona/20261224/barcelona-premiara-sello-calidad-empresas-paguen-sueldos-altos-preferencia-subvenciones-contratos-137809862",
+    "pubDate": "2026-12-24 13:10:28",
+    "category": "",
+    "description": "<h2>Optar al distintivo será voluntario y reconocerá a quienes también garanticen valores como la igualdad o la conciliación, así como la inversión en formación a los trabajadores</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20260406/barcelona-mantiene-abiertos-191-comercios-emblematicos-catalogados-128674851\">Barcelona mantiene abiertos 191 de sus 209 comercios emblemáticos, con reorientaciones polémicas</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 60
+  },
+  {
     "title": "La fiebre por las cartas Pokémon desata robos y restricciones inéditas en Japón",
     "link": "https://www.elperiodico.com/es/sociedad/20261224/fiebre-cartas-pokemon-desata-robos-137811813",
     "pubDate": "2026-12-24 12:56:04",
@@ -117,6 +198,15 @@
     "topic_match_probability": 70
   },
   {
+    "title": "El Arzobispado de Tarragona iniciará en 2027 la rehabilitación de la iglesia de Constantí tras casi once años cerrada por la aparición de grietas",
+    "link": "https://www.elperiodico.com/es/tarragona/20261224/arzobispado-tarragona-iniciara-2027-obras-rehabilitacion-iglesia-constanti-cerrada-grietas-137811099",
+    "pubDate": "2026-12-24 12:30:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Los trabajos prodrían alargarse durante al menos dos años y tendrán un coste de más de 700.000 euros, conseguidos a partir de subvenciones de administraciones públicas y aportaciones privadas</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tarragona/20251108/tarragona-despide-convento-seis-monjas-colegio-lestonnac-123390436\">Tarragona despide un convento de seis monjas después de más de 300 años en la ciudad</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Los hematólogos apelan a la solidaridad ante el desplome del 50% de las donaciones de sangre en Navidad",
     "link": "https://www.elperiodico.com/es/sanidad/20261224/hematologos-apelan-solidaridad-desplome-donaciones-sangre-navidad-137810249",
     "pubDate": "2026-12-24 12:23:14",
@@ -124,6 +214,15 @@
     "description": "<h2 class=\"item\">Los hospitales necesitan alrededor de 900 donaciones diarias para cubrir una actividad que cada semana requiere unas 4.000 unidades de glóbulos rojos, 800 de plaquetas y 500 de plasma</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20260107/maraton-donacion-sangre-catalunya-2026-125437520\">Catalunya arranca un maratón para superar las 10.000 donaciones de sangre en 10 días</a></h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "La Séptima suspende hoy los programas de Sarah Santaolalla, Javier Ruiz, Rocío Delgado y Noor Ben Yessef",
+    "link": "https://www.elperiodico.com/es/tele/yotele/20261224/septima-suspende-hoy-programas-sarah-santaolalla-javier-ruiz-rocio-delgado-noor-ben-yessef-137810683",
+    "pubDate": "2026-12-24 12:20:52",
+    "category": "",
+    "description": "<h2>La cadena interrumpe sus emisiones en directo durante la tarde y la noche de Nochebuena, apostando por recopilatorios de sus espacios y cine</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
   },
   {
     "title": "Antonio Orozco (53 años), sobre su patrimonio: \"No me había ido muy bien en los últimos años y no me llamaba ni el del banco: estaba tieso. Nadie regala nada\"",
