@@ -1,4 +1,4 @@
-# News for 2026-12-24 09:59
+# News for 2026-12-24 10:53
 
 Previous day: [2026-12-23](./data/2026-12-23.md)
 
@@ -6,6 +6,13 @@ Previous day: [2026-12-23](./data/2026-12-23.md)
 09:19 [La mayor exhibición de Aday Mara en la NBA hasta la fecha con la que todo EEUU alucina: apunta a ser una superestrella](https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/)<br>
 
 ## www.elperiodico.com
+10:49 [Finaliza el vaciado de las 7.000 toneladas de gasóleo de los tanques del barco naufragado en Ibiza](https://www.elperiodico.com/es/sucesos/20261224/finaliza-vaciado-7-000-toneladas-137808750)<br>
+10:46 [LeBron James seguirá con Nike tras la ruptura de la marca con Kevin Durant: "Ha estado conmigo desde el primer día"](https://www.elperiodico.com/es/deportes/20261224/lebron-james-seguira-nike-ruptura-137808248)<br>
+10:39 [Antonio Ruiz, el niño malagueño que rodó con Clint Eastwood: "Jugábamos entre tomas y comíamos juntos el bocadillo"](https://www.elperiodico.com/es/ocio-y-cultura/20261224/antonio-ruiz-nino-malagueno-rodo-137808378)<br>
+10:35 [Sobrevuela Barcelona sin salir de casa: el nuevo simulador de Google que te lleva de la Sagrada Família al Camp Nou](https://www.elperiodico.com/es/barcelona/20261224/simulador-vuelo-google-earth-sagrada-familia-camp-nou-barcelona-dv-loc-137595814)<br>
+10:14 [El zaragozano Aday Mara ya es la gran sensación de la NBA y firma un partido histórico](https://www.elperiodico.com/es/deportes/20261224/zaragozano-aday-mara-gran-sensacion-137807972)<br>
+10:14 [La Navidad en Catalunya llega con temperaturas de hasta 20ºC](https://www.elperiodico.com/es/sociedad/20261224/navidad-sant-esteve-catalunya-primaveral-veinte-grados-calor-137807955)<br>
+10:03 [El sérum coreano de 29 euros que todas quieren: deja la piel suave, desinflama el rostro y suaviza las arrugas](https://www.elperiodico.com/es/shopping/20261224/mejor-serum-coreano-viral-piel-hidratada-suave-suavizar-arrugas-137584068)<br>
 09:58 [Ingreso Mínimo Vital en 2027: estas son las nuevas cuantías tras la subida del 14,1%](https://www.elperiodico.com/es/economia/20261224/ingreso-minimo-vital-2027-dv-137806487)<br>
 09:40 [Un detector de materia oscura identifica una misteriosa señal que los científicos no pueden explicar](https://www.elperiodico.com/es/tendencias21/20261224/detector-materia-oscura-identifica-misteriosa-137807623)<br>
 09:36 [Endesa sufre un ciberataque que deja expuestos los datos personales de algunos clientes](https://www.elperiodico.com/es/economia/20261224/endesa-sufre-ciberataque-deja-expuestos-137807538)<br>
