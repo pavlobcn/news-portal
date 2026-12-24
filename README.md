@@ -1,4 +1,4 @@
-# News for 2026-12-24 14:50
+# News for 2026-12-24 15:54
 
 Previous day: [2026-12-23](./data/2026-12-23.md)
 
@@ -7,12 +7,20 @@ Previous day: [2026-12-23](./data/2026-12-23.md)
 09:19 [La mayor exhibición de Aday Mara en la NBA hasta la fecha con la que todo EEUU alucina: apunta a ser una superestrella](https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/)<br>
 
 ## www.elperiodico.com
+15:34 [Los robots se ríen](https://www.elperiodico.com/es/opinion/20261224/robots-rien-ia-articulo-josep-maria-fonalleras-137815315)<br>
+15:32 [Una anémona de mar "sin cerebro" parece "pensar" con la boca](https://www.elperiodico.com/es/tendencias21/20261224/anemona-mar-cerebro-parece-pensar-137815475)<br>
+15:31 [El decálogo de los pediatras para evitar atragantamientos e intoxicaciones infantiles en Navidad: "Es una época de riesgo para determinados accidentes"](https://www.elperiodico.com/es/sociedad/20261224/decalogo-evitar-atragantamientos-intoxicaciones-infantiles-pediatras-137815349)<br>
+15:25 [Los museos de Barcelona rozan los 3,6 millones de visitantes en 2026, un 5% menos que en 2025](https://www.elperiodico.com/es/ocio-y-cultura/20261224/museos-barcelona-rozan-3-6-137814435)<br>
+15:10 [La espectacular escapada a un paso de Lleida: combina historia, naturaleza y un conocido dulce](https://www.elperiodico.com/es/catalunya/20261224/pueblo-ideal-escapada-lleida-sant-llorenc-de-montgai-cerca-dv-loc-107283963)<br>
+15:08 [Zapatillas nuevas](https://www.elperiodico.com/es/opinion/20261224/zapatillas-nuevas-articulo-juan-tallon-137801666)<br>
+14:56 [Benedetti: "¿No te das cuenta de que me he afeitado?"](https://www.elperiodico.com/es/opinion/20261224/benedetti-das-cuenta-he-afeitado-articulo-juan-cruz-ruiz-137802014)<br>
 14:32 [La IA tuerceversos](https://www.elperiodico.com/es/opinion/20261224/ia-tuerceversos-openai-articulo-joan-canete-bayle-137814181)<br>
 14:29 [Facundo Campazzo sufre una fractura en una costilla y será baja en el clásico contra el Barça en el Palau](https://www.elperiodico.com/es/deportes/20261224/facundo-campazzo-sufre-fractura-costilla-137814298)<br>
 14:18 [Emotivo minuto de silencio en Vielha en recuerdo de las tres víctimas mortales del accidente de helicóptero de la Bonaigua](https://www.elperiodico.com/es/sociedad/20261224/emotivo-minuto-silencio-vielha-recuerdo-137814178)<br>
 14:14 [Hallan a una persona fallecida en un edificio abandonado en llamas en Huelva](https://www.elperiodico.com/es/sucesos/20261224/hallan-persona-fallecida-edificio-llamas-huelva-137814027)<br>
 14:05 [El espectacular pueblo con entorno natural a solo 20 minutos de Badalona](https://www.elperiodico.com/es/catalunya/20261224/alella-pueblo-encanto-maresme-cerca-barcelona-dv-loc-109169795)<br>
 14:03 [Tito Álvarez se despide de Élite Taxi y empieza una nueva vida en el Caribe: "Dejo el cargo, pero no abandono la causa"](https://www.elperiodico.com/es/barcelona/20261224/tito-alvarez-elite-taxi-barcelona-nueva-vida-caribe-despedida-137812654)<br>
+14:02 [Los hospitales españoles gastan más de 1.285 millones en medicamentos para la artritis reumatoide](https://www.elperiodico.com/es/sanidad/20261224/hospitales-espanoles-gastan-medicamentos-artritis-reumatoide-137812610)<br>
 13:55 [Nueve tradiciones desaparecidas de la Navidad en Barcelona: casaderas en Santa Llúcia y 'neulas' de papel](https://www.elperiodico.com/es/barcelona/20261224/nueve-tradiciones-desaparecidas-navidad-barcelona-137812443)<br>
 13:47 [La Fiscalía propone campañas de protección infantil con figuras como Mbappé o Bellingham para llegar a los jóvenes](https://www.elperiodico.com/es/sociedad/20261224/fiscalia-campanas-proteccion-infantil-futbolistas-137813139)<br>
 13:46 [Las hermanas Berjón pedirán su puesta en libertad de la cárcel: dicen que no van a huir](https://www.elperiodico.com/es/sucesos/20261224/hermanas-berjon-pediran-puesta-libertad-137807841)<br>
