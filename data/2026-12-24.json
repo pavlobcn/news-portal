@@ -1,5 +1,59 @@
 [
   {
+    "title": "Ona Carbonell: \"Iris Tió es increíble, hace parecer fáciles las cosas muy difíciles cuando está en el agua\"",
+    "link": "https://www.elperiodico.com/es/deportes/20261224/ona-carbonell-iris-tio-increible-137817969",
+    "pubDate": "2026-12-24 18:54:33",
+    "category": "",
+    "description": "<h2 class=\"item\">La exnadadora elogia a la barcelonesa y subraya la importancia de la llegada a la selección de su excompañera Andrea Fuentes. </h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Revelan la \"dieta\" del ancestro común de todos los organismos complejos",
+    "link": "https://www.elperiodico.com/es/tendencias21/20261224/revelan-dieta-ancestro-comun-organismos-137817860",
+    "pubDate": "2026-12-24 18:29:52",
+    "category": "",
+    "description": "<h2>Un estudio de un protista actual permite reconstruir el sistema que utilizaba el último ancestro común de animales, plantas y hongos para capturar bacterias</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Antonio González (47 años), especialista en reformas: \"Los albañiles de toda la vida están desapareciendo\"",
+    "link": "https://www.elperiodico.com/es/economia/20261224/antonio-gonzalez-47-anos-especialista-reformas-obras-dv-135896281",
+    "pubDate": "2026-12-24 18:15:00",
+    "category": "",
+    "description": "<h2 class=\"item\">El aparejador lamenta que los albañiles de toda la vida \"están desapareciendo\" y que \"hay muy poquito oficio\"</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260829/albanil-expulsion-instituto-trabajo-contruccion-dv-et-132187907\">Diego Martí (29 años), albañil desde los 15: \"Hice que me expulsaran del instituto para estudiar albañilería\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cayetana Álvarez de Toledo felicita la Navidad en Barcelona: \"Desde uno de mis lugares preferidos del mundo\"",
+    "link": "https://www.elperiodico.com/es/politica/20261224/cayetana-alvarez-toledo-felicita-navidad-barcelona-137817579",
+    "pubDate": "2026-12-24 18:11:53",
+    "category": "",
+    "description": "<h2>La presidenta del Congreso celebra las fiestas desde la ciudad condal tras una primera intervención con las lenguas cooficiales en el punto de mira</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261224/felicitaciones-feijoo-sanchez-feliz-navidad-137817134\" target=\"_blank\">Las felicitaciones de Feijóo y Sánchez: de \"Feliz Navidad\" a los buenos deseos en las lenguas cooficiales</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "José Andrés (57 años), sobre celebrar la Navidad en Washington y Catalunya: \"Siempre teníamos que hacer escudella y carn d'olla. Me voy a traer unas trufas de Teruel y las vamos a meter en la pilota\"",
+    "link": "https://www.elperiodico.com/es/gente/20261224/jose-andres-chef-navidad-washington-cataluna-carn-olla-canelones-sant-esteve-dv-137629936",
+    "pubDate": "2026-12-24 18:03:51",
+    "category": "",
+    "description": "<h2>El cocinero destaca lo que significa para él cocinar en esta época: \"A mí me gusta cocinar, poner la olla al fuego, esa espera donde compartes la cocina con la gente que quieres\"</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261208/catalunya-reivindica-gastronomia-estados-unidos-video-publicidad-times-square-nueva-york-ferran-adria-137295293\">Catalunya reivindica su gastronomía en Estados Unidos con una campaña publicitaria en Times Square</a></h2><h2><a href=\"https://www.elperiodico.com/es/gente/20261107/jose-andres-chef-origenes-asturianos-fabada-infancia-dv-135996132\">José Andres, sobre sus orígenes y su primera fabada: \"La recuerdo de pequeño en Barcelona. No recuerdo haberla comido en Asturias porque me fui cuando tenía 5 años\"</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Tres menores detenidos por escupir y lanzar baldosas de la acera a un refugiado del ICE en Barcelona",
+    "link": "https://www.elperiodico.com/es/sucesos/20261224/tres-menores-detenidos-escupir-lanzar-ice-barcelona-mossos-137817549",
+    "pubDate": "2026-12-24 17:56:37",
+    "category": "",
+    "description": "<h2 class=\"item\">Uno de los sospechosos también fue denunciado por llevar un spray pimienta encima</h2><h2 class=\"item\">La víctima vino de Estados Unidos a España ante el temor de ser deportado por la Administración Trump</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261125/oferta-dolares-billete-avion-autodeportacion-inmigrantes-ice-estados-unidos-joven-catalan-retenido-136846912\">\"3.000 dólares y un billete de avión\": el ICE de Trump aprovecha el caso del catalán detenido en EEUU para promover la autodeportación</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261212/carceles-privadas-estados-unidos-inmigracion-137405777\">45.000 millones de dólares y más de 70.000 detenidos: el negocio de las cárceles privadas para inmigrantes en EEUU</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 95
+  },
+  {
     "title": "Trump rebaja las expectativas sobre una intervención militar en Cuba: \"No tiene petróleo\"",
     "link": "https://www.elperiodico.com/es/internacional/20261224/trump-rebaja-expectativas-intervencion-cuba-no-tiene-petroleo-137817447",
     "pubDate": "2026-12-24 17:44:49",
