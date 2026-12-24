@@ -1,8 +1,12 @@
-# News for 2026-12-24 06:58
+# News for 2026-12-24 07:54
 
 Previous day: [2026-12-23](./data/2026-12-23.md)
 
 ## www.elperiodico.com
+07:42 [Clint Eastwood muere a los 96 años, última hora en directo: reacciones, causas del fallecimiento y homenajes al actor en Hollywood](https://www.elperiodico.com/es/ocio-y-cultura/20261224/clint-eastwood-muere-ultima-hora-directo-137772414)<br>
+07:10 [Vivir bajo tierra para no pagar alquiler: la alternativa de un joven de 27 años almeriense](https://www.elperiodico.com/es/economia/20261224/casa-cueva-andalucia-alquiler-construccion-almeria-montana-alberto-dv-137181332)<br>
+07:01 [Crítica de 'Puedes verlo todo': Lance Oppenheim y Nathan Fielder reflexionan sobre la verdad en una de las películas del año](https://www.elperiodico.com/es/ocio-y-cultura/20261224/critica-puedes-verlo-lance-oppenheim-137802615)<br>
+07:01 [El Supremo devuelve un piso a un torero que se lo había 'prestado' en 1971 a su mozo de espadas](https://www.elperiodico.com/es/sociedad/20261224/supremo-devuelve-piso-torero-prestado-mozo-de-espadas-137800645)<br>
 06:09 [La Navidad acentúa la vulnerabilidad de 2,6 millones de niños y niñas](https://www.elperiodico.com/es/economia/20261224/navidad-acentua-vulnerabilidad-2-6-bc-137774654)<br>
 06:00 [Un experto recomendado por El Vaticano y la presidenta de la Fundació Miró propondrán en enero al autor de la fachada de la Gloria](https://www.elperiodico.com/es/barcelona/20261224/experto-recomendado-vaticano-presidenta-fundacio-miro-propondran-quien-debe-hacer-fachada-gloria-sagrada-familia-barcelona-137805356)<br>
 06:00 [Esteve Camps: “Ningún vecino afectado por la fachada de la Glòria de la Sagrada Família tendrá que irse del Eixample si no quiere"](https://www.elperiodico.com/es/barcelona/20261224/esteve-camps-sagrada-familia-ningun-vecino-afectado-fachada-gloria-tendra-irse-del-eixample-barcelona-137805101)<br>
