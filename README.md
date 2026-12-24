@@ -1,4 +1,4 @@
-# News for 2026-12-24 16:57
+# News for 2026-12-24 17:56
 
 Previous day: [2026-12-23](./data/2026-12-23.md)
 
@@ -7,6 +7,10 @@ Previous day: [2026-12-23](./data/2026-12-23.md)
 09:19 [La mayor exhibición de Aday Mara en la NBA hasta la fecha con la que todo EEUU alucina: apunta a ser una superestrella](https://as.com/baloncesto/videos/la-mayor-exhibicion-de-aday-mara-en-la-nba-hasta-la-fecha-con-la-que-todo-eeuu-alucina-apunta-a-ser-una-superestrella-f202612-v/)<br>
 
 ## www.elperiodico.com
+17:39 [Muere una mujer en el incendio de una vivienda en Cádiz](https://www.elperiodico.com/es/sucesos/20261224/muere-mujer-incendio-vivienda-cadiz-137817357)<br>
+17:10 [Germán, electricista, capitalizó el paro para montar su propio negocio: "Tienes mucho miedo, pero hay que ser valiente y tirar para adelante"](https://www.elperiodico.com/es/economia/20261224/german-electricista-capitalizo-paro-montar-propio-negocio-miedo-valiente-dv-137553245)<br>
+17:00 [Miquel Pons, gerente de Sant Joan de Déu: "Están llegando más casos de maltrato infantil en los hospitales de toda Europa y aún no sabemos por qué"](https://www.elperiodico.com/es/sanidad/20261224/miquel-pons-gerente-hospital-sant-joan-de-deu-mas-casos-maltrato-infantil-europa-137402068)<br>
+16:57 [Tiempo en Catalunya mañana viernes, día de Navidad: temperaturas por encima de los 20 grados antes de un cambio de tiempo el domingo](https://www.elperiodico.com/es/tiempo/20261224/tiempo-catalunya-hoy-viernes-navidad-dv-137815750)<br>
 16:30 [CFMOTO 800MT-ES: viajar con todo a favor](https://www.elperiodico.com/es/motor/20261224/cfmoto-800mt-viajar-favor-137776364)<br>
 16:28 [Un encapuchado intenta quemar la Casa de Ucrania en Alicante: "Es horroroso, encima en Navidad"](https://www.elperiodico.com/es/sucesos/20261224/encapuchado-quemar-sede-amigos-ucrania-alicante-137816149)<br>
 16:22 [Javier Cámara pasa de la pantalla a escena con 'Verborrea' en el Coliseum](https://www.elperiodico.com/es/ocio-y-cultura/20261224/javier-camara-pasa-pantalla-escena-137551745)<br>

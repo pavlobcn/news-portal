@@ -1,5 +1,113 @@
 [
   {
+    "title": "Trump rebaja las expectativas sobre una intervención militar en Cuba: \"No tiene petróleo\"",
+    "link": "https://www.elperiodico.com/es/internacional/20261224/trump-rebaja-expectativas-intervencion-cuba-no-tiene-petroleo-137817447",
+    "pubDate": "2026-12-24 17:44:49",
+    "category": "",
+    "description": "<h2>Rubio sostiene el cambio es \"inevitable\" pero rechaza que Washington tenga interés en \"dominar\" la isla</h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "El MIT logra transformar residuos plásticos en vitaminas y proteínas para fabricar alimentos",
+    "link": "https://www.elperiodico.com/es/ciencia/20261224/mit-transformar-residuos-plasticos-proteinas-137817341",
+    "pubDate": "2026-12-24 17:44:30",
+    "category": "",
+    "description": "",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 45
+  },
+  {
+    "title": "Muere una mujer en el incendio de una vivienda en Cádiz",
+    "link": "https://www.elperiodico.com/es/sucesos/20261224/muere-mujer-incendio-vivienda-cadiz-137817357",
+    "pubDate": "2026-12-24 17:39:57",
+    "category": "",
+    "description": "<h2>Los equipos de emergencias han encontrado a la fallecida en el interior del domicilio, un inmueble de tres plantas de la localidad de La Línea de la Concepción</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La \"remigración\" de Trump deja a EEUU al borde de la primera caída de población y pone en riesgo la economía del país",
+    "link": "https://www.elperiodico.com/es/internacional/20261224/eeuu-registra-mayor-descenso-poblacion-represion-migratoria-baja-natalidad-137817232",
+    "pubDate": "2026-12-24 17:30:57",
+    "category": "",
+    "description": "<h2>La desincentivación de la inmigración legal por las políticas represivas deja en la sombra la contribución financiera de la mano de obra extranjera</h2>",
+    "topic": "політика",
+    "topic_match_probability": 96
+  },
+  {
+    "title": "De la Barcelona abierta al mar a los eventos como palanca: las ideas de Maragall que compraron sus sucesores en la alcaldía de Barcelona",
+    "link": "https://www.elperiodico.com/es/barcelona/20261224/barcelona-ideas-maragall-compraron-sucesores-apertura-mar-barrios-metropolitano-137752665",
+    "pubDate": "2026-12-24 17:27:45",
+    "category": "",
+    "description": "<h2>Seis barceloneses analizan qué medidas del alcalde olímpico fueron asumidas y continuadas por los que ostentaron la vara municipal después de él</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261220/josep-bohigas-tan-visionarios-no-serian-pasqual-maragall-oriol-bohigas-dejar-vivienda-en-manos-mercado-barcelona-137561356\">Josep Bohigas: “Tan visionarios no fueron Maragall y Bohigas al no ver que era un desastre dejar la vivienda en manos del mercado”</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Las felicitaciones de Feijóo y Sánchez: de \"Feliz Navidad\" a los buenos deseos en las lenguas cooficiales",
+    "link": "https://www.elperiodico.com/es/politica/20261224/felicitaciones-feijoo-sanchez-feliz-navidad-137817134",
+    "pubDate": "2026-12-24 17:24:40",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Germán, electricista, capitalizó el paro para montar su propio negocio: \"Tienes mucho miedo, pero hay que ser valiente y tirar para adelante\"",
+    "link": "https://www.elperiodico.com/es/economia/20261224/german-electricista-capitalizo-paro-montar-propio-negocio-miedo-valiente-dv-137553245",
+    "pubDate": "2026-12-24 17:10:00",
+    "category": "",
+    "description": "<h2>El extremeño dio el salto al trabajo por cuenta propia tras años trabajando en centrales eléctricas y otras instalaciones industriales</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261115/antonio-gonzalez-47-anos-especialista-reformas-obras-dv-135896281\">Antonio González (47 años), especialista en reformas: \"Los albañiles de toda la vida están desapareciendo ya\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El horóscopo de mañana, viernes 25 de diciembre: amor, trabajo, dinero y salud para todos los signos del zodíaco",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261224/horoscopo-hoy-viernes-25-diciembre-dv-137565901",
+    "pubDate": "2026-12-24 17:00:31",
+    "category": "",
+    "description": "<h2 class=\"item\">Conoce la suerte de tu horóscopo a partir de los signos del zodíaco, según la astrología</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/temas/horoscopo-11990\" >Consulta el horóscopo diario de tu signo de ayer, hoy y mañana</a></h2>",
+    "topic": "гороскопи",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Miquel Pons, gerente de Sant Joan de Déu: \"Están llegando más casos de maltrato infantil en los hospitales de toda Europa y aún no sabemos por qué\"",
+    "link": "https://www.elperiodico.com/es/sanidad/20261224/miquel-pons-gerente-hospital-sant-joan-de-deu-mas-casos-maltrato-infantil-europa-137402068",
+    "pubDate": "2026-12-24 17:00:29",
+    "category": "",
+    "description": "<h2 class=\"item\">Este médico explica a EL PERIÓDICO que, a raíz de los casos de bebés maltratados que no fueron detectados a tiempo en Catalunya –dos de ellos pasaron por su hospital–, ha pedido a sus sanitarios que \"aumenten su nivel de alerta\" y sigan los protocolos \"de manera aún más estricta\"</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261020/bebes-maltratados-salut-cataluna-investiga-otros-tres-casos-no-detectados-hospitales-135290504\" >Salut investiga otros tres casos de bebés maltratados no detectados a tiempo por el sistema sanitario catalán</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261019/nuevo-protocolo-maltrato-infantil-cataluna-formacion-obligatoria-sanitarios-pediatria-135421510\" >El nuevo protocolo de maltrato infantil de Catalunya incluirá formación obligatoria y reglada para sanitarios de Pediatría</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Shakira compara la vida de sus hijos en Barcelona y Miami: \"Van a las actividades extraescolares sin que nadie los persiga\"",
+    "link": "https://www.elperiodico.com/es/gente/20261224/shakira-compara-vida-hijos-barcelona-barcelona-miami-dv-137788995",
+    "pubDate": "2026-12-24 17:00:29",
+    "category": "",
+    "description": "<h2 class=\"item\">La cantante colombiana asegura que Milan y Sasha disfrutan de una vida mucho más tranquila en Estados Unidos, lejos de la presencia constante de los paparazzi que, según explica, sufrían en la ciudad catalana</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261013/padres-pique-montserrat-joan-desmarcan-135276198\" target=\"_blank\" rel=\"nofollow\">Los padres de Piqué, Montserrat y Joan, se desmarcan de la nueva batalla judicial entre su hijo y Shakira</a></h2>",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Hezbolá suspende por Navidad las protestas antigubernamentales que han sembrado el caos en el Líbano",
+    "link": "https://www.elperiodico.com/es/internacional/20261224/hezbola-suspende-navidad-protestas-antigubernamentales-caos-libano-137816676",
+    "pubDate": "2026-12-24 16:59:51",
+    "category": "",
+    "description": "<h2>La milicia y partido político chií ordenó a sus seguidores que tomaran las calles hace más de tres semanas para mostrar su rechazo a las acciones del gobierno que buscan detener sus actividades militares</h2>",
+    "topic": "політика",
+    "topic_match_probability": 98
+  },
+  {
+    "title": "Tiempo en Catalunya mañana viernes, día de Navidad: temperaturas por encima de los 20 grados antes de un cambio de tiempo el domingo",
+    "link": "https://www.elperiodico.com/es/tiempo/20261224/tiempo-catalunya-hoy-viernes-navidad-dv-137815750",
+    "pubDate": "2026-12-24 16:57:23",
+    "category": "",
+    "description": "<h2 class=\"item\">El Meteocat prevé una jornada marcada por el ambiente soleado y las temperaturas suaves, aunque la niebla persistirá en algunos puntos del interior</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tiempo/20261223/nieve-cataluna-montseny-pirineo-lleida-frio-viento-dv-137775343\">Primera estampa invernal en el Montseny: el Pirineo también amanece cubierto de nieve</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Kiev y Moscú se acusan mutuamente de infringir la primera tregua navideña en Ucrania",
     "link": "https://www.elperiodico.com/es/internacional/20261224/kiev-moscu-acusan-infringir-tregua-navidena-ucrania-137816537",
     "pubDate": "2026-12-24 16:51:17",
