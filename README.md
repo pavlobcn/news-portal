@@ -1,4 +1,4 @@
-# News for 2026-12-25 16:57
+# News for 2026-12-25 17:57
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
@@ -8,6 +8,8 @@ Previous day: [2026-12-24](./data/2026-12-24.md)
 12:50 [La maldición del heredero de Carroll](https://as.com/baloncesto/euroliga/la-maldicion-del-heredero-de-carroll-f202612-n/)<br>
 
 ## www.elperiodico.com
+17:30 [Bruna Cusí (40 años), sobre la maternidad en la industria audiovisual: "Dificulta la conciliación ya no solo con los hijos, sino con la vida en general”](https://www.elperiodico.com/es/gente/20261225/bruna-cusi-actriz-embarazada-invitro-maternidad-conciliacion-hijos-dv-137020619)<br>
+17:15 [Prohibido el móvil en la pista: el club de L’Hospitalet de Llobregat que veta las pantallas durante sus conciertos](https://www.elperiodico.com/es/barcelona/hospitalet/20261225/hospitalet-de-llobregat-prohibido-movil-club-conciertos-village-underground-barcelona-dv-loc-137709660)<br>
 16:31 [Suben los contagios por gripe, covid y virus respiratorios en España en la última semana](https://www.elperiodico.com/es/sanidad/20261225/infecciones-respiratorias-suben-espana-aumentos-gripe-virus-respiratorios-covid-137827502)<br>
 16:20 [Arde un árbol de Navidad en Riudoms y un ático en Martorell: los bomberos acuden a nueve incendios por Nochebuena](https://www.elperiodico.com/es/sociedad/20261225/arde-arbol-navidad-riudoms-atico-bombewros-incendios-nochebuena-137827436)<br>
 16:00 [Asfixia infantil: el riesgo silencioso que esconden las bolsas de plástico para los niños](https://www.elperiodico.com/es/sociedad/20261225/asfixia-infantil-riesgo-silencioso-esconden-bolsas-plastico-ninos-137827252)<br>
