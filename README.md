@@ -1,8 +1,14 @@
-# News for 2026-12-25 11:59
+# News for 2026-12-25 12:52
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
 ## www.elperiodico.com
+12:50 [Ikea informa de un incidente de ciberseguridad que expone los nombres y correos electrónicos de sus clientes](https://www.elperiodico.com/es/economia/20261225/ikea-informa-incidente-ciberseguridad-expone-137824888)<br>
+12:37 [Finlandia dice que el objeto derribado el miércoles era "muy probablemente" un misil ruso](https://www.elperiodico.com/es/internacional/20261225/finlandia-dice-objeto-derribado-miercoles-137824642)<br>
+12:25 [Hallan a una persona muerta en el interior de una caravana incendiada en Cardedeu](https://www.elperiodico.com/es/sociedad/20261225/hallan-persona-muerta-interior-caravana-cardedeu-137824422)<br>
+12:10 [Calendario laboral de Girona 2027: la Semana Santa cae en marzo y vuelve el superpuente de diciembre](https://www.elperiodico.com/es/economia/20261225/calendario-laboral-girona-2027-festivos-dv-loc-137813837)<br>
+12:09 [La Fiscalía pide incluir a un anciano fallecido por parada cardiaca en la lista de víctimas de la dana](https://www.elperiodico.com/es/politica/20261225/fiscalia-pide-incluir-anciano-fallecido-137824170)<br>
+12:00 [Atlas cultural de Barcelona, Tema del Domingo](https://www.elperiodico.com/es/entre-todos/20261225/atlas-cultural-fort-pienc-tema-domingo-137813977)<br>
 11:15 [Es oficial: Gmail cambia en 2027 y retirará funciones que debes saber](https://www.elperiodico.com/es/tecnologia/20261225/gmail-actualizacion-2027-retira-funcion-correo-externo-google-dv-137703551)<br>
 11:10 [Quim Gutiérrez (45 años), actor que cambió Barcelona por Madrid, sobre la capital catalana: "Se ha convertido en un parque de atracciones de sí misma"](https://www.elperiodico.com/es/barcelona/20261225/quim-gutierrez-actor-barcelona-infancia-adolescencia-dv-loc-136655464)<br>
 11:10 [Santi Millán (58 años), sobre la enfermedad que han heredado sus hijos: "Es una neurodivergencia que tampoco tiene cura. Saberlo hace que lo gestiones mejor"](https://www.elperiodico.com/es/gente/20261225/santi-millan-actor-tdah-trastorno-mental-hijos-herencia-dv-137702475)<br>
