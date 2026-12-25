@@ -1,5 +1,68 @@
 [
   {
+    "title": "El Ministerio de Consumo retira un aceite de oliva picante por la posible presencia de semillas tóxicas",
+    "link": "https://www.elperiodico.com/es/sociedad/20261225/ministerio-consumo-retira-aceite-oliva-picante-semillas-toxicas-137827670",
+    "pubDate": "2026-12-25 16:51:38",
+    "category": "",
+    "description": "<h2>Consumo retira un aceite de oliva picante por la posible presencia de semillas tóxicas</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Suben los contagios por gripe, covid y virus respiratorios en España en la última semana",
+    "link": "https://www.elperiodico.com/es/sanidad/20261225/infecciones-respiratorias-suben-espana-aumentos-gripe-virus-respiratorios-covid-137827502",
+    "pubDate": "2026-12-25 16:31:37",
+    "category": "",
+    "description": "<h2>También se han registrado más ingresos hospitalarios por afectación grave</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Ramoncín (71 años): \"Estoy deseando tener conciertos en Catalunya para ir a comer o cenar a mis restaurantes catalanes favoritos\"",
+    "link": "https://www.elperiodico.com/es/gente/20261225/ramoncin-comida-catalana-restaurantes-calcots-dv-137518789",
+    "pubDate": "2026-12-25 16:30:00",
+    "category": "",
+    "description": "<h2>El cantante asegura que le gustan tanto los calçots que, cuando lleva tiempo sin comerlos, se \"los pide el cuerpo\"</h2><h2><a href=\"https://www.elperiodico.com/es/gente/20261130/ramoncin-crianza-hijos-cantante-dv-136634458\">Ramoncín (70 años), sobre sus cuatro hijos: \"Están entre los 50 y los 30 años, pero siempre son pequeños\"</a></h2><h2><a href=\"https://www.elperiodico.com/es/gente/20201022/ramoncin-el-artista-con-un-rombo-que-nacio-en-un-taxi-8168552\">Ramoncín, el artista con un rombo que nació en un taxi</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Arde un árbol de Navidad en Riudoms y un ático en Martorell: los bomberos acuden a nueve incendios por Nochebuena",
+    "link": "https://www.elperiodico.com/es/sociedad/20261225/arde-arbol-navidad-riudoms-atico-bombewros-incendios-nochebuena-137827436",
+    "pubDate": "2026-12-25 16:20:51",
+    "category": "",
+    "description": "<h2>Se han registrado varios heridos por inhalación de humo</h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20261225/hallan-persona-muerta-interior-caravana-cardedeu-137824422\">Hallan a una persona muerta en el interior de una caravana incendiada en Cardedeu</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Imágenes aterradoras en la NBA: una cheerleader se desploma y convulsiona en plena actuación",
+    "link": "https://as.com/baloncesto/videos/imagenes-aterradoras-en-la-nba-una-cheerleader-se-desploma-y-convulsiona-en-plena-actuacion-f202612-v/",
+    "pubDate": "2026-12-25 16:02:19",
+    "category": "NBA",
+    "description": "Una de las integrantes del grupo de baile de los Miami Heat dejó esta espeluznante imagen durante su actuación. Aún se desconoce que ha pasado.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Asfixia infantil: el riesgo silencioso que esconden las bolsas de plástico para los niños",
+    "link": "https://www.elperiodico.com/es/sociedad/20261225/asfixia-infantil-riesgo-silencioso-esconden-bolsas-plastico-ninos-137827252",
+    "pubDate": "2026-12-25 16:00:57",
+    "category": "",
+    "description": "<h2>La ligereza del producto facilita su adhesión a la cara y un descuido de minutos puede acabar en tragedia, alertan desde la Asociación Española de Pediatría</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Unai Simón: \"Solo tengo un coche, es un Renault Vel Satis, llevo ocho años con él, y si sigo con él ocho más, mejor. Con que arranque y me lleve a entrenar a Lezama, suficiente\"",
+    "link": "https://www.elperiodico.com/es/gente/20261225/unai-simon-coche-renault-portero-athletic-club-seleccion-espanola-dv-137812769",
+    "pubDate": "2026-12-25 16:00:55",
+    "category": "",
+    "description": "<h2 class=\"item\">El portero titular del Athletic Club y de la selección española concedió una entrevista a ABC</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/motor/20261125/pau-cubarsi-futbolista-barca-cede-136745594\" target=\"_blank\" rel=\"nofollow\">Pau Cubarsí, el futbolista del Barça que cede su Cupra a su padre y sigue conduciendo un coche antiguo</a></h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 98
+  },
+  {
     "title": "Las apelaciones a defender Catalunya y el catalán ante PP y Vox marcan el homenaje a Macià",
     "link": "https://www.elperiodico.com/es/politica/20261225/apelaciones-defender-cataluna-pp-macia-illa-puigdemont-137827095",
     "pubDate": "2026-12-25 15:49:18",
@@ -268,6 +331,15 @@
     "description": "<h2>Repasamos algunos de los especiales de Navidad que nos regalaron las grandes ficciones de nuestra televisión, con cenas familiares, belenes vivientes y cameos inesperados</h2>",
     "topic": "телебачення",
     "topic_match_probability": 100
+  },
+  {
+    "title": "El Papa llama al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza",
+    "link": "https://www.elperiodico.com/es/sociedad/20261225/directo-papa-dice-misa-navidad-137823934",
+    "pubDate": "2026-12-25 11:58:55",
+    "category": "",
+    "description": "<h2>León XIV ha reclamado en su bendición navideña recuperar la humanidad y la dignidad frente a las guerras, las desigualdades y los desafíos de la inteligencia artificial</h2>",
+    "topic": "",
+    "topic_match_probability": 0
   },
   {
     "title": "Detenida por entrar en casa de su vecina en Valencia, robarle la tarjeta y gastar más de 2.300 euros",

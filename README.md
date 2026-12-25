@@ -1,12 +1,16 @@
-# News for 2026-12-25 15:52
+# News for 2026-12-25 16:57
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
 ## as.com
+16:02 [Imágenes aterradoras en la NBA: una cheerleader se desploma y convulsiona en plena actuación](https://as.com/baloncesto/videos/imagenes-aterradoras-en-la-nba-una-cheerleader-se-desploma-y-convulsiona-en-plena-actuacion-f202612-v/)<br>
 15:20 [Llull: “A pesar del ruido, recuerdo la canasta ganadora de 2023 en silencio”](https://as.com/baloncesto/euroliga/llull-a-pesar-del-ruido-recuerdo-la-canasta-ganadora-de-2023-en-silencio-f202612-n/)<br>
 12:50 [La maldición del heredero de Carroll](https://as.com/baloncesto/euroliga/la-maldicion-del-heredero-de-carroll-f202612-n/)<br>
 
 ## www.elperiodico.com
+16:31 [Suben los contagios por gripe, covid y virus respiratorios en España en la última semana](https://www.elperiodico.com/es/sanidad/20261225/infecciones-respiratorias-suben-espana-aumentos-gripe-virus-respiratorios-covid-137827502)<br>
+16:20 [Arde un árbol de Navidad en Riudoms y un ático en Martorell: los bomberos acuden a nueve incendios por Nochebuena](https://www.elperiodico.com/es/sociedad/20261225/arde-arbol-navidad-riudoms-atico-bombewros-incendios-nochebuena-137827436)<br>
+16:00 [Asfixia infantil: el riesgo silencioso que esconden las bolsas de plástico para los niños](https://www.elperiodico.com/es/sociedad/20261225/asfixia-infantil-riesgo-silencioso-esconden-bolsas-plastico-ninos-137827252)<br>
 15:41 [El Reino Unido registra el día de Navidad más cálido de su historia, con mínimas de 12,8 grados](https://www.elperiodico.com/es/sociedad/20261225/reino-unido-registra-dia-caluroso-navidad-137826981)<br>
 15:06 [Este anillo inteligente convierte tu piel en una pantalla táctil y puede responderte sin palabras](https://www.elperiodico.com/es/tendencias21/20261225/anillo-inteligente-convierte-piel-pantalla-137826792)<br>
 14:55 [Más del 90% de las infecciones en las UCI aparecen a partir del cuarto día de ingreso: las neumonías, las más frecuentes](https://www.elperiodico.com/es/sanidad/20261225/infecciones-uci-cuarto-dia-ingreso-neumonias-frecuentes-137641974)<br>
@@ -19,6 +23,7 @@ Previous day: [2026-12-24](./data/2026-12-24.md)
 12:10 [Calendario laboral de Girona 2027: la Semana Santa cae en marzo y vuelve el superpuente de diciembre](https://www.elperiodico.com/es/economia/20261225/calendario-laboral-girona-2027-festivos-dv-loc-137813837)<br>
 12:09 [La Fiscalía pide incluir a un anciano fallecido por parada cardiaca en la lista de víctimas de la dana](https://www.elperiodico.com/es/politica/20261225/fiscalia-pide-incluir-anciano-fallecido-137824170)<br>
 12:00 [Atlas cultural de Barcelona, Tema del Domingo](https://www.elperiodico.com/es/entre-todos/20261225/atlas-cultural-fort-pienc-tema-domingo-137813977)<br>
+11:58 [El Papa llama al "despertar de las conciencias" ante la "oscuridad" de "tragedias" como las guerras de Ucrania y Gaza](https://www.elperiodico.com/es/sociedad/20261225/directo-papa-dice-misa-navidad-137823934)<br>
 11:15 [Es oficial: Gmail cambia en 2027 y retirará funciones que debes saber](https://www.elperiodico.com/es/tecnologia/20261225/gmail-actualizacion-2027-retira-funcion-correo-externo-google-dv-137703551)<br>
 11:10 [Quim Gutiérrez (45 años), actor que cambió Barcelona por Madrid, sobre la capital catalana: "Se ha convertido en un parque de atracciones de sí misma"](https://www.elperiodico.com/es/barcelona/20261225/quim-gutierrez-actor-barcelona-infancia-adolescencia-dv-loc-136655464)<br>
 11:10 [Santi Millán (58 años), sobre la enfermedad que han heredado sus hijos: "Es una neurodivergencia que tampoco tiene cura. Saberlo hace que lo gestiones mejor"](https://www.elperiodico.com/es/gente/20261225/santi-millan-actor-tdah-trastorno-mental-hijos-herencia-dv-137702475)<br>
