@@ -1,8 +1,13 @@
-# News for 2026-12-25 10:49
+# News for 2026-12-25 11:59
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
 ## www.elperiodico.com
+11:15 [Es oficial: Gmail cambia en 2027 y retirará funciones que debes saber](https://www.elperiodico.com/es/tecnologia/20261225/gmail-actualizacion-2027-retira-funcion-correo-externo-google-dv-137703551)<br>
+11:10 [Quim Gutiérrez (45 años), actor que cambió Barcelona por Madrid, sobre la capital catalana: "Se ha convertido en un parque de atracciones de sí misma"](https://www.elperiodico.com/es/barcelona/20261225/quim-gutierrez-actor-barcelona-infancia-adolescencia-dv-loc-136655464)<br>
+11:10 [Santi Millán (58 años), sobre la enfermedad que han heredado sus hijos: "Es una neurodivergencia que tampoco tiene cura. Saberlo hace que lo gestiones mejor"](https://www.elperiodico.com/es/gente/20261225/santi-millan-actor-tdah-trastorno-mental-hijos-herencia-dv-137702475)<br>
+11:10 [Albert Pla, sobre su relación con los Javis: "Lo dije hace tiempo: van a ganar el Oscar. Salgo yo y traigo buena suerte"](https://www.elperiodico.com/es/gente/20261225/albert-pla-bola-negra-javis-actor-cantante-dv-137706680)<br>
+11:00 [¿Quién une a la familia en Navidad cuando mueren los abuelos? "Sin ellos, toca reinventar las fiestas"](https://www.elperiodico.com/es/sociedad/20261225/quien-une-familias-familia-navidad-muerte-abuelos-137813190)<br>
 10:40 [DIRECTO | Crisis en Oriente Medio: efectos de la guerra en Irán y en Israel](https://www.elperiodico.com/es/internacional/20261225/guerra-iran-israel-ultima-hora-directo-130265713)<br>
 10:30 [La Triumph Tiger 900 se renueva con radares y más potencia](https://www.elperiodico.com/es/motor/20261225/triumph-tiger-900-renueva-radares-mas-potencia-137606459)<br>
 10:30 [El espectacular pueblo de cuento a 45 minutos de L'Hospitalet](https://www.elperiodico.com/es/barcelona/hospitalet/20261225/espectacular-pueblo-cuento-45-minutos-lhospitalet-la-garriga-dv-loc-107818022)<br>
