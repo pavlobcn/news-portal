@@ -1,4 +1,4 @@
-# News for 2026-12-25 17:57
+# News for 2026-12-25 18:52
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
@@ -8,6 +8,14 @@ Previous day: [2026-12-24](./data/2026-12-24.md)
 12:50 [La maldición del heredero de Carroll](https://as.com/baloncesto/euroliga/la-maldicion-del-heredero-de-carroll-f202612-n/)<br>
 
 ## www.elperiodico.com
+18:44 [El sorprendente secreto de los pinzones cebra: utilizan un mismo reloj cerebral para recordar y cantar sus canciones](https://www.elperiodico.com/es/tendencias21/20261225/sorprendente-secreto-pinzones-cebra-utilizan-137829318)<br>
+18:35 [Herido grave un migrante que dormía en el interior de un contenedor de la basura en Jaén](https://www.elperiodico.com/es/sociedad/20261225/herido-grave-migrante-dormia-interior-137829080)<br>
+18:29 [Más de 1.500 personas sin casa, solas o pobres acuden a la comida de Sant'Egidio en Barcelona](https://www.elperiodico.com/es/sociedad/20261225/1-500-personas-casa-solas-egidio-basilica-san-justo-pastor-barcelona-137828876)<br>
+18:24 [Iberia comunica a sus clientes un ciberataque al sistema de gestión de equipaje extraviado](https://www.elperiodico.com/es/economia/20261225/iberia-comunica-clientes-ciberataque-sistema-137828915)<br>
+18:23 [La madre de la menor muerta en  Psiquiatría Infantil de La Fe: "Mi hija ya no está, pero vendrán muchos, muchísimos más como ella"](https://www.elperiodico.com/es/sociedad/20261225/madre-menor-muerta-pisquiatria-hospital-la-fe-valencia-137828553)<br>
+18:17 [Navidad entre cuatro paredes: Familias que viven en una habitación](https://www.elperiodico.com/es/sociedad/20261225/navidad-cuatro-paredes-familias-viven-137828765)<br>
+18:15 [Negra previsión sobre los ciberataques con IA: 642.500 millones en pérdidas hasta 2030 si no se actúa a tiempo](https://www.elperiodico.com/es/politica/20261225/inquietante-prevision-oleada-ciberataques-ia-perdidas-millones-euros-137828610)<br>
+18:00 [El TSJC rechaza que la Generalitat indemnice con cuatro millones al promotor que perdió el festival de Pedralbes de Barcelona](https://www.elperiodico.com/es/barcelona/20261225/barcelona-festival-musica-pedralbes-denuncia-generalitat-137626157)<br>
 17:30 [Bruna Cusí (40 años), sobre la maternidad en la industria audiovisual: "Dificulta la conciliación ya no solo con los hijos, sino con la vida en general”](https://www.elperiodico.com/es/gente/20261225/bruna-cusi-actriz-embarazada-invitro-maternidad-conciliacion-hijos-dv-137020619)<br>
 17:15 [Prohibido el móvil en la pista: el club de L’Hospitalet de Llobregat que veta las pantallas durante sus conciertos](https://www.elperiodico.com/es/barcelona/hospitalet/20261225/hospitalet-de-llobregat-prohibido-movil-club-conciertos-village-underground-barcelona-dv-loc-137709660)<br>
 16:31 [Suben los contagios por gripe, covid y virus respiratorios en España en la última semana](https://www.elperiodico.com/es/sanidad/20261225/infecciones-respiratorias-suben-espana-aumentos-gripe-virus-respiratorios-covid-137827502)<br>
