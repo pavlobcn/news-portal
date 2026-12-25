@@ -1,4 +1,4 @@
-# News for 2026-12-25 21:59
+# News for 2026-12-25 22:51
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
@@ -8,6 +8,7 @@ Previous day: [2026-12-24](./data/2026-12-24.md)
 12:50 [La maldición del heredero de Carroll](https://as.com/baloncesto/euroliga/la-maldicion-del-heredero-de-carroll-f202612-n/)<br>
 
 ## www.elperiodico.com
+22:04 [Vuelos cancelados y cortes de luz en Estados Unidos por una potente tormenta en Navidad](https://www.elperiodico.com/es/internacional/20261225/vuelos-cancelados-cortes-luz-estados-137831829)<br>
 21:40 [La Familia Real felicita la Navidad a los españoles: "Que estas fiestas nos permitan disfrutar del tiempo junto a nuestros seres queridos"](https://www.elperiodico.com/es/politica/20261225/familia-real-felicita-navidad-espanoles-137831735)<br>
 20:45 [Muere una bebé de un año al caer a una piscina en Cádiz](https://www.elperiodico.com/es/sucesos/20261225/muere-bebe-ano-caer-piscina-137831329)<br>
 20:30 [Cientos de jóvenes celebran el 'macrobotellón de Navidad' en la calle Mandri de Barcelona](https://www.elperiodico.com/es/barcelona/20261225/miles-personas-celebran-macrobotellon-navidad-botellon-mandri-137829441)<br>
