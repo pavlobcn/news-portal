@@ -1,4 +1,4 @@
-# News for 2026-12-25 20:51
+# News for 2026-12-25 21:59
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
@@ -8,6 +8,8 @@ Previous day: [2026-12-24](./data/2026-12-24.md)
 12:50 [La maldición del heredero de Carroll](https://as.com/baloncesto/euroliga/la-maldicion-del-heredero-de-carroll-f202612-n/)<br>
 
 ## www.elperiodico.com
+21:40 [La Familia Real felicita la Navidad a los españoles: "Que estas fiestas nos permitan disfrutar del tiempo junto a nuestros seres queridos"](https://www.elperiodico.com/es/politica/20261225/familia-real-felicita-navidad-espanoles-137831735)<br>
+20:45 [Muere una bebé de un año al caer a una piscina en Cádiz](https://www.elperiodico.com/es/sucesos/20261225/muere-bebe-ano-caer-piscina-137831329)<br>
 20:30 [Cientos de jóvenes celebran el 'macrobotellón de Navidad' en la calle Mandri de Barcelona](https://www.elperiodico.com/es/barcelona/20261225/miles-personas-celebran-macrobotellon-navidad-botellon-mandri-137829441)<br>
 20:29 [Registrado un terremoto de magnitud 2 en el municipio granadino de Padul](https://www.elperiodico.com/es/sociedad/20261225/registrado-terremoto-magnitud-2-municipio-137830996)<br>
 20:22 [Al menos un muerto y un herido en un tiroteo en una localidad a las afueras de París](https://www.elperiodico.com/es/internacional/20261225/muerto-herido-tiroteo-localidad-afueras-137830881)<br>

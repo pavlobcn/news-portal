@@ -1,5 +1,32 @@
 [
   {
+    "title": "La Familia Real felicita la Navidad a los españoles: \"Que estas fiestas nos permitan disfrutar del tiempo junto a nuestros seres queridos\"",
+    "link": "https://www.elperiodico.com/es/politica/20261225/familia-real-felicita-navidad-espanoles-137831735",
+    "pubDate": "2026-12-25 21:40:05",
+    "category": "",
+    "description": "<h2>El rey Felipe VI, la reina Letizia y sus hijas, la princesa Leonor y la infanta Sofía, animan a los españoles a afrontar juntos el 2027 \"con confianza e ilusión\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "Renault convierte sus coches en un juego de pistas",
+    "link": "https://www.elperiodico.com/es/motor/20261225/renault-convierte-coches-juego-pistas-easter-eggs-137775548",
+    "pubDate": "2026-12-25 21:09:35",
+    "category": "",
+    "description": "<h2>Los diseñadores de la marca francesa llevan años introduciendo pequeños guiños a la historia, la cultura y el nombre de sus modelos para sorprender a sus propietarios</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Muere una bebé de un año al caer a una piscina en Cádiz",
+    "link": "https://www.elperiodico.com/es/sucesos/20261225/muere-bebe-ano-caer-piscina-137831329",
+    "pubDate": "2026-12-25 20:45:54",
+    "category": "",
+    "description": "<h2>El Servicio de Emergencias 112 Andalucía ha confirmado el fallecimiento de la menor tras recibir varias llamadas de auxilio durante la tarde de este viernes en Medina Sidonia</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Cientos de jóvenes celebran el 'macrobotellón de Navidad' en la calle Mandri de Barcelona",
     "link": "https://www.elperiodico.com/es/barcelona/20261225/miles-personas-celebran-macrobotellon-navidad-botellon-mandri-137829441",
     "pubDate": "2026-12-25 20:30:31",
