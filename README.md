@@ -1,8 +1,11 @@
-# News for 2026-12-25 06:56
+# News for 2026-12-25 07:53
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
 ## www.elperiodico.com
+07:45 [Javier Fesser (62 años): "Mis padres pagaban unos 500 euros al mes de alquiler en El Retiro y la casa se puso a la venta por 4,9 millones"](https://www.elperiodico.com/es/gente/20261225/javier-fesser-62-anos-padres-alquiler-retiro-madrid-dv-137811985)<br>
+07:00 [El Port de Tarragona cierra la mejor temporada de cruceros de su historia con más de 160.000 pasajeros](https://www.elperiodico.com/es/tarragona/20261225/port-tarragona-cierra-mejor-temporada-cruceros-historia-mas-pasajeros-137816123)<br>
+07:00 [El Supremo condena a una mujer por enviar pantallazos de un hombre desnudo a su pareja para perjudicarle](https://www.elperiodico.com/es/sociedad/20261225/supremo-condena-mujer-mandar-fotos-desnudo-pareja-137809476)<br>
 06:10 [El 'nuevo Hespérides' tendrá que esperar: el Gobierno prioriza la construcción del hidrográfico oceánico por 345 millones](https://www.elperiodico.com/es/economia/20261225/nuevo-hesperides-tendra-esperar-gobierno-137821135)<br>
 06:00 [De lo global a lo personal](https://www.elperiodico.com/es/opinion/20261225/global-personal-prensa-iberica-editorial-137815621)<br>
 06:00 [Crítica de 'Año cero: El nacimiento de Cristo': Nueva y conservadora propuesta de Angel Studios, esta vez sobre la gestación y nacimiento de Jesucristo](https://www.elperiodico.com/es/ocio-y-cultura/20261225/critica-pelicula-ano-cero-el-nacimiento-de-cristo-angel-studios-jesucristo-137799482)<br>
