@@ -1,5 +1,68 @@
 [
   {
+    "title": "Las apelaciones a defender Catalunya y el catalán ante PP y Vox marcan el homenaje a Macià",
+    "link": "https://www.elperiodico.com/es/politica/20261225/apelaciones-defender-cataluna-pp-macia-illa-puigdemont-137827095",
+    "pubDate": "2026-12-25 15:49:18",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Detenido en Sevilla por disparar a un joven de 18 años tras una discusión por ruido de petardos",
+    "link": "https://www.elperiodico.com/es/sociedad/20261225/detenido-herir-bala-joven-sevilla-disparo-petardos-137827071",
+    "pubDate": "2026-12-25 15:44:11",
+    "category": "",
+    "description": "<h2>La víctima está ingresada en el hospital Virgen de Valme</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "El Reino Unido registra el día de Navidad más cálido de su historia, con mínimas de 12,8 grados",
+    "link": "https://www.elperiodico.com/es/sociedad/20261225/reino-unido-registra-dia-caluroso-navidad-137826981",
+    "pubDate": "2026-12-25 15:41:14",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/tiempo/20261225/dia-navidad-altas-temperaturas-mediterraneo-cataluna-24-grados-137826516\" target=\"_blank\">Las altas temperaturas marcan la Navidad en Catalunya</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Muere el velocista olímpico sudafricano Clarence Munyai a los 28 años",
+    "link": "https://www.elperiodico.com/es/deportes/20261225/muere-velocista-olimpico-sudafricano-clarence-137826985",
+    "pubDate": "2026-12-25 15:37:46",
+    "category": "",
+    "description": "<h2>Representó a su país en los Juegos Olímpicos de Río de Janeiro 2016 y Tokio 2020,</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Llull: “A pesar del ruido, recuerdo la canasta ganadora de 2023 en silencio”",
+    "link": "https://as.com/baloncesto/euroliga/llull-a-pesar-del-ruido-recuerdo-la-canasta-ganadora-de-2023-en-silencio-f202612-n/",
+    "pubDate": "2026-12-25 15:20:53",
+    "category": "Baloncesto",
+    "description": "El balear repasa su carrera en una entrevista con la Euroliga. “El día en el que volví a jugar tras el cruzado es de los más felices de mi vida”.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Este anillo inteligente convierte tu piel en una pantalla táctil y puede responderte sin palabras",
+    "link": "https://www.elperiodico.com/es/tendencias21/20261225/anillo-inteligente-convierte-piel-pantalla-137826792",
+    "pubDate": "2026-12-25 15:06:29",
+    "category": "",
+    "description": "<h2>Investigadores estadounidenses han desarrollado un anillo inteligente que responde a su usuario a partir de la piel y al mismo tiempo permite una interacción similar a una pantalla táctil con interfaces digitales</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Belenes de Playmobil, talleres y conciertos: los planes de Navidad en los museos de la provincia de Barcelona",
+    "link": "https://www.elperiodico.com/es/barcelona/20261225/planes-navidad-2026-museos-provincia-barcelona-137788919",
+    "pubDate": "2026-12-25 15:00:58",
+    "category": "",
+    "description": "<h2>De Vilanova i la Geltrú a Terrassa, pasando por L’Hospitalet y Manresa, los equipamientos culturales ofrecen actividades para todas las edades</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261201/navidad-tibidabo-barcelona-pista-patinaje-137054815\" >Navidad en el Tibidabo de Barcelona: una pista de patinaje, un árbol de 12 metros y espectáculos familiares</a></h2><h2><a href=\"https://www.elperiodico.com/es/tarragona/20261201/navidad-portaventura-2026-programacion-espectaculos-137055622\" target=\"_blank\">Navidad en PortAventura 2026: todas las novedades del parque y los espectáculos que se podrán ver hasta Reyes</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 95
+  },
+  {
     "title": "Más del 90% de las infecciones en las UCI aparecen a partir del cuarto día de ingreso: las neumonías, las más frecuentes",
     "link": "https://www.elperiodico.com/es/sanidad/20261225/infecciones-uci-cuarto-dia-ingreso-neumonias-frecuentes-137641974",
     "pubDate": "2026-12-25 14:55:43",

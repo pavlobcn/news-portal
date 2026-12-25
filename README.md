@@ -1,11 +1,14 @@
-# News for 2026-12-25 14:57
+# News for 2026-12-25 15:52
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
 ## as.com
+15:20 [Llull: “A pesar del ruido, recuerdo la canasta ganadora de 2023 en silencio”](https://as.com/baloncesto/euroliga/llull-a-pesar-del-ruido-recuerdo-la-canasta-ganadora-de-2023-en-silencio-f202612-n/)<br>
 12:50 [La maldición del heredero de Carroll](https://as.com/baloncesto/euroliga/la-maldicion-del-heredero-de-carroll-f202612-n/)<br>
 
 ## www.elperiodico.com
+15:41 [El Reino Unido registra el día de Navidad más cálido de su historia, con mínimas de 12,8 grados](https://www.elperiodico.com/es/sociedad/20261225/reino-unido-registra-dia-caluroso-navidad-137826981)<br>
+15:06 [Este anillo inteligente convierte tu piel en una pantalla táctil y puede responderte sin palabras](https://www.elperiodico.com/es/tendencias21/20261225/anillo-inteligente-convierte-piel-pantalla-137826792)<br>
 14:55 [Más del 90% de las infecciones en las UCI aparecen a partir del cuarto día de ingreso: las neumonías, las más frecuentes](https://www.elperiodico.com/es/sanidad/20261225/infecciones-uci-cuarto-dia-ingreso-neumonias-frecuentes-137641974)<br>
 14:31 [Las altas temperaturas marcan el día de Navidad en Catalunya, con registros que rozan los 24 grados en la Costa Brava](https://www.elperiodico.com/es/tiempo/20261225/dia-navidad-altas-temperaturas-mediterraneo-cataluna-24-grados-137826516)<br>
 13:56 [Rescatado del mar el cadáver de un hombre tras volcar su piragua en Gipuzkoa](https://www.elperiodico.com/es/sucesos/20261225/rescatado-mar-cadaver-hombre-volcar-137826043)<br>
