@@ -1,8 +1,11 @@
-# News for 2026-12-25 07:53
+# News for 2026-12-25 08:58
 
 Previous day: [2026-12-24](./data/2026-12-24.md)
 
 ## www.elperiodico.com
+08:55 [Anabel Alonso (62 años) sobre la Navidad con su hijo Igor: "Hay cosas que tenías olvidadas y las redescubres y disfrutas de otra manera"](https://www.elperiodico.com/es/gente/20261225/anabel-alonso-actriz-navidad-hijo-dv-137784577)<br>
+08:04 [Consejos para reducir el gasto esta Navidad: "Evita los créditos y las tarjetas revolving"](https://www.elperiodico.com/es/economia/20261225/consejos-reducir-gasto-navidad-dv-137811539)<br>
+08:00 [Cómo sobrevivir a la Navidad: no hay ninguna obligación de estar contento y otros 17 recordatorios clave](https://www.elperiodico.com/es/ser-feliz/20261225/sobrevivir-navidad-perder-cabeza-112338086)<br>
 07:45 [Javier Fesser (62 años): "Mis padres pagaban unos 500 euros al mes de alquiler en El Retiro y la casa se puso a la venta por 4,9 millones"](https://www.elperiodico.com/es/gente/20261225/javier-fesser-62-anos-padres-alquiler-retiro-madrid-dv-137811985)<br>
 07:00 [El Port de Tarragona cierra la mejor temporada de cruceros de su historia con más de 160.000 pasajeros](https://www.elperiodico.com/es/tarragona/20261225/port-tarragona-cierra-mejor-temporada-cruceros-historia-mas-pasajeros-137816123)<br>
 07:00 [El Supremo condena a una mujer por enviar pantallazos de un hombre desnudo a su pareja para perjudicarle](https://www.elperiodico.com/es/sociedad/20261225/supremo-condena-mujer-mandar-fotos-desnudo-pareja-137809476)<br>
