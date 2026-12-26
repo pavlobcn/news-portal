@@ -1,5 +1,77 @@
 [
   {
+    "title": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+    "link": "https://www.elperiodico.com/es/internacional/20261226/cazas-polacos-interceptan-avion-militar-ruso-baltico-137843780",
+    "pubDate": "2026-12-26 17:58:05",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Junts acusa a Collboni de usar el servicio de teleasistencia para hacer propaganda",
+    "link": "https://www.elperiodico.com/es/barcelona/20261226/barcelona-junts-denuncia-teleasistencia-mensaje-alcalde-collboni-137836895",
+    "pubDate": "2026-12-26 17:55:55",
+    "category": "",
+    "description": "<h2 class=\"item\">El Ayuntamiento defiende que el mensaje del alcalde a los usuarios respeta la \"neutralidad institucional\"</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261222/europa-real-madrid-pantalla-gigante-gracia-barcelona-junts-137761070\" target=\"_blank\">Junts pide que Barcelona instale una pantalla gigante para ver el Europa-Real Madrid en Gràcia</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261225/barcelona-prohibe-apertura-juegos-azar-24-barrios-reves-judicial-normativa-137813121\" target=\"_blank\">Barcelona prohíbe la apertura de juegos de azar en 24 barrios tras un revés judicial a su normativa</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261223/barcelona-sube-ibi-propietarios-apartamentos-turisticos-pese-alegaciones-apartur-pp-137776468\" target=\"_blank\">Barcelona aprueba subir el IBI hasta un 150% a los propietarios de apartamentos turísticos</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Muere a los 86 años el último de los fundadores de las extintas FARC, Miguel Pascuas",
+    "link": "https://www.elperiodico.com/es/internacional/20261226/muere-86-anos-ultimo-fundadores-137843308",
+    "pubDate": "2026-12-26 17:35:00",
+    "category": "",
+    "description": "<h2>El fallecimiento del exguerrillero, conocido como Sargento Pascuas, marca el final del núcleo fundador de las Fuerzas Armadas Revolucionarias tras acogerse al proceso de reincorporación a la vida civil</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Blanca Romero, 50 años, sobre su infancia: \"Creía que podía volar y estuve nueve días en coma, casi palmo\"",
+    "link": "https://www.elperiodico.com/es/gente/20261226/blanca-romero-infancia-asturias-regreso-tierra-natal-actriz-modelo-dv-137646202",
+    "pubDate": "2026-12-26 17:33:11",
+    "category": "",
+    "description": "<h2>La actriz y modelo explica que ha vivido en ciudades como Barcelona o París, pero que siempre quiso volver a Asturias: \"Tenía claro que algún día me asentaría aquí. Amo la naturaleza y prometí volver a ella\"</h2><h2><a href=\"https://www.elperiodico.com/es/tele/20261205/blanca-romero-de-viernes-declaraciones-quique-sanchez-flores-relacion-dv-137208343\">Blanca Romero la lía en 'De Viernes' y estalla contra sus detractores: \"Eso es lo que os molesta, brujas\"</a></h2><h2>PÓDCAST MAMARAZZIS | <a href=\"https://www.elperiodico.com/es/gente/20261202/blanca-romero-quique-sanchez-flores-ruptura-mamarazzis-137087945\">Blanca Romero y Quique Sánchez Flores, una ruptura marcada por la guerra de versiones y los celos</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un anciano de 84 años sufre fracturas en ambas piernas tras un atropello cuando esperaba en una parada de autobús en Madrid",
+    "link": "https://www.elperiodico.com/es/sucesos/20261226/anciano-84-anos-sufre-fracturas-137843188",
+    "pubDate": "2026-12-26 17:24:19",
+    "category": "",
+    "description": "<h2>La unidad judicial de Tráfico de la Policía Municipal de Madrid investiga el accidente ocurrido en la avenida de Pío XII, donde un vehículo perdió el control después de colisionar con otro</h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El horóscopo de mañana, domingo 27 de diciembre: amor, trabajo, dinero y salud para todos los signos del zodíaco",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261226/horoscopo-hoy-domingo-27-diciembre-dv-137566799",
+    "pubDate": "2026-12-26 17:00:29",
+    "category": "",
+    "description": "<h2 class=\"item\">Conoce la suerte de tu horóscopo a partir de los signos del zodíaco, según la astrología</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/temas/horoscopo-11990\" >Consulta el horóscopo diario de tu signo de ayer, hoy y mañana</a></h2>",
+    "topic": "гороскопи",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "De la histórica sede de CDC a la nueva casa de Puigdemont: diez años de mudanzas para reinventar el espacio posconvergente",
+    "link": "https://www.elperiodico.com/es/politica/20261226/historia-sede-junts-convergencia-puigdemont-137719654",
+    "pubDate": "2026-12-26 17:00:27",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261219/puigdemont-junts-dilemas-regreso-cataluna-debates-137192322\">Los dilemas que debe resolver Puigdemont tras su gira por Catalunya</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los Comuns condicionan su apoyo a los presupuestos a que Illa deje de ser \"cobarde\" en vivienda",
+    "link": "https://www.elperiodico.com/es/politica/20261226/vivienda-topes-alquileres-comuns-cobarde-illa-presupuestos-generalitat-137842166",
+    "pubDate": "2026-12-26 16:58:49",
+    "category": "",
+    "description": "<h2 class=\"item\">Albiach critica el papel \"decepcionante\" del Govern y exige que cumpla los compromisos pendientes</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261224/desobediencia-catalan-inmersion-pp-vox-comuns-jessica-albiach-137808078\" target=\"_blank\">Albiach defiende \"desobedecer\" sentencias para blindar el catalán si el nuevo Gobierno lo ataca</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261222/erc-rechaza-negociar-presupuestos-salvador-illa-2027-137740883\" target=\"_blank\">Junqueras descarta negociar los presupuestos catalanes de 2027 con Illa</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261223/sindicat-llogateres-reclama-illa-blindar-topes-alquileres-gobierno-pp-vox-137790041\" target=\"_blank\">El Sindicat de Llogateres reclama a Illa blindar el tope a los alquileres frente al Gobierno del PP y Vox</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Al menos dos mujeres muertas y 24 heridos por restos de un misil hutí interceptado en Riad",
     "link": "https://www.elperiodico.com/es/internacional/20261226/mujeres-muertas-24-heridos-restos-misil-huti-riad-137842499",
     "pubDate": "2026-12-26 16:35:53",

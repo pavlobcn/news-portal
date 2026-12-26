@@ -1,4 +1,4 @@
-# News for 2026-12-26 16:56
+# News for 2026-12-26 17:58
 
 Previous day: [2026-12-25](./data/2026-12-25.md)
 
@@ -10,6 +10,9 @@ Previous day: [2026-12-25](./data/2026-12-25.md)
 07:17 [Álex Mumbrú siembra el caos en Europa](https://as.com/baloncesto/euroliga/alex-mumbru-siembra-el-caos-en-europa-f202612-n/)<br>
 
 ## www.elperiodico.com
+17:58 [Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico](https://www.elperiodico.com/es/internacional/20261226/cazas-polacos-interceptan-avion-militar-ruso-baltico-137843780)<br>
+17:35 [Muere a los 86 años el último de los fundadores de las extintas FARC, Miguel Pascuas](https://www.elperiodico.com/es/internacional/20261226/muere-86-anos-ultimo-fundadores-137843308)<br>
+17:33 [Blanca Romero, 50 años, sobre su infancia: "Creía que podía volar y estuve nueve días en coma, casi palmo"](https://www.elperiodico.com/es/gente/20261226/blanca-romero-infancia-asturias-regreso-tierra-natal-actriz-modelo-dv-137646202)<br>
 16:35 [Al menos dos mujeres muertas y 24 heridos por restos de un misil hutí interceptado en Riad](https://www.elperiodico.com/es/internacional/20261226/mujeres-muertas-24-heridos-restos-misil-huti-riad-137842499)<br>
 16:32 [Imputado por asesinato y tentativa de asesinato el sospechoso de lanzar al vacío a dos bebés](https://www.elperiodico.com/es/internacional/20261226/imputado-asesinato-tentativa-asesinato-sospechoso-137842279)<br>
 16:30 [Lanzarote activará la prealerta por contaminación marina tras encallar un barco con 1.500 litros de combustible](https://www.elperiodico.com/es/sociedad/20261226/lanzarote-activara-prealerta-contaminacion-marina-137842396)<br>
