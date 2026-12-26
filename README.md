@@ -1,4 +1,4 @@
-# News for 2026-12-26 08:56
+# News for 2026-12-26 09:58
 
 Previous day: [2026-12-25](./data/2026-12-25.md)
 
@@ -6,6 +6,19 @@ Previous day: [2026-12-25](./data/2026-12-25.md)
 07:17 [Álex Mumbrú siembra el caos en Europa](https://as.com/baloncesto/euroliga/alex-mumbru-siembra-el-caos-en-europa-f202612-n/)<br>
 
 ## www.elperiodico.com
+09:54 [El temporal que incendió cientos de coches chinos en el Puerto de Gijón provocó un oleaje de récord](https://www.elperiodico.com/es/economia/20261226/temporal-incendio-coches-musel-provoco-137834473)<br>
+09:46 ["Te vas a desangrar": tres años de cárcel por degollar a un hombre en Zamora mientras dormía](https://www.elperiodico.com/es/sucesos/20261226/vas-desangrar-tres-anos-carcel-degollar-hombre-zamora-137834401)<br>
+09:42 [Un ciberataque con IA contra el servicio de aduanas de Corea del Sur roba datos de unas 860.000 personas](https://www.elperiodico.com/es/internacional/20261226/ciberataque-ia-corea-sur-datos-aduanas-137834213)<br>
+09:33 [Sao Paulo vive la Navidad más calurosa de su historia por El Niño](https://www.elperiodico.com/es/internacional/20261226/sao-paulo-vive-navidad-mas-calurosa-historia-nino-137834109)<br>
+09:29 [Las protectoras de animales alertan de las dificultades para encontrar ofertas de pisos que acepten mascotas](https://www.elperiodico.com/es/sociedad/20261226/animales-mascotas-pisos-ofertas-viviendas-costes-cuidados-137833751)<br>
+09:28 [Al menos 13 muertos por un incendio en una residencia de ancianos en el sur de Brasil](https://www.elperiodico.com/es/internacional/20261226/muertos-incendio-residencia-ancianos-sur-brasil-137834143)<br>
+09:14 [Más de 400 vuelos cancelados, 110.000 hogares sin luz y graves inundaciones por un fuerte temporal en EEUU](https://www.elperiodico.com/es/internacional/20261226/eeuu-fuerte-temporal-vuelos-cancelados-hogares-sin-luz-inundaciones-137833951)<br>
+09:12 [Pedro (50 años), fontanero: "La gente acepta pagar 1.000 euros por un móvil pero ve caro pagar 200 a un fontanero"](https://www.elperiodico.com/es/economia/20261226/pedro-50-anos-fontanero-1000-euros-movil-caro-fontanero-dv-136316135)<br>
+09:10 [Nando, soldador: "Hay días que sales a las cinco de la mañana y estás llegando a las nueve de la noche"](https://www.elperiodico.com/es/economia/20261226/nando-soldador-oficios-cinco-manana-dv-137785379)<br>
+09:10 [Catherine (70 años) lleva 34 años viviendo en una isla autoconstruida en Canadá: "Soy capaz de cultivar el 80% de mis alimentos y puedo comer productos frescos durante todo el año"](https://www.elperiodico.com/es/economia/20261226/isla-artificial-vida-rural-canada-muerte-esposo-catherine-dv-137627521)<br>
+09:00 [La fuerza muscular, nuevo marcador médico para predecir la recuperación de los pacientes: "Es un indicador de calidad de vida"](https://www.elperiodico.com/es/sanidad/20261226/fuerza-muscular-medico-indicador-predecir-recuperacion-pacientes-137364982)<br>
+09:00 [La Generalitat premia a Fainé](https://www.elperiodico.com/es/opinion/20261226/generalitat-premia-faine-137825471)<br>
+09:00 [Esther Francia, geriatra: "A partir de los 30 años empezamos a perder músculo y eso influye en las enfermedades futuras"](https://www.elperiodico.com/es/sanidad/20261226/esther-francia-geriatra-partir-30-anos-perder-musculo-enfermedades-futuras-137391424)<br>
 08:53 [Precio de la gasolina y diésel hoy, 26 de diciembre en España: consulta el precio de los carburantes](https://www.elperiodico.com/es/economia/20261226/precio-gasolina-diesel-hoy-26-diciembre-dv-137833627)<br>
 08:47 [Al menos once heridos en Kiev en un ataque ruso tras la tregua de Navidad](https://www.elperiodico.com/es/internacional/20261226/once-heridos-kiev-ataque-ruso-misiles-tregua-navidad-137833578)<br>
 08:37 ["El año pasado, después de Navidad, la perrera estaba llena": Olivia vuelve a recorrer el Empordà en busca de mantas y comida](https://www.elperiodico.com/es/sociedad/20261226/despues-navidad-perrera-llena-mantas-comida-perros-137833467)<br>
