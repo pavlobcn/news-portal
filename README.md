@@ -1,4 +1,4 @@
-# News for 2026-12-26 15:52
+# News for 2026-12-26 16:56
 
 Previous day: [2026-12-25](./data/2026-12-25.md)
 
@@ -10,6 +10,14 @@ Previous day: [2026-12-25](./data/2026-12-25.md)
 07:17 [Álex Mumbrú siembra el caos en Europa](https://as.com/baloncesto/euroliga/alex-mumbru-siembra-el-caos-en-europa-f202612-n/)<br>
 
 ## www.elperiodico.com
+16:35 [Al menos dos mujeres muertas y 24 heridos por restos de un misil hutí interceptado en Riad](https://www.elperiodico.com/es/internacional/20261226/mujeres-muertas-24-heridos-restos-misil-huti-riad-137842499)<br>
+16:32 [Imputado por asesinato y tentativa de asesinato el sospechoso de lanzar al vacío a dos bebés](https://www.elperiodico.com/es/internacional/20261226/imputado-asesinato-tentativa-asesinato-sospechoso-137842279)<br>
+16:30 [Lanzarote activará la prealerta por contaminación marina tras encallar un barco con 1.500 litros de combustible](https://www.elperiodico.com/es/sociedad/20261226/lanzarote-activara-prealerta-contaminacion-marina-137842396)<br>
+16:17 [El Ejército israelí mata a un niño de 12 años en Gaza y eleva a ocho los muertos este sábado](https://www.elperiodico.com/es/internacional/20261226/fuego-israeli-mata-nino-12-anos-gaza-137842261)<br>
+16:06 [La actriz Hilary Swank da a luz a su tercer hijo a los 52 años](https://www.elperiodico.com/es/gente/20261226/actriz-hilary-swank-da-luz-tercer-hijo-52-anos-137841867)<br>
+16:05 [Las recomendaciones de Protección de Datos frente al aumento de ciberataques en Navidad](https://www.elperiodico.com/es/sociedad/20261226/recomendaciones-proteccion-datos-frente-aumento-137841914)<br>
+16:01 [Jim Caviezel, un "actor, humanitario y cristiano", el rostro del cine con alas](https://www.elperiodico.com/es/ocio-y-cultura/20261226/jim-caviezel-actor-humanitario-cristiano-137811410)<br>
+16:00 ['Año Cero': la natividad de Jesús reitera el 'boom' del cine religioso](https://www.elperiodico.com/es/ocio-y-cultura/20261226/ano-cero-natividad-jesus-reitera-boom-cine-religioso-137803975)<br>
 15:46 [Queco Novell (63 años), sobre cómo educó a sus hijos siendo humorista: "Siempre intenté que me tomaran muy en serio"](https://www.elperiodico.com/es/gente/20261226/queco-novell-polonia-crianza-hijos-dv-137807773)<br>
 15:37 [Muere una mujer en Beas de Segura (Jaén) tras una posible intoxicación de gases en una vivienda](https://www.elperiodico.com/es/sucesos/20261226/muere-mujer-beas-segura-jaen-posible-intoxicacion-gases-vivienda-137841686)<br>
 15:31 [Vandellós II lidera los incidentes nucleares en España en 2026](https://www.elperiodico.com/es/economia/20261226/vandellos-ii-lidera-incidentes-nucleares-137841528)<br>
