@@ -1,5 +1,140 @@
 [
   {
+    "title": "Detenidas 19 personas y más de 6.200 plantas de marihuana incautadas en la provincia de Toledo",
+    "link": "https://www.elperiodico.com/es/sucesos/20261226/detenidas-19-personas-6-200-137836677",
+    "pubDate": "2026-12-26 11:55:58",
+    "category": "",
+    "description": "<h2>Las fuerzas de seguridad han intervenido más de 10.000 euros en efectivo y diversas armas en una operación que ha permitido desmantelar el entramado logístico de los grupos investigados</h2>",
+    "topic": "марихуана",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Dos detenidos tras marcharse corriendo de un restaurante de Palma sin pagar la cuenta",
+    "link": "https://www.elperiodico.com/es/sociedad/20261226/detenidos-simpa-restaurante-palma-mallorca-137836409",
+    "pubDate": "2026-12-26 11:53:18",
+    "category": "",
+    "description": "<h2 class=\"item\">El propietario del bar retuvo a uno de los comensales, que alegó que el amigo que tenía que invitarlos se había marchado sin abonar el coste de la cena</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20261226/restaurantes-discotecas-nochevieja-ano-nuevo-137834304\">Los restaurantes encaran la Nochevieja con un incremento del 13% de las reservas y del 15% para Año Nuevo</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Cinco heridos por inhalación de humo en el incendio de una vivienda en Ripollet",
+    "link": "https://www.elperiodico.com/es/sucesos/20261226/cinco-heridos-inhalacion-humo-incendio-ripollet-137836430",
+    "pubDate": "2026-12-26 11:50:20",
+    "category": "",
+    "description": "<h2>Dos de los heridos, en estado menos grave, fueron trasladados al hospital Parc Taulí de Sabadell</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Una plantación con 2.862 plantas en A Coruña destapa una red de producción de marihuana en Galicia",
+    "link": "https://www.elperiodico.com/es/sucesos/20261226/plantacion-2-862-plantas-coruna-red-produccion-marihuana-137836374",
+    "pubDate": "2026-12-26 11:42:45",
+    "category": "",
+    "description": "<h2 class=\"item\">La investigación se saldó con siete personas detenidas o investigadas y más de 41.000 euros intervenidos</h2>",
+    "topic": "марихуана",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Avistado frente a la costa de Cuba un buque de guerra de Estados Unidos",
+    "link": "https://www.elperiodico.com/es/internacional/20261226/buque-guerra-eeuu-frente-costa-cuba-137836207",
+    "pubDate": "2026-12-26 11:36:52",
+    "category": "",
+    "description": "<h2>El Ejército explica que la presencia del USS Hershel \"Woody\" Williams frente a la isla se debe a unos \"ejercicios de entrenamiento\" en marcha por parte de esa división de combate, responsable de las operaciones militares en el Caribe y América Latina</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Acaban los trabajos de mejora en el parque de l'Estació del Nord de Barcelona, con un presupuesto de un millón de euros",
+    "link": "https://www.elperiodico.com/es/barcelona/20261226/acaban-trabajos-mejora-parque-estacio-nord-barcelona-137835963",
+    "pubDate": "2026-12-26 11:27:10",
+    "category": "",
+    "description": "<h2>La remodelación integral de la red de riego del espacio permite optimizar el consumo de agua y garantizar la sostenibilidad</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Alerta por fuerte viento este domingo con rachas de más de 90 kilómetros por hora en una quincena de comarcas de Catalunya",
+    "link": "https://www.elperiodico.com/es/sociedad/20261226/tiempo-catalunya-domingo-27-diciembre-alerta-viento-137835695",
+    "pubDate": "2026-12-26 11:21:18",
+    "category": "",
+    "description": "<h2 class=\"item\">El Meteocat lanza un aviso por peligro a partir de las 07:00 horas y que se puede alargar hasta el lunes por la mañana en cotas altas del Pirineo, el Empordà y las Terres de l'Ebre, que provocará también oleaje</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261226/barcelona-alcanza-noche-temperaturas-maximas-record-diciembre-137834433\">Barcelona alcanza por la noche temperaturas máximas de récord para un mes de diciembre</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Álvaro, quiosquero, con apenas tres días de fiesta al año: “Ni sábados ni domingos, ni fiestas nacionales ni nada\"",
+    "link": "https://www.elperiodico.com/es/economia/20261226/kiosko-condiciones-laborales-quiosquero-alvaro-logrono-dv-136070512",
+    "pubDate": "2026-12-26 11:15:00",
+    "category": "",
+    "description": "<h2>Los quioscos resisten frente a los nuevos hábitos de consumo de lectura de las noticias y las sacrificadas condiciones de trabajo</h2><h2><a href=\"114786920\" >Se jubila Joaquín Osuna, quiosquero y patrimonio humano de la Dreta de l'Eixample</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "\"Las mejores bravas que he comido en mi vida\": el bar de Tarragona venerado por sus patatas bravas",
+    "link": "https://www.elperiodico.com/es/gastronomia/20261226/mejores-patatas-bravas-tarragona-restaurante-merceria-34-dv-loc-107443713",
+    "pubDate": "2026-12-26 11:15:00",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20231031/mejores-restaurantes-tarragona-provincia-91862084\">Estos son los mejores restaurantes de Tarragona y provincia para disfrutar como un césar</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/cata-mayor/20241006/mejor-restaurante-tarragona-arroces-dv-loc-107548106\" >\"El arroz más espectacular\": los elogios al mejor restaurante de Tarragona según Tripadvisor</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Calendario laboral de Tarragona 2027: la Semana Santa cae en marzo y reaparece el superpuente de diciembre",
+    "link": "https://www.elperiodico.com/es/economia/20261226/calendario-laboral-tarragona-2027-festivos-dv-loc-137815808",
+    "pubDate": "2026-12-26 11:10:11",
+    "category": "",
+    "description": "<h2>El calendario de festivos de la capital provincial consta de 9 fiestas de ámbito español, 3 de carácter autonómico y 2 locales</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sergio dejó los estudios para trabajar como parquetista junto a su padre: \"No hay mucha gente que quiera trabajar en ello; al principio no me gustaba nada\"",
+    "link": "https://www.elperiodico.com/es/economia/20261226/sergio-dejo-estudios-trabajar-parquetista-padre-oficio-dv-137602252",
+    "pubDate": "2026-12-26 11:06:01",
+    "category": "",
+    "description": "<h2>El joven empezó a trabajar con su padre a los 16 años y ha acabado encontrando su vocación en la recuperación de técnicas tradicionales para elaborar suelos de madera</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261215/warren-banquero-carpintero-espana-buen-sueldo-feliz-perdi-dinero-dv-137349074\">Warren, de trabajar en la banca a fabricar muebles: \"Cuando tu pasión se convierte en tu carrera, pierdes un poco de pasión\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sobremesa de Navidad",
+    "link": "https://www.elperiodico.com/es/opinion/20261226/sobremesa-navidad-137825727",
+    "pubDate": "2026-12-26 11:00:44",
+    "category": "",
+    "description": "<h2>Pocas innovaciones definen tan bien la distancia generacional entre abuelos y nietos como la inteligencia artificial</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Miedo al compromiso",
+    "link": "https://www.elperiodico.com/es/opinion/20261226/miedo-compromiso-asociaciones-jovenes-articulo-francesc-torralba-137818673",
+    "pubDate": "2026-12-26 11:00:42",
+    "category": "",
+    "description": "<h2>Las luchas sostenidas a lo largo del tiempo dan fruto, pero todo lo que otros han sembrado puede perderse si la implicación no se mantiene firme con el paso del tiempo</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "España supera las 53.000 llegadas irregulares de migrantes en 2026, un 44% más que en 2025",
+    "link": "https://www.elperiodico.com/es/sociedad/20261226/inmigrantes-irregulares-espana-llegadas-ceuta-cayucos-hierro-137835221",
+    "pubDate": "2026-12-26 10:55:32",
+    "category": "",
+    "description": "<h2 class=\"item\">A falta de cerrar el año, 16.300 personas más que el año pasado han atravesado las fronteras sin permiso, en un año marcado por el cruce masivo en Ceuta y el traslado de cayucos a El Hierro</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261124/ceuta-melilla-retos-elecciones-generales-136764301\">Ceuta y Melilla: la crisis migratoria, la gran patata caliente de la nueva legislatura</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Finlandia sospecha que un caza ruso violó su espacio aéreo días después de derribar un misil cargado con explosivos",
+    "link": "https://www.elperiodico.com/es/internacional/20261226/finlandia-sospecha-avion-militar-ruso-violacion-aerea-misil-explosivos-137835478",
+    "pubDate": "2026-12-26 10:54:55",
+    "category": "",
+    "description": "<h2>El presidente del país nórdico no ve motivos para pensar en un ataque deliberado de Moscú, pero avisa del \"riesgo de una escalada no deliberada\"</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Se cumple un año del naufragio en Indonesia en el que murió una familia valenciana",
     "link": "https://www.elperiodico.com/es/sociedad/20261226/cumple-ano-naufragio-indonesia-fallecieron-familia-valenciana-137835311",
     "pubDate": "2026-12-26 10:46:34",
