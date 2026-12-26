@@ -1,5 +1,86 @@
 [
   {
+    "title": "Ciberataques en España y en el mundo, en directo: última hora de las empresas afectadas, robo de datos e inteligencia artificial",
+    "link": "https://www.elperiodico.com/es/economia/20261226/ciberataques-espana-ultima-hora-directo-137660590",
+    "pubDate": "2026-12-26 06:46:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/economia/20261217/alerta-europea-ciberataques-ia-aconseja-desconectar-internet-137612337\" target=\"_blank\">Bruselas lanza una alerta y aconseja desconexiones de internet</a></h2><h2><a href=\"https://www.elperiodico.com/es/tecnologia/20261218/ciberataques-agencia-tributaria-booking-milanuncios-hacienda-datos-hacer-137630916\">Ciberataques contra la Agencia Tributaria, Booking y Milanuncios: ¿qué está pasando y qué puedo hacer?</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Guerra Ucrania - Rusia, última hora en directo",
+    "link": "https://www.elperiodico.com/es/internacional/20261226/guerra-ucrania-rusia-ultima-hora-126605559",
+    "pubDate": "2026-12-26 06:41:00",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Directo GUERRA DE IRÁN | Última hora</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Una horquilla generosa, por Enrique Ballester",
+    "link": "https://www.elperiodico.com/es/deportes/20261226/horquilla-generosa-enrique-ballester-137827493",
+    "pubDate": "2026-12-26 06:02:52",
+    "category": "",
+    "description": "<h2 class=\"item\">A veces emana algo primitivo de mi interior, algo de lo más básico. Esas brasas del fútbol que todos llevamos dentro.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Rusia divide al deporte: Del apoyo de organismos internacionales y tribunales deportivos al veto total de la Unión Europea",
+    "link": "https://www.elperiodico.com/es/deportes/20261226/rusia-divide-deporte-apoyo-organismos-137831858",
+    "pubDate": "2026-12-26 06:01:29",
+    "category": "",
+    "description": "<h2>Hoy arranca el Mundial Sub-20 de hockey hielo sin la participación de Rusia al negar Canadá los visados a sus deportistas pese a que cuentan con el respaldo del TAS</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "¿Por qué la cocaína se ha desbordado en España?",
+    "link": "https://www.elperiodico.com/es/sociedad/20261226/cocaina-desbordada-espana-cataluna-motivos-narcotrafico-137798040",
+    "pubDate": "2026-12-26 06:01:08",
+    "category": "",
+    "description": "<h2 class=\"item\">El auge de la marihuana en Catalunya, las restricciones al opio en Afganistán y la ofensiva antidroga de Trump, factores que han llevado a los narcos a poner la vista en los puertos españoles</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261223/puerto-barcelona-policia-alerta-falta-control-mafias-narcotrafico-137737213\" target=\"_blank\">La policía alerta de la falta de control en el puerto de Barcelona frente a las mafias del narcotráfico</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261218/comisaria-jefa-mossos-esquadra-barcelona-montserrat-estruch-nueva-directora-seguridad-puerto-barcelona-137647586\" target=\"_blank\">La comisaria jefa de los Mossos en Barcelona, Montserrat Estruch, será la nueva directora de seguridad del Port</a></h2>",
+    "topic": "марихуана",
+    "topic_match_probability": 35
+  },
+  {
+    "title": "De Splau a Màgic Badalona: las grandes operaciones reactivan la inversión comercial por encima del 48% en Cataluña",
+    "link": "https://www.elperiodico.com/es/economia/20261226/splau-magic-badalona-grandes-operaciones-137811284",
+    "pubDate": "2026-12-26 06:01:07",
+    "category": "",
+    "description": "<h2>Cataluña cerrará 2026 con al menos 337 millones de euros de inversión inmobiliaria comercial, un 48,5% más que el año anterior, y encara un 2027 marcado por la posible venta de Diagonal Mar por cerca de 500 millones</h2>",
+    "topic": "торгові центри, розпродажі",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Viajar de pie en autobús: el riesgo de un modelo agotado",
+    "link": "https://www.elperiodico.com/es/economia/20261226/viajar-pie-autobus-riesgo-modelo-137832801",
+    "pubDate": "2026-12-26 06:01:06",
+    "category": "",
+    "description": "<h2>Imponer las limitaciones de capacidad que implican obligar a todos los viajeros a ir sentados muestra el reto que supone para la Administración decidir el nivel de oferta adecuado en un mercado regulado </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Bruselas ultima una nueva ley de resiliencia climática",
+    "link": "https://www.elperiodico.com/es/economia/20261226/bruselas-ultima-nueva-ley-resiliencia-137111017",
+    "pubDate": "2026-12-26 06:01:02",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Crítica de 'Verdades ocultas' ('The Lowdon', temporada 2)': Ethan Hawke es un detective antihéroe que podría pasar a la leyenda",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261226/critica-verdades-ocultas-the-lowdon-137752576",
+    "pubDate": "2026-12-26 06:00:58",
+    "category": "",
+    "description": "<h2 class=\"item\">El protagonista de 'Antes del amanecer' ha encontrado uno de sus mejores papeles, si no el mejor, en esta serie 'neo-noir' del creador de 'Reservation dogs' </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20220330/ethan-hawke-gurus-son-terrorificos-118199416\" target=\"_blank\">Ethan Hawke: \"Los gurús son terroríficos\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/series/20211009/reservation-dogs-disney-serie-12193719\" target=\"_blank\">'Reservation dogs': el humor de los nativos americanos</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
     "title": "María José Navia, escritora: \"El arte transforma todo a su paso como el más poderoso de los remolinos\"",
     "link": "https://www.elperiodico.com/es/ocio-y-cultura/libros/20261226/maria-jose-navia-libro-cielo-nubes-137501863",
     "pubDate": "2026-12-26 04:50:56",
