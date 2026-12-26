@@ -1,4 +1,4 @@
-# News for 2026-12-26 12:52
+# News for 2026-12-26 13:59
 
 Previous day: [2026-12-25](./data/2026-12-25.md)
 
@@ -8,6 +8,13 @@ Previous day: [2026-12-25](./data/2026-12-25.md)
 07:17 [Álex Mumbrú siembra el caos en Europa](https://as.com/baloncesto/euroliga/alex-mumbru-siembra-el-caos-en-europa-f202612-n/)<br>
 
 ## www.elperiodico.com
+13:46 [¿Qué pasa en Irlanda del Norte? El Nuevo IRA intensifica la campaña contra el aparato de seguridad británico](https://www.elperiodico.com/es/internacional/20261226/que-pasa-en-irlanda-norte-nuevo-ira-intensifica-campana-disidente-simbolos-seguridad-estado-britanico-137839048)<br>
+13:40 [Grup Focus subraya que la huelga de la CNT no afectará a sus representaciones teatrales](https://www.elperiodico.com/es/ocio-y-cultura/20261226/grup-focus-subraya-huelga-cnt-137838803)<br>
+13:30 [Martina tiene 12 años y ya estudia Física y Matemáticas de nivel universitario: "Ni siento presión, mi talento es estudiar"](https://www.elperiodico.com/es/sociedad/20261226/martina-12-anos-no-siento-presion-137651758)<br>
+13:15 [El brote de ébola declarado en mayo en la República Democrática del Congo supera el umbral de los 7.000 muertos](https://www.elperiodico.com/es/internacional/20261226/brote-ebola-declarado-mayo-congo-supera-umbral-7000-muertos-137838362)<br>
+13:12 [Mueren 56 soldados y más de 200 terroristas en Chad en combates entre el Ejército y Boko Haram](https://www.elperiodico.com/es/internacional/20261226/mueren-56-soldados-200-terroristas-137838008)<br>
+13:10 [Boom demográfico en el Baix Montseny: ¿Qué pueblos han sumado más habitantes este 2026?](https://www.elperiodico.com/es/catalunya/20261226/baix-montseny-barcelona-girona-pueblos-boom-demografico-2026-habitantes-dv-loc-137748576)<br>
+12:53 [El 'macrobotellón de Navidad' en la calle Mandri de Barcelona acaba sin incidentes graves tras reunir a miles de jóvenes](https://www.elperiodico.com/es/barcelona/20261226/miles-personas-celebran-macrobotellon-navidad-botellon-mandri-137829441)<br>
 12:46 [Carta a los Reyes Magos](https://www.elperiodico.com/es/opinion/20261226/carta-reyes-magos-137837471)<br>
 12:35 [Los Vengadores contra el algoritmo](https://www.elperiodico.com/es/ocio-y-cultura/20261226/vengadores-algoritmo-137837592)<br>
 12:31 [Un helicóptero militar se estrella en Sudán del Sur y causa al menos 15 muertos](https://www.elperiodico.com/es/internacional/20261226/sudan-sur-helicoptero-militar-accidente-muertos-137837045)<br>
