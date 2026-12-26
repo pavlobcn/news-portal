@@ -1,8 +1,9 @@
-# News for 2026-12-26 20:56
+# News for 2026-12-26 21:53
 
 Previous day: [2026-12-25](./data/2026-12-25.md)
 
 ## as.com
+21:11 [El Clásico del desempate](https://as.com/opinion/el-clasico-del-desempate-f202612-n/)<br>
 19:14 [Tacko Fall, de 2,30 metros, se acerca a un famoso actor: la secuencia arrasa en Estados Unidos](https://as.com/baloncesto/videos/tacko-fall-de-230-metros-se-acerca-a-un-famoso-actor-la-secuencia-arrasa-en-estados-unidos-f202612-v/)<br>
 18:29 [Tacko Fall, de 2,30 metros, se acerca a un famoso actor: la secuencia arrasa en Estados Unidos](https://as.com/baloncesto/videos/el-video-del-jugador-mas-alto-de-la-nba-con-un-famoso-actor-que-arrasa-en-redes-alucinen-con-la-secuencia-f202612-v/)<br>
 14:39 [Sekulic avisa al Madrid: “Todos empiezan a creer más”](https://as.com/baloncesto/acb/sekulic-avisa-al-madrid-todos-empiezan-a-creer-mas-f202612-n/)<br>
@@ -12,6 +13,8 @@ Previous day: [2026-12-25](./data/2026-12-25.md)
 07:17 [Álex Mumbrú siembra el caos en Europa](https://as.com/baloncesto/euroliga/alex-mumbru-siembra-el-caos-en-europa-f202612-n/)<br>
 
 ## www.elperiodico.com
+21:47 [Israel dice que ha matado al jefe de Estado Mayor de Hizbulá](https://www.elperiodico.com/es/internacional/20261226/israel-dice-matado-jefe-mayor-137847678)<br>
+21:40 [El derrumbe parcial de una fachada obliga a desalojar tres edificios en Mataró](https://www.elperiodico.com/es/sucesos/20261226/sucesos-derrumbe-edificios-mataro-desalojados-bomberos-137847374)<br>
 19:31 [Alerta por rachas de viento que pueden superar los 90 km/h este domingo en el Pirineo, l'Empordà y Terres de l’Ebre](https://www.elperiodico.com/es/tiempo/20261226/alerta-rachas-viento-superar-90-pirineo-emporda-ebre-137845445)<br>
 18:44 [Altas temperaturas en Sant Esteve](https://www.elperiodico.com/es/fotos/en-imagenes/altas-temperaturas-sant-esteve-137844616)<br>
 18:09 [Sekulic se juega con el Barça su segundo 'match ball' ante el Madrid](https://www.elperiodico.com/es/deportes/20261226/sekulic-juega-barca-segundo-match-137843432)<br>

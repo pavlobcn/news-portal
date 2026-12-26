@@ -1,5 +1,59 @@
 [
   {
+    "title": "El Concierto de Sant Esteve clama por la paz y culmina con gritos de independencia y cánticos a favor de Puigdemont",
+    "link": "https://www.elperiodico.com/es/politica/20261226/concierto-sant-esteve-palau-musica-paz-gritos-independentistas-puigdemont-137847402",
+    "pubDate": "2026-12-26 21:47:57",
+    "category": "",
+    "description": "<h2>La 113ª edición ha homenajeado a Pau Casals y ha estrenado la cantata 'La pau depèn de tu'</h2>",
+    "topic_match_probability": 85,
+    "topic": "політика"
+  },
+  {
+    "title": "Israel dice que ha matado al jefe de Estado Mayor de Hizbulá",
+    "link": "https://www.elperiodico.com/es/internacional/20261226/israel-dice-matado-jefe-mayor-137847678",
+    "pubDate": "2026-12-26 21:47:27",
+    "category": "",
+    "description": "<h2>Un portavoz militar israelí ha comunicado que Bilal Abu Isa ha fallecido en una reciente operación</h2>",
+    "topic_match_probability": 0,
+    "topic": ""
+  },
+  {
+    "title": "El derrumbe parcial de una fachada obliga a desalojar tres edificios en Mataró",
+    "link": "https://www.elperiodico.com/es/sucesos/20261226/sucesos-derrumbe-edificios-mataro-desalojados-bomberos-137847374",
+    "pubDate": "2026-12-26 21:40:45",
+    "category": "",
+    "description": "<h2 class=\"item\">El incidente ha movilizado cinco dotaciones de Bomberos y no constan heridos</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20261223/detenidos-menores-robo-moto-antecedentes-137802241\" target=\"_blank\">Detenidos tres menores con 22 antecedentes por el presunto robo de una moto en Manresa</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tarragona/20261223/sucesos-15-heridos-leves-accidente-ametlla-mar-tarragona-ap-7-autopista-137796704\" target=\"_blank\">Hasta 15 heridos leves en un accidente en la AP-7 en l'Ametlla de Mar (Tarragona)</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.cat/ca/successos/20261223/els-mossos-desquadra-detenen-home-137794842\" target=\"_blank\">Los Mossos d'Esquadra detienen a un hombre de 28 años por 31 robos en vehículos en Girona</a></h2>",
+    "topic_match_probability": 0,
+    "topic": ""
+  },
+  {
+    "title": "Seguidores de Netanyahu se enfrentan a la policía y cortan una autopista en Tel Aviv",
+    "link": "https://www.elperiodico.com/es/internacional/20261226/seguidores-netanyahu-enfrentan-policia-cortan-137847367",
+    "pubDate": "2026-12-26 21:24:51",
+    "category": "",
+    "description": "<h2>El ahora líder de la oposición convocó una concentración en Tel Aviv contra el Gobierno de Gadi Eisenkot que derivó en graves disturbios durante el fin de semana</h2>",
+    "topic_match_probability": 100,
+    "topic": "політика"
+  },
+  {
+    "title": "El Clásico del desempate",
+    "link": "https://as.com/opinion/el-clasico-del-desempate-f202612-n/",
+    "pubDate": "2026-12-26 21:11:01",
+    "category": "Baloncesto",
+    "description": "El Real Madrid y el Barcelona vuelven a citarse 24 días después de la última vez con 174-174 en el balance histórico.",
+    "topic_match_probability": 0,
+    "topic": ""
+  },
+  {
+    "title": "Illa tiende la mano a Feijóo para llegar a acuerdos, pero exige respeto por el autogobierno y el catalán",
+    "link": "https://www.elperiodico.com/es/politica/20261226/illa-tiende-mano-feijoo-llegar-137842024",
+    "pubDate": "2026-12-26 21:05:19",
+    "category": "",
+    "description": "<h2 class=\"item\">El president reivindica la capacidad de Catalunya para \"integrar\" frente a la \"creciente deshumanización\" de la extrema derecha</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261222/salvador-illa-radical-defensa-autogobierno-catalunya-descarta-remodelacion-govern-137743610\" target=\"_blank\">Illa promete ser \"radical\" en la defensa del autogobierno de Catalunya ante el PP y Vox y descarta remodelar el Govern</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261224/feijoo-abascal-despejan-camino-coalicion-137801528\" target=\"_blank\">Feijóo y Abascal despejan el camino de la coalición con un acuerdo que refuerza el perfil político del Congreso</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261224/pp-compromiso-lenguas-cooficiales-fecha-137800172\" target=\"_blank\">El PP reafirma su compromiso de derogar el uso de las lenguas cooficiales en el Congreso, pero evita ponerle fecha</a></h2>",
+    "topic_match_probability": 100,
+    "topic": "політика"
+  },
+  {
     "title": "Luto en el fútbol italiano por la muerte de Samuele Esposito, de 19 años",
     "link": "https://www.elperiodico.com/es/deportes/20261226/luto-futbol-italiano-muerte-samuele-esposito-19-anos-137846431",
     "pubDate": "2026-12-26 20:44:05",
