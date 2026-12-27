@@ -1,5 +1,77 @@
 [
   {
+    "title": "Dos heridos en un incendio en la sala de contadores de un edificio de Montornès del Vallès",
+    "link": "https://www.elperiodico.com/es/sociedad/20261227/sucesos-incendio-catalunya-montornes-valles-edificio-heridos-137861205",
+    "pubDate": "2026-12-27 18:42:26",
+    "category": "",
+    "description": "<h2 class=\"item\">El fuego, ya extinguido, ha obligado a confinar por seguridad a los vecinos del inmueble</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20261227/detenido-conduccion-temeraria-atropello-danos-sabadell-137856810\" target=\"_blank\">Un detenido por conducción temeraria, un intento de atropello y daños a varios vehículos en Sabadell</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20261227/denunciado-penalmente-conductor-circular-203-km7-tramo-90-rapita-137853464\" target=\"_blank\">Denunciado penalmente un conductor por circular a 203 km/h en un tramo limitado a 90 en la N-340 en la Ràpita</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20261227/condenado-meses-carcel-paloma-aves-rapaces-protegidas-veneno-137734829\" target=\"_blank\">Condenado a 10 meses de cárcel por envenenar aves rapaces protegidas en Vilanova del Vallès</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los Mossos piden colaboración para encontrar a un hombre de 80 años desaparecido en la zona de Muntaner",
+    "link": "https://www.elperiodico.com/es/sociedad/20261227/mossos-piden-colaboracion-encontrar-hombre-80-anos-desaparecido-barcelona-137861673",
+    "pubDate": "2026-12-27 18:40:08",
+    "category": "",
+    "description": "<h2>Fue visto por última vez vistiendo una chaqueta azul, pantalones de pana y zapatos marrones</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Vodafone sufre un ciberataque que accedió a \"información limitada\" de clientes en Reino Unido",
+    "link": "https://www.elperiodico.com/es/internacional/20261227/vodafone-sufre-ciberataque-accedio-informacion-137861786",
+    "pubDate": "2026-12-27 18:38:37",
+    "category": "",
+    "description": "<h2>La compañía envió este domingo a los clientes británicos afectados un correo electrónico en el que explica que identificaron un acceso no autorizado de un tercero el pasado 22 de diciembre a \"partes limitadas\" de su sistema digital </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cristiano Ronaldo, a un paso de su milésimo gol en el último capítulo de su carrera: \"Quiero llegar y voy a llegar\"",
+    "link": "https://www.elperiodico.com/es/deportes/20261227/cristiano-ronaldo-paso-milesimo-gol-137861370",
+    "pubDate": "2026-12-27 18:26:28",
+    "category": "",
+    "description": "<h2 class=\"item\">El astro luso, de 41 años, suma 992 tantos en su extensa carrera. La cifra mágica debe alcanzarla en 2027 con la camiseta del Al Nassr saudí.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Un informe revela que la Fuerza Aérea de EEUU no estaba preparada contra Irán",
+    "link": "https://www.elperiodico.com/es/internacional/20261227/informe-revela-fuerza-aerea-eeuu-137861528",
+    "pubDate": "2026-12-27 18:26:23",
+    "category": "",
+    "description": "<h2>Un informe secreto de la Fuerza Aérea de Estados Unidos revela deficiencias en la planificación y la falta de munición necesaria durante los primeros 40 días de la guerra</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Eduardo, albañil: \"Tengo 46 años y tengo las rodillas machacadas\"",
+    "link": "https://www.elperiodico.com/es/economia/20261227/eduardo-roldan-albanil-46-anos-construccion-machaca-fisicamente-dv-137646214",
+    "pubDate": "2026-12-27 18:20:00",
+    "category": "",
+    "description": "<h2 class=\"item\">El profesional, con tres décadas de experiencia en el sector, propone adelantar la edad de jubilación para incentivar a los jóvenes a trabajar en la obra</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260822/ricardo-abellan-electricista-problema-gordo-oficios-electricistas-albaniles-fontaneros-dv-133302048\">Ricardo Abellán, electricista: \"Tenemos un problema y gordo con los oficios. Hay más gente formada que nunca pero electricistas, albañiles, fontaneros... no hay\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20261026/rodri-electricista-gastar-dinero-electricidad-dv-133169633\" >Rodri, electricista: \"La gente se gasta 4.000 euros en un sofá, pero le cuesta hacerlo en una instalación eléctrica porque no se ve\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Amancio Ortega, 90 años y un silencio que su hija Marta empieza a romper",
+    "link": "https://www.elperiodico.com/es/economia/20261227/amancio-ortega-relevo-silencio-entrevistas-vogue-financial-times-inditex-137861285",
+    "pubDate": "2026-12-27 18:11:06",
+    "category": "",
+    "description": "<h2 class=\"item\">El fundador de Inditex nunca ha concedido una entrevista a un medio de comunicación, mientras que la actual presidenta ha elegido grandes cabeceras internacionales para abrirse a la prensa</h2><h2 class=\"item\">LA OPINIÓN consiguió en el año 2000 la primera fotografía no oficial de Amancio Ortega publicada en prensa mientras desayunaba en Matogrande</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un oficial israelí es imputado tras ganar 46.000 euros en Polymarket con apuestas sobre la guerra contra Irán",
+    "link": "https://www.elperiodico.com/es/internacional/20261227/oficial-israeli-imputado-ganar-46-mil-euros-polymarket-137861220",
+    "pubDate": "2026-12-27 18:10:18",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/internacional/20261225/guerra-iran-israel-ultima-hora-directo-130265713\">DIRECTO | Crisis en Oriente Medio: efectos de la guerra en Irán y en Israel</a></h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 75
+  },
+  {
     "title": "\"Fantástico, excelente y una gran experiencia\": El restaurante de Figueres elogiado por sus selectos platos",
     "link": "https://www.elperiodico.com/es/gastronomia/20261227/restaurantes-figueres-inmejorable-magret-pato-pelegri-dv-loc-108711365",
     "pubDate": "2026-12-27 17:40:00",
