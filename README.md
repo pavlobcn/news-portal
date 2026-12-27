@@ -1,4 +1,4 @@
-# News for 2026-12-27 12:57
+# News for 2026-12-27 13:57
 
 Previous day: [2026-12-26](./data/2026-12-26.md)
 
@@ -10,6 +10,9 @@ Previous day: [2026-12-26](./data/2026-12-26.md)
 04:57 [Barcelona - Real Madrid: horario, TV y dónde ver el Clásico de la ACB 2026-27](https://as.com/baloncesto/barcelona-real-madrid-horario-tv-y-donde-ver-el-clasico-de-la-acb-2026-27-f202612-n/)<br>
 
 ## www.elperiodico.com
+13:47 [Taiwán descubre un dron submarino de origen chino cerca de las islas Pescadores](https://www.elperiodico.com/es/internacional/20261227/taiwan-descubre-dron-submarino-origen-137857025)<br>
+13:30 [Eloi Vila (53 años), sobre su infancia en Barcelona: "Íbamos a la plaza grande del Park Güell a jugar a fútbol, algo impensable hoy"](https://www.elperiodico.com/es/barcelona/20261227/barcelona-eloi-vila-infancia-dictadura-gentrificacion-dv-loc-et-135815646)<br>
+13:00 [Biblioteca Arús, un templo laico (y masón) dedicado al conocimiento](https://www.elperiodico.com/es/ocio-y-cultura/20261227/biblioteca-arus-templo-laico-mason-conocimiento-137794512)<br>
 12:39 [Sin santos inocentes](https://www.elperiodico.com/es/opinion/20261227/sin-santos-inocentes-articulo-emma-riverola-137854142)<br>
 12:30 [La multa a TikTok y el derecho a reclamar](https://www.elperiodico.com/es/opinion/20261227/multa-tiktok-derecho-reclamar-articulo-jesus-sanchez-garcia-137851310)<br>
 12:28 [España gana atractivo entre los turistas para celebrar la Nochevieja: la demanda italiana se dispara un 41%](https://www.elperiodico.com/es/economia/20261227/espana-gana-atractivo-turistas-celebrar-demanda-italiana-137854000)<br>
