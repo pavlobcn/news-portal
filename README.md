@@ -1,8 +1,10 @@
-# News for 2026-12-27 13:57
+# News for 2026-12-27 14:56
 
 Previous day: [2026-12-26](./data/2026-12-26.md)
 
 ## as.com
+14:11 [El Joventut gana el derbi y toma oxígeno](https://as.com/baloncesto/acb/el-joventut-gana-el-derbi-y-toma-oxigeno-f202612-n/)<br>
+13:56 [Hezonja y Diallo ponen al mercado en alerta](https://as.com/baloncesto/euroliga/hezonja-y-diallo-ponen-al-mercado-en-alerta-f202612-n/)<br>
 09:56 [El Olympiacos se hace con Loyd](https://as.com/baloncesto/euroliga/el-olympiacos-se-hace-con-loyd-f202612-n/)<br>
 08:36 [Baba Miller hace el mate del año en la NBA: es una auténtica salvajada](https://as.com/baloncesto/videos/baba-miller-hace-el-mate-del-ano-en-la-nba-es-una-autentica-salvajada-f202612-v/)<br>
 04:58 [La encrucijada de Sekulic: Martin, Robinson o Dainja](https://as.com/baloncesto/la-encrucijada-de-sekulic-martin-robinson-o-dainja-f202612-n/)<br>
@@ -10,6 +12,12 @@ Previous day: [2026-12-26](./data/2026-12-26.md)
 04:57 [Barcelona - Real Madrid: horario, TV y dónde ver el Clásico de la ACB 2026-27](https://as.com/baloncesto/barcelona-real-madrid-horario-tv-y-donde-ver-el-clasico-de-la-acb-2026-27-f202612-n/)<br>
 
 ## www.elperiodico.com
+14:54 [Tres personas heridas en un incendio en una casa de Roda de Berà](https://www.elperiodico.com/es/tarragona/20261227/incendio-casa-roda-bera-heridos-137857879)<br>
+14:47 [Un juzgado de Gijón reconoce que el salario de vacaciones debe tener en cuenta los pluses](https://www.elperiodico.com/es/economia/20261227/juzgado-gijon-reconoce-salario-vacaciones-137857740)<br>
+14:43 [Finlandia analiza los componentes del misil ruso que abatió tras cruzar la frontera](https://www.elperiodico.com/es/internacional/20261227/finlandia-misil-rusia-investigacion-137857724)<br>
+14:31 [Los Rolling Stones ya no pueden tener lo que quieren](https://www.elperiodico.com/es/ocio-y-cultura/20261227/rolling-stones-ya-no-pueden-tener-lo-que-quieren-articulo-jordi-bianciotto-137856625)<br>
+14:00 [Historia del Triángulo Friqui, más de un cuarto de siglo de "vicio y subcultura"](https://www.elperiodico.com/es/ocio-y-cultura/20261227/historia-triangulo-friqui-fort-pienc-subcultura-137796350)<br>
+14:00 [Germán Puig, encargado de Norma Comics: "Aún cuesta que la gente entienda que los cómics son para todas las edades"](https://www.elperiodico.com/es/ocio-y-cultura/20261227/german-puig-encargado-tienda-norma-comics-entrevista-137795628)<br>
 13:47 [Taiwán descubre un dron submarino de origen chino cerca de las islas Pescadores](https://www.elperiodico.com/es/internacional/20261227/taiwan-descubre-dron-submarino-origen-137857025)<br>
 13:30 [Eloi Vila (53 años), sobre su infancia en Barcelona: "Íbamos a la plaza grande del Park Güell a jugar a fútbol, algo impensable hoy"](https://www.elperiodico.com/es/barcelona/20261227/barcelona-eloi-vila-infancia-dictadura-gentrificacion-dv-loc-et-135815646)<br>
 13:00 [Biblioteca Arús, un templo laico (y masón) dedicado al conocimiento](https://www.elperiodico.com/es/ocio-y-cultura/20261227/biblioteca-arus-templo-laico-mason-conocimiento-137794512)<br>
