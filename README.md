@@ -1,8 +1,9 @@
-# News for 2026-12-27 19:53
+# News for 2026-12-27 20:52
 
 Previous day: [2026-12-26](./data/2026-12-26.md)
 
 ## as.com
+19:43 [Kuric resucita al Andorra](https://as.com/baloncesto/acb/kuric-resucita-al-andorra-f202612-n/)<br>
 19:39 [Barcelona - Real Madrid, en directo: el Clásico de la ACB, hoy en vivo](https://as.com/baloncesto/acb/barcelona-real-madrid-en-directo-acb-liga-endesa-202627-hoy-en-vivo-f202612-d/)<br>
 18:48 [Este Zaragoza apunta alto](https://as.com/baloncesto/acb/este-zaragoza-apunta-alto-f202612-n/)<br>
 18:35 [Kendrick Perry hace soñar al Unicaja con la Copa](https://as.com/baloncesto/acb/kendrick-perry-hace-sonar-al-unicaja-con-la-copa-f202612-n/)<br>
@@ -17,6 +18,9 @@ Previous day: [2026-12-26](./data/2026-12-26.md)
 04:57 [Barcelona - Real Madrid: horario, TV y dónde ver el Clásico de la ACB 2026-27](https://as.com/baloncesto/barcelona-real-madrid-horario-tv-y-donde-ver-el-clasico-de-la-acb-2026-27-f202612-n/)<br>
 
 ## www.elperiodico.com
+20:24 [Fracasa el intento de desencallar el barco de Lanzarote: suspenden las labores hasta el lunes](https://www.elperiodico.com/es/sucesos/20261227/fracasa-desencallar-barco-lanzarote-suspenden-137863663)<br>
+20:00 [Restablecida la circulación ferroviaria entre Barcelona y Zaragoza tras afectar a dos trenes regionales, pero con limitación de velocidad](https://www.elperiodico.com/es/economia/20261227/restablecida-circulacion-ferroviaria-barcelona-zaragoza-137863343)<br>
+20:00 [Nayara Malnero, sexóloga, desmonta uno de los grandes mitos sobre el placer femenino: "El orgasmo vaginal no existe, nos han engañado"](https://www.elperiodico.com/es/salud/20261227/nayara-malnero-sexologa-desmonta-grandes-mitos-placer-femenino-orgasmo-vaginal-no-existe-dv-137813283)<br>
 19:52 [El Lleida se encalla contra el colista MoraBanc Andorra, al que rescató un brillante Kuric (96-85)](https://www.elperiodico.com/es/deportes/20261227/96-85-lleida-encalla-colista-baloncesto-137863175)<br>
 19:00 [En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión](https://www.elperiodico.com/es/sociedad/20261227/libertad-preso-eta-esparza-luri-137862261)<br>
 18:42 [Dos heridos en un incendio en la sala de contadores de un edificio de Montornès del Vallès](https://www.elperiodico.com/es/sociedad/20261227/sucesos-incendio-catalunya-montornes-valles-edificio-heridos-137861205)<br>

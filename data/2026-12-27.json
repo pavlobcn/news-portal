@@ -1,10 +1,91 @@
 [
   {
+    "title": "Prisión sin fianza para el detenido por matar a puñaladas a un hombre en Nochebuena en Sevilla",
+    "link": "https://www.elperiodico.com/es/sucesos/20261227/prision-fianza-detenido-matar-punaladas-137863839",
+    "pubDate": "2026-12-27 20:38:25",
+    "category": "",
+    "description": "<h2>El presunto autor del crimen, que se entregó voluntariamente en una comisaría de la Policía Nacional, está siendo investigado por un delito de homicidio doloso</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Albiol carga contra los delincuentes extranjeros tras la muerte de Rosa Capilla: \"Deben ser expulsados de España\"",
+    "link": "https://www.elperiodico.com/es/politica/20261227/albiol-carga-delincuentes-extranjeros-muerte-rosa-capilla-137863562",
+    "pubDate": "2026-12-27 20:37:45",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/sucesos/20261227/muere-pianista-rosa-capilla-asalto-navidad-vilassar-137851902\">Muere a los 93 años la pianista Rosa Capilla tras sufrir un tirón en Vilassar de Mar el día de Navidad</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "La pastelería de Granollers con mejores reseñas en Google: \"El pan un diez y el servicio muy atento y eficaz\"",
+    "link": "https://www.elperiodico.com/es/barcelona/granollers/20261227/granollers-pasteles-pasteleria-el-raco-dv-loc-116166196",
+    "pubDate": "2026-12-27 20:30:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Una de las mejores panaderías de la capital del Vallès Oriental se encuentra en el corazón de la ciudad</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/granollers/20250329/mejor-restaurante-granollers-tripadvisor-resenas-dv-loc-115640448\" >\"Es un festín de sabores\": los elogios al mejor restaurante de Granollers, según Tripadvisor</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/granollers/20250321/bar-restaurante-granollers-tapas-ricas-dv-loc-115505051\" >\"Tapas variadas y muy ricas\": el bar de Granollers aclamado por sus tapas</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Fracasa el intento de desencallar el barco de Lanzarote: suspenden las labores hasta el lunes",
+    "link": "https://www.elperiodico.com/es/sucesos/20261227/fracasa-desencallar-barco-lanzarote-suspenden-137863663",
+    "pubDate": "2026-12-27 20:24:29",
+    "category": "",
+    "description": "<h2>Los operativos han completado varias maniobras sin éxito a lo largo de este domingo y celebran reuniones técnicas esta tarde para planificar la reanudación de los trabajos</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Restablecida la circulación ferroviaria entre Barcelona y Zaragoza tras afectar a dos trenes regionales, pero con limitación de velocidad",
+    "link": "https://www.elperiodico.com/es/economia/20261227/restablecida-circulacion-ferroviaria-barcelona-zaragoza-137863343",
+    "pubDate": "2026-12-27 20:00:45",
+    "category": "",
+    "description": "<h2>Una incidencia en la infraestructura ferroviaria provocó la interrupción del tráfico entre Fayón y Nonaspe, lo que obligó a Renfe a habilitar servicios de transporte alternativos por carretera para los viajeros</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Nayara Malnero, sexóloga, desmonta uno de los grandes mitos sobre el placer femenino: \"El orgasmo vaginal no existe, nos han engañado\"",
+    "link": "https://www.elperiodico.com/es/salud/20261227/nayara-malnero-sexologa-desmonta-grandes-mitos-placer-femenino-orgasmo-vaginal-no-existe-dv-137813283",
+    "pubDate": "2026-12-27 20:00:40",
+    "category": "",
+    "description": "<h2 class=\"item\">La especialista advierte sobre la influencia de la pornografía en la sexualidad juvenil y subraya la necesidad de evitar la presión por cumplir expectativas de rendimiento</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20251005/valerie-tasso-sexologa-cortisol-mejor-orgasmo-ashwagandha-entrevista-122143310\" target=\"_blank\" rel=\"nofollow\">Valérie Tasso, sexóloga: \"Para bajar el cortisol prefiero el orgasmo a la ashwagandha, su efecto es inmediato\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Alcaraz se cita con Musetti en el Six Kings Slam de Arabia",
+    "link": "https://www.elperiodico.com/es/deportes/20261227/alcaraz-cita-musetti-six-kings-137863204",
+    "pubDate": "2026-12-27 20:00:37",
+    "category": "",
+    "description": "<h2 class=\"item\">El astro murciano jugará este lunes las semifinales ante el italiano mientras Djokovic pugnará con el ganador del Zverev-Ruud en busca del premio final de 6 millones de dólares.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Cómo controlar la mayoría y la presidencia del Tribunal Constitucional o el plan B de Feijóo",
+    "link": "https://www.elperiodico.com/es/opinion/20261227/articulo-ernesto-ekaizer-alberto-nunez-feijoo-control-tribunal-constitucional-137862694",
+    "pubDate": "2026-12-27 19:58:36",
+    "category": "",
+    "description": "<h2 class=\"item\">El 29-N el plan del PP de acabar con la mayoría progresista actual (7 a 5) en el tribunal de garantías fracasó al no obtener junto con Vox los 3/5 del Senado</h2><h2 class=\"item\">Ahora busca esos 3/5 en las elecciones autonómicas, pero un plan B acabará con esa mayoría incluso si no se alcanzan los 3/5</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/opinion/20261223/pedro-sanchez-idus-marzo-2027-articulo-ernesto-ekaizer-137802711\" target=\"_blank\">Pedro Sánchez y los 'idus de marzo' de 2027</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261218/ernesto-ekaizer-andres-gomez-gordo-policia-cospedal-137655869\" target=\"_blank\">Andrés Gómez Gordo, el policía de Cospedal dentro de la Kitchen</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/politica/20261215/ernesto-ekaizer-sentencia-fenandez-diaz-condena-kitchen-137530526\" target=\"_blank\">Fernández Díaz obtuvo \"ilícitamente\" pruebas en un proceso penal \"en beneficio\" del PP</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
     "title": "El Lleida se encalla contra el colista MoraBanc Andorra, al que rescató un brillante Kuric (96-85)",
     "link": "https://www.elperiodico.com/es/deportes/20261227/96-85-lleida-encalla-colista-baloncesto-137863175",
     "pubDate": "2026-12-27 19:52:19",
     "category": "",
     "description": "<h2>El iLerna Lleida puso emoción al final del encuentro con dos triples, uno de Oriol Paulí y otro de Hughes.</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Kuric resucita al Andorra",
+    "link": "https://as.com/baloncesto/acb/kuric-resucita-al-andorra-f202612-n/",
+    "pubDate": "2026-12-27 19:43:38",
+    "category": "Baloncesto",
+    "description": "Un duelo vital para la permanencia en la ACB va a parar a las manos de MoraBanc Andorra, que se deshizo en su cancha de Ilerna Leida. Kuric, clave.",
     "topic": "",
     "topic_match_probability": 0
   },
