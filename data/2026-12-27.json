@@ -1,5 +1,68 @@
 [
   {
+    "title": "\"Fantástico, excelente y una gran experiencia\": El restaurante de Figueres elogiado por sus selectos platos",
+    "link": "https://www.elperiodico.com/es/gastronomia/20261227/restaurantes-figueres-inmejorable-magret-pato-pelegri-dv-loc-108711365",
+    "pubDate": "2026-12-27 17:40:00",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/cata-mayor/20240928/menu-excepcional-elogios-mejor-restaurante-figueres-dv-loc-108428649\" >\"Absolutamente delicioso\": los elogios al mejor restaurante de Figueres según Tripadvisor</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/cata-mayor/restaurantes/20231009/mejores-restaurantes-alt-emporda-107662794\" >Los mejores restaurantes del Alt Empordà</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+    "link": "https://www.elperiodico.com/es/internacional/20261227/soldados-israelies-matan-nina-11-gaza-137860646",
+    "pubDate": "2026-12-27 17:32:48",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Tiempo en Catalunya mañana lunes: vuelven a subir las temperaturas en Barcelona y el viento continúa soplando con fuerza en el Pirineo",
+    "link": "https://www.elperiodico.com/es/tiempo/20261227/tiempo-cataluna-hoy-lunes-28-de-diciembre-dia-inocentes-viento-temperaturas-dv-loc-137858897",
+    "pubDate": "2026-12-27 17:28:47",
+    "category": "",
+    "description": "<h2 class=\"item\">El Meteocat mantiene el aviso amarillo por las fuertes rachas hasta el martes</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261226/barcelona-alcanza-noche-temperaturas-maximas-record-diciembre-137834433\" >Barcelona alcanza por la noche temperaturas máximas de récord para un mes de diciembre</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sigue bajo custodia policial el detenido tras apuñalar a tres ancianos en un parque de Bilbao",
+    "link": "https://www.elperiodico.com/es/sociedad/20261227/sigue-custodia-policial-detenido-apunalar-137860165",
+    "pubDate": "2026-12-27 17:04:39",
+    "category": "",
+    "description": "<h2>Tres varones de 81, 86 y 91 años han resultado heridos por un arma blanca en el Parque Etxebarria, siendo trasladados dos de ellos al Hospital de Cruces</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "El drama juvenil ambientado en las Tres Xemeneies de Sant Adrià de Besòs que acaba de llegar a Netflix",
+    "link": "https://www.elperiodico.com/es/que-hacer/planes/20261227/localizaciones-cine-a-fuego-tres-xemeneies-137742365",
+    "pubDate": "2026-12-27 17:00:59",
+    "category": "",
+    "description": "<h2>La plataforma acaba de incorporar a su catálogo 'A fuego', rodada en la antigua central térmica y localizaciones de Barcelona y Sitges </h2><h2><a href=\"https://www.elperiodico.com/es/tele/series/20261218/mejores-series-espanolas-2026-137586644\" target=\"_blank\">Las 10 mejores series españolas de 2026: de la prostitución al drama de la vivienda</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "La ruleta rusa",
+    "link": "https://www.elperiodico.com/es/opinion/20261227/ruleta-rusa-articulo-opinion-rafael-vilasanjuan-137837525",
+    "pubDate": "2026-12-27 17:00:58",
+    "category": "",
+    "description": "<h2 class=\"item\">La UE navega a la deriva de un futuro incierto sin tener en cuenta la gran responsabilidad de forzar una salida al atolladero de la guerra en Ucrania</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20261226/guerra-ucrania-rusia-ultima-hora-126605559\">DIRECTO | Guerra Ucrania - Rusia, última hora en directo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "El horóscopo de mañana, lunes 28 de diciembre: amor, trabajo, dinero y salud para todos los signos del zodíaco",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261227/horoscopo-hoy-lunes-28-diciembre-dv-137790190",
+    "pubDate": "2026-12-27 17:00:58",
+    "category": "",
+    "description": "<h2 class=\"item\">Conoce la suerte de tu horóscopo a partir de los signos del zodíaco, según la astrología</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/temas/horoscopo-11990\" >Consulta el horóscopo diario de tu signo de ayer, hoy y mañana</a></h2>",
+    "topic": "гороскопи",
+    "topic_match_probability": 100
+  },
+  {
     "title": "La petición de Javier Bardem (57 años) a los Javis: \"Me encantaría trabajar con ellos desde antes de haber visto 'La bola negra'\"",
     "link": "https://www.elperiodico.com/es/gente/20261227/javier-bardem-elogio-javis-la-bola-negra-premios-goya-dv-137608856",
     "pubDate": "2026-12-27 16:47:21",
@@ -1127,6 +1190,15 @@
   {
     "title": "Atlas cultural del Fort Pienc: \"Un pujante distrito artístico marcado por la diversidad\"",
     "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261227/atlas-cultural-fort-pienc-pujante-137801725",
+    "pubDate": "2026-12-27 06:00:43",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "ESPECIAL CULTURA DE BARRIO | La identidad cultural y artística del Fort Pienc",
+    "link": "https://www.elperiodico.com/es/videos/ocio-y-cultura/especial-cultura-barrio-identidad-cultural/137804420.shtml",
     "pubDate": "2026-12-27 06:00:43",
     "category": "",
     "description": "",
