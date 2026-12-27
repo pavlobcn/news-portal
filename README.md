@@ -1,8 +1,12 @@
-# News for 2026-12-27 23:50
+# News for 2026-12-28 00:57
 
 Previous day: [2026-12-26](./data/2026-12-26.md)
 
 ## as.com
+00:08 [Sekulic: “No voy a permitir que nadie baje los brazos”](https://as.com/baloncesto/sekulic-no-voy-a-permitir-que-nadie-baje-los-brazos-f202612-n/)<br>
+23:54 [Pedro Martínez: “Llull ha aparecido en un momento muy importante del partido”](https://as.com/baloncesto/acb/pedro-martinez-llull-ha-aparecido-en-un-momento-muy-importante-del-partido-f202612-n/)<br>
+23:48 [El Clásico es Llull](https://as.com/opinion/el-clasico-es-llull-f202612-n/)<br>
+23:45 [El Palau se cansó: vean la pitada y pañolada tras el repaso del Real Madrid al Barça](https://as.com/videos/acb/el-palau-se-canso-vean-la-pitada-y-panolada-tras-el-repaso-del-real-madrid-al-barca-f202612-v/)<br>
 23:41 [Infinito Llull: a sus 39 años y hace esto en su Clásico número 126](https://as.com/videos/acb/infinito-llull-a-sus-39-anos-y-hace-esto-en-su-clasico-numero-126-f202612-v/)<br>
 23:15 [El Madrid hace sangrar al Barça](https://as.com/baloncesto/acb/el-madrid-hace-sangrar-al-barca-f202612-n/)<br>
 23:09 [Las cuentas del Barça para no quedarse fuera de la Copa](https://as.com/baloncesto/acb/las-cuentas-del-barca-para-no-quedarse-fuera-de-la-copa-f202612-n/)<br>
