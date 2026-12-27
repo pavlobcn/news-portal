@@ -1,4 +1,4 @@
-# News for 2026-12-27 10:51
+# News for 2026-12-27 11:52
 
 Previous day: [2026-12-26](./data/2026-12-26.md)
 
@@ -10,6 +10,13 @@ Previous day: [2026-12-26](./data/2026-12-26.md)
 04:57 [Barcelona - Real Madrid: horario, TV y dónde ver el Clásico de la ACB 2026-27](https://as.com/baloncesto/barcelona-real-madrid-horario-tv-y-donde-ver-el-clasico-de-la-acb-2026-27-f202612-n/)<br>
 
 ## www.elperiodico.com
+11:41 [EEUU envía una veintena de aviones cisterna a Florida en plena tensión por Cuba](https://www.elperiodico.com/es/internacional/20261227/eeuu-envia-veintena-aviones-cisterna-florida-tension-cuba-137852789)<br>
+11:30 [Candela Peña (53 años), sobre su hijo de 14 años: "El teléfono está en mi poder y esto es la llave del castillo"](https://www.elperiodico.com/es/gente/20261227/candela-pena-hijo-adolescente-revuelta-cultura-igualdad-dv-137342846)<br>
+11:26 [Al menos nueve personas mueren en Camerún en una avalancha para entrar en el concierto de un rapero](https://www.elperiodico.com/es/internacional/20261227/camerun-avalancha-muertos-concierto-rapero-tiakola-137852475)<br>
+11:10 [David Verdaguer (43 años), radical sobre la educación de su hija: "Ese chantaje está prohibido. Nunca hacemos ese chantaje"](https://www.elperiodico.com/es/gente/20261227/david-verdaguer-actor-hija-educacion-crianza-dv-137808999)<br>
+11:09 [Un terremoto más se deja sentir en 25 municipios de Granada y se encadena con otro en el Golfo de Cádiz](https://www.elperiodico.com/es/sociedad/20261227/terremoto-granada-municipios-golfo-cadiz-137852204)<br>
+11:00 [Barcelona prevé otra multa de más de medio millón de euros al fondo Vandor por incumplir la reserva del 30% de vivienda protegida](https://www.elperiodico.com/es/barcelona/20261227/barcelona-vivienda-multa-fondo-vandor-reserva-30-137851759)<br>
+10:53 [Incendiados dos petroleros tras chocar con minas en el estrecho de Ormuz](https://www.elperiodico.com/es/internacional/20261227/incendiados-petroleros-chocar-minas-estrecho-ormuz-guerra-iran-eeuu-israel-137852150)<br>
 10:15 [Hasta 7 euros más al mes en 2027: las operadoras de telefonía que subirán precios, según la OCU](https://www.elperiodico.com/es/economia/20261227/vodafone-movistar-orange-subida-precios-telefonia-enero-2027-dv-137605595)<br>
 10:13 [Palo a los chinos](https://www.elperiodico.com/es/opinion/20261227/palo-chinos-multa-tiktok-sergi-sol-137851331)<br>
 10:10 [Eduard Fernández (62 años), sobre sus inicios en el barrio chino de Barcelona: "Mi padre se fue llorando a casa"](https://www.elperiodico.com/es/gente/20261227/eduard-actor-fernandez-inicios-barrio-chino-barcelona-dv-137652269)<br>
