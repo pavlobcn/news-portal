@@ -1,14 +1,21 @@
-# News for 2026-12-27 09:56
+# News for 2026-12-27 10:51
 
 Previous day: [2026-12-26](./data/2026-12-26.md)
 
 ## as.com
+09:56 [El Olympiacos se hace con Loyd](https://as.com/baloncesto/euroliga/el-olympiacos-se-hace-con-loyd-f202612-n/)<br>
 08:36 [Baba Miller hace el mate del año en la NBA: es una auténtica salvajada](https://as.com/baloncesto/videos/baba-miller-hace-el-mate-del-ano-en-la-nba-es-una-autentica-salvajada-f202612-v/)<br>
 04:58 [La encrucijada de Sekulic: Martin, Robinson o Dainja](https://as.com/baloncesto/la-encrucijada-de-sekulic-martin-robinson-o-dainja-f202612-n/)<br>
 04:58 [Clásico de despachos](https://as.com/baloncesto/clasico-de-despachos-f202612-n/)<br>
 04:57 [Barcelona - Real Madrid: horario, TV y dónde ver el Clásico de la ACB 2026-27](https://as.com/baloncesto/barcelona-real-madrid-horario-tv-y-donde-ver-el-clasico-de-la-acb-2026-27-f202612-n/)<br>
 
 ## www.elperiodico.com
+10:15 [Hasta 7 euros más al mes en 2027: las operadoras de telefonía que subirán precios, según la OCU](https://www.elperiodico.com/es/economia/20261227/vodafone-movistar-orange-subida-precios-telefonia-enero-2027-dv-137605595)<br>
+10:13 [Palo a los chinos](https://www.elperiodico.com/es/opinion/20261227/palo-chinos-multa-tiktok-sergi-sol-137851331)<br>
+10:10 [Eduard Fernández (62 años), sobre sus inicios en el barrio chino de Barcelona: "Mi padre se fue llorando a casa"](https://www.elperiodico.com/es/gente/20261227/eduard-actor-fernandez-inicios-barrio-chino-barcelona-dv-137652269)<br>
+10:00 [Rosa Galindo, fundadora de Eòlia: "Pensamos que es posible formar sin fomentar la competición"](https://www.elperiodico.com/es/ocio-y-cultura/20261227/rosa-galindo-eolia-escuela-teatro-fort-pienc-137764562)<br>
+10:00 [Las floristas regresarán a la Rambla de Barcelona a mitad de enero, un mes antes del final de las obras](https://www.elperiodico.com/es/barcelona/20261227/floristas-regresaran-rambla-barcelona-mitad-enero-mes-antes-estreno-reforma-137762605)<br>
+10:00 [La recta final de obras de la Rambla impulsa su reactivación comercial y 'calienta' traspasos y alquileres](https://www.elperiodico.com/es/barcelona/20261227/recta-final-obras-rambla-barcelona-impulsa-reactivacion-comercial-calienta-alquileres-traspasos-137733621)<br>
 09:55 [Al menos dos muertos y varios desaparecidos después de un incendio en el norte de Japón](https://www.elperiodico.com/es/internacional/20261227/muertos-desaparecidos-incendio-norte-japon-137850940)<br>
 09:54 [Dinamarca refuerza la defensa de Groenlandia con la creación de una unidad de 'rangers' en sus Fuerzas Armadas](https://www.elperiodico.com/es/internacional/20261227/dinamarca-refuerza-defensa-groenlandia-rangers-fuerzas-armadas-137851157)<br>
 09:49 [Así es el gigante militar de EE UU frente a Cuba: tiene 239 metros de eslora y alcanza las 90.000 toneladas](https://www.elperiodico.com/es/internacional/20261227/gigante-militar-ee-uu-frente-cuba-137851036)<br>
