@@ -1,4 +1,4 @@
-# News for 2026-12-27 08:57
+# News for 2026-12-27 09:56
 
 Previous day: [2026-12-26](./data/2026-12-26.md)
 
@@ -9,6 +9,17 @@ Previous day: [2026-12-26](./data/2026-12-26.md)
 04:57 [Barcelona - Real Madrid: horario, TV y dónde ver el Clásico de la ACB 2026-27](https://as.com/baloncesto/barcelona-real-madrid-horario-tv-y-donde-ver-el-clasico-de-la-acb-2026-27-f202612-n/)<br>
 
 ## www.elperiodico.com
+09:55 [Al menos dos muertos y varios desaparecidos después de un incendio en el norte de Japón](https://www.elperiodico.com/es/internacional/20261227/muertos-desaparecidos-incendio-norte-japon-137850940)<br>
+09:54 [Dinamarca refuerza la defensa de Groenlandia con la creación de una unidad de 'rangers' en sus Fuerzas Armadas](https://www.elperiodico.com/es/internacional/20261227/dinamarca-refuerza-defensa-groenlandia-rangers-fuerzas-armadas-137851157)<br>
+09:49 [Así es el gigante militar de EE UU frente a Cuba: tiene 239 metros de eslora y alcanza las 90.000 toneladas](https://www.elperiodico.com/es/internacional/20261227/gigante-militar-ee-uu-frente-cuba-137851036)<br>
+09:38 [Precio de la gasolina y diésel hoy, 27 de diciembre en España: consulta el precio de los carburantes](https://www.elperiodico.com/es/economia/20261227/precio-gasolina-diesel-hoy-27-diciembre-dv-137850829)<br>
+09:34 [Una fuerte tormenta de lluvia, viento y nieve amenaza con cancelar vuelos en Estados Unidos y azotar Nueva York](https://www.elperiodico.com/es/internacional/20261227/estados-unidos-nueva-york-tormenta-lluvia-nieve-vuelos-137850690)<br>
+09:30 [Andrea (34 años) dejó la biología para criar 330 cabras: "Me daba pena oír que cada vez quedaban menos rebaños y que apenas había relevo en el medio rural"](https://www.elperiodico.com/es/economia/20261227/vida-rural-cambio-biologia-pastora-rebano-330-cabras-andrea-dv-137811001)<br>
+09:00 [Cuesta una pasta](https://www.elperiodico.com/es/opinion/20261227/cuesta-pasta-137814909)<br>
+09:00 [José Luis Trejo, neurobiólogo: "Correr una maratón causa daños en el cerebro que permanecen durante semanas"](https://www.elperiodico.com/es/sociedad/20261227/jose-luis-trejo-neurobiologo-correr-137769383)<br>
+09:00 [Txabi Franquesa, cómico, sobre educar con humor: "Es más sano que tu hijo piense que estás medio loca a que estés siempre enfadada"](https://www.elperiodico.com/es/sociedad/20261227/txabi-franquesa-comico-educar-humor-137633123)<br>
+09:00 [AGG cierra 2026 poniendo en construcción toda su cartera de inversión por valor de 250 millones de euros](https://www.elperiodico.com/es/economia/20261227/agg-cierra-2026-poniendo-construccion-bc-137850502)<br>
+09:00 [Medio año después, sigue sin haber pistas sobre Braulio Gómez Delgado, el vecino de Córdoba desaparecido en Callús el pasado junio](https://www.elperiodico.com/es/sucesos/20261227/medio-ano-despues-sin-pistas-braulio-gomez-desaparecido-callus-137850446)<br>
 08:44 [Los expertos prevén que los ciberataques continúen y recomiendan utilizar tarjetas monedero o de un solo uso](https://www.elperiodico.com/es/economia/20261227/expertos-preven-ciberataques-continuen-recomiendan-tarjetas-monedero-137850292)<br>
 08:35 [Laura y Xavi de vivir en la ciudad a una masía 1.000 años sin luz ni agua corriente: "Esto te da una libertad muy grande. No dependes de compañías ni de precios"](https://www.elperiodico.com/es/economia/20261227/vida-autosuficiente-masia-luz-agua-libertad-naturaleza-caballos-laura-xavi-dv-135766419)<br>
 08:31 [Los Mossos implantan en el Pla d'Urgell y Les Garrigues un modelo pionero de policía comunitaria](https://www.elperiodico.com/es/sociedad/20261227/mossos-implantan-modelo-pionero-policia-comunitaria-pla-durgell-garrigues-137850232)<br>
