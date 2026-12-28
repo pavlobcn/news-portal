@@ -1,4 +1,4 @@
-# News for 2026-12-28 15:58
+# News for 2026-12-28 16:54
 
 Previous day: [2026-12-27](./data/2026-12-27.md)
 
@@ -7,6 +7,12 @@ Previous day: [2026-12-27](./data/2026-12-27.md)
 
 ## www.elperiodico.com
 23:59 [La nueva planta de hidrógeno verde de Dos Hermanas tendrá capacidad para producir más de 3.000 toneladas al año](https://www.elperiodico.com/es/economia/20261228/nueva-planta-hidrogeno-verde-hermanas-137867486)<br>
+16:48 [Nanni Moretti: "El cine está en crisis, pero yo he decidido fingir que no es así"](https://www.elperiodico.com/es/ocio-y-cultura/20261228/nanni-moretti-cine-crisis-politica-137882069)<br>
+16:46 [Un ciberataque deja fuera de servicio a las revistas científicas de Nature y paraliza la publicación de todos sus estudios](https://www.elperiodico.com/es/sociedad/20261228/ciberataque-revistas-nature-incidente-ciberseguridad-137882842)<br>
+16:20 [Una familia denuncia que un trámite administrativo retrasa la atención a un bebé con una reacción alérgica en Salt](https://www.elperiodico.com/es/sociedad/20261228/familia-denuncia-tramite-administrativo-retrasa-137882873)<br>
+16:18 [Albiol se compromete a que los desbordes de basura generados por la huelga queden retirados este lunes](https://www.elperiodico.com/es/barcelona/20261228/albiol-compromete-desbordes-basura-generados-huelga-queden-retirados-este-lunes-137881902)<br>
+16:15 [Cayetana](https://www.elperiodico.com/es/opinion/20261228/cayetana-137877906)<br>
+16:07 [Calendario laboral de Valencia 2027: Semana Santa justo después de Fallas y reaparece el superpuente de diciembre](https://www.elperiodico.com/es/economia/20261228/calendario-laboral-valencia-2027-festivos-dv-loc-137882065)<br>
 15:12 [El Supremo obliga a Telefónica y Yoigo a enviar las facturas en papel salvo que el cliente acepte recibirlas por vía electrónica](https://www.elperiodico.com/es/economia/20261228/supremo-obliga-telefonica-yoigo-enviar-facturas-papel-137881185)<br>
 15:00 [Cuba: la tierra que busca su voz antes de que anochezca](https://www.elperiodico.com/es/ocio-y-cultura/libros/20261228/cuba-memorias-pulidas-oleaje-abril-suplemento-literario-129971879)<br>
 14:48 [Los agentes de IA pueden "enloquecer" por errores tan simples como una página web caída](https://www.elperiodico.com/es/tendencias21/20261228/agentes-ia-enloquecer-errores-simples-137880423)<br>
