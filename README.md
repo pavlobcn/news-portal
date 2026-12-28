@@ -1,8 +1,15 @@
-# News for 2026-12-28 10:53
+# News for 2026-12-28 11:51
 
 Previous day: [2026-12-27](./data/2026-12-27.md)
 
 ## www.elperiodico.com
+11:47 [Radiografía de un nuevo barrio valenciano: el "Nou Campanar" que llega](https://www.elperiodico.com/es/sociedad/20261228/radiografia-nuevo-barrio-valenciano-nuevo-137867320)<br>
+11:35 [Macarena González, de 59 años: "Después de vivir en Nueva York, Inglaterra, Canadá y Berlín, decidí restaurar el molino de mi abuela y vivir en este pueblo de Málaga"](https://www.elperiodico.com/es/vivienda/20261228/macarena-gonzalez-cincuenta-anos-despues-vivir-nueva-york-inglaterra-canada-berlin-restaurar-molino-abuela-teba-malaga-dv-137871450)<br>
+11:32 [Todas las claves de la dureza de las condenas del caso 'Bar España'](https://www.elperiodico.com/es/sociedad/20261228/claves-dureza-condenas-caso-bar-137867316)<br>
+11:32 [El granito gallego lanza su propia marca ante el bajón de las exportaciones, en mínimos de 16 años](https://www.elperiodico.com/es/economia/20261228/granito-gallego-lanza-propia-marca-137867831)<br>
+11:32 [La Comunitat Valenciana lidera el crecimiento demográfico en España y tensiona aún más el mercado de la vivienda](https://www.elperiodico.com/es/sociedad/20261228/comunitat-valenciana-lidera-crecimiento-demografico-piso-valencia-137867317)<br>
+11:29 [De los hoteles a la banca: ¿qué se juegan las empresas del Ibex 35 en Cuba?](https://www.elperiodico.com/es/economia/20261228/hoteles-banca-juegan-empresas-ibex-137872400)<br>
+11:11 [Cambio de tiempo en Nochevieja: la Aemet advierte de una bajada general de las temperaturas y heladas a partir del miércoles](https://www.elperiodico.com/es/sociedad/20261228/cambio-tiempo-nochevieja-aemet-temperaturas-bajada-frio-campanadas-137870338)<br>
 10:50 [¿A quién pertenecen las obras de arte?](https://www.elperiodico.com/es/ocio-y-cultura/20261228/pertenecen-obras-arte-137870559)<br>
 10:49 [Cazadores de estrellas: ¿la última generación en disfrutar del cielo nocturno?](https://www.elperiodico.com/es/sociedad/20261228/cazadores-estrellas-ultima-generacion-disfrutar-137870558)<br>
 10:47 [Neus Costa, joven ganadera que ha ganado un premio nacional: "Los animales no se toman días libres"](https://www.elperiodico.com/es/sociedad/20261228/neus-costa-joven-ganadera-ganado-137778017)<br>
@@ -34,6 +41,7 @@ Previous day: [2026-12-27](./data/2026-12-27.md)
 06:01 [Eloi Planes, Marc Puig y Toni Ruiz son los directivos mejor valorados de Catalunya](https://www.elperiodico.com/es/economia/20261228/ranking-50-lideres-empresariales-mas-valorados-catalunya-2026-eloi-planes-137839036)<br>
 06:01 [El chip catalán que combina números aleatoriamente y ha ayudado a un premio Nobel a ganar su premio Nobel](https://www.elperiodico.com/es/economia/20261228/quside-chip-catalan-ciberseguridad-combina-numeros-premio-nobel-137797855)<br>
 06:01 [Fort Pienc: el barrio como escenario y escuela de interpretación](https://www.elperiodico.com/es/ocio-y-cultura/20261228/fort-pienc-teatro-proximidad-escuelas-artes-escenicas-137763242)<br>
+06:01 [Patron logra un balón de oxígeno y refinancia con Cheyne su plataforma de 'coliving' en España, en venta por 400 millones](https://www.elperiodico.com/es/economia/20261228/patron-refinanciacion-coliving-137815117)<br>
 06:01 [Paula Fernández-Ochoa, consultora estratégica y speaker TEDx: "Mi propósito es hacer jaque mate a la mediocridad. ¡Empezando por la mía!"](https://www.elperiodico.com/es/economia/20261228/paula-fernandez-ochoa-consultora-speaker-tedx-jaque-mate-a-la-mediocridad-137815645)<br>
 06:01 [La paradoja de la factura ambiental del gran apagón: las eléctricas elevan sus emisiones de CO2 a pesar del récord de renovables](https://www.elperiodico.com/es/economia/20261228/paradoja-factura-ambiental-gran-apagon-137808534)<br>
 06:01 [La paradoja de la factura ambiental del gran apagón: las eléctricas elevan sus emisiones de CO2 a pesar del récord de renovables](https://www.elperiodico.com/es/economia/20261228/electricas-emisiones-co2-medio-ambiente-apagon-137808534)<br>
