@@ -1,5 +1,68 @@
 [
   {
+    "title": "La ex primera ministra Sheij Hasina llega a la frontera de Bangladesh y pide levantar el veto a su partido",
+    "link": "https://www.elperiodico.com/es/internacional/20261228/ex-primera-ministra-sheij-hasina-137867199",
+    "pubDate": "2026-12-28 07:48:07",
+    "category": "",
+    "description": "<h2>Hasina ha llegado al puesto fronterizo de Petrapole para regresar a Bangladesh tras dos años de exilio y reclamar la legalización de su partido</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Economía circular del agua en la Región de Murcia: cómo la depuración impulsa la agricultura y el liderazgo europeo",
+    "link": "https://www.elperiodico.com/es/economia/20261228/economia-circular-agua-region-murcia-bc-137867153",
+    "pubDate": "2026-12-28 07:47:54",
+    "category": "",
+    "description": "<h2>La Región de Murcia logra un aprovechamiento del 98 % en la regeneración de aguas residuales gracias a un modelo de gestión circular consolidado durante los últimos 25 años</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Un oficio, un proyecto propio y un sueño por cumplir",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/oficio-proyecto-propio-sueno-cumplir-bc-137867134",
+    "pubDate": "2026-12-28 07:21:51",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Tráfico y Rodalies en Barcelona y resto de Catalunya hoy 24 de diciembre, en directo | Incidencias, cortes y estado de las carreteras",
+    "link": "https://www.elperiodico.com/es/barcelona/20261228/trafico-rodalies-barcelona-cataluna-hoy-ultima-hora-directo-136600874",
+    "pubDate": "2026-12-28 07:16:00",
+    "category": "",
+    "description": "<h2 class=\"item\">Consulta el estado de las carreteras, las incidencias en las rondas y los accesos a Barcelona y las afectaciones en Rodalies, metro, autobuses y FGC durante el día de hoy</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261220/son-nuevos-trenes-alstom-llegaran-renfe-rodalies-2027-vagones-quita-pon-137678105\" >Así son los nuevos trenes de Alstom que llegarán a Rodalies en 2027: un 20% más de capacidad y vagones de quita y pon</a></h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El truco que recomiendan los expertos para reducir la pérdida de autonomía del coche eléctrico en invierno",
+    "link": "https://www.elperiodico.com/es/motor/20261228/truco-recomiendan-expertos-reducir-perdida-137747006",
+    "pubDate": "2026-12-28 07:03:11",
+    "category": "",
+    "description": "<h2>Aprovechar los últimos minutos de recarga ayuda a conservar la autonomía cuando bajan las temperaturas</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El 2026 de Mediaset",
+    "link": "https://www.elperiodico.com/es/tele/20261228/2026-mediaset-telecinco-cuatro-programas-sergi-mas-137858350",
+    "pubDate": "2026-12-28 07:00:34",
+    "category": "",
+    "description": "",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Todos los vestidos de Cristina Pedroche en las campanadas de Nochevieja",
+    "link": "https://www.elperiodico.com/es/tele/20261228/vestido-pedroche-campanadas-80517693",
+    "pubDate": "2026-12-28 07:00:00",
+    "category": "",
+    "description": "<h2 class=\"item\">La presentadora vuelve a comerse las uvas en la Puerta del Sol en Atresmedia, junto a Alberto Chicote </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20251130/series-estrenos-diciembre-2025-netflix-prime-disney-apple-hbo-max-atresplayer-skyshowtime-filmin-movistar-124048389\">Las 10 series que no te puedes perder este diciembre</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 90
+  },
+  {
     "title": "¿Qué parte del «si bebes, no conduzcas» olvidaste, Diogo Moreira?",
     "link": "https://www.elperiodico.com/es/deportes/20261228/parte-bebes-conduzcas-olvidaste-diogo-137865470",
     "pubDate": "2026-12-28 06:46:20",
@@ -155,6 +218,15 @@
   {
     "title": "La paradoja de la factura ambiental del gran apagón: las eléctricas elevan sus emisiones de CO2 a pesar del récord de renovables",
     "link": "https://www.elperiodico.com/es/economia/20261228/paradoja-factura-ambiental-gran-apagon-137808534",
+    "pubDate": "2026-12-28 06:01:01",
+    "category": "",
+    "description": "<h2 class=\"item\">El sector eléctrico acumula dos años consecutivos de incremento de sus emisiones a causa de las medidas especiales para evitar otro colapso y que conllevan un mayor uso de las centrales de gas</h2><h2 class=\"item\">Las plantas de ciclo combinado, que queman gas para generar electricidad, han marcado su mayor producción desde 2022. Y ello en el año en que las plantas solares serán la mayor fuente de generación en España por primera vez en la historia</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La paradoja de la factura ambiental del gran apagón: las eléctricas elevan sus emisiones de CO2 a pesar del récord de renovables",
+    "link": "https://www.elperiodico.com/es/economia/20261228/electricas-emisiones-co2-medio-ambiente-apagon-137808534",
     "pubDate": "2026-12-28 06:01:01",
     "category": "",
     "description": "<h2 class=\"item\">El sector eléctrico acumula dos años consecutivos de incremento de sus emisiones a causa de las medidas especiales para evitar otro colapso y que conllevan un mayor uso de las centrales de gas</h2><h2 class=\"item\">Las plantas de ciclo combinado, que queman gas para generar electricidad, han marcado su mayor producción desde 2022. Y ello en el año en que las plantas solares serán la mayor fuente de generación en España por primera vez en la historia</h2>",
