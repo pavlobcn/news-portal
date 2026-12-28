@@ -1,4 +1,4 @@
-# News for 2026-12-28 13:52
+# News for 2026-12-28 14:56
 
 Previous day: [2026-12-27](./data/2026-12-27.md)
 
@@ -7,6 +7,10 @@ Previous day: [2026-12-27](./data/2026-12-27.md)
 
 ## www.elperiodico.com
 23:59 [La nueva planta de hidrógeno verde de Dos Hermanas tendrá capacidad para producir más de 3.000 toneladas al año](https://www.elperiodico.com/es/economia/20261228/nueva-planta-hidrogeno-verde-hermanas-137867486)<br>
+14:48 [Los agentes de IA pueden "enloquecer" por errores tan simples como una página web caída](https://www.elperiodico.com/es/tendencias21/20261228/agentes-ia-enloquecer-errores-simples-137880423)<br>
+14:18 [Relacionan las alucinaciones en el párkinson con una actividad cerebral similar a la del sueño](https://www.elperiodico.com/es/sanidad/20261228/relacionan-alucinaciones-parkinson-actividad-cerebral-similar-sueno-sant-pau-137878942)<br>
+14:06 [La UB y la Generalitat impulsan una formación pionera para la reinserción laboral de los presos](https://www.elperiodico.com/es/sociedad/20261228/universitat-de-barcelona-conselleria-de-justicia-reinsercion-laboral-presos-catalanes-formacion-137877480)<br>
+14:04 [Los Mossos investigan la muerte de un hombre frente a una escuela de Sant Adrià de Besòs](https://www.elperiodico.com/es/sucesos/20261228/mossos-investigan-muerte-hombre-frente-sant-adria-escuela-137877668)<br>
 13:47 [Sanidad ordena la retirada del complejo vitamínico Viltalfer por contener principios activos para tratar la disfunción eréctil](https://www.elperiodico.com/es/sociedad/20261228/sanidad-retirada-complejo-vitaminico-viltalfer-137875860)<br>
 13:46 [Los hospitales refuerzan el uso de la mascarilla por el aumento de la gripe, que cuadruplica la incidencia del covid en Catalunya: "Estamos a tope"](https://www.elperiodico.com/es/sanidad/20261228/mascarillas-refuerzan-hospitales-aumento-gripe-cataluna-137872563)<br>
 13:39 [Nagori](https://www.elperiodico.com/es/opinion/20261228/nagori-137116634)<br>
@@ -56,6 +60,9 @@ Previous day: [2026-12-27](./data/2026-12-27.md)
 08:01 [Y no pasa el tiempo para Tarántula en el Sidecar](https://www.elperiodico.com/es/que-hacer/planes/20261228/pasa-el-tiempo-tarantula-sidecar-137817348)<br>
 07:47 [Economía circular del agua en la Región de Murcia: cómo la depuración impulsa la agricultura y el liderazgo europeo](https://www.elperiodico.com/es/economia/20261228/economia-circular-agua-region-murcia-bc-137867153)<br>
 07:21 [Un oficio, un proyecto propio y un sueño por cumplir](https://www.elperiodico.com/es/sociedad/20261228/oficio-proyecto-propio-sueno-cumplir-bc-137867134)<br>
+07:00 ["¿Tú qué eres, ballena o pezqueñín?"](https://www.elperiodico.com/es/entre-todos/participacion/inversion-criptomonedas-especulacion-financiera-carta-lector-edu-racero-137807350)<br>
+06:30 ["Los premios ODA convierten la ficción en un refugio para muchos"](https://www.elperiodico.com/es/entre-todos/participacion/premios-oda-convierten-ficcion-refugio-inclusion-carta-lector-barbara-valle-137574221)<br>
+06:16 ["Fomentar el pensamiento crítico es la mejor defensa contra el adoctrinamiento"](https://www.elperiodico.com/es/entre-todos/participacion/fomentar-pensamiento-critico-escuelas-libertad-de-expresion-adoctrinar-carta-lector-luis-vazquez-137650394)<br>
 06:10 [Las subastas del narco: del coche de James Bond a saldos de un euro](https://www.elperiodico.com/es/sucesos/20261228/subastas-narco-coche-james-bond-137866752)<br>
 06:01 [Eloi Planes, del liderazgo mundial de Fluidra a la defensa de la empresa familiar](https://www.elperiodico.com/es/economia/20261228/eloi-planes-liderazgo-mundial-fluidra-defensa-empresa-familiar-137848758)<br>
 06:01 [Toni Ruiz blinda el negocio de Mango en plena tormenta judicial](https://www.elperiodico.com/es/economia/20261228/toni-ruiz-blinda-negocio-mango-137848054)<br>
@@ -67,6 +74,7 @@ Previous day: [2026-12-27](./data/2026-12-27.md)
 06:01 [Fort Pienc: el barrio como escenario y escuela de interpretación](https://www.elperiodico.com/es/ocio-y-cultura/20261228/fort-pienc-teatro-proximidad-escuelas-artes-escenicas-137763242)<br>
 06:01 [Patron logra un balón de oxígeno y refinancia con Cheyne su plataforma de 'coliving' en España, en venta por 400 millones](https://www.elperiodico.com/es/economia/20261228/patron-refinanciacion-coliving-137815117)<br>
 06:01 [Paula Fernández-Ochoa, consultora estratégica y speaker TEDx: "Mi propósito es hacer jaque mate a la mediocridad. ¡Empezando por la mía!"](https://www.elperiodico.com/es/economia/20261228/paula-fernandez-ochoa-consultora-speaker-tedx-jaque-mate-a-la-mediocridad-137815645)<br>
+06:01 ["Si la dignitat no és col·lectiva, no és dignitat"](https://www.elperiodico.com/es/entre-todos/participacion/dignitat-collectiva-dignitat-violencia-masclista-estadistiques-joves-carta-lector-nuria-janer-137699896)<br>
 06:01 [La paradoja de la factura ambiental del gran apagón: las eléctricas elevan sus emisiones de CO2 a pesar del récord de renovables](https://www.elperiodico.com/es/economia/20261228/paradoja-factura-ambiental-gran-apagon-137808534)<br>
 06:01 [La paradoja de la factura ambiental del gran apagón: las eléctricas elevan sus emisiones de CO2 a pesar del récord de renovables](https://www.elperiodico.com/es/economia/20261228/electricas-emisiones-co2-medio-ambiente-apagon-137808534)<br>
 06:01 [No necesito hacerlo bien](https://www.elperiodico.com/es/opinion/20261228/no-necesito-hacerlo-bien-usoa-arregui-137803937)<br>
