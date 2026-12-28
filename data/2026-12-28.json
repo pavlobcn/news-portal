@@ -9,6 +9,96 @@
     "topic_match_probability": 0
   },
   {
+    "title": "El Barça, Mbappé y Alexia copan los Globe Soccer Awards",
+    "link": "https://www.elperiodico.com/es/deportes/20261228/barca-mbappe-alexia-copan-globe-137883006",
+    "pubDate": "2026-12-28 18:48:13",
+    "category": "",
+    "description": "<h2 class=\"item\">La entidad azulgrana se llevó varios galardones individuales y colectivos, con Lamine como mejor jugador de LaLiga 2025-26, pero el astro del Madrid le arrebató el premio al mejor jugador del año.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Conciertos para acabar y empezar el año en Barcelona con valses, polcas, ópera y humor",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261228/conciertos-acabar-empezar-ano-barcelona-137872589",
+    "pubDate": "2026-12-28 18:41:37",
+    "category": "",
+    "description": "<h2>El concierto especial de la Banda Municipal de Barcelona con Peyu y Arnau Tordera despedirá 2026 en L'Auditori y el Liceu dará la bienvenida al 2027 con su coro y orquesta junto a con grandes artistas. El Palau se mantiene fiel a la tradición con un programa de valses y polcas, con Isabel Rubio al frente de las 11 actuaciones de la Simfònica del Vallès</h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Un estudio en Can Ruti reduce el temblor esencial con ultrasonidos focalizados a cada lado del cerebro",
+    "link": "https://www.elperiodico.com/es/salud/20261228/catalunya-reduce-temblor-esencial-can-ruti-137887394",
+    "pubDate": "2026-12-28 18:41:25",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Del plástico a los alimentos: crean bacterias capaces de producir vitaminas y proteínas a partir de residuos",
+    "link": "https://www.elperiodico.com/es/tendencias21/20261228/plastico-alimentos-crean-bacterias-capaces-137887105",
+    "pubDate": "2026-12-28 18:24:35",
+    "category": "",
+    "description": "<h2>Ingenieros del MIT convierten residuos plásticos en ingredientes alimentarios: las bacterias pueden transformar compuestos derivados de desechos plásticos en riboflavina, betacaroteno y proteína bovina</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Más de 65.000 cubanos en Canarias, en vilo por la ofensiva de Estados Unidos",
+    "link": "https://www.elperiodico.com/es/internacional/20261228/cubanos-canarias-ataque-eeuu-trump-habana-137887012",
+    "pubDate": "2026-12-28 18:21:47",
+    "category": "",
+    "description": "<h2>La ofensiva de Washington despierta preocupación e indignación entre quienes tienen familiares en la isla, mientras 76.988 canarios mantienen sus raíces al otro lado del Atlántico</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cuba, entre la arbitrariedad y la dictadura",
+    "link": "https://www.elperiodico.com/es/opinion/20261228/cuba-arbitrariedad-dictadura-ataque-eeuu-transicion-editorial-137886477",
+    "pubDate": "2026-12-28 18:18:07",
+    "category": "",
+    "description": "<h2>Las democracias deben condenar sin paliativos la dictadura, favorecer una transición que garantice las libertades sin imposiciones militares ni subordinación a los intereses geopolíticos de Washington</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20261228/directo-eeuu-ataca-cuba-ultima-hora-reacciones-consecuencias-137867779\"><strong>Directo | EEUU ataca Cuba: última hora, reacciones y consecuencias</strong></a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Detenida una mujer por robar más de 10.000 euros en joyas a la anciana que cuidaba",
+    "link": "https://www.elperiodico.com/es/sucesos/20261228/detenida-robar-cuidadora-joyas-anciana-jaen-137886440",
+    "pubDate": "2026-12-28 18:10:56",
+    "category": "",
+    "description": "",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La incertidumbre de los cubanos con raíces gallegas: \"Hay tranquilidad, pero no sabemos si esto se va a repetir\"",
+    "link": "https://www.elperiodico.com/es/internacional/20261228/incertidumbre-cubanos-raices-gallegas-ataque-trump-137886552",
+    "pubDate": "2026-12-28 18:08:47",
+    "category": "",
+    "description": "<h2>El padre de un joven de Cuba relata cómo se vive en la capital de la isla la ofensiva de Trump y lamenta la escasez de información oficial</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "'El Retrovisor de Neomotor' (Capítulo #5): La crisis de la industria del automóvil en Alemania golpea Europa mientras China se aprovecha y Estados Unidos se blinda",
+    "link": "https://www.elperiodico.com/es/motor/20261228/retrovisor-neomotor-capitulo-5-crisis-alemania-golpea-europa-china-aprovecha-eeuu-blinda-137871934",
+    "pubDate": "2026-12-28 18:02:23",
+    "category": "",
+    "description": "<h2>Xavier Pérez y Joan Dalmau analizan en este quinto capítulo el impacto de la crisis industrial en Alemania y cómo afecta al sector del automóvil, mientras China aprovecha la situación para buscar fábricas en Europa, y Estados Unidos se excede en su cierre de fronteras</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los posibles intereses de Trump detrás de la ofensiva contra Cuba: turismo, negocio inmobiliario... y cobalto",
+    "link": "https://www.elperiodico.com/es/internacional/20261228/intereses-economicos-trump-ofensiva-cuba-turismo-sector-inmobiliario-cobalto-137886202",
+    "pubDate": "2026-12-28 18:00:11",
+    "category": "",
+    "description": "<h2>El objetivo último de la Administración estadounidense podría ser recuperar la posición de control e influencia sobre la isla, similar a la que Washington ejercía antes de la Revolución</h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
     "title": "París apagó la luz del Barça: 14 derrotas en un mes y medio",
     "link": "https://www.elperiodico.com/es/deportes/20261228/paris-apago-luz-barca-14-137883041",
     "pubDate": "2026-12-28 17:50:18",
@@ -133,6 +223,15 @@
     "description": "<h2 class=\"item\">Conoce la suerte de tu horóscopo a partir de los signos del zodíaco, según la astrología</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/temas/horoscopo-11990\" >Consulta el horóscopo diario de tu signo de ayer, hoy y mañana</a></h2>",
     "topic": "гороскопи",
     "topic_match_probability": 100
+  },
+  {
+    "title": "De la T-mobilitat de oro al Trampuccino: las inocentadas que han colado este 28 de diciembre",
+    "link": "https://www.elperiodico.com/es/tarragona/20261228/tmobilitat-oro-trampuccino-inocentadas-colado-28-diciembre-bromas-santos-inocentes-barcelona-catalunya-137883686",
+    "pubDate": "2026-12-28 17:00:00",
+    "category": "",
+    "description": "<h2>Una recopilación de las mejores bromas de este 28 de diciembre, Día de los Santos Inocentes, en el que las redes se han llenado de inocentadas más o menos atrevidas</h2>",
+    "topic": "підсумки",
+    "topic_match_probability": 90
   },
   {
     "title": "Dorsey, Smith, Diarra y Satoransky, nombres para un cierre de mercado",
