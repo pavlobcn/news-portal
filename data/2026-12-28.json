@@ -1,5 +1,131 @@
 [
   {
+    "title": "¿A quién pertenecen las obras de arte?",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261228/pertenecen-obras-arte-137870559",
+    "pubDate": "2026-12-28 10:50:44",
+    "category": "",
+    "description": "<h2>Un libro estudia el estado de varias piezas artísticas reclamadas  por sus propietarios originales</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cicciolina: entre el porno duro y la política",
+    "link": "https://www.elperiodico.com/es/gente/20261228/cicciolina-porno-duro-politica-137870556",
+    "pubDate": "2026-12-28 10:50:37",
+    "category": "",
+    "description": "<h2>La italiana que protagonizó el primer desnudo integral de una mujer en la televisión en España cumple 75 años</h2>",
+    "topic": "політика",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Qué hacer esta semana en Barcelona: estos son los mejores planes",
+    "link": "https://www.elperiodico.com/es/que-hacer/planes/20261228/que-hacer-barcelona-agenda-mejores-planes-102304377",
+    "pubDate": "2026-12-28 10:50:00",
+    "category": "",
+    "description": "<h2>Aquí tienes una selección de los mejores planes de ocio en Barcelona (y alrededores)</h2><h2><a href=\"https://www.elperiodico.com/es/que-hacer/planes/20261210/mejores-planes-barcelona-cenas-empresa-karaoke-asesinato-grupo-navidad-137332825\" target=\"_blank\">Con karaoke y hasta con un asesinato: los mejores planes para cenas en grupo en Barcelona</a></h2><h2><a href=\"https://www.elperiodico.com/es/que-hacer/20261005/mundo-today-barcelona-colas-kilometricas-turistas-acampada-plaza-catalunya-135014967\" target=\"_blank\">La actualidad del mañana en Barcelona de El Mundo Today</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Cazadores de estrellas: ¿la última generación en disfrutar del cielo nocturno?",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/cazadores-estrellas-ultima-generacion-disfrutar-137870558",
+    "pubDate": "2026-12-28 10:49:24",
+    "category": "",
+    "description": "<h2>La afición por fotografiar el universo crece mientras empeoran las condiciones para su observación, debido a la contaminación lumínica y la proliferación de satélites artificiales. Hablamos con apasionados de la astrofotografía gallegos, que nos descubren diferentes secretos de la astronomía.</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Ismael Serrano celebrará sus 30 años de carrera en el Movistar Arena: \"Es el momento de empezar de nuevo\"",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261228/ismael-serrano-celebrara-30-anos-carrera-movistar-arena-fecha-entradas-137870561",
+    "pubDate": "2026-12-28 10:48:01",
+    "category": "",
+    "description": "<h2>El cantautor vallecano regresará a la capital el 19 de marzo de 2028 con 'Ese cuento tan bonito', una gira en la que combinará sus grandes éxitos con las canciones de su próximo disco</h2>",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Neus Costa, joven ganadera que ha ganado un premio nacional: \"Los animales no se toman días libres\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/neus-costa-joven-ganadera-ganado-137778017",
+    "pubDate": "2026-12-28 10:47:55",
+    "category": "",
+    "description": "<h2 class=\"item\">La joven ganadera de 29 ha sido reconocida por el Instituto de la Juventud por su aportación a la conservación de razas autóctonas de Ibiza</h2><h2 class=\"item\">Dirige una explotación en la finca familiar de 2.300 gallinas ponedoras, además de un menor número de cabras y ovejas autóctonas y es una de las impulsoras del reconocimiento oficial del <em>porc negre eivissenc</em></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Condenado por boicotear la reforma de un vecino: botellas de butano junto a una soldadura, agua para arruinar el cemento e insulto a los obreros",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/condenado-boicotear-reforma-vecino-botellas-137870555",
+    "pubDate": "2026-12-28 10:47:53",
+    "category": "",
+    "description": "<h2>Lanzaba agua contra el cemento que se colocaba en una pared para evitar que cuajara</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "El PSOE se sitúa en el 'no a la guerra' ante el ataque de EEUU a Cuba y Frente Amplio acusa a Trump de cometer un \"crimen contra el derecho internacional\"",
+    "link": "https://www.elperiodico.com/es/politica/20261228/psoe-guerra-eeuu-cuba-trump-reacciones-espana-pp-frente-amplio-ataque-estados-unidos-137870524",
+    "pubDate": "2026-12-28 10:45:35",
+    "category": "",
+    "description": "<h2 class=\"item\">Izquierda Unida reclama al Gobierno y a la UE una condena a la acción bélica de Estados Unidos</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20261228/ataque-ee-uu-cuba-directo-137868295\" target=\"_blank\">EEUU ataca Cuba: última hora, reacciones y consecuencias, en directo</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Cuando el duelo tiñe la Navidad: \"A veces la culpabilidad te hace sentir más cerca y, si disfrutas, más lejos\"",
+    "link": "https://www.elperiodico.com/es/ser-feliz/20261228/duelo-tine-navidad-culpabilidad-dv-137870317",
+    "pubDate": "2026-12-28 10:44:05",
+    "category": "",
+    "description": "<h2>Las psicólogas del centro Psigma de Manresa alertan de que las fiestas pueden intensificar el sentimiento de pérdida y la culpa de seguir disfrutando sin la persona querida</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Aday Mara muestra su madurez en el milagroso triunfo de los Thunder",
+    "link": "https://www.elperiodico.com/es/deportes/20261228/aday-mara-muestra-madurez-milagroso-137869619",
+    "pubDate": "2026-12-28 10:38:57",
+    "category": "",
+    "description": "<h2>El pívot maño logra 13 puntos y 6 rebotes en la increíble victoria ante los Rockets, mientras que los Nets de Jordi Fernández vuelven a caer ante los Knicks</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Calendario laboral de Madrid 2027: Semana Santa en marzo y vuelve el superpuente de diciembre",
+    "link": "https://www.elperiodico.com/es/economia/20261228/calendario-laboral-madrid-2027-festivos-dv-loc-137816174",
+    "pubDate": "2026-12-28 10:37:35",
+    "category": "",
+    "description": "<h2>El calendario de festivos de la capital consta de 9 fiestas de ámbito español, 3 de carácter autonómico y 2 locales</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Lara Ferreiro, psicóloga: \"Para Pau Cubarsí, mantener el vínculo con el negocio familiar de carpintería en l'Estanyol favorece la transmisión de valores como la humildad y el respeto por el esfuerzo de los demás\"",
+    "link": "https://www.elperiodico.com/es/ser-feliz/20261228/lara-ferreiro-psicologa-pau-cubarsi-dv-137870224",
+    "pubDate": "2026-12-28 10:36:48",
+    "category": "",
+    "description": "<h2 class=\"item\">La especialista analiza la influencia del entorno familiar del central del Barça y la importancia de mantener los vínculos con sus orígenes a pesar del éxito deportivo</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Paula Badosa (29 años): \"Aunque sea ciudadana del mundo, mi corazón siempre estará en Girona\"",
+    "link": "https://www.elperiodico.com/es/gente/20261228/paula-badosa-nacida-estados-unidos-casa-catalunya-begur-girona-idioma-catalan-dv-137811404",
+    "pubDate": "2026-12-28 10:26:00",
+    "category": "",
+    "description": "<h2 class=\"item\">La tenista reivindica sus raíces catalanas y su vínculo con Girona, pese a haber nacido en Nueva York y representar a España</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Alba Carreres, periodista y escritora, sobre las bromas que hacen daño a nuestros hijos: \"Hay que pedir perdón y tomar nota\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/alba-carreres-periodista-escritora-bromas-137637772",
+    "pubDate": "2026-12-28 09:59:31",
+    "category": "",
+    "description": "<h2>Es importante reconocer las emociones de nuestros hijos antes de recurrir al humor y qué debemos hacer cuando una broma les hace sentir mal</h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20261227/txabi-franquesa-comico-educar-humor-137633123\">Txabi Franquesa, cómico, sobre educar con humor: \"Es más sano que tu hijo piense que estás medio loca a que estés siempre enfadada\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Un robot “ciego” patina en monopatín como un humano sin cámaras ni sensores táctiles",
     "link": "https://www.elperiodico.com/es/tendencias21/20261228/robot-ciego-patina-monopatin-humano-137868988",
     "pubDate": "2026-12-28 09:40:47",
