@@ -1,5 +1,86 @@
 [
   {
+    "title": "Un robot “ciego” patina en monopatín como un humano sin cámaras ni sensores táctiles",
+    "link": "https://www.elperiodico.com/es/tendencias21/20261228/robot-ciego-patina-monopatin-humano-137868988",
+    "pubDate": "2026-12-28 09:40:47",
+    "category": "",
+    "description": "<h2>Una inteligencia artificial interpreta las señales de sus articulaciones para detectar la posición de la tabla y ejecutar movimientos complejos</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Trump anuncia que Estados Unidos ha lanzado un \"ataque de precisión\" contra Cuba",
+    "link": "https://www.elperiodico.com/es/fotos/internacional/trump-anuncia-estados-unidos-lanzado-ataque-precisio-cuba-fotos-137868897",
+    "pubDate": "2026-12-28 09:39:07",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "De Granollers a la pantalla: el rincón de la ciudad que ya forma parte de la historia de Netflix",
+    "link": "https://www.elperiodico.com/es/barcelona/granollers/20261228/barcelona-granollers-rodajes-cine-pavello-municipal-el-parquet-el-gran-salto-dv-loc-118399721",
+    "pubDate": "2026-12-28 09:35:00",
+    "category": "",
+    "description": "<h2 class=\"item\">En la provincia de Barcelona se han rodado multitud de filmes de directores españoles e internacionales</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/granollers/20250529/granollers-redibuja-barrio-hostal-vivienda-117998027\" >Granollers redibuja el barrio del Hostal: más vivienda y zonas verdes</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/granollers/20250519/arranca-granollers-cuarta-edicion-festival-117554852\" >Granollers estrena la cuarta edición del festival itinerante de creación contemporánea en catalán Límbic</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Fiat 500 Hybrid, pasión italiana, grandes prestaciones y una financiación de ensueño, desde 169 euros al mes",
+    "link": "https://www.elperiodico.com/es/motor/20261228/fiat-500-hybrid-pasion-italiana-137806751",
+    "pubDate": "2026-12-28 09:30:35",
+    "category": "",
+    "description": "<h2>Referente entre los compactos de vocación urbanita, el Fiat 500 se encuentra en el podio de los modelos más vendidos de su segmento.</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Solo es innovación si llega al paciente",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/innovacion-llega-paciente-bc-137868655",
+    "pubDate": "2026-12-28 09:25:01",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Precio de la gasolina y diésel hoy, 28 de diciembre en España: consulta el precio de los carburantes",
+    "link": "https://www.elperiodico.com/es/economia/20261228/precio-gasolina-diesel-hoy-28-diciembre-dv-137868540",
+    "pubDate": "2026-12-28 09:21:57",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Guerra de EEUU e Israel contra Irán, en directo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260303/afectara-espana-conflicto-iran-gas-gasolina-luz-inflacion-euribor-127492297\">¿Cómo afectará a España el conflicto con Irán? Gas, gasolina, luz, inflación y euríbor, en el punto de mira</a></h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "Precio del petróleo hoy, 28 de diciembre por la Guerra en Irán: consulta el precio del barril de Brent",
+    "link": "https://www.elperiodico.com/es/economia/20261228/precio-petroleo-hoy-28-diciembre-dv-137868548",
+    "pubDate": "2026-12-28 09:21:49",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Guerra de EEUU e Israel contra Irán, en directo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260303/afectara-espana-conflicto-iran-gas-gasolina-luz-inflacion-euribor-127492297\">¿Cómo afectará a España el conflicto con Irán? Gas, gasolina, luz, inflación y euríbor, en el punto de mira</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Embalses hoy, 28 de diciembre en Catalunya: consulta el estado de Sau, Foix, Susqueda y el resto de pantanos",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/embalses-hoy-catalunya-28-diciembre-dv-137868541",
+    "pubDate": "2026-12-28 09:21:45",
+    "category": "",
+    "description": "<h2 class=\"item\">Consulta el nivel de los pantanos catalanes, según los últimos datos de la Agència Catalana de l'Aigua</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20250922/noticias-google-discover-el-periodico-121841727\">Configura las noticias de Google para no perderte nada de EL PERIÓDICO</a></h2>",
+    "topic": "estado de los embalses",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El ataque de Trump contra Cuba rompe la calma navideña en las Bolsas",
+    "link": "https://www.elperiodico.com/es/economia/20261228/ataque-trump-cuba-rompe-calma-137868266",
+    "pubDate": "2026-12-28 09:02:17",
+    "category": "",
+    "description": "<h2>Donald Trump anuncia un “ataque de precisión” contra el puerto de La Habana y agita los futuros de Wall Street</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Al menos once desaparecidos en el derrumbe de un edificio de viviendas en Alemania",
     "link": "https://www.elperiodico.com/es/internacional/20261228/once-desaparecidos-derrumbe-edificio-viviendas-137868052",
     "pubDate": "2026-12-28 08:52:38",
