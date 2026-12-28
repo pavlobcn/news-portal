@@ -1,4 +1,4 @@
-# News for 2026-12-28 14:56
+# News for 2026-12-28 15:58
 
 Previous day: [2026-12-27](./data/2026-12-27.md)
 
@@ -7,10 +7,14 @@ Previous day: [2026-12-27](./data/2026-12-27.md)
 
 ## www.elperiodico.com
 23:59 [La nueva planta de hidrógeno verde de Dos Hermanas tendrá capacidad para producir más de 3.000 toneladas al año](https://www.elperiodico.com/es/economia/20261228/nueva-planta-hidrogeno-verde-hermanas-137867486)<br>
+15:12 [El Supremo obliga a Telefónica y Yoigo a enviar las facturas en papel salvo que el cliente acepte recibirlas por vía electrónica](https://www.elperiodico.com/es/economia/20261228/supremo-obliga-telefonica-yoigo-enviar-facturas-papel-137881185)<br>
+15:00 [Cuba: la tierra que busca su voz antes de que anochezca](https://www.elperiodico.com/es/ocio-y-cultura/libros/20261228/cuba-memorias-pulidas-oleaje-abril-suplemento-literario-129971879)<br>
 14:48 [Los agentes de IA pueden "enloquecer" por errores tan simples como una página web caída](https://www.elperiodico.com/es/tendencias21/20261228/agentes-ia-enloquecer-errores-simples-137880423)<br>
 14:18 [Relacionan las alucinaciones en el párkinson con una actividad cerebral similar a la del sueño](https://www.elperiodico.com/es/sanidad/20261228/relacionan-alucinaciones-parkinson-actividad-cerebral-similar-sueno-sant-pau-137878942)<br>
 14:06 [La UB y la Generalitat impulsan una formación pionera para la reinserción laboral de los presos](https://www.elperiodico.com/es/sociedad/20261228/universitat-de-barcelona-conselleria-de-justicia-reinsercion-laboral-presos-catalanes-formacion-137877480)<br>
 14:04 [Los Mossos investigan la muerte de un hombre frente a una escuela de Sant Adrià de Besòs](https://www.elperiodico.com/es/sucesos/20261228/mossos-investigan-muerte-hombre-frente-sant-adria-escuela-137877668)<br>
+14:03 [Hablan los cubanos en el exilio: "Hay mucha incertidumbre, no sabemos qué va a pasar, pero estamos contentos"](https://www.elperiodico.com/es/internacional/20261228/hablan-cubanos-exilio-hay-incertidumbre-137877900)<br>
+13:55 [El ataque 'silencioso' de Trump a Cuba apenas despertó a La Habana: "La gente seguía durmiendo"](https://www.elperiodico.com/es/internacional/20261228/miossoty-paradelo-ataque-habana-ahora-137877896)<br>
 13:47 [Sanidad ordena la retirada del complejo vitamínico Viltalfer por contener principios activos para tratar la disfunción eréctil](https://www.elperiodico.com/es/sociedad/20261228/sanidad-retirada-complejo-vitaminico-viltalfer-137875860)<br>
 13:46 [Los hospitales refuerzan el uso de la mascarilla por el aumento de la gripe, que cuadruplica la incidencia del covid en Catalunya: "Estamos a tope"](https://www.elperiodico.com/es/sanidad/20261228/mascarillas-refuerzan-hospitales-aumento-gripe-cataluna-137872563)<br>
 13:39 [Nagori](https://www.elperiodico.com/es/opinion/20261228/nagori-137116634)<br>
