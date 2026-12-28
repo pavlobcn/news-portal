@@ -1,5 +1,149 @@
 [
   {
+    "title": "La morosidad de la banca baja en octubre al 2,49% y sigue en mínimos desde julio de 2008",
+    "link": "https://www.elperiodico.com/es/economia/20261228/morosidad-banca-baja-octubre-2-137875066",
+    "pubDate": "2026-12-28 12:47:12",
+    "category": "",
+    "description": "<h2 class=\"item\">Los créditos dudosos disminuyen un 9,1% en el último año, mientras que la cartera crediticia crece un 3,8% y supera los 1,26 billones de euros</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El último informe sobre el sector alimentario catalán alerta de la extinción de fruterías, pescaderías, carnicerías y hornos de pan",
+    "link": "https://www.elperiodico.com/es/economia/20261228/informe-produccion-agroalimentaria-catalana-2025-fruterias-pescaderias-comercio-proximidad-137874328",
+    "pubDate": "2026-12-28 12:47:09",
+    "category": "",
+    "description": "<h2>Mientras empresas como Vall Companys, Nestlé España, Agrolimen y Damm figuran en el 'top 10' agroalimentario de España, preocupa la evolución de los pequeños comercios de proximidad, que cada vez pierden más peso</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "Interior incorpora a Palma al despliegue de mediadores de la ONU ante el auge de la ruta migratoria balear",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/interior-incorpora-palma-despliegue-mediadores-137867437",
+    "pubDate": "2026-12-28 12:46:28",
+    "category": "",
+    "description": "<h2>La capital balear será uno de los cuatro puntos de España donde estos profesionales asistirán a los migrantes recién llegados y les informarán de las posibilidades de acogerse al retorno voluntario</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Philippine Leroy-Beaulieu, sobre su personaje en 'Emily in Paris': \"Es dura, pero a veces las personas duras son realmente buenas\"",
+    "link": "https://www.elperiodico.com/es/gente/20261228/philippine-leroy-beaulieu-personaje-emily-137874320",
+    "pubDate": "2026-12-28 12:42:34",
+    "category": "",
+    "description": "",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Illa cierra filas con Òmnium en la defensa del catalán ante un Gobierno del PP y Vox",
+    "link": "https://www.elperiodico.com/es/politica/20261228/salvador-illa-defensa-catalan-omnium-gobierno-pp-vox-catalunya-137871969",
+    "pubDate": "2026-12-28 12:40:38",
+    "category": "",
+    "description": "<h2>La entidad reclama al president un compromiso \"valiente\" para proteger la lengua y el autogobierno ante la \"involución españolista\" del futuro ejecutivo</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261226/illa-tiende-mano-feijoo-llegar-137842024\" target=\"_blank\">Illa tiende la mano a Feijóo para llegar a acuerdos, pero exige respeto por el autogobierno y el catalán</a></h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261222/salvador-illa-radical-defensa-autogobierno-catalunya-descarta-remodelacion-govern-137743610\" target=\"_blank\">Illa promete ser \"radical\" en la defensa del autogobierno de Catalunya ante el PP y Vox y descarta remodelar el Govern</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El refugio de Luis Enrique (56 años) es un pequeño pueblo de 100 habitantes: «Recuerdo cuando venía con un Opel Calibra a pasar los veranos»",
+    "link": "https://www.elperiodico.com/es/gente/20261228/refugio-luis-enrique-56-anos-137874762",
+    "pubDate": "2026-12-28 12:38:19",
+    "category": "",
+    "description": "<h2>El entrenador del París Saint-Germain mantiene un vínculo especial con Soirana, una pequeña localidad donde nació su madre y donde pasó buena parte de su infancia rodeado de sus abuelos, tíos y primos</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 55
+  },
+  {
+    "title": "El furor por los cromos del Mundial dispara la facturación de Panini España hasta los 200 millones de euros",
+    "link": "https://www.elperiodico.com/es/economia/20261228/resultados-panini-2026-furor-cromos-mundial-dispara-facturacion-panini-137873373",
+    "pubDate": "2026-12-28 12:35:21",
+    "category": "",
+    "description": "<h2>La empresa con sede en Torroella de Montgrí nombra director general a Andreu Bussot, quien toma el relevo a un Lluís Torrent nombrado extraordinariamente presidente del consejo de administración</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20260615/mundial-cromos-2026-mercado-negro-ilegal-sant-antoni-barcelona-dv-loc-131406038\" target=\"_blank\">El Mundial de fútbol 2026 desata la fiebre por los cromos, el mercado negro y la venta ilegal</a></h2>",
+    "topic": "спорт",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "La ampliación del bus exprés X1 hasta Zona Universitària dispara un 22% el número de viajeros",
+    "link": "https://www.elperiodico.com/es/barcelona/20261228/ampliacion-bus-expres-x1-zona-dispara-22-numero-de-viajeros-137874147",
+    "pubDate": "2026-12-28 12:34:37",
+    "category": "",
+    "description": "<h2>La línea de TMB roza las 5.800 validaciones diarias en días laborables tras prolongar su recorrido desde Francesc Macià y estudia reforzar el servicio en las horas punta</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20260921/linea-bus-expres-x1-estrena-prolongacion-zona-universitaria-134513655\" target=\"_blank\">El bus exprés X1 amplía su recorrido en Barcelona y suma ocho nuevas paradas en Diagonal</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La fiscal que se enfrentó a García Ortiz y luego no fue renovada recurre al Supremo y llama \"farsa\" al nombramiento de su sucesora",
+    "link": "https://www.elperiodico.com/es/politica/20261228/fiscal-enfrento-garcia-ortiz-recurre-supremo-farsa-nombramiento-sucesora-137874441",
+    "pubDate": "2026-12-28 12:33:36",
+    "category": "",
+    "description": "<h2>Peramato relevó a finales de abril a Almudena Lastra, que testificó contra el exfiscal general en su juicio</h2>",
+    "topic": "політика",
+    "topic_match_probability": 50
+  },
+  {
+    "title": "Susanna Griso, sobre sus propósitos para el año nuevo: \"Me gusta mucho recibir en casa, tanto en Madrid como en el Empordà. Siempre tengo la casa llena de gente\"",
+    "link": "https://www.elperiodico.com/es/gente/20261228/susanna-griso-propositos-ano-nuevo-navidad-dv-137872217",
+    "pubDate": "2026-12-28 12:30:53",
+    "category": "",
+    "description": "<h2 class=\"item\">La periodista está a punto de cerrar un 2026 marcado por su casamiento a finales de julio con Luis Enríquez Nistal, exconsejero delegado del grupo de comunicación Vocento</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261206/susanna-griso-infancia-padres-hijos-mar-costa-brava-emporda-dv-135683588\" >Susanna Griso (57 años), sobre su infancia: \"Al ser la pequeña, tenía a seis hermanos dispuestos a educarme a todas horas\"</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 60
+  },
+  {
+    "title": "José Andrés (57 años), chef, sobre celebrar la Navidad: \"Me he criado en Catalunya, y yo me acuerdo de una abuela segunda mía con la que siempre teníamos que hacer la escudella y carn d'olla\"",
+    "link": "https://www.elperiodico.com/es/gente/20261228/jose-andres-chef-navidad-washington-cataluna-carn-olla-canelones-sant-esteve-dv-137629936",
+    "pubDate": "2026-12-28 12:30:00",
+    "category": "",
+    "description": "<h2>El cocinero destaca lo que significa para él cocinar en esta época: \"A mí me gusta cocinar, poner la olla al fuego, esa espera donde compartes la cocina con la gente que quieres\"</h2><h2><a href=\"https://www.elperiodico.com/es/politica/20261208/catalunya-reivindica-gastronomia-estados-unidos-video-publicidad-times-square-nueva-york-ferran-adria-137295293\">Catalunya reivindica su gastronomía en Estados Unidos con una campaña publicitaria en Times Square</a></h2><h2><a href=\"https://www.elperiodico.com/es/gente/20261107/jose-andres-chef-origenes-asturianos-fabada-infancia-dv-135996132\">José Andres, sobre sus orígenes y su primera fabada: \"La recuerdo de pequeño en Barcelona. No recuerdo haberla comido en Asturias porque me fui cuando tenía 5 años\"</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Zeekr 7GT: un eléctrico premium que planta cara a sus rivales europeos",
+    "link": "https://www.elperiodico.com/es/motor/20261228/zeekr-7gt-electrico-premium-planta-cara-rivales-europeos-137777472",
+    "pubDate": "2026-12-28 12:29:57",
+    "category": "",
+    "description": "<h2>Ganador de la votación de julio del Premio Coche del Año de los Lectores, ofrece hasta 646 CV, 655 kilómetros de autonomía y cargas en 13 minutos</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Muere Enric Pantaleoni, entusiasta de la Rambla y alma de la Sastrería Modelo",
+    "link": "https://www.elperiodico.com/es/barcelona/20261228/muere-enric-pantaleoni-entusiasta-rambla-alma-sastreria-modelo-barcelona-137873981",
+    "pubDate": "2026-12-28 12:26:55",
+    "category": "",
+    "description": "<h2>El empresario, que dirigió la tienda de la Rambla de Canaletes durante medio siglo y se implicó a fondo en Ciutat Vella, fallece a los 92 años</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20201014/amics-de-la-rambla-exige-al-ayuntamiento-la-reforma-del-paseo-8155692\">Amics de la Rambla exige al ayuntamiento la reforma del paseo</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Carmen Borrego, tajante ante los rumores de reconciliación con Terelu Campos vía exclusiva: \"No creo que ninguno de nosotros estemos jugando con este tema\"",
+    "link": "https://www.elperiodico.com/es/gente/20261228/carmen-borrego-tajante-rumores-reconciliacion-terelu-campos-dv-137874015",
+    "pubDate": "2026-12-28 12:25:14",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/yotele/20261219/terelu-campos-responde-viernes-carmen-borrego-acentua-cisma-familiar-hija-de-puta-137662873\" >Terelu Campos responde en 'De viernes' a Carmen Borrego y acentúa el cisma familiar: \"Ha llamado hija de puta a mi Alejandra\"</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "El monasterio de Sant Pere de Rodes cerrará 3 meses por obras",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261228/monasterio-sant-pere-rodes-cerrara-137873399",
+    "pubDate": "2026-12-28 12:19:49",
+    "category": "",
+    "description": "<h2>El Departamento de Cultura invertirá 1,9 millones de euros en unas obras de mejora que obligarán a cerrar el monasterio de Sant Pere de Rodes hasta el 9 de marzo</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Los 50 líderes empresariales más valorados de Catalunya en 2026",
+    "link": "https://www.elperiodico.com/es/economia/20261228/50-lideres-empresariales-valorados-catalunya-137872931",
+    "pubDate": "2026-12-28 11:56:07",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Barcelona estrena en el paseo de la Vall d'Hebron la primera electrolinera de recarga ultrarrápida de la ciudad: \"Es un avance de la Ronda de Dalt del futuro\"",
     "link": "https://www.elperiodico.com/es/barcelona/20261228/barcelona-estrena-paseo-vall-dhebron-primera-electrolinera-recarga-ultrarrapida-137870277",
     "pubDate": "2026-12-28 11:51:22",
@@ -14,6 +158,15 @@
     "pubDate": "2026-12-28 11:47:37",
     "category": "",
     "description": "<h2>El Plan Especial de Campanar y Beniferri permitirá rellenar con viviendas y equipamientos parcelas que, dentro de la transformación del barrio, han ido quedando abandonadas</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Una vida extra para Sekulic",
+    "link": "https://as.com/baloncesto/euroliga/una-vida-extra-para-sekulic-f202612-n/",
+    "pubDate": "2026-12-28 11:45:26",
+    "category": "Baloncesto",
+    "description": "El técnico del Barcelona seguirá en su cargo al menos hasta el partido del miércoles, en Estambul. Ya suenan, eso sí, nombres para ocupar su puesto.",
     "topic": "",
     "topic_match_probability": 0
   },
