@@ -1,4 +1,4 @@
-# News for 2026-12-28 19:59
+# News for 2026-12-28 20:53
 
 Previous day: [2026-12-27](./data/2026-12-27.md)
 
@@ -11,6 +11,8 @@ Previous day: [2026-12-27](./data/2026-12-27.md)
 
 ## www.elperiodico.com
 23:59 [La nueva planta de hidrógeno verde de Dos Hermanas tendrá capacidad para producir más de 3.000 toneladas al año](https://www.elperiodico.com/es/economia/20261228/nueva-planta-hidrogeno-verde-hermanas-137867486)<br>
+20:52 [La CNT denuncia que Focus puede vulnerar el derecho a huelga con las funciones del día 31](https://www.elperiodico.com/es/ocio-y-cultura/20261228/cnt-denuncia-focus-vulnerar-derecho-137887903)<br>
+20:07 [Hospitalizados un bebé, dos niños y un hombre intoxicados por monóxido de carbono en la Región de Murcia](https://www.elperiodico.com/es/sucesos/20261228/hospitalizados-bebe-ninos-hombre-intoxicados-137890155)<br>
 19:30 [Barcelona aprueba las bases para levantar 238 pisos protegidos y oficinas en un sector industrial del 22@ de Sant Martí](https://www.elperiodico.com/es/barcelona/20261228/barcelona-avanza-proyecto-pisos-vivienda-protegida-22-137881396)<br>
 19:29 [Prisión provisional para el joven de 23 años acusado de matar a otro en Igualada](https://www.elperiodico.com/es/sucesos/20261228/prision-provisional-muerte-igualada-navidad-137888591)<br>
 18:41 [Un estudio en Can Ruti reduce el temblor esencial con ultrasonidos focalizados a cada lado del cerebro](https://www.elperiodico.com/es/salud/20261228/catalunya-reduce-temblor-esencial-can-ruti-137887394)<br>

@@ -9,6 +9,87 @@
     "topic_match_probability": 0
   },
   {
+    "title": "La CNT denuncia que Focus puede vulnerar el derecho a huelga con las funciones del día 31",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261228/cnt-denuncia-focus-vulnerar-derecho-137887903",
+    "pubDate": "2026-12-28 20:52:52",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261226/grup-focus-subraya-huelga-cnt-137838803\" target=\"_blank\">Grup Focus subraya que la huelga de la CNT no afectará a sus representaciones teatrales</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261203/barcelona-entradas-teatro-descuentos-espectaculos-dv-loc-136959765\">Entradas a mitad de precio en Barcelona: cómo conseguir descuentos de última hora en conciertos y teatros</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Siete de cada diez restaurantes permite llevarse la comida que sobra y casi el 60% reutiliza los excedentes",
+    "link": "https://www.elperiodico.com/es/economia/20261228/siete-cada-diez-restaurantes-permite-llevarse-comida-casa-137890962",
+    "pubDate": "2026-12-28 20:46:44",
+    "category": "",
+    "description": "<h2>El 91,1% de los establecimientos ya aplica alguna medida contra el desperdicio alimentario, según un diagnóstico del Ministerio de Agricultura realizado a 216 negocios</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Cuba dice que \"nunca\" atacará EEUU, pero que \"jamás\" renunciará al derecho a defenderse",
+    "link": "https://www.elperiodico.com/es/videos/internacional/cuba-dice-atacara-eeuu-renunciara/137890565.shtml",
+    "pubDate": "2026-12-28 20:26:42",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Los cubanos de Alicante ante la ofensiva de Trump: “No es un ataque a Cuba, es un ataque al régimen”",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/cubanos-alicante-trump-ataque-cuba-137890353",
+    "pubDate": "2026-12-28 20:15:38",
+    "category": "",
+    "description": "<h2>Residentes en la provincia confían en que la intervención de Estados Unidos precipite el final del castrismo entre el temor por sus familiares en la isla y el recuerdo de la operación contra Maduro en Venezuela</h2>",
+    "topic": "політика",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Armengol apela al \"no a la guerra\" e insta al futuro Gobierno que se posicione ante el ataque de Trump a Cuba: \"Esperamos una reacción similar\"",
+    "link": "https://www.elperiodico.com/es/politica/20261228/armengol-guerra-cuba-trump-ataque-militar-la-habana-cadenas-hoteleras-137890214",
+    "pubDate": "2026-12-28 20:11:05",
+    "category": "",
+    "description": "<h2 class=\"item\">Representantes del PSIB, Més per Mallorca y Podemos rechazan la intervención militar estadounidense y reivindican el respeto al derecho internacional</h2><h2 class=\"item\">El presidente de Vox en las islas, Grabriel Le Senne, acusa a la izquierda de \"defender la dictadura comunista cubana\", mientras que los principales dirigentes del PP en balear todavía no se han pronunciado públicamente </h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Hospitalizados un bebé, dos niños y un hombre intoxicados por monóxido de carbono en la Región de Murcia",
+    "link": "https://www.elperiodico.com/es/sucesos/20261228/hospitalizados-bebe-ninos-hombre-intoxicados-137890155",
+    "pubDate": "2026-12-28 20:07:56",
+    "category": "",
+    "description": "<h2>Una mujer dio la voz de alarma al quedar inconscientes el resto de afectados de la unidad familiar</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Colau se pone un pin republicano en su estreno en la Zarzuela",
+    "link": "https://www.elperiodico.com/es/videos/politica/colau-pone-pin-republicano-estreno/137889983.shtml",
+    "pubDate": "2026-12-28 20:03:11",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los futbolistas exigen su derecho a la desconexión digital durante las vacaciones: \"El tiempo alejado del club no equivale necesariamente a un descanso completo\"",
+    "link": "https://www.elperiodico.com/es/deportes/20261228/futbolistas-exigen-derecho-desconexion-digital-vacaciones-137709964",
+    "pubDate": "2026-12-28 20:00:24",
+    "category": "",
+    "description": "<h2>El último informe de FIFPro, el sindicato mundial de jugadores, alerta sobre las afecciones a la salud física y mental del control de la actividad durante los periodos sin competición.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Los chalecos GPS, un arma de doble filo para clubs y futbolistas",
+    "link": "https://www.elperiodico.com/es/deportes/20261228/chalecos-gps-arma-doble-filo-137875347",
+    "pubDate": "2026-12-28 20:00:23",
+    "category": "",
+    "description": "<h2>Los dispositivos GPS permiten a los clubs controlar las cargas de trabajo de sus jugadores, optimizar su rendimiento y tratar de prevenir lesiones, pero su uso se ha extendido también a los periodos de descanso.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Trump no duerme bien",
     "link": "https://www.elperiodico.com/es/opinion/20261228/trump-duerme-no-cuba-isla-epstein-137889367",
     "pubDate": "2026-12-28 19:58:18",
