@@ -1,4 +1,4 @@
-# News for 2026-12-29 09:58
+# News for 2026-12-29 10:52
 
 Previous day: [2026-12-28](./data/2026-12-28.md)
 
@@ -7,6 +7,12 @@ Previous day: [2026-12-28](./data/2026-12-28.md)
 06:04 [Implosión en el Barça Basket](https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/)<br>
 
 ## www.elperiodico.com
+10:38 [Sito Miñanco, trasladado a Córdoba desde la cárcel de A Lama (Pontevedra)](https://www.elperiodico.com/es/sucesos/20261229/sito-minanco-trasladado-cordoba-carcel-137899189)<br>
+10:31 [Los mayores de 65 años protagonizan el 90% del incremento de los donativos en España](https://www.elperiodico.com/es/sociedad/20261229/mayores-donaciones-donativos-solidaridad-incremento-137897797)<br>
+10:26 [Los funiculares de Montserrat se detendrán después de las fiestas de Navidad](https://www.elperiodico.com/es/catalunya/20261229/funiculares-montserrat-detendran-despues-fiestas-navidad-137898807)<br>
+10:18 [Andrés, médico cubano en València: "Mi familia está preocupada, pero harta de tanta escasez"](https://www.elperiodico.com/es/internacional/20261229/andres-medico-cubano-valencia-familia-137897878)<br>
+10:13 [Neus, cooperante española en Cuba: "La resiliencia de los cubanos es brutal"](https://www.elperiodico.com/es/internacional/20261229/neus-cooperante-espanola-cuba-resiliencia-137897869)<br>
+10:00 [Anabel Alonso (62 años) sobre sus deseos para 2027: "Salud, respeto y tolerancia"](https://www.elperiodico.com/es/gente/20261229/anabel-alonso-actriz-navidad-hijo-dv-137784577)<br>
 09:40 [Un robot japonés resuelve el cubo de Rubik en solo 81 milésimas de segundo y bate el récord mundial](https://www.elperiodico.com/es/tendencias21/20261229/robot-japones-resuelve-cubo-rubik-137897482)<br>
 09:39 [La Sindicatura de Barcelona reclama más espacio para los niños con discapacidad en la cabalgata de Reyes](https://www.elperiodico.com/es/barcelona/20261229/cabalgata-reyes-barcelona-2027-cambios-accesibilidad-discapacidad-137896910)<br>
 09:37 [Las agencias de viajes tras el ataque a Cuba: "El destino estaba en mínimos"](https://www.elperiodico.com/es/economia/20261229/agencias-viajes-ataque-cuba-turismo-137897364)<br>
