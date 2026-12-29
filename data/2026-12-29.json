@@ -1,5 +1,59 @@
 [
   {
+    "title": "El PP reclama explicaciones sobre los menores tutelados tras el tirón mortal de Vilassar",
+    "link": "https://www.elperiodico.com/es/sociedad/20261229/pp-explicaciones-menores-tutelados-vilassar-137917581",
+    "pubDate": "2026-12-29 18:26:56",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica",
+    "link": "https://www.elperiodico.com/es/economia/20261229/agencia-tributaria-detecta-nuevos-accesos-137917711",
+    "pubDate": "2026-12-29 18:25:01",
+    "category": "",
+    "description": "",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "La NASA prepara una base militarmente protegida en la Luna ante una posible amenaza de China",
+    "link": "https://www.elperiodico.com/es/tendencias21/20261229/nasa-prepara-base-militarmente-protegida-137917327",
+    "pubDate": "2026-12-29 18:11:30",
+    "category": "",
+    "description": "<h2>La agencia espacial estadounidense considera que la creciente rivalidad internacional obliga a reforzar la seguridad de sus futuras instalaciones en el satélite</h2>",
+    "topic": "політика",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "Un estudio alerta de las desigualdades sociales en la salud mental de jóvenes en Catalunya",
+    "link": "https://www.elperiodico.com/es/sanidad/20261229/alerta-desigualdades-salud-mental-idiapjgol-137917104",
+    "pubDate": "2026-12-29 18:10:01",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Consumo vuelve a ampliar la alerta por semillas tóxicas en pimientas, con 17 productos afectados",
+    "link": "https://www.elperiodico.com/es/salud/20261229/consumo-nueva-alerta-semillas-pimienta-137916683",
+    "pubDate": "2026-12-29 18:00:41",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/salud/20261222/alerta-semillas-altamente-toxicas-pimientas-137760522\">La alerta por semillas \"altamente tóxicas\" afecta ya a más de un centenar de lotes de 30 productos de diferentes marcas</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Vídeo | Denunciado un saltador BASE por saltar en paracaídas desde la Torre de Pisa: se enfrenta a una multa de 10.000 euros",
+    "link": "https://www.elperiodico.com/es/internacional/20261229/video-denunciado-saltar-paracaidas-torre-pisa-multa-miles-euros-137916583",
+    "pubDate": "2026-12-29 17:57:54",
+    "category": "",
+    "description": "<h2>La policía lo ha localizado mientras abandonaba la ciudad en una furgoneta</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 85
+  },
+  {
     "title": "Humanidad y esperanza",
     "link": "https://www.elperiodico.com/es/opinion/20261229/humanidad-esperanza-nuevo-ano-2007-137916364",
     "pubDate": "2026-12-29 17:45:42",

@@ -1,4 +1,4 @@
-# News for 2026-12-29 17:50
+# News for 2026-12-29 18:54
 
 Previous day: [2026-12-28](./data/2026-12-28.md)
 
@@ -11,6 +11,9 @@ Previous day: [2026-12-28](./data/2026-12-28.md)
 06:04 [Implosión en el Barça Basket](https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/)<br>
 
 ## www.elperiodico.com
+18:25 [La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica](https://www.elperiodico.com/es/economia/20261229/agencia-tributaria-detecta-nuevos-accesos-137917711)<br>
+18:11 [La NASA prepara una base militarmente protegida en la Luna ante una posible amenaza de China](https://www.elperiodico.com/es/tendencias21/20261229/nasa-prepara-base-militarmente-protegida-137917327)<br>
+18:10 [Un estudio alerta de las desigualdades sociales en la salud mental de jóvenes en Catalunya](https://www.elperiodico.com/es/sanidad/20261229/alerta-desigualdades-salud-mental-idiapjgol-137917104)<br>
 17:45 [Humanidad y esperanza](https://www.elperiodico.com/es/opinion/20261229/humanidad-esperanza-nuevo-ano-2007-137916364)<br>
 17:38 [Exceso y miseria](https://www.elperiodico.com/es/opinion/20261229/exceso-miseria-ano-eclipse-fin-civilizacion-137916230)<br>
 17:30 [Muere un hombre en el incendio de su vivienda en Asturias](https://www.elperiodico.com/es/sucesos/20261229/muere-hombre-incendio-vivienda-asturias-137916135)<br>
