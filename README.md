@@ -1,13 +1,30 @@
-# News for 2026-12-29 05:58
+# News for 2026-12-29 06:59
 
 Previous day: [2026-12-28](./data/2026-12-28.md)
+
+## as.com
+06:04 [El Valencia visita a un Baskonia al alza](https://as.com/baloncesto/euroliga/el-valencia-visita-a-un-baskonia-al-alza-f202612-n/)<br>
+06:04 [Implosión en el Barça Basket](https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/)<br>
 
 ## www.elperiodico.com
 09:00 [El valor de tener electricidad cuando más se la necesita](https://www.elperiodico.com/es/economia/20261229/valor-electricidad-cuando-mas-necesita-activos-bc-137894119)<br>
 06:54 [¿Aún no sabes qué regalar? 30 ideas originales por menos de 60 euros que llegarán a tiempo para los Reyes Magos](https://www.elperiodico.com/es/shopping/20261229/regalos-navidad-menos-60-euros-acertar-ofertas-137486735)<br>
+06:12 [Un oficio, un proyecto propio y un sueño por cumplir](https://www.elperiodico.com/es/sociedad/20261229/oficio-proyecto-propio-sueno-cumplir-bc-137894740)<br>
+06:00 [Barcelona rebaja un 20% la adjudicación de contratos menores y sin publicidad](https://www.elperiodico.com/es/barcelona/20261229/barcelona-contratos-menores-contratacion-servicios-obras-137891042)<br>
+06:00 [El ‘éxodo’ de los vecinos que se van de Barcelona crece mientras la llegada de inmigrantes pierde fuelle](https://www.elperiodico.com/es/barcelona/20261229/barcelona-inmigracion-emigracion-poblacion-habitantes-extranjeros-137804609)<br>
+06:00 [El Eixample concentra los barrios con más llegadas y salidas de habitantes en Barcelona: “Los vecinos no pueden asumir el precio de la vivienda”](https://www.elperiodico.com/es/barcelona/20261229/barcelona-vivienda-eixample-barrios-fort-pienc-habitantes-137816919)<br>
+06:00 [Crear desde cero una plataforma con IA que ayuda a las pymes a obtener contratos públicos: así es la ‘start-up’ de un joven emprendedor de 20 años](https://www.elperiodico.com/es/economia/20261229/plataforma-ia-ayuda-pymes-contratos-publicos-joven-emprendedor-20-anos-137738734)<br>
+06:00 [Uno de cada cinco pacientes logra dejar los tranquilizantes con ayuda médica: "Temía no poder vivir sin la pastilla"](https://www.elperiodico.com/es/sanidad/20261229/pacientes-dejar-tranquilizantes-ayuda-medico-asustaba-vivir-sin-pastillas-137088045)<br>
+06:00 [Retrato del paciente que toma tranquilizantes: mujer de 67 años que lleva casi una década medicándose y quiere dejarlo](https://www.elperiodico.com/es/sanidad/20261229/consumidores-cronicos-hipnosedantes-benzodiacepinas-dispuestos-dejarlos-primer-paso-preguntar-137091001)<br>
+06:00 [La atención domiciliaria, el alcantarillado y los alojamientos de urgencia copan los grandes contratos del fin del mandato en Barcelona](https://www.elperiodico.com/es/barcelona/20261229/barcelona-ayuntamiento-inversion-contratos-atencion-domiciliaria-alcantarillado-alojamientos-urgencia-137885561)<br>
+06:00 [Xavier Varona, experto en IA: “Están dando un tanque con un cañón a todo el mundo"](https://www.elperiodico.com/es/sociedad/20261229/xavier-varona-experto-ia-dando-137894340)<br>
+06:00 [Nueve hospitales catalanes incorporan 10.400 placas solares para potenciar el autoconsumo](https://www.elperiodico.com/es/sociedad/20261229/nueve-hospitales-catalanes-disponen-autoconsumo-placas-solares-consumo-energia-renovable-hospitales-sanidad-137827829)<br>
+06:00 [El reto de hijos con padres separados para disfrutar de las fiestas navideñas sin que nadie tenga que quedarse fuera: "Me gustaría que estuviese toda la gente que quiero"](https://www.elperiodico.com/es/sociedad/20261229/reto-hijos-padres-separados-disfrutar-fiestas-navidenas-137894486)<br>
+05:57 [Guerra Ucrania - Rusia, última hora en directo](https://www.elperiodico.com/es/internacional/20261229/guerra-ucrania-rusia-ultima-hora-126605559)<br>
 05:55 [DIRECTO | Crisis en Oriente Medio: efectos de la guerra en Irán y en Israel](https://www.elperiodico.com/es/internacional/20261229/guerra-iran-israel-ultima-hora-directo-130265713)<br>
 05:52 [Ciberataques en España y en el mundo, en directo: última hora de las empresas afectadas, robo de datos e inteligencia artificial](https://www.elperiodico.com/es/economia/20261229/ciberataques-espana-ultima-hora-directo-137660590)<br>
 05:51 [EEUU ataca Cuba en directo: última hora, reacciones y claves](https://www.elperiodico.com/es/internacional/20261229/directo-eeuu-ataca-cuba-ultima-hora-reacciones-consecuencias-137867779)<br>
+05:30 [BBVA recibe por segundo año consecutivo el premio de Mejor Banca Privada de España](https://www.elperiodico.com/es/sostenibilidad-ahorro/20261229/bbva-recibe-segundo-ano-consecutivo-bc-137746779)<br>
 05:27 [La Generalitat avanza en el despliegue del Pla de barris i viles para mejorar la vida del vecindario en las zonas más vulnerables](https://www.elperiodico.com/es/sociedad/20261229/generalitat-avanza-despliegue-pla-barris-viles-vencindario-zonas-vulnerables-bc-137795005)<br>
 04:50 [Repensar a fuego lento](https://www.elperiodico.com/es/ocio-y-cultura/libros/20261229/repensar-fuego-lento-137737056)<br>
 04:50 ['El árbol más solitario del mundo', de Mariana Salomão Carrara: el territorio arrasado](https://www.elperiodico.com/es/ocio-y-cultura/libros/20261229/mariana-salomao-carrara-critica-libro-arbol-solitario-mundo-137701785)<br>
