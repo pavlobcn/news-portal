@@ -72,6 +72,15 @@
     "topic_match_probability": 100
   },
   {
+    "title": "Love of Lesbian inaugura su ciclo de tres conciertos en la sala Apolo de Barcelona.",
+    "link": "https://www.elperiodico.com/es/fotos/ocio-y-cultura/love-of-lesbian-inaugura-ciclo-137891596",
+    "pubDate": "2026-12-28 21:30:12",
+    "category": "",
+    "description": "<h2>Love of Lesbian inaugura su ciclo de tres conciertos en la sala Apolo de Barcelona.</h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 65
+  },
+  {
     "title": "Marco Rubio, el arquitecto de la campaña contra Cuba con la mirada en la Casa Blanca",
     "link": "https://www.elperiodico.com/es/internacional/20261228/marco-rubio-arquitecto-campana-cuba-137891662",
     "pubDate": "2026-12-28 21:29:46",
@@ -2059,6 +2068,15 @@
     "description": "<h2>Jaume Ríos y Eva Aranda explican cómo pudieron comprar su primera vivienda en Sants gracias a los Préstecs Emancipació, que financian sin intereses el 20% del valor del inmueble hasta un máximo de 50.000 euros</h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "Puesta en marcha de la nueva oficina antidesahucios catalana",
+    "link": "https://www.elperiodico.com/es/sociedad/20261228/puesta-marcha-nueva-oficina-antidesahucios-catalana-bc-137709824",
+    "pubDate": "2026-12-28 05:30:27",
+    "category": "",
+    "description": "<h2>El Govern y la Agència de l’Habitatge de Catalunya (AHC) despliegan el nuevo Servei de Protecció i Estabilitat Residencial (SPER), con el objetivo de reforzar la respuesta pública ante el riesgo de perder el hogar, ofreciendo asesoramiento jurídico y acompañamiento social</h2>",
+    "topic": "політика",
+    "topic_match_probability": 55
   },
   {
     "title": "El nuevo electrolizador de Repsol en Tarragona impulsa 1.000 empleos y perfiles clave para el hidrógeno renovable",

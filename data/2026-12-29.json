@@ -1,10 +1,118 @@
 [
   {
+    "title": "El Espanyol teme por Roberto: la Premier está dispuesta a pagar los 35 millones de su cláusula",
+    "link": "https://www.elperiodico.com/es/deportes/20261229/espanyol-teme-roberto-premier-dispuesta-137897080",
+    "pubDate": "2026-12-29 09:45:39",
+    "category": "",
+    "description": "<h2 class=\"item\">El Everton apuesta con fuerza por el delantero, que también está en el radar del Tottenham y el Chelsea. El cordobés, que suma nueve goles en la Liga, tendrá la última palabra.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Un robot japonés resuelve el cubo de Rubik en solo 81 milésimas de segundo y bate el récord mundial",
+    "link": "https://www.elperiodico.com/es/tendencias21/20261229/robot-japones-resuelve-cubo-rubik-137897482",
+    "pubDate": "2026-12-29 09:40:21",
+    "category": "",
+    "description": "<h2>El dispositivo supera la marca anterior de 0,103 segundos gracias a sus motores de alta velocidad y un sistema de control de precisión</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La Sindicatura de Barcelona reclama más espacio para los niños con discapacidad en la cabalgata de Reyes",
+    "link": "https://www.elperiodico.com/es/barcelona/20261229/cabalgata-reyes-barcelona-2027-cambios-accesibilidad-discapacidad-137896910",
+    "pubDate": "2026-12-29 09:39:35",
+    "category": "",
+    "description": "<h2>Pide ampliar la capacidad de las zonas reservadas, mejorar su acceso y evitar que otros asistentes impidan la visión de las carrozas</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261228/regalos-navidad-wallapop-reventa-28-diciembre-137872468\" >Los regalos de Navidad que nadie quiere: Wallapop vive su día con más anuncios del año</a></h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261216/feria-reyes-gran-via-barcelona-2026-fechas-horarios-137543570\" target=\"_blank\">Vuelve la Feria de Reyes de la Gran Via de Barcelona con más de 170 casetas de juguetes, regalos y churrerías</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La UE evita condenar el ataque de EEUU a Cuba en un comunicado sin la firma de Eslovaquia",
+    "link": "https://www.elperiodico.com/es/internacional/20261229/ue-evita-condenar-ataque-eeuu-cuba-comunicado-sin-eslovaquia-137897097",
+    "pubDate": "2026-12-29 09:37:52",
+    "category": "",
+    "description": "<h2>Los Veintiséis piden \"máxima contención\" y respeto al Derecho Internacional, al tiempo que reclaman la liberación de todos los presos políticos en la isla</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Las agencias de viajes tras el ataque a Cuba: \"El destino estaba en mínimos\"",
+    "link": "https://www.elperiodico.com/es/economia/20261229/agencias-viajes-ataque-cuba-turismo-137897364",
+    "pubDate": "2026-12-29 09:37:08",
+    "category": "",
+    "description": "<h2>El sector señala que la isla sufría un bloqueo total y escasas reservas previas al ataque de este lunes por parte de EEUU</h2>",
+    "topic": "політика",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "Embalses hoy, 29 de diciembre en Catalunya: consulta el estado de Sau, Foix, Susqueda y el resto de pantanos",
+    "link": "https://www.elperiodico.com/es/sociedad/20261229/embalses-hoy-catalunya-29-diciembre-dv-137896977",
+    "pubDate": "2026-12-29 09:29:16",
+    "category": "",
+    "description": "<h2 class=\"item\">Consulta el nivel de los pantanos catalanes, según los últimos datos de la Agència Catalana de l'Aigua</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20250922/noticias-google-discover-el-periodico-121841727\">Configura las noticias de Google para no perderte nada de EL PERIÓDICO</a></h2>",
+    "topic": "estado de los embalses",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Precio de la gasolina y diésel hoy, 29 de diciembre en España: consulta el precio de los carburantes",
+    "link": "https://www.elperiodico.com/es/economia/20261229/precio-gasolina-diesel-hoy-29-diciembre-dv-137896934",
+    "pubDate": "2026-12-29 09:29:11",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Guerra de EEUU e Israel contra Irán, en directo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260303/afectara-espana-conflicto-iran-gas-gasolina-luz-inflacion-euribor-127492297\">¿Cómo afectará a España el conflicto con Irán? Gas, gasolina, luz, inflación y euríbor, en el punto de mira</a></h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 45
+  },
+  {
+    "title": "Precio del petróleo hoy, 29 de diciembre por la Guerra en Irán: consulta el precio del barril de Brent",
+    "link": "https://www.elperiodico.com/es/economia/20261229/precio-petroleo-hoy-29-diciembre-dv-137896985",
+    "pubDate": "2026-12-29 09:28:52",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Guerra de EEUU e Israel contra Irán, en directo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260303/afectara-espana-conflicto-iran-gas-gasolina-luz-inflacion-euribor-127492297\">¿Cómo afectará a España el conflicto con Irán? Gas, gasolina, luz, inflación y euríbor, en el punto de mira</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Ibex 35 abre con leves subidas y se mantiene por encima de los 19.500 puntos con el Brent en 90 dólares",
+    "link": "https://www.elperiodico.com/es/economia/20261229/cronica-ibex-35-bolsa-29-diciembre-2026-137897025",
+    "pubDate": "2026-12-29 09:27:21",
+    "category": "",
+    "description": "<h2>El selectivo español avanza un 0,1% en una jornada de escasa actividad por las fiestas navideñas, marcada por la tensión geopolítica y comercial</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La vivienda supera los precios de la burbuja, pero siete de cada diez capitales siguen por debajo de los máximos",
+    "link": "https://www.elperiodico.com/es/economia/20261229/vivienda-precios-burbuja-2026-137896776",
+    "pubDate": "2026-12-29 09:15:13",
+    "category": "",
+    "description": "<h2>El precio de la vivienda se ha disparado un 13% en 2026 y alcanza los 2.177 euros por metro cuadrado, un 4,6% por encima de los máximos de 2007, según Tinsa</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Illa reivindica la rápida investigación de Mossos del asalto mortal a la pianista Rosa Capilla",
+    "link": "https://www.elperiodico.com/es/politica/20261229/illa-reivindica-rapida-investigacion-mossos-asalto-mortal-pianista-137896510",
+    "pubDate": "2026-12-29 09:12:54",
+    "category": "",
+    "description": "<h2>\"Ante hechos tan graves, no puede haber impunidad\", ha señalado en un mensaje en 'X', en el que también traslada su pésame a la familia</h2><h2><a href=\"https://www.elperiodico.com/es/sucesos/20261229/detenido-segundo-menor-muerte-pianista-vilassar-mar-137896045\">Detenido un segundo menor por el robo mortal a la pianista Rosa Capilla, de 93 años, el día de Navidad</a></h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
     "title": "El valor de tener electricidad cuando más se la necesita",
     "link": "https://www.elperiodico.com/es/economia/20261229/valor-electricidad-cuando-mas-necesita-activos-bc-137894119",
     "pubDate": "2026-12-29 09:00:00",
     "category": "",
     "description": "<h2>España avanza hacia un sistema eléctrico descarbonizado que seguirá necesitando potencia firme y flexible. Los ciclos combinados de gas natural la aportan, y su disponibilidad futura depende de decisiones que hay que tomar ahora</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cómo frenar el gasto en la recta final de las fiestas: \"Evita los créditos y las tarjetas revolving\"",
+    "link": "https://www.elperiodico.com/es/economia/20261229/consejos-reducir-gasto-navidad-dv-137811539",
+    "pubDate": "2026-12-29 09:00:00",
+    "category": "",
+    "description": "<h2>Es posible disfrutar de las fiestas sin renunciar a las celebraciones y sin endeudarse en exceso</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261123/mitad-espanoles-recurrira-regalos-segunda-mano-ahorrar-navidad-wallapop-136744939\">Más de la mitad de los españoles recurrirá a los regalos de segunda mano para ahorrar esta Navidad, según Wallapop</a></h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261210/mercabarna-repunte-consumo-navidad-catalunya-producto-fresco-precios-137341253\">Las compras de alimentos crecerán un 5% en una Navidad con la mayor subida de precios desde 2018</a></h2>",
     "topic": "",
     "topic_match_probability": 0
   },
