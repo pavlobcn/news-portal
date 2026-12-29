@@ -1,4 +1,4 @@
-# News for 2026-12-29 12:51
+# News for 2026-12-29 13:51
 
 Previous day: [2026-12-28](./data/2026-12-28.md)
 
@@ -8,6 +8,14 @@ Previous day: [2026-12-28](./data/2026-12-28.md)
 06:04 [Implosión en el Barça Basket](https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/)<br>
 
 ## www.elperiodico.com
+13:51 [Competencia insiste en cambiar la factura de la luz: menos letra pequeña y más pistas para saber si pagas de más](https://www.elperiodico.com/es/economia/20261229/competencia-insiste-cambiar-factura-luz-menos-letra-pequena-137908125)<br>
+13:50 [La Comunidad de Madrid autoriza cinco macrofiestas de Nochevieja](https://www.elperiodico.com/es/sociedad/20261229/comunidad-madrid-autoriza-cinco-macrofiestas-137907944)<br>
+13:48 [El escultor catalán Eudald de Juana deja su huella en 'Avengers: Doomsday', la superproducción de Marvel](https://www.elperiodico.com/es/ocio-y-cultura/20261229/escultor-catalan-eudald-juana-deja-137907535)<br>
+13:43 [La gripe acelera en Catalunya y se acerca al umbral alto: Salut alerta de que aún queda una semana de subida](https://www.elperiodico.com/es/sanidad/20261229/gripe-acelera-cataluna-salut-alerta-queda-semana-subida-137903684)<br>
+13:36 [Muere Mario, el artesano que llevaba 25 años dando vida a una pequeña tienda del Raval de Barcelona: "Gracias por hacer arte con la tierra"](https://www.elperiodico.com/es/barcelona/20261229/muere-mario-artesano-dando-vida-pequena-tienda-raval-barcelona-gracias-arte-137905052)<br>
+13:30 [Barcelona instalará su segunda mayor planta solar en la rotonda de Drassanes y rehabilitará la del Fòrum](https://www.elperiodico.com/es/barcelona/20261229/barcelona-nueva-planta-solar-drassanes-puerto-137901855)<br>
+13:15 [Nuria Roca y Juan del Val viajan a Estados Unidos en familia para reencontrarse con su hija Olivia](https://www.elperiodico.com/es/gente/20261229/nuria-roca-juan-val-viajan-137905549)<br>
+12:54 [VÍDEO: El Prado despide el año con un emotivo homenaje a ‘La bola negra’ a través de la pintura y la música de Refree](https://www.elperiodico.com/es/ocio-y-cultura/20261229/video-prado-despide-ano-emotivo-137904006)<br>
 12:39 [Detenido en Sevilla por incitar al odio y la violencia contra los musulmanes en las redes sociales y hacer alusiones a la pena de muerte](https://www.elperiodico.com/es/sociedad/20261229/detenido-sevilla-incitar-odio-violencia-137901090)<br>
 12:39 [La cuesta de enero de 2027 se acentúa: la luz podría subir un 45%, el gas un 10% y las telecos hasta 84 euros al año](https://www.elperiodico.com/es/economia/20261229/cuesta-enero-2027-luz-gas-telefonia-movil-dv-137902327)<br>
 12:36 [El precio del euríbor hoy, 29 de diciembre: una leve corrección concede un respiro a los titulares de una hipoteca](https://www.elperiodico.com/es/economia/20261229/precio-euribor-hoy-29-diciembre-dv-137903388)<br>
