@@ -9,6 +9,123 @@
     "topic_match_probability": 0
   },
   {
+    "title": "Lanzarote continúa en alerta tras fracasar el tercer intento de remolcar el barco encallado en Playa Honda",
+    "link": "https://www.elperiodico.com/es/sociedad/20261229/fracasa-tercer-intento-remolque-barco-playa-honda-137896272",
+    "pubDate": "2026-12-29 08:53:17",
+    "category": "",
+    "description": "<h2>La nave continúa atascada en San Bartolomé a pesar de los continuos trabajos para taponar la vía de agua y trasladarla a Arrecife </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Una vacuna a medida contra el cáncer de pulmón para un paciente extremeño: el Universitario de Badajoz participa en un ensayo internacional",
+    "link": "https://www.elperiodico.com/es/sociedad/20261229/vacuna-medida-cancer-pulmon-paciente-137896216",
+    "pubDate": "2026-12-29 08:51:57",
+    "category": "",
+    "description": "<h2>El hospital investiga, junto a otros centros, la eficacia de una inmunización personalizada para reducir las posibilidades de que la enfermedad reaparezca tras una intervención quirúrgica</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La jueza Beatriz Biedma vuelve a denunciar calumnias y amenazas",
+    "link": "https://www.elperiodico.com/es/politica/20261229/jueza-beatriz-biedma-vuelve-denunciar-137896268",
+    "pubDate": "2026-12-29 08:51:42",
+    "category": "",
+    "description": "<h2>La magistrada ha denunciado ante la Policía Nacional los mensajes publicados en un perfil de Instagram en el que la tachan de \"corrupta\" y se advierte de que van a ocurrir \"hechos muy graves\"</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Detenido un segundo menor por el robo mortal a la pianista Rosa Capilla, de 93 años, el día de Navidad",
+    "link": "https://www.elperiodico.com/es/sucesos/20261229/detenido-segundo-menor-muerte-pianista-vilassar-mar-137896045",
+    "pubDate": "2026-12-29 08:32:57",
+    "category": "",
+    "description": "<h2>La víctima cayó al suelo a raíz de un tirón y sufrió una fuerte conmoción</h2><h2><a href=\"https://www.elperiodico.com/es/sucesos/20261228/detenido-menor-tiron-muerte-pianista-vilassar-137891848\">Detenido un menor por el tirón que causó la muerte de la pianista Rosa Capilla, de 93 años, en Vilassar</a></h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El 'zasca' de J. K. Rowling a las películas de Harry Potter al alabar la serie de HBO Max",
+    "link": "https://www.elperiodico.com/es/tele/20261229/rowling-harry-potter-serie-peliculas-critica-137895654",
+    "pubDate": "2026-12-29 08:20:19",
+    "category": "",
+    "description": "<h2 class=\"item\">La escritora británica está muy contenta con la nueva adaptación, pero no tanto con los filmes</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261224/serie-harry-potter-guia-nuevos-actores-137712781\">¿Quién es quién en la serie de Harry Potter de HBO Max?</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20261130/series-estrenos-diciembre-2026-netflix-hbo-disney-movistar-apple-filmin-skyshowtime-prime-amazon-atresplayer-3cat-136796034\">Las 10 series que no te puedes perder este diciembre</a></h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Teléfonos, consolas y ordenadores antiguos por los que se pagan auténticas fortunas",
+    "link": "https://www.elperiodico.com/es/tecnologia/20261229/telefonos-consolas-ordenadores-antiguos-fortunas-137875821",
+    "pubDate": "2026-12-29 08:12:33",
+    "category": "",
+    "description": "<h2>El primer iPhone, una Game Boy y algunos prototipos que nunca salieron al mercado han alcanzado precios extraordinarios en las subastas</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Muere uno de los seis heridos en el tiroteo de un templo sij de California",
+    "link": "https://www.elperiodico.com/es/internacional/20261229/muere-seis-heridos-tiroteo-templo-137895795",
+    "pubDate": "2026-12-29 08:06:05",
+    "category": "",
+    "description": "<h2>Las autoridades consideran que el tiroteo en el templo sij de French Camp fue un incidente aislado y descartan que el ataque estuviera motivado por prejuicios antirreligiosos</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "5 ricos espumosos para disfrutar más allá de un brindis por el nuevo año",
+    "link": "https://www.elperiodico.com/es/gastronomia/vinos/20261229/mejores-espumosos-navidad-137651694",
+    "pubDate": "2026-12-29 08:00:31",
+    "category": "",
+    "description": "<h2 class=\"item\">Con estas botellas triunfarás de cualquier manera: deseando lo mejor y/o acompañando cualquier ágape</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/vinos/20260731/vinos-catalanes-maridaje-restaurante-moments-barcelona-132886071\">Estos vinos son \"el alma de Catalunya\", según el sumiller del restaurante Moments</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/vinos/20240712/mejores-vinos-menos-20-euros-marta-morales-batea-103943259\">Trivial: ¿cuánto sabes de vinos?</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "Campanadas 2026-2027: todos los presentadores y especiales de las cadenas de televisión en Nochevieja",
+    "link": "https://www.elperiodico.com/es/tele/20261229/campanadas-2026-presentadores-2027-television-137878231",
+    "pubDate": "2026-12-29 08:00:30",
+    "category": "",
+    "description": "<h2 class=\"item\">Cristina Pedroche, Laura Escanes, Sílvia Abril, José Mota, Kira Miró e Inés Hernand son algunas de las caras del Fin de Año televisivo</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Dos niños catalanes que se esfuman de un hospital, un testigo y la familia que quiere reabrir la investigación: el caso de los hermanos Orrit, desaparecidos desde 1988",
+    "link": "https://www.elperiodico.com/es/sucesos/20261229/ninos-desaparecieron-hospital-hermanos-orrit-paradero-desconocido-videopodcast-137895721",
+    "pubDate": "2026-12-29 08:00:30",
+    "category": "",
+    "description": "<h2 class=\"item\">El videopódcast ‘<a href=\"https://open.spotify.com/show/0EQS0a64xmkOwv6SklRMYT\"  rel=\"nofollow\">En Paradero Desconocido</a>’, presentado por Tamara Morillo, aborda la desaparición de Isidre y Dolors Orrit, en Manresa (Barcelona) en 1988.</h2><h2 class=\"item\">Su hermana, Mari Carmen, reconstruye los últimos momentos y los pasos que dio la investigación. El periodista Christian Campos participa en el capítulo y reflexiona, tras sumergirse en el sumario del caso, sobre los errores de la investigación</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Guía de las campanadas de Fin de Año 2026 en Barcelona: horarios, espectáculo de drones y fuegos artificiales en Montjuïc",
+    "link": "https://www.elperiodico.com/es/barcelona/20261229/guia-campanadas-ano-2026-barcelona-137595537",
+    "pubDate": "2026-12-29 08:00:30",
+    "category": "",
+    "description": "<h2>Barcelona despedirá el 2026 con un espectáculo en la avenida de la Reina Maria Cristina, donde se esperan decenas de miles de asistentes</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261215/vecino-barceloneta-luces-navidad-rimas-andamio-2026-2027-dv-137509010\" >Un andamio deja sin rimas al vecino de la Barceloneta que cada Navidad sorprende con sus luces</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Cómo viajar esta Nochevieja en Madrid sin moverse de la mesa",
+    "link": "https://www.elperiodico.com/es/gastronomia/restaurantes/20261229/mejores-restaurantes-comidas-del-mundo-madrid-nochevieja-2026-137732491",
+    "pubDate": "2026-12-29 07:58:00",
+    "category": "",
+    "description": "<h2 class=\"item\">En la capital se puede hacer un 'tour' por comidas de todo el mundo para celebrar estas fiestas: solo necesitas el billete del metro</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/recetas/20261224/recetas-nochevieja-faciles-restaurante-fisgon-137727586\">'Kokotxas', pintada y 'borrachos' de chocolate: el menú fácil de dos jóvenes chefs para triunfar en Nochevieja</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20261221/mejores-restaurantes-abiertos-madrid-2026-137493640\">Los 10 mejores restaurantes abiertos en Madrid en 2026</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Una apuesta reforzada por la 'nouvelle cuisine' en un menú con ingredientes de temporada y proximidad (y otras noticias gastro)",
+    "link": "https://www.elperiodico.com/es/gastronomia/20261229/menu-epicureo-restaurante-ame-nouvelle-cuisine-137885964",
+    "pubDate": "2026-12-29 07:57:10",
+    "category": "",
+    "description": "<h2 class=\"item\">Te contamos lo que pasa en el mundillo gastro en estos 'flashes'</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/20261222/chefs-cocinan-fricando-menu-comedores-sociales-137595030\">Nueve chefs cocinan el fricandó de un menú navideño para comedores sociales (y otras noticias gastrosolidarias)</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/20261210/chef-balfego-2026-luca-perna-restaurante-enigma-137312360\">El cocinero de Enigma Luca Perna, Chef Balfegó 2026 (y otras noticias gastro)</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Un niño de seis años lleva nueve meses esperando una prueba para medir el reflujo en el Hospital de Sant Joan de Alicante",
     "link": "https://www.elperiodico.com/es/sociedad/20261229/nino-seis-anos-nueve-meses-esperando-prueba-hospital-sant-joan-alicante-137852576",
     "pubDate": "2026-12-29 07:31:02",
