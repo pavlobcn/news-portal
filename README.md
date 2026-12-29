@@ -1,4 +1,4 @@
-# News for 2026-12-29 20:53
+# News for 2026-12-29 21:51
 
 Previous day: [2026-12-28](./data/2026-12-28.md)
 
@@ -14,6 +14,9 @@ Previous day: [2026-12-28](./data/2026-12-28.md)
 06:04 [Implosión en el Barça Basket](https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/)<br>
 
 ## www.elperiodico.com
+21:28 [La NASA completa una tercera caminata espacial y logra reparar la avería en la Estación Espacial Internacional](https://www.elperiodico.com/es/sociedad/20261229/nasa-tercera-caminata-espacial-estacion-espacial-137921930)<br>
+21:11 [El logopeda asesinado consumió tres vídeos de pornografía infantil cuando estaba a solas con el niño de tres años en la consulta](https://www.elperiodico.com/es/sucesos/20261229/logopeda-asesinado-valencia-consumio-tres-videos-pornografia-infantil-a-solas-consulta-nino-3-anos-137921790)<br>
+21:02 [El Constitucional reconoce derechos de todo internado por trastorno mental para impugnar la medida](https://www.elperiodico.com/es/sociedad/20261229/tc-derechos-internado-trastorno-mental-137921528)<br>
 20:05 [Asociaciones agrarias catalanas califican de "insolidarias" a las bodegas que abandonan la DO Cava](https://www.elperiodico.com/es/economia/20261229/asociaciones-agrarias-catalanas-califican-insolidarias-bodegas-abandonan-docava-137919189)<br>
 19:37 [Investigadores catalanes hallan nuevas evidencias de que la madera fue un recurso esencial para los neandertales](https://www.elperiodico.com/es/ciencia/20261229/investigadores-espanoles-madera-neandertales-137919737)<br>
 19:30 [España y Francia llegan a un acuerdo con la aseguradora del Prestige que cierra el caso 25 años después](https://www.elperiodico.com/es/sociedad/20261229/espana-francia-llegan-acuerdo-aseguradora-137919820)<br>
