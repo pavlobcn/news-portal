@@ -1,8 +1,11 @@
-# News for 2026-12-29 19:51
+# News for 2026-12-29 20:53
 
 Previous day: [2026-12-28](./data/2026-12-28.md)
 
 ## as.com
+20:30 [El Movistar Estudiantes estrena su plataforma ‘Alumni’](https://as.com/baloncesto/mas_baloncesto/el-movistar-estudiantes-estrena-su-plataforma-alumni-f202612-n/)<br>
+20:01 [Real Madrid - Dubái, en directo: Euroliga 2026/27 hoy en vivo](https://as.com/baloncesto/euroliga/real-madrid-dubai-en-directo-euroliga-202627-hoy-en-vivo-f202612-d/)<br>
+19:42 [El mercado de la Euroliga cierra sin grandes movimientos](https://as.com/baloncesto/euroliga/el-mercado-de-la-euroliga-cierra-sin-grandes-movimientos-f202612-n/)<br>
 17:02 [Resultados Euroliga, jornada 20: horarios, TV, partidos y clasificación](https://as.com/baloncesto/euroliga/resultados-euroliga-jornada-20-horarios-tv-partidos-y-clasificacion-f202612-n/)<br>
 14:40 [Musa: “El Madrid me ofreció seguir cinco años, pero no estábamos en la misma página”](https://as.com/baloncesto/euroliga/musa-el-madrid-me-ofrecio-seguir-cinco-anos-pero-no-estabamos-en-la-misma-pagina-f202612-n/)<br>
 13:14 [Sekulic: “Tenemos que mejorar en la identidad que queremos tener”](https://as.com/baloncesto/euroliga/sekulic-tenemos-que-mejorar-en-la-identidad-que-queremos-tener-f202612-n/)<br>
@@ -11,10 +14,12 @@ Previous day: [2026-12-28](./data/2026-12-28.md)
 06:04 [Implosión en el Barça Basket](https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/)<br>
 
 ## www.elperiodico.com
+20:05 [Asociaciones agrarias catalanas califican de "insolidarias" a las bodegas que abandonan la DO Cava](https://www.elperiodico.com/es/economia/20261229/asociaciones-agrarias-catalanas-califican-insolidarias-bodegas-abandonan-docava-137919189)<br>
 19:37 [Investigadores catalanes hallan nuevas evidencias de que la madera fue un recurso esencial para los neandertales](https://www.elperiodico.com/es/ciencia/20261229/investigadores-espanoles-madera-neandertales-137919737)<br>
 19:30 [España y Francia llegan a un acuerdo con la aseguradora del Prestige que cierra el caso 25 años después](https://www.elperiodico.com/es/sociedad/20261229/espana-francia-llegan-acuerdo-aseguradora-137919820)<br>
 19:17 [Albiol asegura que la recogida de basuras en Badalona está "prácticamente normalizada" tras la huelga](https://www.elperiodico.com/es/barcelona/20261229/albiol-da-practicamente-normalizada-recogida-basuras-badalona-tras-la-huelga-137918694)<br>
 19:13 [Google reconoce que fue víctima de un ciberataque en Navidad](https://www.elperiodico.com/es/tecnologia/20261229/google-revela-sufrio-ciberataque-navidad-137916727)<br>
+19:13 [Google reconoce que fue víctima de un ciberataque en Navidad](https://www.elperiodico.com/es/economia/20261229/google-revela-sufrio-ciberataque-navidad-137916727)<br>
 19:09 [Sekulic se la juega ante Pablo Laso en el Anadolu Efes - Barça](https://www.elperiodico.com/es/deportes/20261229/sekulic-juega-pablo-laso-anadolu-137917163)<br>
 18:25 [La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica](https://www.elperiodico.com/es/economia/20261229/agencia-tributaria-detecta-nuevos-accesos-137917711)<br>
 18:11 [La NASA prepara una base militarmente protegida en la Luna ante una posible amenaza de China](https://www.elperiodico.com/es/tendencias21/20261229/nasa-prepara-base-militarmente-protegida-137917327)<br>
@@ -32,6 +37,7 @@ Previous day: [2026-12-28](./data/2026-12-28.md)
 16:21 [Cada dos horas muere una persona en el intento de alcanzar Canarias](https://www.elperiodico.com/es/sociedad/20261229/dos-horas-muere-persona-alcanzar-canarias-137913657)<br>
 16:15 [Tiempo en Catalunya mañana miércoles: último día de calma antes de despedir el año con lluvias en el litoral y el Pirineo](https://www.elperiodico.com/es/tiempo/20261229/tiempo-barcelona-cataluna-hoy-miercoles-30-de-diciembre-nochevieja-lluvia-temperatura-dv-loc-137911854)<br>
 16:15 [Las empresas de la SEPI generaron un impacto económico de 7.516 millones y más de 156.000 empleos en 2025](https://www.elperiodico.com/es/economia/20261229/empresas-sepi-generaron-impacto-economico-137913455)<br>
+16:01 [La Catalunya que fabrica](https://www.elperiodico.com/es/opinion/20261229/catalunya-fabrica-137912860)<br>
 15:59 [La Guardia Urbana de Barcelona rescata a un perro que estaba atrapado en el tejado de un balcón a 20 metros de altura](https://www.elperiodico.com/es/sucesos/20261229/guardia-urbana-barcelona-rescata-perro-tejado-barcelona-137912878)<br>
 15:48 [Indra y el CSIC sellan una alianza para impulsar la innovación tecnológica y su aplicación industrial](https://www.elperiodico.com/es/economia/20261229/indra-csic-sellan-alianza-impulsar-137912567)<br>
 15:35 [Kylian Mbappé y Ester Expósito, escapada romántica a Maldivas: las fotos de su lujo navideño y el detalle del avión](https://www.elperiodico.com/es/gente/20261229/mbappe-ester-exposito-escapada-romantica-maldivas-dv-137901402)<br>
@@ -55,6 +61,7 @@ Previous day: [2026-12-28](./data/2026-12-28.md)
 12:26 [Àngel Llàcer: "Mi mayor problema es que me falta vanidad"](https://www.elperiodico.com/es/ocio-y-cultura/20261229/angel-llacer-mayor-problema-falta-137811250)<br>
 12:18 [Dave Keuning, guitarrista de The Killers, será operado del corazón tras sufrir un grave ictus](https://www.elperiodico.com/es/ocio-y-cultura/20261229/dave-keuning-guitarrista-the-killers-137902290)<br>
 12:00 [Javi, electricista autónomo: "Tengo trabajo para uno y medio, para mí y medio más, pero el coste empresarial que me supone es mucho más"](https://www.elperiodico.com/es/economia/20261229/javi-electricista-autonomo-trabajar-12-horas-diarias-sueldo-dv-137550610)<br>
+11:59 [Muere Julián Herranz, el cardenal del Opus Dei que investigó el Vatileaks](https://www.elperiodico.com/es/sociedad/20261229/muere-julian-herranz-cardenal-opus-dei-vatileaks-vaticano-137901594)<br>
 11:55 [Guerra de guerrillas en el taller literario de la cárcel: Stéphane Chaumet destila décadas de violencia en Colombia](https://www.elperiodico.com/es/ocio-y-cultura/20261229/stephane-chaumet-camina-muere-guerrillas-colombia-farc-137325539)<br>
 11:45 [Adiós a las esperas interminables: las empresas tendrán que atender el 95% de las llamadas en menos de tres minutos por ley](https://www.elperiodico.com/es/economia/20261229/empresas-tendran-atender-95-por-ciento-llamadas-menos-tres-minutos-diciembre-135328958)<br>
 11:38 [Dalí y sus fantasmas interiores conquistan Madrid con una exposición excepcional de obras maestras](https://www.elperiodico.com/es/ocio-y-cultura/20261229/dali-fantasmas-interiores-conquistan-madrid-137901145)<br>
@@ -75,6 +82,7 @@ Previous day: [2026-12-28](./data/2026-12-28.md)
 09:15 [La vivienda supera los precios de la burbuja, pero siete de cada diez capitales siguen por debajo de los máximos](https://www.elperiodico.com/es/economia/20261229/vivienda-precios-burbuja-2026-137896776)<br>
 09:00 [El valor de tener electricidad cuando más se la necesita](https://www.elperiodico.com/es/economia/20261229/valor-electricidad-cuando-mas-necesita-activos-bc-137894119)<br>
 09:00 [Cómo frenar el gasto en la recta final de las fiestas: "Evita los créditos y las tarjetas revolving"](https://www.elperiodico.com/es/economia/20261229/consejos-reducir-gasto-navidad-dv-137811539)<br>
+08:57 [Tortilla francesa](https://www.elperiodico.com/es/opinion/20261229/tortilla-francesa-137895954)<br>
 08:53 [Lanzarote continúa en alerta tras fracasar el tercer intento de remolcar el barco encallado en Playa Honda](https://www.elperiodico.com/es/sociedad/20261229/fracasa-tercer-intento-remolque-barco-playa-honda-137896272)<br>
 08:51 [Una vacuna a medida contra el cáncer de pulmón para un paciente extremeño: el Universitario de Badajoz participa en un ensayo internacional](https://www.elperiodico.com/es/sociedad/20261229/vacuna-medida-cancer-pulmon-paciente-137896216)<br>
 08:12 [Teléfonos, consolas y ordenadores antiguos por los que se pagan auténticas fortunas](https://www.elperiodico.com/es/tecnologia/20261229/telefonos-consolas-ordenadores-antiguos-fortunas-137875821)<br>
