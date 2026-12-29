@@ -1,4 +1,4 @@
-# News for 2026-12-29 18:54
+# News for 2026-12-29 19:51
 
 Previous day: [2026-12-28](./data/2026-12-28.md)
 
@@ -11,6 +11,11 @@ Previous day: [2026-12-28](./data/2026-12-28.md)
 06:04 [Implosión en el Barça Basket](https://as.com/baloncesto/euroliga/implosion-en-el-barca-basket-f202612-n/)<br>
 
 ## www.elperiodico.com
+19:37 [Investigadores catalanes hallan nuevas evidencias de que la madera fue un recurso esencial para los neandertales](https://www.elperiodico.com/es/ciencia/20261229/investigadores-espanoles-madera-neandertales-137919737)<br>
+19:30 [España y Francia llegan a un acuerdo con la aseguradora del Prestige que cierra el caso 25 años después](https://www.elperiodico.com/es/sociedad/20261229/espana-francia-llegan-acuerdo-aseguradora-137919820)<br>
+19:17 [Albiol asegura que la recogida de basuras en Badalona está "prácticamente normalizada" tras la huelga](https://www.elperiodico.com/es/barcelona/20261229/albiol-da-practicamente-normalizada-recogida-basuras-badalona-tras-la-huelga-137918694)<br>
+19:13 [Google reconoce que fue víctima de un ciberataque en Navidad](https://www.elperiodico.com/es/tecnologia/20261229/google-revela-sufrio-ciberataque-navidad-137916727)<br>
+19:09 [Sekulic se la juega ante Pablo Laso en el Anadolu Efes - Barça](https://www.elperiodico.com/es/deportes/20261229/sekulic-juega-pablo-laso-anadolu-137917163)<br>
 18:25 [La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica](https://www.elperiodico.com/es/economia/20261229/agencia-tributaria-detecta-nuevos-accesos-137917711)<br>
 18:11 [La NASA prepara una base militarmente protegida en la Luna ante una posible amenaza de China](https://www.elperiodico.com/es/tendencias21/20261229/nasa-prepara-base-militarmente-protegida-137917327)<br>
 18:10 [Un estudio alerta de las desigualdades sociales en la salud mental de jóvenes en Catalunya](https://www.elperiodico.com/es/sanidad/20261229/alerta-desigualdades-salud-mental-idiapjgol-137917104)<br>

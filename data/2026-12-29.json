@@ -1,5 +1,86 @@
 [
   {
+    "title": "Investigadores catalanes hallan nuevas evidencias de que la madera fue un recurso esencial para los neandertales",
+    "link": "https://www.elperiodico.com/es/ciencia/20261229/investigadores-espanoles-madera-neandertales-137919737",
+    "pubDate": "2026-12-29 19:37:09",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "España y Francia llegan a un acuerdo con la aseguradora del Prestige que cierra el caso 25 años después",
+    "link": "https://www.elperiodico.com/es/sociedad/20261229/espana-francia-llegan-acuerdo-aseguradora-137919820",
+    "pubDate": "2026-12-29 19:30:48",
+    "category": "",
+    "description": "<h2>La Audiencia de A Coruña da por \"liquidados los derechos de cobro\" reconocidos al Estado español</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "EEUU se lanza a la difícil búsqueda de una 'Delcy' para gobernar Cuba",
+    "link": "https://www.elperiodico.com/es/internacional/20261229/eeuu-lanza-dificil-busqueda-delcy-gobernar-cuba-137919767",
+    "pubDate": "2026-12-29 19:30:29",
+    "category": "",
+    "description": "<h2>Trump y Rubio aseguran tener interlocutores secretos, algo que Díaz-Canel y su canciller niegan rotundamente</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La Navidad de la Puerta del Sol se tiñe de azul, rojo y blanco: \"Cuando Cuba sea libre celebraremos un fiestón\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261229/navidad-puerta-sol-tine-rojo-azul-blanco-cuba-libre-celebraremos-fieston-137919683",
+    "pubDate": "2026-12-29 19:27:20",
+    "category": "",
+    "description": "<h2>Cientos de personas se concentran para reclamar una transición democrática en plena escalada de tensión entre Washington y La Habana. \"Lo último que perdemos siempre es la esperanza\", resume uno de los asistentes.</h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Volvo distribuirá Lynk & Co en España",
+    "link": "https://www.elperiodico.com/es/motor/20261229/volvo-distribuira-lynk-co-espana-2027-c08-137919256",
+    "pubDate": "2026-12-29 19:24:51",
+    "category": "",
+    "description": "<h2>La firma china del grupo Geely cuenta ya con 36 puntos de venta y 69 talleres autorizados en nuestro país tras abandonar progresivamente su modelo de negocio basado en la suscripción</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Albiol asegura que la recogida de basuras en Badalona está \"prácticamente normalizada\" tras la huelga",
+    "link": "https://www.elperiodico.com/es/barcelona/20261229/albiol-da-practicamente-normalizada-recogida-basuras-badalona-tras-la-huelga-137918694",
+    "pubDate": "2026-12-29 19:17:06",
+    "category": "",
+    "description": "<h2>El alcalde afirma que solo quedan algunos puntos concretos pendientes de limpieza y que continúan las tareas de barrido, baldeo y revisión de contenedores</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261228/albiol-compromete-desbordes-basura-generados-huelga-queden-retirados-este-lunes-137881902\" target=\"_blank\">Albiol se compromete a que los desbordes de basura generados por la huelga queden retirados este lunes</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "Google reconoce que fue víctima de un ciberataque en Navidad",
+    "link": "https://www.elperiodico.com/es/tecnologia/20261229/google-revela-sufrio-ciberataque-navidad-137916727",
+    "pubDate": "2026-12-29 19:13:54",
+    "category": "",
+    "description": "<h2>Alphabet confirmó que un intruso accedió a un entorno independiente de pruebas en la nube durante los días 24 y 25 de diciembre para extraer copias de código de sus modelos de Gemini </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Sekulic se la juega ante Pablo Laso en el Anadolu Efes - Barça",
+    "link": "https://www.elperiodico.com/es/deportes/20261229/sekulic-juega-pablo-laso-anadolu-137917163",
+    "pubDate": "2026-12-29 19:09:16",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/deportes/20261228/paris-apago-luz-barca-14-137883041\">La crisis del básquet: 14 derrotas en un mes y medio</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El PSOE prevé que Patxi López se encargue de interrogar a Feijóo en las sesiones de control del Congreso",
+    "link": "https://www.elperiodico.com/es/politica/20261229/psoe-preve-patxi-lopez-encargue-137919105",
+    "pubDate": "2026-12-29 19:08:06",
+    "category": "",
+    "description": "<h2>La presidenta del Congreso, Cayetana Álvarez de Toledo, ha fijado el debate de investidura para los días 12 y 13 de enero tras el encargo del Rey a Alberto Núñez Feijóo</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
     "title": "El PP reclama explicaciones sobre los menores tutelados tras el tirón mortal de Vilassar",
     "link": "https://www.elperiodico.com/es/sociedad/20261229/pp-explicaciones-menores-tutelados-vilassar-137917581",
     "pubDate": "2026-12-29 18:26:56",
