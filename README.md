@@ -1,4 +1,4 @@
-# News for 2026-12-30 16:56
+# News for 2026-12-30 17:53
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
@@ -9,6 +9,9 @@ Previous day: [2026-12-29](./data/2026-12-29.md)
 08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+17:43 [Los colegios de Galicia podrán sancionar a la vuelta de las vacaciones con la retirada del comedor o el transporte escolar por mala conducta](https://www.elperiodico.com/es/educacion/20261230/vuelta-vacaciones-colegios-gallegos-sancion-retirada-comedor-transporte-escolar-mala-conducta-dv-137943274)<br>
+17:37 [Se detectan cambios en el 'colesterol bueno' de pacientes con hipercolesterolemia familiar](https://www.elperiodico.com/es/sanidad/20261230/detectan-cambios-colesterol-bueno-pacientes-hipercolesterolemia-familiar-137942844)<br>
+17:34 [Crítica de ‘Ink. El escándalo es noticia’: la crónica de Danny Boyle  sobre los orígenes del ocaso periodístico es vistosa pero superflua](https://www.elperiodico.com/es/ocio-y-cultura/20261230/critica-ink-escandalo-noticia-danny-boyle-periodismo-rupert-murdoch-137936154)<br>
 16:51 [La violencia machista cambia de perfil: víctimas de más edad y rupturas de alto riesgo](https://www.elperiodico.com/es/sociedad/20261230/violencia-machista-feminicidios-2026-mujeres-mayores-separaciones-rupturas-riesgo-137913824)<br>
 16:50 [¿Qué va a pasar con el Centro del Lobo de Sanabria a partir del 1 de enero?](https://www.elperiodico.com/es/sociedad/20261230/pasar-centro-lobo-sanabria-partir-137941614)<br>
 16:47 [Ecologistas alertan del incierto futuro del Centro del Lobo en Sanabria: "No se puede improvisar"](https://www.elperiodico.com/es/sociedad/20261230/ecologistas-futuro-centro-lobo-conservacion-137941534)<br>
