@@ -1,14 +1,21 @@
-# News for 2026-12-30 17:53
+# News for 2026-12-30 18:51
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
 ## as.com
+18:43 [Efes - Barcelona, en directo: Euroliga de baloncesto 2026 en vivo hoy](https://as.com/baloncesto/euroliga/efes-barcelona-en-directo-euroliga-de-baloncesto-2026-en-vivo-hoy-f202612-d/)<br>
 15:23 [Un Real Madrid en horas muy bajas](https://as.com/baloncesto/euroliga/un-real-madrid-en-horas-muy-bajas-f202612-n/)<br>
 13:04 [Llull, muy crítico tras el desastre: “Si no preparas bien los partidos...”](https://as.com/baloncesto/euroliga/llull-muy-critico-tras-el-desastre-si-no-preparas-bien-los-partidos-f202612-n/)<br>
 12:32 [Las incógnitas del Project B](https://as.com/baloncesto/mas_baloncesto/las-incognitas-del-project-b-f202612-n/)<br>
 08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+18:39 [¿Está disminuyendo la inteligencia humana? Un estudio revela qué ocurre realmente con el coeficiente intelectual](https://www.elperiodico.com/es/tendencias21/20261230/revela-disminuyendo-inteligencia-humana-estudio-137944936)<br>
+18:35 ['La bola negra' se convierte en la segunda película española más taquillera de la historia](https://www.elperiodico.com/es/ocio-y-cultura/20261230/bola-negra-segunda-pelicula-espanola-mas-taquillera-historia-137944792)<br>
+18:32 [Ciberataques: esto no ha hecho más que empezar](https://www.elperiodico.com/es/opinion/20261230/hecho-empezar-ciberataques-137944332)<br>
+18:30 [Laura, 31 años, trabajando en el extranjero: "En Reino Unido, el trabajo de una persona lo hace uno; en España, uno hace el trabajo de tres"](https://www.elperiodico.com/es/economia/20261230/trabajo-reino-unido-espana-laura-dv-136299899)<br>
+18:09 [Sanidad dice que el riesgo en España de infección por MERS es bajo, tras el brote detectado en China](https://www.elperiodico.com/es/sanidad/20261230/riesgo-espana-infeccion-mers-china-137943744)<br>
+18:01 [Lara Álvarez y Francisco Cacho rompen por sorpresa](https://www.elperiodico.com/es/gente/20261230/lara-alvarez-francisco-cacho-rompen-137943588)<br>
 17:43 [Los colegios de Galicia podrán sancionar a la vuelta de las vacaciones con la retirada del comedor o el transporte escolar por mala conducta](https://www.elperiodico.com/es/educacion/20261230/vuelta-vacaciones-colegios-gallegos-sancion-retirada-comedor-transporte-escolar-mala-conducta-dv-137943274)<br>
 17:37 [Se detectan cambios en el 'colesterol bueno' de pacientes con hipercolesterolemia familiar](https://www.elperiodico.com/es/sanidad/20261230/detectan-cambios-colesterol-bueno-pacientes-hipercolesterolemia-familiar-137942844)<br>
 17:34 [Crítica de ‘Ink. El escándalo es noticia’: la crónica de Danny Boyle  sobre los orígenes del ocaso periodístico es vistosa pero superflua](https://www.elperiodico.com/es/ocio-y-cultura/20261230/critica-ink-escandalo-noticia-danny-boyle-periodismo-rupert-murdoch-137936154)<br>
@@ -24,6 +31,8 @@ Previous day: [2026-12-29](./data/2026-12-29.md)
 15:48 [El precio del euríbor hoy, 30 de diciembre: réplica en el mercado de las hipotecas en el penúltimo día del año](https://www.elperiodico.com/es/economia/20261230/precio-euribor-hoy-30-diciembre-dv-137933846)<br>
 15:44 [La empresa de Vigo con buceadores y vehículos submarinos que afronta las operaciones industriales más complejas](https://www.elperiodico.com/es/economia/20261230/empresa-vigo-buceadores-vehiculos-submarinos-137778016)<br>
 15:42 [Cuatro décadas transformando vidas y rompiendo estigmas](https://www.elperiodico.com/es/sociedad/20261230/cuatro-decadas-transformando-vidas-rompiendo-estigmas-dv-137939391)<br>
+15:28 [¿En qué año nos moriremos?](https://www.elperiodico.com/es/opinion/20261230/ano-moriremos-137939409)<br>
+15:21 [Hacer 'boom'](https://www.elperiodico.com/es/opinion/20261230/boom-137939176)<br>
 14:27 [Barcelona derribará los restos de la antigua gasolinera Repsol en Verdaguer tras cuatro años sin servicio](https://www.elperiodico.com/es/barcelona/20261230/barcelona-derribara-restos-antigua-gasolinera-137904938)<br>
 14:23 [Comienza el canje de 700 prisioneros de guerra entre Rusia y Ucrania](https://www.elperiodico.com/es/internacional/20261230/comienza-canje-700-prisioneros-guerra-137937441)<br>
 14:10 [Sostre Cívic ultima un contrato de arras para convertir dos bloques de Gràcia en una cooperativa y pide al Ayuntamiento que aporte 1,5 millones](https://www.elperiodico.com/es/barcelona/20261230/sostre-civic-ultima-contrato-arras-convertir-dos-bloques-gracia-cooperativa-pide-ayuntamiento-1-5-millones-137936019)<br>
