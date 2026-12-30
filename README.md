@@ -1,11 +1,19 @@
-# News for 2026-12-30 11:56
+# News for 2026-12-30 12:51
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
 ## as.com
+12:32 [Las incógnitas del Project B](https://as.com/baloncesto/mas_baloncesto/las-incognitas-del-project-b-f202612-n/)<br>
 08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+12:50 [El boicot docente a las salidas escolares golpea a la Fundación Mona, que pide ayuda para seguir cuidando a sus primates](https://www.elperiodico.com/es/sociedad/20261230/fundacion-mona-queda-sin-visitas-escolares-boicot-docente-busca-alternativas-137932352)<br>
+12:46 [España conserva el trono de la producción acuícola europea a pesar de la crisis del mejillón, pero Francia le vuelve a batir en ingresos](https://www.elperiodico.com/es/economia/20261230/espana-conserva-trono-produccion-acuicola-137927850)<br>
+12:41 [Emma Watson se gradúa en Oxford y se aleja de Hollywood: "Ser vista es diferente a ser consumida"](https://www.elperiodico.com/es/gente/20261230/emma-watson-gradua-oxford-aleja-137932559)<br>
+12:38 [Catalunya activa avisos por viento en varias comarcas ante una Nochevieja fría y unas campanadas que se perfilan como gélidas](https://www.elperiodico.com/es/sociedad/20261230/cataluna-avisos-viento-nochevieja-frio-prevision-meteocat-137930461)<br>
+12:37 [Barcelona tiene el billete de autobús más caro de España: más del doble de la media nacional](https://www.elperiodico.com/es/barcelona/20261230/barcelona-billete-autobus-mas-caro-espana-dv-137931485)<br>
+12:11 [La Fundació Mona se queda sin visitas escolares y busca padrinos para suplir la entrada de ingresos](https://www.elperiodico.com/es/videos/sociedad/fundacio-mona-queda-sin-visitas-escolares-busca-padrinos-ingresos-video/137931530.shtml)<br>
+12:09 [El superávit por cuenta corriente de España se desploma un 84,8% en octubre, hasta los 1.200 millones](https://www.elperiodico.com/es/economia/20261230/superavit-cuenta-corriente-espana-desploma-137931587)<br>
 11:51 [Localizan en el puerto de Málaga más de 1.000 kilos de cocaína en un contenedor de bananas](https://www.elperiodico.com/es/sociedad/20261230/localizan-puerto-malaga-tonelada-cocaina-bananas-137930606)<br>
 11:50 [Dina Ruiz recuerda su matrimonio con Clint Eastwood como una experiencia "vasta, maravillosa, loca, normal, conmovedora, caótica y surrealista"](https://www.elperiodico.com/es/gente/20261230/dina-ruiz-recuerda-matrimonio-clint-137930290)<br>
 11:46 [Galicia podría perder casi una cuarta parte de sus recursos hídricos a finales de siglo y avanzará hacia un clima más seco](https://www.elperiodico.com/es/sociedad/20261230/galicia-perder-cuarta-parte-recursos-137867829)<br>
