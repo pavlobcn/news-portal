@@ -1,5 +1,77 @@
 [
   {
+    "title": "Una pareja 'despluma' en Castelló a una persona con discapacidad: Le roban más de 4.000 euros durante cuatro meses",
+    "link": "https://www.elperiodico.com/es/sucesos/20261230/pareja-despluma-castello-persona-discapacidad-137940284",
+    "pubDate": "2026-12-30 15:58:10",
+    "category": "",
+    "description": "<h2 class=\"item\">Dejan al perjudicado sin dinero en su cuenta bancaria, instándole incluso a engañar a sus familiares para conseguir nuevas cantidades</h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Homicidio del logopeda: \"David tiene muchas ganas de que llegue el juicio para explicar qué vio en esa consulta donde estaba su hijo y qué pasó\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261230/homicidio-logopeda-valencia-version-padre-acusado-137940167",
+    "pubDate": "2026-12-30 15:53:22",
+    "category": "",
+    "description": "<h2 class=\"item\">El acusado de matar al logopeda tras sorprenderlo junto a su hijo de 3 años con el pantalón bajado \"confía en que se haga justicia\"</h2><h2 class=\"item\">David G. ha acudido este martes a firmar al juzgado, en cumplimiento de las normas que le ha impuesto la Audiencia tras dejarlo en libertad bajo fianza</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sucesos/20261229/logopeda-asesinado-valencia-consumio-tres-videos-pornografia-infantil-a-solas-consulta-nino-3-anos-137921790\">El logopeda asesinado consumió tres vídeos de pornografía infantil cuando estaba a solas con el niño de tres años en la consulta</a></h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "El precio del euríbor hoy, 30 de diciembre: réplica en el mercado de las hipotecas en el penúltimo día del año",
+    "link": "https://www.elperiodico.com/es/economia/20261230/precio-euribor-hoy-30-diciembre-dv-137933846",
+    "pubDate": "2026-12-30 15:48:56",
+    "category": "",
+    "description": "<h2 class=\"item\">El euríbor hoy: este es el índice en el que se sitúa</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20261130/euribor-cierra-noviembre-3-314-137020678\" >El Euríbor cierra noviembre en el 3,314%, su valor más alto desde julio de 2024</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La empresa de Vigo con buceadores y vehículos submarinos que afronta las operaciones industriales más complejas",
+    "link": "https://www.elperiodico.com/es/economia/20261230/empresa-vigo-buceadores-vehiculos-submarinos-137778016",
+    "pubDate": "2026-12-30 15:44:29",
+    "category": "",
+    "description": "<h2>Northcom Diving ha participado en actuaciones de gran exigencia en diferentes partes del mundo: desde la construcción y el mantenimiento de infraestructuras portuarias hasta la inspección y reparación de buques, salvamento, reflotamientos y desmantelamientos industriales</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cuatro décadas transformando vidas y rompiendo estigmas",
+    "link": "https://www.elperiodico.com/es/sociedad/20261230/cuatro-decadas-transformando-vidas-rompiendo-estigmas-dv-137939391",
+    "pubDate": "2026-12-30 15:42:59",
+    "category": "",
+    "description": "<h2 class=\"item\">Las adicciones, la salud mental y la exclusión social centran la labor de Atart, una entidad gerundense en constante evolución</h2><h2 class=\"item\">Nacida en 1986, ofrece infinidad de servicios, desde comunidades terapéuticas hasta atención en la calle</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Retrato robot de los liderazgos emergentes en el Congreso y el Senado: menor de 43 años, con estudios universitarios y andaluz o catalán",
+    "link": "https://www.elperiodico.com/es/politica/20261230/retrato-robot-liderazgos-emergentes-congreso-senado-137933561",
+    "pubDate": "2026-12-30 15:30:40",
+    "category": "",
+    "description": "<h2 class=\"item\">Las mujeres jóvenes ya son mayoría entre los diputados y senadores, representando el 51% del total  </h2><h2 class=\"item\">El 97% tiene un título universitario; la mayoría han estudiado Derecho, Ciencias Políticas o Administración de Empresas  </h2><h2 class=\"item\">Los grupos con mayor proporción de jóvenes son Frente Amplio, Vox y ERC</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La Audiencia Nacional avala la decisión del Gobierno de Sánchez de impedir la venta a China y Pakistán de maquinaria que puede usarse con fines militares",
+    "link": "https://www.elperiodico.com/es/politica/20261230/audiencia-nacional-avala-decision-gobierno-137932552",
+    "pubDate": "2026-12-30 15:30:39",
+    "category": "",
+    "description": "<h2>El Ejecutivo socialista frenó las ventas al considerar que \"el riesgo de desvío a programas militares era alto\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Un Real Madrid en horas muy bajas",
+    "link": "https://as.com/baloncesto/euroliga/un-real-madrid-en-horas-muy-bajas-f202612-n/",
+    "pubDate": "2026-12-30 15:23:51",
+    "category": "Baloncesto",
+    "description": "El equipo de Pedro Martínez dio una gran sensación de impotencia contra el Dubai BC, ve lejos el factor cancha en cuartos y marcha en su peor ritmo en una fase regular.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Lamine Yamal se entrena con el grupo y confirma su recuperación de cara al derbi contra el Espanyol",
     "link": "https://www.elperiodico.com/es/deportes/20261230/lamine-yamal-entrena-grupo-confirma-presencia-derbi-espanyol-137937154",
     "pubDate": "2026-12-30 14:36:06",

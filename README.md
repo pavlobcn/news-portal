@@ -1,13 +1,18 @@
-# News for 2026-12-30 14:54
+# News for 2026-12-30 15:59
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
 ## as.com
+15:23 [Un Real Madrid en horas muy bajas](https://as.com/baloncesto/euroliga/un-real-madrid-en-horas-muy-bajas-f202612-n/)<br>
 13:04 [Llull, muy crítico tras el desastre: “Si no preparas bien los partidos...”](https://as.com/baloncesto/euroliga/llull-muy-critico-tras-el-desastre-si-no-preparas-bien-los-partidos-f202612-n/)<br>
 12:32 [Las incógnitas del Project B](https://as.com/baloncesto/mas_baloncesto/las-incognitas-del-project-b-f202612-n/)<br>
 08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+15:53 [Homicidio del logopeda: "David tiene muchas ganas de que llegue el juicio para explicar qué vio en esa consulta donde estaba su hijo y qué pasó"](https://www.elperiodico.com/es/sociedad/20261230/homicidio-logopeda-valencia-version-padre-acusado-137940167)<br>
+15:48 [El precio del euríbor hoy, 30 de diciembre: réplica en el mercado de las hipotecas en el penúltimo día del año](https://www.elperiodico.com/es/economia/20261230/precio-euribor-hoy-30-diciembre-dv-137933846)<br>
+15:44 [La empresa de Vigo con buceadores y vehículos submarinos que afronta las operaciones industriales más complejas](https://www.elperiodico.com/es/economia/20261230/empresa-vigo-buceadores-vehiculos-submarinos-137778016)<br>
+15:42 [Cuatro décadas transformando vidas y rompiendo estigmas](https://www.elperiodico.com/es/sociedad/20261230/cuatro-decadas-transformando-vidas-rompiendo-estigmas-dv-137939391)<br>
 14:27 [Barcelona derribará los restos de la antigua gasolinera Repsol en Verdaguer tras cuatro años sin servicio](https://www.elperiodico.com/es/barcelona/20261230/barcelona-derribara-restos-antigua-gasolinera-137904938)<br>
 14:23 [Comienza el canje de 700 prisioneros de guerra entre Rusia y Ucrania](https://www.elperiodico.com/es/internacional/20261230/comienza-canje-700-prisioneros-guerra-137937441)<br>
 14:10 [Sostre Cívic ultima un contrato de arras para convertir dos bloques de Gràcia en una cooperativa y pide al Ayuntamiento que aporte 1,5 millones](https://www.elperiodico.com/es/barcelona/20261230/sostre-civic-ultima-contrato-arras-convertir-dos-bloques-gracia-cooperativa-pide-ayuntamiento-1-5-millones-137936019)<br>
