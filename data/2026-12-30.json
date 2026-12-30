@@ -1,5 +1,203 @@
 [
   {
+    "title": "Ataque a Cuba hoy, en directo | Qué está pasando y última hora de Estados Unidos y Donald Trump",
+    "link": "https://www.elperiodico.com/es/internacional/20261230/directo-eeuu-ataca-cuba-ultima-hora-reacciones-consecuencias-137867779",
+    "pubDate": "2026-12-30 06:54:00",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 80
+  },
+  {
+    "title": "Joan Laporta: el año de la reelección aplastante, el éxito de Flick y los sobrecostes en el Spotify Camp Nou",
+    "link": "https://www.elperiodico.com/es/deportes/20261230/joan-laporta-ano-reeleccion-aplastante-137901114",
+    "pubDate": "2026-12-30 06:15:18",
+    "category": "",
+    "description": "<h2>El presidente azulgrana cierra un 2026 reforzado en las urnas y en el terreno deportivo, pero las pérdidas económicas siguen lastrando su gestión, afectada por los nuevos retrasos en las obras del Estadi</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La revolución de la conectividad en el Camp Nou: el Barça despliega una red propia de cobertura 5G en un plan tecnológico de más de 100 millones de euros",
+    "link": "https://www.elperiodico.com/es/deportes/20261230/fc-barcelona-despliega-red-propia-5g-alta-capacidad-137900260",
+    "pubDate": "2026-12-30 06:02:14",
+    "category": "",
+    "description": "<h2>El despliegue tecnológico del nuevo Spotify Camp Nou está diseñado para resolver uno de los mayores retos de los grandes recintos como es garantizar una conexión estable y ultrarrápida para más de 100.000 personas de forma simultánea.</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "25 años de éxitos",
+    "link": "https://www.elperiodico.com/es/opinion/20261230/25-anos-exitos-euro-137922472",
+    "pubDate": "2026-12-30 06:00:55",
+    "category": "",
+    "description": "<h2>Con el euro hemos resistido mejor todos los altibajos de estos 25 años que lo hubiéramos hecho con la peseta. No hay que obviar tampoco que ha tenido igualmente externalidades negativas, pero el balance es claramento positivo</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "¿Fiesta hasta el amanecer o cena en casa? Así se preparan los barceloneses para despedir 2026: \"No es el mejor día para salir, pero es mejor que quedarse en casa\"",
+    "link": "https://www.elperiodico.com/es/barcelona/20261230/fiesta-amanecer-o-cena-casa-preparan-barceloneses-despedir-2026-137917373",
+    "pubDate": "2026-12-30 06:00:49",
+    "category": "",
+    "description": "<h2>Las celebraciones en familia, las escapadas con amigos y las noches de discoteca marcan los planes para dar la bienvenida a 2027</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261229/municipios-area-metropolitana-barcelona-preparan-amplia-oferta-celebracion-nochevieja-137913150\" target=\"_blank\">Municipios del área metropolitana de Barcelona preparan una amplia oferta de celebraciones populares y eventos deportivos para Nochevieja</a></h2>",
+    "topic": "qué hacer esta semana en Barcelona",
+    "topic_match_probability": 45
+  },
+  {
+    "title": "Catalunya apuesta por crear el 'Ecovidrio del cerdo': las grandes cárnicas pagarán por tratar los purines",
+    "link": "https://www.elperiodico.com/es/sociedad/20261230/cataluna-ecovidrio-cerdo-empresas-carnicas-pagar-tratamiento-purines-137916086",
+    "pubDate": "2026-12-30 06:00:48",
+    "category": "",
+    "description": "<h2 class=\"item\">El Govern abre conversaciones con el sector para aprobar un sistema inspirado en el reciclaje de envases y que implicará a la industria porcina en la lucha contra la contaminación de los acuíferos</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261212/govern-reservara-por-primera-vez-partida-fija-presupuestos-inversiones-agua-137389432\" target=\"_blank\">El Govern reservará por primera vez una partida fija de los presupuestos para financiar las políticas del agua</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 35
+  },
+  {
+    "title": "Estos son los 10 gigantes de la alimentación en Catalunya: porcino, chocolates, cerveza y caldos ya preparados",
+    "link": "https://www.elperiodico.com/es/economia/20261230/gigantes-alimentacion-catalunya-empresas-vallcompanys-nestle-agrolimen-damm-bonarea-137903916",
+    "pubDate": "2026-12-30 06:00:46",
+    "category": "",
+    "description": "<h2>Las principales firmas de la industria de la transformación registraron un volumen de negocio cercano a los 19.000 millones de euros en 2024, según el último Informe del Sistema Agroalimentari Català</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261228/informe-produccion-agroalimentaria-catalana-2025-fruterias-pescaderias-comercio-proximidad-137874328\" target=\"_blank\">Preocupación por el riesgo de extinción de fruterías, pescaderías, carnicerías y hornos de pan en Catalunya</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 85
+  },
+  {
+    "title": "León Marchand, la libélula que se convirtió en castor",
+    "link": "https://www.elperiodico.com/es/deportes/20261230/leon-marchand-libelula-convirtio-castor-137918676",
+    "pubDate": "2026-12-30 06:00:45",
+    "category": "",
+    "description": "<h2>El nadador francés se colgó tres oros, una plata y un bronce en Pekín batiendo cuatro récords del mundo con su espectacular fase de buceo</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La Rambla que Enric quería",
+    "link": "https://www.elperiodico.com/es/opinion/20261230/barcelona-articulo-jaume-collboni-pantaleoni-enric-obituario-137916893",
+    "pubDate": "2026-12-30 06:00:44",
+    "category": "",
+    "description": "<h2>El empresario dirigió durante medio siglo la sastrería Modelo y se implicó a fondo en la necesidad de recuperar la Rambla, que se reinaugurará en su honor</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261228/muere-enric-pantaleoni-entusiasta-rambla-alma-sastreria-modelo-barcelona-137873981\">Muere Enric Pantaleoni, entusiasta de la Rambla y alma de la Sastrería Modelo</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La Fiscalía pide cuatro años de prisión para el empresario José Elias por un delito urbanístico",
+    "link": "https://www.elperiodico.com/es/sociedad/20261230/fiscalia-prision-jose-elias-tiana-delito-urbanistico-137883489",
+    "pubDate": "2026-12-30 06:00:41",
+    "category": "",
+    "description": "<h2 class=\"item\">El accionista de Audax Renovables y dueño de la Sirena se construyó una vivienda de casi 2.800 metros cuadrados en un espacio natural protegido, según la acusación</h2><h2 class=\"item\">La defensa asegura que el investigado adquirió la casa, ubicada en una urbanización de lujo, \"convencido de que la finca era urbana\"</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261022/jose-elias-empresario-facil-triunfar-vida-dv-et-135635385\">José Elías, empresario: \"Nunca ha sido tan fácil triunfar en la vida como ahora. La gente no tiene ambición ni siente la necesidad de hacerlo\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Barcelona optimiza su tirón turístico de Nochevieja con cada vez más cenas de gala, celebraciones y paquetes de alojamiento",
+    "link": "https://www.elperiodico.com/es/barcelona/20261230/barcelona-optimiza-tiron-turistico-nochevieja-mas-fiestas-cenas-gala-hoteles-137895666",
+    "pubDate": "2026-12-30 06:00:40",
+    "category": "",
+    "description": "<h2 class=\"item\">Los hoteles céntricos y del litoral colgarán el lleno, pero cientos de establecimientos ofrecen alojamientos disponibles desde 99 euros en albergues y desde 250 en lujo </h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261228/nochevieja-2026-2027-barcelona-drones-fuegos-artificiales-montjuic-137876623\">Barcelona despedirá el 2026 con 700 drones y fuegos artificiales en Montjuïc</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261220/ocio-nocturno-restauracion-amplian-horarios-nocturnos-barcelona-catalunya-fiestas-navidad-137475639\">El ocio nocturno y la restauración amplían horarios en Catalunya del 21 de diciembre al 6 de enero</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Ránking del esfuerzo de los hogares para pagar la hipoteca en Barcelona: Ciutat Vella destina el 88,5% de la renta",
+    "link": "https://www.elperiodico.com/es/barcelona/20261230/barcelona-ranking-esfuerzo-hogares-pagar-hipoteca-137886054",
+    "pubDate": "2026-12-30 06:00:39",
+    "category": "",
+    "description": "<h2>Ocho de los diez distritos barceloneses superan los precios de la burbuja inmobiliaria de 2007, sin descontar la inflación, con una demanda que se desplaza hacia los ejes más accesibles </h2><h2>CONTEXTO | <a href=\"https://www.elperiodico.com/es/barcelona/20261130/68-vecinos-cree-barcelona-empeorado-doce-meses-inseguridad-vivienda-preocupaciones-137016573\">Un 68% de los vecinos cree que Barcelona ha empeorado en el último año con la inseguridad y la vivienda como principales preocupaciones</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Elisenda Alemany, experta en educación: \"Para los jóvenes, negarse a beber aún es un ejercicio casi heroico\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261230/elisenda-alemany-educacion-fad-jovenes-alcohol-negar-beber-heroes-heroico-137629770",
+    "pubDate": "2026-12-30 06:00:38",
+    "category": "",
+    "description": "<h2 class=\"item\">La directora técnica de innovación y estrategia de Fad Juventud cree que entre la juventud se está afianzando una \"contracultura\" que cuestiona la \"cultura dominante del alcohol\"</h2><h2 class=\"item\"><a>La 'Navidad abstemia' se abre paso entre los jóvenes: \"Has de tener mucha fuerza mental para aguantar la presión y las bromas\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La 'Navidad abstemia' se abre paso entre los jóvenes: \"Has de tener mucha fuerza mental para aguantar la presión y las bromas\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261230/navidad-fiestas-sin-alcohol-jovenes-presion-bromas-137654515",
+    "pubDate": "2026-12-30 06:00:38",
+    "category": "",
+    "description": "<h2 class=\"item\">La salud, la economía y el rechazo a los efectos del alcohol mueven cada vez a más adolescente y veinteañeros a declararse abstemios</h2><h2 class=\"item\">Al menos dos de cada diez brindarán estas fiestas con bebidas 0,0, mientras el sector amplía su oferta para adaptarse a los nuevos hábitos</h2><h2 class=\"item\"><a>Elisenda Alemany, experta en educación: \"Para los jóvenes, negarse a beber aún es un ejercicio casi heroico\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Del ancla contra la inestabilidad al futuro digital: un cuarto de siglo pagando en euros",
+    "link": "https://www.elperiodico.com/es/economia/20261230/ancla-inestabilidad-futuro-digital-cuarto-137883565",
+    "pubDate": "2026-12-30 06:00:33",
+    "category": "",
+    "description": "<h2>El 1 de enero de 2002, España abandonó la peseta y abrazó la moneda única europea, que mira hacia el futuro con el proyecto del euro digital</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Etiqueta B en 2027: restricciones, normativa y multas en España",
+    "link": "https://www.elperiodico.com/es/motor/20261230/etiqueta-b-2027-restricciones-normativa-multas-137877373",
+    "pubDate": "2026-12-30 06:00:32",
+    "category": "",
+    "description": "<h2>Te contamos qué ciudades limitan su acceso, cómo funciona el mapa de las ZBE y a cuánto ascienden las multas</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La inflación bate a los salarios: así ha cambiado la economía desde que llegó el euro",
+    "link": "https://www.elperiodico.com/es/economia/20261230/inflacion-bate-salarios-cambiado-economia-137883642",
+    "pubDate": "2026-12-30 06:00:31",
+    "category": "",
+    "description": "<h2>Los españoles notaron una subida de precios inmediatamente después de la introducción de la moneda única, y la acumulada en estos 25 años bate al aumento del sueldo medio</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Metro sin interrupción en Barcelona para Fin de Año: horarios de TMB, FGC, TRAM y Nitbus la noche del 31 de diciembre",
+    "link": "https://www.elperiodico.com/es/barcelona/20261230/metro-bus-horarios-fin-de-ano-barcelona-137638666",
+    "pubDate": "2026-12-30 06:00:30",
+    "category": "",
+    "description": "<h2 class=\"item\">El metro y el tranvía funcionarán durante toda la Nochevieja, mientras que seis líneas de Ferrocarrils ofrecerán servicio ininterrumpido y los autobuses nocturnos mantendrán sus frecuencias habituales</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/barcelona/20261229/guia-campanadas-ano-2026-barcelona-137595537\" target=\"_blank\">Guía de las campanadas de Fin de Año 2026 en Barcelona: horarios, accesos, espectáculo de drones y pirotecnia en Montjuïc</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cuando los regalos de Navidad se convierten en una oportunidad",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20261230/regalos-navidad-convierten-oportunidad-bc-137898047",
+    "pubDate": "2026-12-30 05:59:29",
+    "category": "",
+    "description": "<h2>La mitad de los españoles se ha planteado vender o regalar aquellos obsequios que no son de su agrado, una práctica que permite compensar parte del esfuerzo económico de las fiestas y dar una segunda vida a los productos. </h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "DIRECTO | Crisis en Oriente Medio: efectos de la guerra en Irán y en Israel",
+    "link": "https://www.elperiodico.com/es/internacional/20261230/guerra-iran-israel-ultima-hora-directo-130265713",
+    "pubDate": "2026-12-30 05:58:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/internacional/20260410/guerra-ucrania-rusia-ultima-hora-zelenski-trump-putin-directo-126605559\" >DIRECTO | Guerra Ucrania - Rusia, en directo: última hora</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 45
+  },
+  {
+    "title": "Guerra Ucrania - Rusia, última hora en directo",
+    "link": "https://www.elperiodico.com/es/internacional/20261230/guerra-ucrania-rusia-ultima-hora-126605559",
+    "pubDate": "2026-12-30 05:56:00",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Directo GUERRA DE IRÁN | Última hora</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 40
+  },
+  {
+    "title": "Directo elecciones generales | Feijóo, tras ser proclamado candidato a la presidencia del Gobierno: \"Es un honor y una responsabilidad\"",
+    "link": "https://www.elperiodico.com/es/politica/20261230/elecciones-rey-ronda-de-contactos-gobierno-candidato-presidente-137771361",
+    "pubDate": "2026-12-30 05:54:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261223/mayoria-pp-vox-congreso-cayetana-alvarez-de-toledo-137762803\">La mayoría de PP y Vox se estrena en las Cortes eligiendo a los presidentes del Congreso y el Senado</a></h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
     "title": "‘Un crimen dialéctico’, de Guillermo Martínez: la libertad de elegir",
     "link": "https://www.elperiodico.com/es/ocio-y-cultura/libros/20261230/guillermo-martinez-critica-libro-crimen-dialectico-137701995",
     "pubDate": "2026-12-30 04:50:42",
