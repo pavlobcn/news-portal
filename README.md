@@ -1,4 +1,4 @@
-# News for 2026-12-30 10:56
+# News for 2026-12-30 11:56
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
@@ -6,6 +6,15 @@ Previous day: [2026-12-29](./data/2026-12-29.md)
 08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+11:51 [Localizan en el puerto de Málaga más de 1.000 kilos de cocaína en un contenedor de bananas](https://www.elperiodico.com/es/sociedad/20261230/localizan-puerto-malaga-tonelada-cocaina-bananas-137930606)<br>
+11:50 [Dina Ruiz recuerda su matrimonio con Clint Eastwood como una experiencia "vasta, maravillosa, loca, normal, conmovedora, caótica y surrealista"](https://www.elperiodico.com/es/gente/20261230/dina-ruiz-recuerda-matrimonio-clint-137930290)<br>
+11:46 [Galicia podría perder casi una cuarta parte de sus recursos hídricos a finales de siglo y avanzará hacia un clima más seco](https://www.elperiodico.com/es/sociedad/20261230/galicia-perder-cuarta-parte-recursos-137867829)<br>
+11:45 [Un cambio de tiempo súbito dejará una Nochevieja gélida y un inicio de año lluvioso en buena parte de España](https://www.elperiodico.com/es/sociedad/20261230/cambio-tiempo-nochevieja-frio-lluvias-prevision-aemet-137929599)<br>
+11:41 [Los jubilados de la minería del carbón cobrarán de media 3.118 euros al mes desde enero de 2027](https://www.elperiodico.com/es/economia/20261230/jubilados-mineria-carbon-cobraran-media-3118-euros-mes-enero-2027-dv-137929797)<br>
+11:29 [Barcelona compra 36 pisos en siete distritos para destinarlos a vivienda pública](https://www.elperiodico.com/es/barcelona/20261230/barcelona-compra-36-pisos-parque-publico-gracia-137928536)<br>
+11:24 [El jefe de IA de Meta se disculpa tras filtrarse una grabación en la que califica a los humanos de "retrasados"](https://www.elperiodico.com/es/internacional/20261230/jefe-ia-meta-disculpa-alexandr-wang-humanos-retrasados-137929749)<br>
+11:23 [El BBVA impulsa un 8,1% la nueva financiación a pymes y empresas en Catalunya](https://www.elperiodico.com/es/economia/20261230/bbva-impulsa-8-1-nueva-137929636)<br>
+11:00 [Blanca Romero, 50 años, sobre su niñez: "Decidí caer de una altura como desde el balcón de cabeza porque creía que podía volar"](https://www.elperiodico.com/es/gente/20261230/blanca-romero-infancia-asturias-regreso-tierra-natal-actriz-modelo-dv-137646202)<br>
 10:53 [Adiós a las fronteras para pagar con Bizum: los cambios que prepara Europa para 2027](https://www.elperiodico.com/es/economia/20261230/bizum-pay-euro-digital-europa-que-cambia-2027-cuando-llegara-dv-137927983)<br>
 10:48 [La filósofa que se mudó a una isla remota en el océano Índico para promover la cultura española: "Solo hay un vuelo a Europa y tardo casi 12 horas"](https://www.elperiodico.com/es/sociedad/20261230/filosofa-mudo-isla-remota-oceano-indico-auxiliar-conversacion-137867553)<br>
 10:48 [Tarragona prueba las alarmas y la megafonía de los polígonos Port y Sud este miércoles](https://www.elperiodico.com/es/tarragona/20261230/tarragona-prueba-alarmas-megafonia-poligonos-137927744)<br>
