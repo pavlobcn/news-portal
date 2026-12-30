@@ -1,12 +1,22 @@
-# News for 2026-12-30 12:51
+# News for 2026-12-30 13:51
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
 ## as.com
+13:04 [Llull, muy crítico tras el desastre: “Si no preparas bien los partidos...”](https://as.com/baloncesto/euroliga/llull-muy-critico-tras-el-desastre-si-no-preparas-bien-los-partidos-f202612-n/)<br>
 12:32 [Las incógnitas del Project B](https://as.com/baloncesto/mas_baloncesto/las-incognitas-del-project-b-f202612-n/)<br>
 08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+13:48 [El aeropuerto de Andorra-La Seu d'Urgell estrena este sábado los vuelos directos a París-Orly: horarios y frecuencia](https://www.elperiodico.com/es/economia/20261230/aeropuerto-andorra-seu-durgell-estrena-sabado-vuelos-paris-137935689)<br>
+13:47 [Los hospitales catalanes dan gratis el tratamiento hormonal a mujeres con síntomas graves de menopausia ante la escasez de fármacos](https://www.elperiodico.com/es/sanidad/20261230/hospitales-catalanes-dispensan-terapia-hormonal-mujeres-menopausia-falta-suministro-lenzetto-137932791)<br>
+13:43 [El euríbor despide 2026 en máximos desde julio de 2024 y sin dar tregua a los hipotecados en enero](https://www.elperiodico.com/es/economia/20261230/euribor-despide-2026-maximos-julio-137935690)<br>
+13:40 [Hasta tres cursos de diferencia separan a los alumnos más y menos favorecidos en Catalunya](https://www.elperiodico.com/es/sociedad/20261230/tres-tres-cursos-diferencia-alumnos-ricos-pobres-cataluna-desigualdad-educativa-137735488)<br>
+13:13 [Sanidad alerta del sobrecalentamiento y las lesiones cutáneas que pueden causar las gafas Meta graduadas](https://www.elperiodico.com/es/sociedad/20261230/sanidad-alerta-gafas-meta-lesiones-calentamiento-137932728)<br>
+13:11 [La Guardia Urbana de Barcelona inspecciona 66 locales de ocio nocturno para garantizar la seguridad en la celebración de la Nochevieja](https://www.elperiodico.com/es/barcelona/20261230/guardia-urbana-barcelona-inspecciona-66-locales-ocio-garantizar-seguridad-celebracion-nochevieja-137929908)<br>
+13:09 [Barcelona impulsa un sistema de audiodescripción para mejorar la accesibilidad de las luces de Navidad](https://www.elperiodico.com/es/barcelona/20261230/barcelona-impulsa-sistema-audiodescripcion-luces-de-navidad-137929583)<br>
+13:06 [El SEPE eleva a 964,50 euros el límite de ingresos para cobrar el subsidio para mayores de 52 años en 2027](https://www.elperiodico.com/es/economia/20261230/sepe-eleva-964-euros-limite-cobrar-subsidio-mayores-52-anos-2027-dv-137933749)<br>
+12:56 [El exjuez Garzón seguirá reclamando ser rehabilitado como dictó la ONU pese al portazo del Supremo: "Se debilita el derecho al juez imparcial"](https://www.elperiodico.com/es/politica/20261230/exjuez-garzon-seguira-reclamando-137933637)<br>
 12:50 [El boicot docente a las salidas escolares golpea a la Fundación Mona, que pide ayuda para seguir cuidando a sus primates](https://www.elperiodico.com/es/sociedad/20261230/fundacion-mona-queda-sin-visitas-escolares-boicot-docente-busca-alternativas-137932352)<br>
 12:46 [España conserva el trono de la producción acuícola europea a pesar de la crisis del mejillón, pero Francia le vuelve a batir en ingresos](https://www.elperiodico.com/es/economia/20261230/espana-conserva-trono-produccion-acuicola-137927850)<br>
 12:41 [Emma Watson se gradúa en Oxford y se aleja de Hollywood: "Ser vista es diferente a ser consumida"](https://www.elperiodico.com/es/gente/20261230/emma-watson-gradua-oxford-aleja-137932559)<br>
