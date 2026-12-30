@@ -1,5 +1,113 @@
 [
   {
+    "title": "Una IA autónoma conduce con éxito un vehículo en 30.000 viajes simulados y gana un premio en innovación",
+    "link": "https://www.elperiodico.com/es/tendencias21/20261230/ia-autonoma-conduce-exito-vehiculo-137926487",
+    "pubDate": "2026-12-30 09:40:58",
+    "category": "",
+    "description": "<h2>El sistema desarrollado en Corea del Sur estudió 300.000 vídeos de conducción, aprendió de conductores humanos y corrigió sus errores en un simulador</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Adrián e Irene (28 y 23 años) reconstruyen su vida tras la dana de Valencia: \"Ha hecho que ahora sea más feliz\"",
+    "link": "https://www.elperiodico.com/es/economia/20261230/adrian-irene-reconstruyen-vida-dana-valencia-dv-137926408",
+    "pubDate": "2026-12-30 09:38:16",
+    "category": "",
+    "description": "<h2>Adrián, que perdió el bar de su familia en Alfafar por la barrancada, se ha hecho cargo junto a su pareja de un albergue y un refugio de animales en La Yesa y su ejemplo se ha hecho viral en redes</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Precio de la gasolina y diésel hoy, 30 de diciembre en España: consulta el precio de los carburantes",
+    "link": "https://www.elperiodico.com/es/economia/20261230/precio-gasolina-diesel-hoy-30-diciembre-dv-137926310",
+    "pubDate": "2026-12-30 09:34:26",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Guerra de EEUU e Israel contra Irán, en directo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260303/afectara-espana-conflicto-iran-gas-gasolina-luz-inflacion-euribor-127492297\">¿Cómo afectará a España el conflicto con Irán? Gas, gasolina, luz, inflación y euríbor, en el punto de mira</a></h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 45
+  },
+  {
+    "title": "Precio del petróleo hoy, 30 de diciembre por la Guerra en Irán: consulta el precio del barril de Brent",
+    "link": "https://www.elperiodico.com/es/economia/20261230/precio-petroleo-hoy-30-diciembre-dv-137926309",
+    "pubDate": "2026-12-30 09:34:14",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Guerra de EEUU e Israel contra Irán, en directo</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260303/afectara-espana-conflicto-iran-gas-gasolina-luz-inflacion-euribor-127492297\">¿Cómo afectará a España el conflicto con Irán? Gas, gasolina, luz, inflación y euríbor, en el punto de mira</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Embalses hoy, 30 de diciembre en Catalunya: consulta el estado de Sau, Foix, Susqueda y el resto de pantanos",
+    "link": "https://www.elperiodico.com/es/sociedad/20261230/embalses-hoy-catalunya-30-diciembre-dv-137926263",
+    "pubDate": "2026-12-30 09:32:25",
+    "category": "",
+    "description": "<h2 class=\"item\">Consulta el nivel de los pantanos catalanes, según los últimos datos de la Agència Catalana de l'Aigua</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20250922/noticias-google-discover-el-periodico-121841727\">Configura las noticias de Google para no perderte nada de EL PERIÓDICO</a></h2>",
+    "topic": "estado de los embalses",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El Govern reivindica la \"solidez\" de la candidatura de la gigafactoría de IA en Móra la Nova y defiende su sostenibilidad ambiental",
+    "link": "https://www.elperiodico.com/es/politica/20261230/govern-reivindica-solidez-candidatura-gigafactoria-inteligencia-artificial-mora-la-nova-sostenibilidad-ambiental-137916365",
+    "pubDate": "2026-12-30 09:31:06",
+    "category": "",
+    "description": "<h2>El president de la Generalitat y el conseller de la Presidència defienden que el proyecto es clave para generar oportunidades económicas y laborales en las Terres de l'Ebre</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261230/espana-presenta-formalmente-candidatura-albergar-137923401\" target=\"_blank\">España formaliza su candidatura para liderar la transformación de la IA con la gigafactoría en Móra la Nova</a></h2><h2><a href=\"https://www.elperiodico.com/es/tecnologia/20261117/generalitat-aprueba-venta-terrenos-gigafactoria-ia-mora-nova-tarragona-govern-catalunya-136538022\" target=\"_blank\">El Govern ordena vender los terrenos para poder acoger la gigafactoría europea de IA en Móra la Nova</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 55
+  },
+  {
+    "title": "El Ibex 35 abre con un alza del 0,2% y roza los 19.600 puntos, con el crudo cayendo por debajo de 90 dólares",
+    "link": "https://www.elperiodico.com/es/economia/20261230/ibex-35-abre-alza-0-137926148",
+    "pubDate": "2026-12-30 09:23:39",
+    "category": "",
+    "description": "<h2>El Instituto Nacional de Estadística confirma un recorte en la tasa interanual del IPC hasta el 3,5% en diciembre, su nivel más bajo registrado desde el pasado mes de junio</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Más de 3.000 euros en multas de la ZBE de Girona por llevar a su madre al hospital",
+    "link": "https://www.elperiodico.com/es/sucesos/20261230/3000-euros-multas-zbe-llevar-madre-hospital-girona-137925947",
+    "pubDate": "2026-12-30 09:19:50",
+    "category": "",
+    "description": "<h2>La defensora de la ciudadanía pide anular las sanciones al vecino, que recibió una decena de denuncias de golpe el mismo día que le concedieron el permiso para circular.</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
+    "link": "https://www.elperiodico.com/es/videos/sociedad/guardia-civil-detiene-barcelona-autor-ciberataque-dgt-video/137925951.shtml",
+    "pubDate": "2026-12-30 09:16:16",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La inflación termina 2026 con una media del 3,6%, la más alta de los últimos cuatro años",
+    "link": "https://www.elperiodico.com/es/economia/20261230/inflacion-termina-ano-3-5-137925712",
+    "pubDate": "2026-12-30 09:01:27",
+    "category": "",
+    "description": "<h2>La bajada de cinco décimas de este diciembre permite reducir el IPC de diciembre al 3,5%, una tasa que se aproxima a las previas a la guerra de Irán</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "¿Qué tiempo hará en Catalunya durante el cambio de año? La previsión del Meteocat para Nochevieja, Año Nuevo y Reyes",
+    "link": "https://www.elperiodico.com/es/tiempo/20261230/tiempo-ano-nuevo-meteocat-fin-de-ano-reyes-frio-lluvia-temperaturas-dv-loc-137696119",
+    "pubDate": "2026-12-30 09:00:00",
+    "category": "",
+    "description": "<h2 class=\"item\">A pesar de los contrastes meteorológicos de los últimos días, el territorio vivirá unas jornadas tranquilas</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261228/cambio-tiempo-nochevieja-aemet-temperaturas-bajada-frio-campanadas-137870338\" >Cambio de tiempo en Nochevieja: la Aemet advierte de heladas y de una bajada general de las temperaturas a partir del miércoles</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Últimos días para el cierre fiscal de 2026: donar unos céntimos también desgrava en la renta",
+    "link": "https://www.elperiodico.com/es/economia/20261230/donaciones-desgravacion-renta-cierre-fiscal-2026-dv-137760906",
+    "pubDate": "2026-12-30 09:00:00",
+    "category": "",
+    "description": "<h2>Ser solidario tiene una clara ventaja: hasta los donativos más pequeños se pueden desgravar en la declaración de la Renta</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261229/consejos-reducir-gasto-navidad-dv-137811539\">Consejos para reducir el gasto esta Navidad: \"Evita los créditos y las tarjetas revolving\"</a></h2><h2><a href=\"https://www.elperiodico.com/es/economia/consumo/20260105/gastaras-navidad-revelador-informe-ocu-dv-124793189\">El presupuesto real de las familias en Navidad, al detalle por la OCU</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Ciberataques en España y en el mundo, en directo: última hora de las empresas afectadas, robo de datos e inteligencia artificial",
     "link": "https://www.elperiodico.com/es/economia/20261230/ciberataques-espana-ultima-hora-directo-137660590",
     "pubDate": "2026-12-30 08:40:00",
@@ -24,6 +132,15 @@
     "category": "",
     "description": "<h2 class=\"item\">Consulta el estado de las carreteras, las incidencias en las rondas y los accesos a Barcelona y las afectaciones en Rodalies, metro, autobuses y FGC durante el día de hoy</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261220/son-nuevos-trenes-alstom-llegaran-renfe-rodalies-2027-vagones-quita-pon-137678105\" >Así son los nuevos trenes de Alstom que llegarán a Rodalies en 2027: un 20% más de capacidad y vagones de quita y pon</a></h2>",
     "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Última hora de las elecciones generales, en directo | La investidura de Feijóo será el 12 y 13 de enero",
+    "link": "https://www.elperiodico.com/es/politica/20261230/sanchez-elecciones-generales-29-noviembre-directo-136960134",
+    "pubDate": "2026-12-30 08:14:00",
+    "category": "",
+    "description": "<h2>El líder del PP dice que la negociación con Vox para un Gobierno estable progresa \"adecuadamente\"</h2>",
+    "topic": "вибори",
     "topic_match_probability": 100
   },
   {
