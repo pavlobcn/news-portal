@@ -1,5 +1,122 @@
 [
   {
+    "title": "Última hora política, en directo | El debate de investidura de Feijóo será el 12 y 13 de enero y sigue la negociación con Vox",
+    "link": "https://www.elperiodico.com/es/politica/20261230/politica-investidura-feijoo-vox-gobierno-ultima-hora-directo-137771361",
+    "pubDate": "2026-12-30 07:31:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/politica/20261229/feijoo-apremia-abascal-investidura-semanas-137918389\" >Feijóo apremia a Abascal con una investidura en dos semanas y presiona a Vox para que entre en el Gobierno</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Tres muertos y el portero del Santos desaparecido tras un accidente de lanchas en Brasil",
+    "link": "https://www.elperiodico.com/es/internacional/20261230/tres-muertos-portero-santos-desaparecido-137924879",
+    "pubDate": "2026-12-30 07:30:27",
+    "category": "",
+    "description": "<h2>El accidente en la playa de Ossos, provocado por el fuerte oleaje, dejó tres fallecidos y mantiene a los servicios de emergencia buscando al portero del Santos</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Ataque de EEUU a Cuba, en directo | Trump promete una \"Cuba libre\" antes los socios de las Américas",
+    "link": "https://www.elperiodico.com/es/internacional/20261230/ataque-ee-uu-cuba-directo-137868295",
+    "pubDate": "2026-12-30 07:30:00",
+    "category": "",
+    "description": "<h2 class=\"item\">EEUU negocia con Cuba la \"salida ordenada\" de su personal diplomático en La Habana si fuera necesario</h2><h2 class=\"item\">Trump advierte de que Washington se reserva \"todas las opciones\"</h2><h2 class=\"item\">El presidente de la isla afirma que las Fuerzas Armadas Revolucionarias se encuentran \"en completa disposición combativa\"</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Shengelia y Xavi Pascual le dan un repaso al Real Madrid",
+    "link": "https://www.elperiodico.com/es/deportes/20261230/shengelia-xavi-pascual-le-dan-137922922",
+    "pubDate": "2026-12-30 07:27:01",
+    "category": "",
+    "description": "<h2>Un gran Dubái Basket, liderado por un espectacular Toko Shengelia, pasó por encima de los de Pedro Martínez (88-102), que apenas anotaron 11 puntos en el segundo cuarto</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Delcy Rodríguez y María Corina Machado, el acantilado de la jungla de cristal",
+    "link": "https://www.elperiodico.com/es/opinion/20261230/delcy-rodriguez-maria-corina-machado-137924324",
+    "pubDate": "2026-12-30 07:26:40",
+    "category": "",
+    "description": "<h2>El enfrentamiento entre ambas sitúa a las dos dirigentes en un acantilado de cristal mientras se producen cambios en el gabinete venezolano</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La crecida de un río causa la caída de un puente en la Carretera Panamericana y deja incomunicado al norte de Perú",
+    "link": "https://www.elperiodico.com/es/internacional/20261230/crecida-rio-causa-caida-puente-137923449",
+    "pubDate": "2026-12-30 07:26:23",
+    "category": "",
+    "description": "<h2>El colapso del puente Pariñas a causa de las intensas lluvias por El Niño ha dejado incomunicadas a las poblaciones de Talara y Máncora en la región de Piura</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Trump promete una \"Cuba libre\" y avisa de que Washington se reserva \"todas las opciones\"",
+    "link": "https://www.elperiodico.com/es/internacional/20261230/trump-promete-cuba-libre-avisa-137924807",
+    "pubDate": "2026-12-30 07:18:23",
+    "category": "",
+    "description": "<h2>Rubio evita revelar los términos o interlocutores del diálogo y asegura que Estados Unidos no quiere dominar la isla sino que los cubanos puedan votar</h2><h2>Los socios del Escudo de las Américas cierran filas en Mar-a-Lago tras el ataque a Cuba</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Mongolia entroniza a un niño de 11 años como líder budista entre recelos de China",
+    "link": "https://www.elperiodico.com/es/internacional/20261230/mongolia-entroniza-nino-11-anos-137924764",
+    "pubDate": "2026-12-30 07:17:38",
+    "category": "",
+    "description": "<h2>El menor de 11 años fue investido en el monasterio de Gandantegchenling durante una ceremonia que coincidió con el 115.º aniversario de la independencia de Mongolia respecto a la dinastía Qing</h2>",
+    "topic": "політика",
+    "topic_match_probability": 45
+  },
+  {
+    "title": "'Inocente, inocente': vergüenza ajena",
+    "link": "https://www.elperiodico.com/es/tele/20261230/inocente-inocente-verguenza-137912543",
+    "pubDate": "2026-12-30 07:00:18",
+    "category": "",
+    "description": "",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "De Bahía de Cochinos al Che: cómo Hollywood ha retratado la tensión entre Cuba y Estados Unidos",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261230/bahia-cochinos-che-hollywood-retratado-137915507",
+    "pubDate": "2026-12-30 07:00:17",
+    "category": "",
+    "description": "<h2 class=\"item\">El cine estadounidense ha mostrado la repercusión del incidente en Bahía de Cochinos, la crisis de los mísiles, el romanticismo revolucionario del ‘Che’ y las represiones del gobierno de Castro</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261229/reinaldo-arenas-infierno-homosexuales-cuba-castrista-ataque-estados-unidos-137897857\" target=\"_blank\">Reinaldo Arenas y el infierno de los homosexuales en la Cuba castrista: el escritor cambió una letra de su apellido para escapar</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 40
+  },
+  {
+    "title": "Así son los nuevos Ebro de la Policía Local en Catalunya y Vizcaya",
+    "link": "https://www.elperiodico.com/es/motor/20261230/nuevos-ebro-policia-local-137899107",
+    "pubDate": "2026-12-30 07:00:14",
+    "category": "",
+    "description": "<h2>Ebro inicia las primeras entregas de unidades policiales en Artesa de Segre, Guissona y Cervelló, sumándose a Sopelana</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "ESPECIAL MULTIMEDIA | Resumen del año: 26 latidos del 2026",
+    "link": "https://www.elperiodico.com/es/sociedad/20261230/especial-multimedia-resumen-ano-26-137806847",
+    "pubDate": "2026-12-30 07:00:11",
+    "category": "",
+    "description": "",
+    "topic": "підсумки",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "De aespa al fin de gira de Anna Andreu: estos son los mejores conciertos de enero en Barcelona",
+    "link": "https://www.elperiodico.com/es/que-hacer/planes/20261230/mejores-conciertos-enero-barcelona-aespa-anna-andreu-137796868",
+    "pubDate": "2026-12-30 07:00:11",
+    "category": "",
+    "description": "<h2>La única fecha en España del grupo K-pop y el último concierto de Andreu en defensa de 'Vigília', entre las citas musicales destacadas de este mes en la ciudad</h2><h2><a href=\"https://www.elperiodico.com/es/que-hacer/20261228/mundo-today-puigdemont-declara-independencia-catalunya-dia-inocentes-137875081\" target=\"_blank\">Puigdemont declara la independencia de Catalunya por el día de los Inocentes</a></h2>",
+    "topic": "виконавці поп музики",
+    "topic_match_probability": 95
+  },
+  {
     "title": "Ataque a Cuba hoy, en directo | Qué está pasando y última hora de Estados Unidos y Donald Trump",
     "link": "https://www.elperiodico.com/es/internacional/20261230/directo-eeuu-ataca-cuba-ultima-hora-reacciones-consecuencias-137867779",
     "pubDate": "2026-12-30 06:54:00",
@@ -65,6 +182,15 @@
   {
     "title": "León Marchand, la libélula que se convirtió en castor",
     "link": "https://www.elperiodico.com/es/deportes/20261230/leon-marchand-libelula-convirtio-castor-137918676",
+    "pubDate": "2026-12-30 06:00:45",
+    "category": "",
+    "description": "<h2>El nadador francés se colgó tres oros, una plata y un bronce en Pekín batiendo cuatro récords del mundo con su espectacular fase de buceo</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "León Marchand, la libélula que se convirtió en castor",
+    "link": "https://www.elperiodico.com/es/deportes/20261230/leon-marchand-libelula-convirtio-castor-natacion-137918676",
     "pubDate": "2026-12-30 06:00:45",
     "category": "",
     "description": "<h2>El nadador francés se colgó tres oros, una plata y un bronce en Pekín batiendo cuatro récords del mundo con su espectacular fase de buceo</h2>",
