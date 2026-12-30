@@ -1,5 +1,59 @@
 [
   {
+    "title": "Las siete claves del BMW iX3, finalista del Car of the Year 2027",
+    "link": "https://www.elperiodico.com/es/motor/20261230/siete-claves-bmw-ix3-finalista-coty-car-of-the-year-137933852",
+    "pubDate": "2026-12-30 21:34:36",
+    "category": "",
+    "description": "<h2>El SUV eléctrico inaugura la Neue Klasse de BMW con hasta 805 kilómetros de autonomía y una potencia de carga de hasta 400 kW</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Sekulic: “En la primera parte no ha funcionado nada”",
+    "link": "https://as.com/baloncesto/sekulic-en-la-primera-parte-no-ha-funcionado-nada-f202612-n/",
+    "pubDate": "2026-12-30 21:30:36",
+    "category": "Baloncesto",
+    "description": "El técnico azulgrana ha evitado hablar sobre su futuro. “No nos ha ido bien en los últimos partidos”, ha dicho.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Barcelona moderniza las pantallas de información de las paradas de autobús con tecnología más rápida, precisa y accesible",
+    "link": "https://www.elperiodico.com/es/videos/barcelona/barcelona-moderniza-pantallas-informacion-paradas/137948658.shtml",
+    "pubDate": "2026-12-30 21:25:35",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Resumen del Anadolu Efes vs. Barça de Euroliga",
+    "link": "https://as.com/videos/euroliga/resumen-del-anadolu-efes-vs-barca-de-euroliga-f202612-v/",
+    "pubDate": "2026-12-30 21:03:24",
+    "category": "Baloncesto",
+    "description": "Los culés cuajan un partido para el olvido y se llevan un repaso tremendo del equipo turco.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Feijóo y Abascal apuran una negociación con la inmigración y la política exterior como principales escollos",
+    "link": "https://www.elperiodico.com/es/politica/20261230/feijoo-abascal-apuran-negociacion-inmigracion-137943344",
+    "pubDate": "2026-12-30 21:00:52",
+    "category": "",
+    "description": "<h2>El PP y Vox mantienen abiertas las conversaciones para formar Gobierno, aunque la falta de acuerdo programático sobre inmigración y política exterior sigue ralentizando el pacto </h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La determinación del Leyma Coruña decanta el derbi gallego",
+    "link": "https://as.com/baloncesto/acb/la-determinacion-del-leyma-coruna-decanta-el-derbi-gallego-f202612-n/",
+    "pubDate": "2026-12-30 20:46:57",
+    "category": "CB breogán",
+    "description": "Alonzo Verge brilla de nuevo con luz propia, en una victoria marcada por el acierto exterior de los herculinos. El Breogán entra en crisis y encadena cinco derrotas seguidas.",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "El depredador Trump y 'El 'Libertador' Rubio en la liberación de Cuba",
     "link": "https://www.elperiodico.com/es/opinion/20261230/depredador-trump-libertador-rubio-liberacion-cuba-137947849",
     "pubDate": "2026-12-30 20:42:12",
@@ -7,6 +61,15 @@
     "description": "",
     "topic": "політика",
     "topic_match_probability": 100
+  },
+  {
+    "title": "Bilbao ya se ve en la Copa",
+    "link": "https://as.com/baloncesto/bilbao-ya-se-ve-en-la-copa-f202612-n/",
+    "pubDate": "2026-12-30 20:30:08",
+    "category": "Bilbao basket",
+    "description": "Los ‘hombres de negro’ siguen siendo una roca en casa y remontan tras una mala primera parte ante el Lleida.",
+    "topic": "",
+    "topic_match_probability": 0
   },
   {
     "title": "Sekulic se quema en el Bósforo",
