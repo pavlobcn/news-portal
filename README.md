@@ -1,4 +1,4 @@
-# News for 2026-12-30 09:53
+# News for 2026-12-30 10:56
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
@@ -6,6 +6,16 @@ Previous day: [2026-12-29](./data/2026-12-29.md)
 08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+10:53 [Adiós a las fronteras para pagar con Bizum: los cambios que prepara Europa para 2027](https://www.elperiodico.com/es/economia/20261230/bizum-pay-euro-digital-europa-que-cambia-2027-cuando-llegara-dv-137927983)<br>
+10:48 [La filósofa que se mudó a una isla remota en el océano Índico para promover la cultura española: "Solo hay un vuelo a Europa y tardo casi 12 horas"](https://www.elperiodico.com/es/sociedad/20261230/filosofa-mudo-isla-remota-oceano-indico-auxiliar-conversacion-137867553)<br>
+10:48 [Tarragona prueba las alarmas y la megafonía de los polígonos Port y Sud este miércoles](https://www.elperiodico.com/es/tarragona/20261230/tarragona-prueba-alarmas-megafonia-poligonos-137927744)<br>
+10:33 [Conseguido el reflotamiento del barco encallado en Playa Honda: arranca la maniobra de remolque a Arrecife](https://www.elperiodico.com/es/sociedad/20261230/conseguido-reflotamiento-barco-encallado-playa-honda-137927849)<br>
+10:33 [Jade Jagger abre una galería de arte en Ibiza](https://www.elperiodico.com/es/ocio-y-cultura/20261230/jade-jagger-abre-galeria-arte-137927550)<br>
+10:32 [El asesinato del patriarca de los Rocho en Badajoz continúa sin esclarecerse dos años después](https://www.elperiodico.com/es/sucesos/20261230/asesinato-patriarca-rocho-badajoz-continua-137927972)<br>
+10:18 [Quién es Tugan Sokhiev, el primer ruso que dirigirá el Concierto de Año Nuevo de Viena](https://www.elperiodico.com/es/ocio-y-cultura/20261230/tugan-sokhiev-primer-ruso-dirigira-137926600)<br>
+10:00 [Giovanni (80 años), el pastor que vive aislado en un refugio sin electricidad ni agua corriente: "Mi vida siempre ha sido más o menos solitaria. Voy al pueblo, doy una vuelta y después estoy deseando marcharme"](https://www.elperiodico.com/es/economia/20261230/vida-rural-aislado-montanas-italia-pastor-cabras-giovanni-dv-137738272)<br>
+09:58 [Salut licita la última fase del nuevo CAP Raval Nord de Barcelona y prevé acabar las obras en 2028](https://www.elperiodico.com/es/barcelona/20261230/nuevo-cap-raval-nord-ultima-fase-obras-137926227)<br>
+09:57 [El exclusivo refugio de Julia Otero en la zona alta de Barcelona: un ático de 300 metros con piscina y vistas panorámicas](https://www.elperiodico.com/es/gente/20261230/atico-lujo-piscina-julia-otero-barcelona-dv-112357925)<br>
 09:38 [Adrián e Irene (28 y 23 años) reconstruyen su vida tras la dana de Valencia: "Ha hecho que ahora sea más feliz"](https://www.elperiodico.com/es/economia/20261230/adrian-irene-reconstruyen-vida-dana-valencia-dv-137926408)<br>
 09:34 [Precio del petróleo hoy, 30 de diciembre por la Guerra en Irán: consulta el precio del barril de Brent](https://www.elperiodico.com/es/economia/20261230/precio-petroleo-hoy-30-diciembre-dv-137926309)<br>
 09:23 [El Ibex 35 abre con un alza del 0,2% y roza los 19.600 puntos, con el crudo cayendo por debajo de 90 dólares](https://www.elperiodico.com/es/economia/20261230/ibex-35-abre-alza-0-137926148)<br>
@@ -18,6 +28,7 @@ Previous day: [2026-12-29](./data/2026-12-29.md)
 08:00 [¿Hasta qué hora abren los supermercados mañana, 31 de diciembre, en Barcelona y Catalunya? Horarios de Mercadona, Dia, Lidl...](https://www.elperiodico.com/es/barcelona/20261230/hora-supermercados-abren-manana-31-diciembre-fin-de-ano-dv-loc-137724619)<br>
 07:27 [Shengelia y Xavi Pascual le dan un repaso al Real Madrid](https://www.elperiodico.com/es/deportes/20261230/shengelia-xavi-pascual-le-dan-137922922)<br>
 07:26 [La crecida de un río causa la caída de un puente en la Carretera Panamericana y deja incomunicado al norte de Perú](https://www.elperiodico.com/es/internacional/20261230/crecida-rio-causa-caida-puente-137923449)<br>
+06:59 [De escenario de rodajes a potencia audiovisual: los 25 años que cambiaron el papel de España en el cine mundial](https://www.elperiodico.com/es/economia/20261230/escenario-rodajes-potencia-audiovisual-25-bc-136403356)<br>
 06:00 [25 años de éxitos](https://www.elperiodico.com/es/opinion/20261230/25-anos-exitos-euro-137922472)<br>
 06:00 [La Rambla que Enric quería](https://www.elperiodico.com/es/opinion/20261230/barcelona-articulo-jaume-collboni-pantaleoni-enric-obituario-137916893)<br>
 06:00 [La Fiscalía pide cuatro años de prisión para el empresario José Elias por un delito urbanístico](https://www.elperiodico.com/es/sociedad/20261230/fiscalia-prision-jose-elias-tiana-delito-urbanistico-137883489)<br>
