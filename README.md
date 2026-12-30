@@ -1,8 +1,10 @@
-# News for 2026-12-30 22:56
+# News for 2026-12-30 23:57
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
 ## as.com
+23:31 [El UCAM Murcia se aferra a la Copa](https://as.com/baloncesto/acb/el-ucam-murcia-se-aferra-a-la-copa-f202612-n/)<br>
+23:30 [Nedovic conserva la magia](https://as.com/baloncesto/nedovic-conserva-la-magia-f202612-n/)<br>
 22:04 [Una victoria con sabor de Copa](https://as.com/baloncesto/acb/una-victoria-con-sabor-de-copa-f202612-n/)<br>
 21:30 [Sekulic: “En la primera parte no ha funcionado nada”](https://as.com/baloncesto/sekulic-en-la-primera-parte-no-ha-funcionado-nada-f202612-n/)<br>
 21:03 [Resumen del Anadolu Efes vs. Barça de Euroliga](https://as.com/videos/euroliga/resumen-del-anadolu-efes-vs-barca-de-euroliga-f202612-v/)<br>
@@ -16,6 +18,7 @@ Previous day: [2026-12-29](./data/2026-12-29.md)
 08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+23:02 [Una explosión en Madrid deja una mujer hospitalizada, otras ocho personas atendidas y tres viviendas afectadas](https://www.elperiodico.com/es/sucesos/20261230/explosion-madrid-deja-mujer-hospitalizada-137949742)<br>
 21:25 [Barcelona moderniza las pantallas de información de las paradas de autobús con tecnología más rápida, precisa y accesible](https://www.elperiodico.com/es/videos/barcelona/barcelona-moderniza-pantallas-informacion-paradas/137948658.shtml)<br>
 20:22 [El Barça de Sekulic se entrega en una vergonzosa derrota](https://www.elperiodico.com/es/deportes/20261230/barca-sekulic-entrega-vergonzosa-derrota-137944944)<br>
 20:18 [Una ola de calor al norte de Argentina dejó al menos 37 muertos en la semana de Navidad](https://www.elperiodico.com/es/sociedad/20261230/ola-calor-norte-argentina-dejo-137947538)<br>
