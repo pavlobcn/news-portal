@@ -1,4 +1,4 @@
-# News for 2026-12-30 23:57
+# News for 2026-12-31 00:51
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
@@ -18,6 +18,8 @@ Previous day: [2026-12-29](./data/2026-12-29.md)
 08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
 
 ## www.elperiodico.com
+00:35 [Varios muertos y heridos tras estrellarse una avioneta militar en Ecuador](https://www.elperiodico.com/es/internacional/20261231/muertos-heridos-estrellarse-avioneta-militar-137950674)<br>
+00:00 [Pagos sin fricción: la clave para una gestión más eficiente de los viajes de negocios](https://www.elperiodico.com/es/economia/20261231/pagos-friccion-clave-gestion-eficiente-bc-137950236)<br>
 23:02 [Una explosión en Madrid deja una mujer hospitalizada, otras ocho personas atendidas y tres viviendas afectadas](https://www.elperiodico.com/es/sucesos/20261230/explosion-madrid-deja-mujer-hospitalizada-137949742)<br>
 21:25 [Barcelona moderniza las pantallas de información de las paradas de autobús con tecnología más rápida, precisa y accesible](https://www.elperiodico.com/es/videos/barcelona/barcelona-moderniza-pantallas-informacion-paradas/137948658.shtml)<br>
 20:22 [El Barça de Sekulic se entrega en una vergonzosa derrota](https://www.elperiodico.com/es/deportes/20261230/barca-sekulic-entrega-vergonzosa-derrota-137944944)<br>
