@@ -1,8 +1,14 @@
-# News for 2026-12-30 07:50
+# News for 2026-12-30 08:56
 
 Previous day: [2026-12-29](./data/2026-12-29.md)
 
+## as.com
+08:19 [Resumen del Real Madrid vs. Dubai de Euroliga](https://as.com/videos/euroliga/resumen-del-real-madrid-vs-dubai-de-euroliga-f202612-v/)<br>
+
 ## www.elperiodico.com
+08:40 [Ciberataques en España y en el mundo, en directo: última hora de las empresas afectadas, robo de datos e inteligencia artificial](https://www.elperiodico.com/es/economia/20261230/ciberataques-espana-ultima-hora-directo-137660590)<br>
+08:06 [Calendario laboral de L'Hospitalet 2027: Semana Santa temprana, superpuente de diciembre y los mismos festivos locales que en Barcelona](https://www.elperiodico.com/es/economia/20261230/calendario-laboral-hospitalet-llobregat-2027-festivos-dv-loc-137914718)<br>
+08:00 [¿Hasta qué hora abren los supermercados mañana, 31 de diciembre, en Barcelona y Catalunya? Horarios de Mercadona, Dia, Lidl...](https://www.elperiodico.com/es/barcelona/20261230/hora-supermercados-abren-manana-31-diciembre-fin-de-ano-dv-loc-137724619)<br>
 07:27 [Shengelia y Xavi Pascual le dan un repaso al Real Madrid](https://www.elperiodico.com/es/deportes/20261230/shengelia-xavi-pascual-le-dan-137922922)<br>
 07:26 [La crecida de un río causa la caída de un puente en la Carretera Panamericana y deja incomunicado al norte de Perú](https://www.elperiodico.com/es/internacional/20261230/crecida-rio-causa-caida-puente-137923449)<br>
 06:00 [25 años de éxitos](https://www.elperiodico.com/es/opinion/20261230/25-anos-exitos-euro-137922472)<br>
