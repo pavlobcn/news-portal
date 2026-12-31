@@ -1,8 +1,10 @@
-# News for 2026-12-31 13:55
+# News for 2026-12-31 14:57
 
 Previous day: [2026-12-30](./data/2026-12-30.md)
 
 ## www.elperiodico.com
+14:00 [Un informe del Gobierno advierte que el acoso sexual en la flota oceanográfica es "estructural": "No son casos aislados"](https://www.elperiodico.com/es/sociedad/20261231/informe-gobierno-advierte-acoso-sexual-137942206)<br>
+14:00 [¿Cuánto subirán las pensiones en 2027?](https://www.elperiodico.com/es/economia/20261231/pensiones-subida-2027-jubilacion-137780399)<br>
 13:21 [Oriol Vinyals, el catalán que dejó Google para crear una empresa de IA que capta más de 1.100 millones de euros](https://www.elperiodico.com/es/economia/20261231/oriol-vinyals-google-gemini-ronda-1100-millones-discovery-loop-137958423)<br>
 13:14 [Las mariposas de Nabokov](https://www.elperiodico.com/es/opinion/20261231/mariposas-nabokov-137955466)<br>
 13:00 [¿Cuánto sube el transporte público de Barcelona, el taxi y los peajes en 2027?](https://www.elperiodico.com/es/sociedad/20261231/precio-transporte-barcelona-2027-metro-autobus-tren-taxi-peajes-rodalies-137633466)<br>

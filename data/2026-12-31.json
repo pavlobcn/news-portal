@@ -1,5 +1,41 @@
 [
   {
+    "title": "Thibaut Courtois se lesiona el tobillo en un entreno a puerta abierta del Real Madrid",
+    "link": "https://www.elperiodico.com/es/deportes/20261231/thibaut-courtois-lesiona-tobillo-entreno-137960055",
+    "pubDate": "2026-12-31 14:38:05",
+    "category": "",
+    "description": "<h2>El club merengue ha comunicado que el jugador está pendiente de evolución después de que las pruebas médicas confirmaran un esguince en el tobillo derecho</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Las cinco tecnologías con las que GAC quiere avanzar hacia la conducción autónoma",
+    "link": "https://www.elperiodico.com/es/motor/20261231/cinco-tecnologias-gac-quiere-avanzar-conduccion-autonoma-137953265",
+    "pubDate": "2026-12-31 14:33:20",
+    "category": "",
+    "description": "<h2>El fabricante chino reúne en una misma plataforma cinco tecnologías que abarcan desde la asistencia a la conducción hasta el aparcamiento automático y las actualizaciones inalámbricas</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Un informe del Gobierno advierte que el acoso sexual en la flota oceanográfica es \"estructural\": \"No son casos aislados\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261231/informe-gobierno-advierte-acoso-sexual-137942206",
+    "pubDate": "2026-12-31 14:00:22",
+    "category": "",
+    "description": "<h2>El estudio, promovido por la Universidad de Salamanca y editado por el Ministerio de Igualdad, urge una «intervención sistémica» para erradicar agresiones u hostigamientos en los barcos</h2><h2>Más de la mitad del personal encuestado ha sido víctima de comportamientos de abuso sexual «leve»</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "¿Cuánto subirán las pensiones en 2027?",
+    "link": "https://www.elperiodico.com/es/economia/20261231/pensiones-subida-2027-jubilacion-137780399",
+    "pubDate": "2026-12-31 14:00:21",
+    "category": "",
+    "description": "<h2>Casi de 12 millones de pensionistas verán blindado su poder de compra, con una subida de entre el 3,5 y el 14,2% a partir del 1 de enero</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Oriol Vinyals, el catalán que dejó Google para crear una empresa de IA que capta más de 1.100 millones de euros",
     "link": "https://www.elperiodico.com/es/economia/20261231/oriol-vinyals-google-gemini-ronda-1100-millones-discovery-loop-137958423",
     "pubDate": "2026-12-31 13:21:47",
@@ -358,6 +394,15 @@
     "description": "<h2>La chica tuvo que hacer un gran esfuerzo económico para empezar el proyecto: \"El dinero para empezar hay que ponerlo por delante y, en mi caso, tuve que recurrir a un préstamo\"</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261020/cambio-vida-ganaderia-familiar-lugo-galicia-monica-dv-et-leg-135164259\">Mónica, la ingeniera que asumió una ganadería tras perder a su padre: \"No sabía ni poner una brida\"</a></h2><h2><a href=\"https://www.elperiodico.com/es/economia/20260823/sandra-dejo-vivir-ciudad-pueblo-100-habitantes-perro-tranquilidad-dv-et-133367782\">Sandra (27 años) lo dejó todo para vivir en un pueblo de 100 habitantes: \"El dinero para mí no vale nada si para conseguirlo pierdes totalmente tu tiempo, tu libertad y si pones en riesgo tu salud\"</a></h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "La Bolsa española despide 2026 con una subida del 12,8% en un año marcado por guerras y la inflación",
+    "link": "https://www.elperiodico.com/es/economia/20261231/ibex-35-amanece-caida-0-137954079",
+    "pubDate": "2026-12-31 10:02:22",
+    "category": "",
+    "description": "<h2>Los tipos de interés, el encarecimiento del petróleo y la deuda marcaron el ritmo del mercado español durante un año condicionado por la guerra en Irán y la IA </h2>",
+    "topic": "підсумки",
+    "topic_match_probability": 85
   },
   {
     "title": "El Port de Barcelona cierra definitivamente la terminal Sur de cruceros del World Trade Center este jueves",
