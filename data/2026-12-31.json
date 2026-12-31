@@ -1,5 +1,113 @@
 [
   {
+    "title": "Al menos 40 muertos por un alud en la Cachemira india",
+    "link": "https://www.elperiodico.com/es/internacional/20261231/40-muertos-alud-cachemira-india-137956497",
+    "pubDate": "2026-12-31 11:44:26",
+    "category": "",
+    "description": "<h2>Las intensas nevadas y lluvias torrenciales de los últimos días habían dejado ya al menos otros 25 muertos en esta región del Himalaya</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Grecia se convierte este 2027 en el primer país de la UE en prohibir las redes sociales a los menores de 15 años",
+    "link": "https://www.elperiodico.com/es/internacional/20261231/grecia-convierte-ano-nuevo-primer-pais-prohibir-uso-redes-sociales-menores-15-anos-europa-ejemplo-australia-137956331",
+    "pubDate": "2026-12-31 11:43:53",
+    "category": "",
+    "description": "<h2 class=\"item\">La medida, que entra en vigor este 1 de enero, obliga a las plataformas digitales a verificar la edad de sus usuarios bajo amenaza de multas de hasta el 6% de su facturación mundial</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20261210/mapa-mundial-prohibicion-redes-sociales-menores-espana-movil-137336736\" target=\"_blank\">Radiografía mundial de la prohibición de las redes sociales para menores: ¿Qué pasará en España?</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20261210/ano-australia-ley-prohibicion-redes-sociales-menores-funciona-adiccion-137336714\" target=\"_blank\">Un año de la pionera ley de Australia para prohibir las redes sociales a los menores: ¿Qué ha funcionado y qué no?</a></h2>",
+    "topic": "політика",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "Detenida una mujer por acuchillar a su marido en Pontevedra: \"Le clavé una puntilla de cocina para que dejara de pegarme\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261231/detenida-mujer-acuchillar-marido-pontevedra-137956390",
+    "pubDate": "2026-12-31 11:38:01",
+    "category": "",
+    "description": "<h2>La esposa del guardia civil herido el domingo alega defensa propia y denuncia «llevaba dos días golpeándome tras 17 años de matrimonio de maltrato continuado»</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Al menos once turistas rusos bloqueados en una caverna siberiana tras un derrumbe",
+    "link": "https://www.elperiodico.com/es/internacional/20261231/once-turistas-rusos-bloqueados-caverna-137956289",
+    "pubDate": "2026-12-31 11:29:13",
+    "category": "",
+    "description": "<h2>El Ministerio de Emergencias ha desplegado un equipo de rescate en la región de Krasnoyarsk tras quedar bloqueado un grupo de turistas en la caverna Podarok</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Muere una mujer atropellada en la autopista tras desorientarse al salir de una discoteca",
+    "link": "https://www.elperiodico.com/es/sociedad/20261231/muere-mujer-atropellada-autopista-desorientarse-137956192",
+    "pubDate": "2026-12-31 11:23:54",
+    "category": "",
+    "description": "<h2>La Guardia Civil de Tráfico ha identificado a la víctima mortal, española de 41 años </h2><h2>Los agentes sospechan que se metió por error en la autovía </h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Adif limita \"temporalmente\" la velocidad en un tramo de 23 kilómetros de la línea de AVE que conecta Andalucía con Madrid por el \"estado de la vía\"",
+    "link": "https://www.elperiodico.com/es/economia/20261231/adif-limita-velocidad-ave-madrid-andalucia-137956182",
+    "pubDate": "2026-12-31 11:21:38",
+    "category": "",
+    "description": "<h2>El punto afectado se encuentra entre Malagón y Calatrava, donde la velocidad máxima ahora es de 120 km/h</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Las compras 'online' de regalos crecerán hasta un 12% en la recta final de la campaña de Reyes",
+    "link": "https://www.elperiodico.com/es/economia/20261231/compras-online-regalos-creceran-12-recta-final-campana-reyes-137955708",
+    "pubDate": "2026-12-31 11:20:56",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20260702/compras-on-line-alimentos-duplican-preferencia-tienda-fisica-132049398\" target=\"_blank\">Las compras 'on line' de alimentos se duplican desde 2020, pero el 92% de los españoles aún prefieren ir en persona al súper</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/economia/20261019/mitad-tiendas-online-no-prepararon-black-friday-perdio-pedidos-135495935\" target=\"_blank\">La mitad de las tiendas online que no se prepararon para el Black Friday perdió más del 20% de sus pedidos</a></h2>",
+    "topic": "торгові центри, розпродажі",
+    "topic_match_probability": 15
+  },
+  {
+    "title": "Nando, soldador de 38 años, dejó su empleo fijo tras diez años en la empresa: \"Prefiero cobrar menos y tener un buen ambiente laboral\"",
+    "link": "https://www.elperiodico.com/es/economia/20261231/nando-trabajador-metal-38-anos-dejo-empleo-fijo-cobrar-menos-dv-137784889",
+    "pubDate": "2026-12-31 11:10:00",
+    "category": "",
+    "description": "<h2>El profesional, que tardó apenas cuatro días en encontrar otro trabajo, reivindica la importancia de priorizar el bienestar por encima del salario</h2><h2><a href=\"https://www.elperiodico.com/es/economia/20261115/arturo-castineiras-soldador-46-anos-ciudades-pueblos-trabajo-dv-136317351\">Arturo (46 años), soldador: \"Nos enrocamos en vivir en las ciudades y en los pueblos también hay salida. Estudiad soldadura que siempre vais a tener trabajo\"</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Esta es la ciudad con el mercadillo más grande de Catalunya: data del siglo XI, se celebra los jueves y cuenta con más de 400 paradas",
+    "link": "https://www.elperiodico.com/es/catalunya/20261231/granollers-mercado-mercadillo-horarios-jueves-historia-dv-loc-137914696",
+    "pubDate": "2026-12-31 11:01:01",
+    "category": "",
+    "description": "<h2>Entre los productos más destacados se encuentran la ropa, la alimentación, los productos del hogar y los complementos</h2>",
+    "topic": "торгові центри, розпродажі",
+    "topic_match_probability": 10
+  },
+  {
+    "title": "¿Cuánto subirán los salarios en 2027? ¿Seguirá creciendo el empleo?",
+    "link": "https://www.elperiodico.com/es/economia/20261231/salarios-empleo-2027-previsiones-137787755",
+    "pubDate": "2026-12-31 11:01:00",
+    "category": "",
+    "description": "<h2>El consenso entre las diferentes casas de estudio es que las empresas prevén seguir subiendo sueldos y contratando personal, pero menos que en 2026</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La técnica ancestral de las pesqueras en Extremadura: sembrar agua en invierno para cosecharla en verano",
+    "link": "https://www.elperiodico.com/es/sociedad/20261231/tecnica-ancestral-pesqueras-extremadura-sembrar-agua-invierno-cosecharla-verano-dv-137943737",
+    "pubDate": "2026-12-31 11:00:59",
+    "category": "",
+    "description": "<h2>Una investigación del CSIC revela el potencial de una técnica de más de cinco siglos de antigüedad que permite almacenar bajo las montañas el agua del invierno para aprovecharla durante el verano. Cuatro canales tradicionales de Aldeanueva de la Vera conducen cada año el equivalente a 800 piscinas olímpicas sin necesidad de consumir electricidad ni construir grandes infraestructuras</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El cuadro 'San Jerónimo penitente' de Caravaggio viajará de Montserrat a Estados Unidos",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261231/cuadro-san-jeronimo-penitente-caravaggio-137955390",
+    "pubDate": "2026-12-31 11:00:29",
+    "category": "",
+    "description": "<h2>Identificada como un Caravaggio auténtico en 1943, la emblemática pintura del Museu de Montserrat formará parte de la exposición Caravaggio's Models: Friends, Lovers, Rivals en la ciudad de Detroit</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "\"Una cena no cambia nuestro metabolismo\": los especialistas aportan serenidad tras las comidas de Navidad y Fin de Año",
     "link": "https://www.elperiodico.com/es/sociedad/20261231/cena-cambia-metabolismo-especialistas-aportan-137955194",
     "pubDate": "2026-12-31 10:45:32",
@@ -295,6 +403,15 @@
     "description": "<h2>El centrocampista del Barça explica que es consciente que debe invertir sus ganancias del fútbol: \"Cuando me retire tengo que moverme, administrar mi dinero e invertir para poder vivir bien, pero tampoco me paro a pensarlo mucho ahora mismo\"</h2><h2><a href=\"https://www.elperiodico.com/es/gente/20261019/fermin-lopez-tuve-aprender-integracion-colegio-cultura-respeto-catalan-dv-et-135417233\">Fermín López (23 años): \"Tuve que aprender catalán porque si no en clase no entendía nada, pero es una lengua que siempre me ha gustado hablar y creo que es una forma de integrarme en la cultura y de mostrar respeto hacia los catalanes\"</a></h2><h2><a href=\"https://www.elperiodico.com/es/deportes/20260130/fermin-acuerda-renovacion-barca-2031-126273870\">Fermín acuerda su renovación con el Barça hasta 2031</a></h2>",
     "topic": "спорт",
     "topic_match_probability": 15
+  },
+  {
+    "title": "Última hora de las elecciones generales, en directo | La investidura de Feijóo será el 12 y 13 de enero",
+    "link": "https://www.elperiodico.com/es/politica/20261231/sanchez-elecciones-generales-29-noviembre-directo-136960134",
+    "pubDate": "2026-12-31 08:14:00",
+    "category": "",
+    "description": "<h2>El líder del PP dice que la negociación con Vox para un Gobierno estable progresa \"adecuadamente\"</h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
   },
   {
     "title": "Calendario laboral de Badalona 2027: la Semana Santa cae en marzo y vuelve el superpuente de diciembre",

@@ -1,8 +1,18 @@
-# News for 2026-12-31 10:58
+# News for 2026-12-31 11:52
 
 Previous day: [2026-12-30](./data/2026-12-30.md)
 
 ## www.elperiodico.com
+11:44 [Al menos 40 muertos por un alud en la Cachemira india](https://www.elperiodico.com/es/internacional/20261231/40-muertos-alud-cachemira-india-137956497)<br>
+11:43 [Grecia se convierte este 2027 en el primer país de la UE en prohibir las redes sociales a los menores de 15 años](https://www.elperiodico.com/es/internacional/20261231/grecia-convierte-ano-nuevo-primer-pais-prohibir-uso-redes-sociales-menores-15-anos-europa-ejemplo-australia-137956331)<br>
+11:29 [Al menos once turistas rusos bloqueados en una caverna siberiana tras un derrumbe](https://www.elperiodico.com/es/internacional/20261231/once-turistas-rusos-bloqueados-caverna-137956289)<br>
+11:21 [Adif limita "temporalmente" la velocidad en un tramo de 23 kilómetros de la línea de AVE que conecta Andalucía con Madrid por el "estado de la vía"](https://www.elperiodico.com/es/economia/20261231/adif-limita-velocidad-ave-madrid-andalucia-137956182)<br>
+11:20 [Las compras 'online' de regalos crecerán hasta un 12% en la recta final de la campaña de Reyes](https://www.elperiodico.com/es/economia/20261231/compras-online-regalos-creceran-12-recta-final-campana-reyes-137955708)<br>
+11:10 [Nando, soldador de 38 años, dejó su empleo fijo tras diez años en la empresa: "Prefiero cobrar menos y tener un buen ambiente laboral"](https://www.elperiodico.com/es/economia/20261231/nando-trabajador-metal-38-anos-dejo-empleo-fijo-cobrar-menos-dv-137784889)<br>
+11:01 [Esta es la ciudad con el mercadillo más grande de Catalunya: data del siglo XI, se celebra los jueves y cuenta con más de 400 paradas](https://www.elperiodico.com/es/catalunya/20261231/granollers-mercado-mercadillo-horarios-jueves-historia-dv-loc-137914696)<br>
+11:01 [¿Cuánto subirán los salarios en 2027? ¿Seguirá creciendo el empleo?](https://www.elperiodico.com/es/economia/20261231/salarios-empleo-2027-previsiones-137787755)<br>
+11:00 [La técnica ancestral de las pesqueras en Extremadura: sembrar agua en invierno para cosecharla en verano](https://www.elperiodico.com/es/sociedad/20261231/tecnica-ancestral-pesqueras-extremadura-sembrar-agua-invierno-cosecharla-verano-dv-137943737)<br>
+11:00 [El cuadro 'San Jerónimo penitente' de Caravaggio viajará de Montserrat a Estados Unidos](https://www.elperiodico.com/es/ocio-y-cultura/20261231/cuadro-san-jeronimo-penitente-caravaggio-137955390)<br>
 10:45 [El pueblo catalán recomendado por 'National Geographic' que parece Suiza: 107 habitantes, casas de piedra y vistas a los Pirineos nevados](https://www.elperiodico.com/es/catalunya/20261231/pueblos-catalanes-bagergue-lleida-pirineos-vall-aran-flores-dv-loc-123890096)<br>
 10:40 [David Verdaguer (43 años): "Un hijo amplifica cómo estás con tu pareja. Si estás bien o estás mal, sube el volumen de todo, de lo bueno y de lo malo"](https://www.elperiodico.com/es/gente/20261231/david-verdaguer-actor-hija-educacion-crianza-dv-137808999)<br>
 10:30 [Héctor Ruiz, investigador: "Promover la lectura sin enseñar a leer bien es como construir una piscina sin enseñar a nadar"](https://www.elperiodico.com/es/sociedad/20261231/hector-ruiz-investigador-lectura-piscina-falta-atencion-pobreza-conocimientos-vocabulario-137779185)<br>
