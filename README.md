@@ -1,8 +1,15 @@
-# News for 2026-12-31 14:57
+# News for 2026-12-31 15:53
 
 Previous day: [2026-12-30](./data/2026-12-30.md)
 
 ## www.elperiodico.com
+15:45 [Sídney recibe 2027 con fuegos artificiales sobre su emblemática bahía](https://www.elperiodico.com/es/videos/internacional/sidney-recibe-2027-fuegos-artificiales/137961187.shtml)<br>
+15:39 [Rodalies reorganiza el servicio de la R3 entre el 1 y el 3 de enero: estos son los cambios y horarios](https://www.elperiodico.com/es/sociedad/20261231/rodalies-reorganiza-servicio-r3-partir-enero-137961091)<br>
+15:31 [El Papa anima a acoger a peregrinos "con fe o sin ella" que tejerán en Santiago "un auténtico campo de estrellas"](https://www.elperiodico.com/es/sociedad/20261231/papa-anima-acoger-peregrinos-santiago-137961024)<br>
+15:20 [Territori rehabilitará el puente de la C-17 sobre el río Ripoll en Montcada i Reixac](https://www.elperiodico.com/es/sociedad/20261231/territori-rehabilitara-puente-c-17-rio-ripoll-montcada-reixac-137960858)<br>
+15:13 [Un hombre es el primero en usar un brazo robótico conectado a los nervios en la vida cotidiana](https://www.elperiodico.com/es/tendencias21/20261231/hombre-brazo-robotico-conectado-nervios-137960846)<br>
+15:00 [¿Cuánto subirá mi tarifa de teléfono móvil y de internet en 2027?](https://www.elperiodico.com/es/economia/20261231/precio-telefono-movil-internet-2027-tarifas-137844529)<br>
+15:00 [Sídney recibe 2027 con fuegos artificiales sobre su emblemática bahía](https://www.elperiodico.com/es/sociedad/20261231/sidney-recibe-2027-fuegos-artificiales-137960437)<br>
 14:00 [Un informe del Gobierno advierte que el acoso sexual en la flota oceanográfica es "estructural": "No son casos aislados"](https://www.elperiodico.com/es/sociedad/20261231/informe-gobierno-advierte-acoso-sexual-137942206)<br>
 14:00 [¿Cuánto subirán las pensiones en 2027?](https://www.elperiodico.com/es/economia/20261231/pensiones-subida-2027-jubilacion-137780399)<br>
 13:21 [Oriol Vinyals, el catalán que dejó Google para crear una empresa de IA que capta más de 1.100 millones de euros](https://www.elperiodico.com/es/economia/20261231/oriol-vinyals-google-gemini-ronda-1100-millones-discovery-loop-137958423)<br>
