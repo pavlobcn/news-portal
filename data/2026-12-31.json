@@ -1,5 +1,68 @@
 [
   {
+    "title": "'La bola negra' es la película más vista de 2026 en España, por delante de 'Spider-Man' y 'La Odisea'",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261231/bola-negra-pelicula-vista-2026-137964591",
+    "pubDate": "2026-12-31 18:51:42",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261231/javier-bardem-elogio-javis-la-bola-negra-premios-goya-dv-137608856\" >Javier Bardem (57 años), sobre los Javis: \"Son gente sin ningún tipo de pudor; son muy valientes, apuestan y tienen una calidad artística y creativa maravillosa\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/ocio-y-cultura/20261230/bola-negra-segunda-pelicula-espanola-mas-taquillera-historia-137944792\" >'La bola negra' se convierte en la segunda película española más taquillera de la historia</a></h2>",
+    "topic": "підсумки",
+    "topic_match_probability": 70
+  },
+  {
+    "title": "Semáforos con inteligencia artificial provocan atascos en un suburbio de Montreal en plenas compras navideñas",
+    "link": "https://www.elperiodico.com/es/tendencias21/20261231/semaforos-inteligencia-artificial-provocan-atascos-137964398",
+    "pubDate": "2026-12-31 18:38:37",
+    "category": "",
+    "description": "<h2>Un sistema experimental de gestión del tráfico no pudo soportar el aumento de vehículos en Saint-Jérôme, en Canadá, y dejó a numerosos conductores atrapados durante horas</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Prisión provisional sin fianza para la mujer detenida en relación con el robo violento y la muerte de la pianista Rosa Capilla",
+    "link": "https://www.elperiodico.com/es/sociedad/20261231/prision-provisional-fianza-mujer-detenida-137964179",
+    "pubDate": "2026-12-31 18:32:25",
+    "category": "",
+    "description": "<h2 class=\"item\">El Tribunal Superior de Justícia de Catalunya mantiene abierta la investigación por la muerte de Rosa Capilla</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20261231/agreden-centro-internamiento-menores-implicados-muerte-pianista-rosa-capilla-137952647\" >Agreden en el centro de internamiento a uno de los menores implicados en la muerte de la pianista Rosa Capilla en Vilassar de Mar</a></h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Jaume Collboni recibe al Home dels Nassos en Barcelona: la tradición que despide el año en la plaza de Sant Jaume",
+    "link": "https://www.elperiodico.com/es/barcelona/20261231/jaume-collboni-recibe-home-nassos-barcelona-137963732",
+    "pubDate": "2026-12-31 18:09:22",
+    "category": "",
+    "description": "<h2>El alcalde ha recibido este 31 de diciembre al personaje popular que protagoniza cada Nochevieja una de las costumbres más singulares de la ciudad</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Las siete claves del Cupra Raval, finalista del The Car of the Year 2027",
+    "link": "https://www.elperiodico.com/es/motor/20261231/siete-claves-cupra-raval-finalista-coty-car-of-the-year-137937850",
+    "pubDate": "2026-12-31 18:03:54",
+    "category": "",
+    "description": "<h2>El urbano eléctrico fabricado en Martorell combina una autonomía de hasta 446 kilómetros con versiones de hasta 226 CV y un precio de partida inferior a los 30.000 euros</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Estos son los supermercados y tiendas abiertos el 1 de enero, Año Nuevo, en Barcelona y Catalunya",
+    "link": "https://www.elperiodico.com/es/economia/20261231/supermercados-abiertos-1-enero-ano-nuevo-barcelona-cataluna-dv-loc-137726903",
+    "pubDate": "2026-12-31 18:00:28",
+    "category": "",
+    "description": "<h2>Las celebraciones también requieren cierta planificación, especialmente en lo que respecta a las compras de alimentación</h2>",
+    "topic": "торгові центри, розпродажі",
+    "topic_match_probability": 45
+  },
+  {
+    "title": "El papa lamenta un mundo que se siente atraído por lo que es \"poderoso, rico y eficiente\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20261231/papa-lamenta-mundo-siente-atraido-137963772",
+    "pubDate": "2026-12-31 17:59:28",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "España rescata a 155 inmigrantes de una barcaza a la deriva al sur de El Hierro en el océano Atlántico",
     "link": "https://www.elperiodico.com/es/sociedad/20261231/espana-rescata-155-inmigrantes-barcaza-137963696",
     "pubDate": "2026-12-31 17:53:12",

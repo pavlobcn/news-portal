@@ -1,4 +1,4 @@
-# News for 2026-12-31 17:56
+# News for 2026-12-31 18:52
 
 Previous day: [2026-12-30](./data/2026-12-30.md)
 
@@ -6,6 +6,9 @@ Previous day: [2026-12-30](./data/2026-12-30.md)
 15:51 [El Barcelona sentencia a Sekulic y negocia con Paolo Galbiati](https://as.com/baloncesto/acb/el-barcelona-ya-negocia-con-paolo-galbiati-f202612-n/)<br>
 
 ## www.elperiodico.com
+18:38 [Semáforos con inteligencia artificial provocan atascos en un suburbio de Montreal en plenas compras navideñas](https://www.elperiodico.com/es/tendencias21/20261231/semaforos-inteligencia-artificial-provocan-atascos-137964398)<br>
+18:09 [Jaume Collboni recibe al Home dels Nassos en Barcelona: la tradición que despide el año en la plaza de Sant Jaume](https://www.elperiodico.com/es/barcelona/20261231/jaume-collboni-recibe-home-nassos-barcelona-137963732)<br>
+17:59 [El papa lamenta un mundo que se siente atraído por lo que es "poderoso, rico y eficiente"](https://www.elperiodico.com/es/sociedad/20261231/papa-lamenta-mundo-siente-atraido-137963772)<br>
 17:53 [España rescata a 155 inmigrantes de una barcaza a la deriva al sur de El Hierro en el océano Atlántico](https://www.elperiodico.com/es/sociedad/20261231/espana-rescata-155-inmigrantes-barcaza-137963696)<br>
 17:06 [Francia despliega un dispositivo de seguridad de 93.000 efectivos ante posibles disturbios en Fin de Año](https://www.elperiodico.com/es/internacional/20261231/francia-despliega-dispositivo-seguridad-efectivos-disturbios-fin-de-ano-137962233)<br>
 16:31 [Descubren una diana terapéutica común para frenar a la vez el alzhéimer y el deterioro cognitivo vascular](https://www.elperiodico.com/es/ciencia/20261231/descubren-diana-terapeutica-comun-frenar-deterioro-cognitivo-vascular-137961805)<br>
