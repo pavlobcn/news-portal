@@ -1,4 +1,4 @@
-# News for 2026-12-31 16:57
+# News for 2026-12-31 17:56
 
 Previous day: [2026-12-30](./data/2026-12-30.md)
 
@@ -6,6 +6,8 @@ Previous day: [2026-12-30](./data/2026-12-30.md)
 15:51 [El Barcelona sentencia a Sekulic y negocia con Paolo Galbiati](https://as.com/baloncesto/acb/el-barcelona-ya-negocia-con-paolo-galbiati-f202612-n/)<br>
 
 ## www.elperiodico.com
+17:53 [España rescata a 155 inmigrantes de una barcaza a la deriva al sur de El Hierro en el océano Atlántico](https://www.elperiodico.com/es/sociedad/20261231/espana-rescata-155-inmigrantes-barcaza-137963696)<br>
+17:06 [Francia despliega un dispositivo de seguridad de 93.000 efectivos ante posibles disturbios en Fin de Año](https://www.elperiodico.com/es/internacional/20261231/francia-despliega-dispositivo-seguridad-efectivos-disturbios-fin-de-ano-137962233)<br>
 16:31 [Descubren una diana terapéutica común para frenar a la vez el alzhéimer y el deterioro cognitivo vascular](https://www.elperiodico.com/es/ciencia/20261231/descubren-diana-terapeutica-comun-frenar-deterioro-cognitivo-vascular-137961805)<br>
 16:19 [El arzobispo de Santiago reivindica un Año Santo abierto a todos: «Que nadie tenga que acreditar su fe»](https://www.elperiodico.com/es/sociedad/20261231/arzobispo-santiago-reivindica-ano-santo-137961740)<br>
 16:14 [Emoción en Santiago: "Es un momento histórico"](https://www.elperiodico.com/es/sociedad/20261231/emocion-santiago-momento-historico-137961575)<br>
@@ -19,6 +21,7 @@ Previous day: [2026-12-30](./data/2026-12-30.md)
 15:13 [Un hombre es el primero en usar un brazo robótico conectado a los nervios en la vida cotidiana](https://www.elperiodico.com/es/tendencias21/20261231/hombre-brazo-robotico-conectado-nervios-137960846)<br>
 15:00 [¿Cuánto subirá mi tarifa de teléfono móvil y de internet en 2027?](https://www.elperiodico.com/es/economia/20261231/precio-telefono-movil-internet-2027-tarifas-137844529)<br>
 15:00 [Sídney recibe 2027 con fuegos artificiales sobre su emblemática bahía](https://www.elperiodico.com/es/sociedad/20261231/sidney-recibe-2027-fuegos-artificiales-137960437)<br>
+14:49 [Sydney recibe el Año Nuevo con fuegos artificiales](https://www.elperiodico.com/es/fotos/internacional/sydney-recibe-ano-nuevo-fuegos-137960407)<br>
 14:00 [Un informe del Gobierno advierte que el acoso sexual en la flota oceanográfica es "estructural": "No son casos aislados"](https://www.elperiodico.com/es/sociedad/20261231/informe-gobierno-advierte-acoso-sexual-137942206)<br>
 14:00 [¿Cuánto subirán las pensiones en 2027?](https://www.elperiodico.com/es/economia/20261231/pensiones-subida-2027-jubilacion-137780399)<br>
 13:21 [Oriol Vinyals, el catalán que dejó Google para crear una empresa de IA que capta más de 1.100 millones de euros](https://www.elperiodico.com/es/economia/20261231/oriol-vinyals-google-gemini-ronda-1100-millones-discovery-loop-137958423)<br>
