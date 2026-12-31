@@ -1,8 +1,14 @@
-# News for 2026-12-31 06:53
+# News for 2026-12-31 07:50
 
 Previous day: [2026-12-30](./data/2026-12-30.md)
 
 ## www.elperiodico.com
+07:44 [Miles de esquiadores llenan las pistas del Pirineo durante el puente de Fin de Año](https://www.elperiodico.com/es/sociedad/20261231/miles-esquiadores-llenan-pistas-cataluna-fin-ano-137952292)<br>
+07:00 [Del manga al terror coreano: 10 títulos para adentrarte en la literatura asiática](https://www.elperiodico.com/es/ocio-y-cultura/20261231/manga-terror-coreano-10-titulos-literatura-asiatica-135230781)<br>
+07:00 [La literatura asiática gana terreno en España y reclama su propia identidad: "Ojalá sea el comienzo de otra gran ola"](https://www.elperiodico.com/es/ocio-y-cultura/20261231/literatura-asiatica-gana-terreno-espana-135214187)<br>
+07:00 [¡¡¡Las uvas!!!](https://www.elperiodico.com/es/tele/20261231/uvas-137941077)<br>
+07:00 [¿Cuánto pagaremos de gas en 2027?](https://www.elperiodico.com/es/economia/20261231/precio-gas-2027-137748034)<br>
+06:45 ["A veces llamamos prudencia al miedo y sensatez a la resignación"](https://www.elperiodico.com/es/entre-todos/participacion/llamamos-prudencia-miedo-sensatez-resignacion-balance-fin-de-ano-carta-lector-137853154)<br>
 06:02 [Anna Maria Dalí, difamada en 'El universo freudiano de Dalí' en el Thyssen de Madrid](https://www.elperiodico.com/es/ocio-y-cultura/20261231/anna-maria-dali-difamada-universo-137948612)<br>
 06:02 [El juez De Jorge, que estuvo destinado en la ONU, se apoya en la Corte Penal Internacional en sus causas sobre Israel](https://www.elperiodico.com/es/politica/20261231/juez-onu-corte-penal-internacional-causas-israel-palestina-gaza-137901603)<br>
 06:01 [Los cascos azules españoles hacen sus últimas patrullas en el Líbano: comienza el fin de su misión](https://www.elperiodico.com/es/politica/20261231/cascos-azules-espanoles-ultimas-patrullas-libano-fin-finul-unifil-137947745)<br>
