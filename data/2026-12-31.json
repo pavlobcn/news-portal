@@ -1,5 +1,41 @@
 [
   {
+    "title": "Oriol Vinyals, el catalán que dejó Google para crear una empresa de IA que capta más de 1.100 millones de euros",
+    "link": "https://www.elperiodico.com/es/economia/20261231/oriol-vinyals-google-gemini-ronda-1100-millones-discovery-loop-137958423",
+    "pubDate": "2026-12-31 13:21:47",
+    "category": "",
+    "description": "<h2>El investigador de Sabadell ha cofundado Discovery Loop junto a tres antiguos directivos de Google este 2026, una compañía que busca acelerar la investigación científica mediante inteligencia artificial</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Las mariposas de Nabokov",
+    "link": "https://www.elperiodico.com/es/opinion/20261231/mariposas-nabokov-137955466",
+    "pubDate": "2026-12-31 13:14:41",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "La Grossa de Cap d'Any 2026, en directo: sigue los números premiados, el primer premio y dónde ha tocado",
+    "link": "https://www.elperiodico.com/es/la-grossa/20261231/grossa-cap-dany-2026-directo-resultados-numeros-premiados-137928824",
+    "pubDate": "2026-12-31 13:14:00",
+    "category": "",
+    "description": "<h2><a href=\"https://www.elperiodico.com/es/la-grossa/\">Comprobar números de La Grossa de Cap d'Any 2026</a></h2>",
+    "topic": "лотереї",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "¿Cuánto sube el transporte público de Barcelona, el taxi y los peajes en 2027?",
+    "link": "https://www.elperiodico.com/es/sociedad/20261231/precio-transporte-barcelona-2027-metro-autobus-tren-taxi-peajes-rodalies-137633466",
+    "pubDate": "2026-12-31 13:00:13",
+    "category": "",
+    "description": "<h2>El aumento medio en transporte pública será de un 4,2%; la T-Usual costará un euro más y el túnel del Cadí supera por primera vez los 15 euros</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261215/tarifas-transporte-publico-barcelona-2027-subida-precios-t-usual-t-jove-137508235\">La ATM aprueba las tarifas del transporte público para 2027 con la bonificación del 50% para la T-usual y la T-jove</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "El Park Güell amplía hasta dos horas el horario reservado a los vecinos de Barcelona durante el invierno",
     "link": "https://www.elperiodico.com/es/barcelona/20261231/park-guell-amplia-horas-horario-vecino-invierno-137958041",
     "pubDate": "2026-12-31 12:45:07",
@@ -61,6 +97,15 @@
     "description": "<h2>El calendario de festivos de la cocapital del Vallès Occidental consta de 9 fiestas de ámbito español, 3 de carácter autonómico y 2 locales</h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "Muere Peter Walker, uno de los míticos vaqueros de Marlboro, a los 99 años",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20261231/muere-peter-walker-miticos-vaqueros-marlboro-99-anos-137956789",
+    "pubDate": "2026-12-31 12:06:38",
+    "category": "",
+    "description": "<h2>El actor estadounidense también desarrolló una extensa carrera en Broadway y participó en series como 'La dimensión desconocida'</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 15
   },
   {
     "title": "Eduard Fernández (62 años), sobre sus inicios en el barrio chino de Barcelona: \"Hacía de mimo y de payaso en un local muy cerca del chino. Empezábamos a las 12 de la noche y terminábamos a las 3 de la mañana\"",
@@ -592,6 +637,24 @@
     "description": "<h2>'Entender más' analizará la irregular presencia de Marruecos en los órganos de gobierno de la FIFA, la nueva movilización en el Reino Unido contra los casos de abuso sexual y el uso de la IA para afrontar el envejecimiento</h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "Los catálogos de Reyes salvarán el mundo",
+    "link": "https://www.elperiodico.com/es/opinion/20261231/catalogos-reyes-salvaran-mundo-137940187",
+    "pubDate": "2026-12-31 08:00:07",
+    "category": "",
+    "description": "<h2>En esas revistillas que regalan en las jugueterías desde noviembre hasta enero, está todo. Uno intuye la celeridad casi sádica de las tendencias</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Qué tal en Cuba",
+    "link": "https://www.elperiodico.com/es/opinion/20261231/cuba-137939509",
+    "pubDate": "2026-12-31 08:00:03",
+    "category": "",
+    "description": "<h2>Tras visitar por primera vez la isla, tomé la decisión de no regresar al menos hasta que los ciudadanos que eran como yo  pudieran hacer allí lo mismo que podía hacer yo</h2>",
+    "topic": "політика",
+    "topic_match_probability": 75
   },
   {
     "title": "¿Cuánto subirá el precio del agua en Barcelona en 2027?",
