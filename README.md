@@ -1,8 +1,17 @@
-# News for 2026-12-31 15:53
+# News for 2026-12-31 16:57
 
 Previous day: [2026-12-30](./data/2026-12-30.md)
 
+## as.com
+15:51 [El Barcelona sentencia a Sekulic y negocia con Paolo Galbiati](https://as.com/baloncesto/acb/el-barcelona-ya-negocia-con-paolo-galbiati-f202612-n/)<br>
+
 ## www.elperiodico.com
+16:31 [Descubren una diana terapéutica común para frenar a la vez el alzhéimer y el deterioro cognitivo vascular](https://www.elperiodico.com/es/ciencia/20261231/descubren-diana-terapeutica-comun-frenar-deterioro-cognitivo-vascular-137961805)<br>
+16:19 [El arzobispo de Santiago reivindica un Año Santo abierto a todos: «Que nadie tenga que acreditar su fe»](https://www.elperiodico.com/es/sociedad/20261231/arzobispo-santiago-reivindica-ano-santo-137961740)<br>
+16:14 [Emoción en Santiago: "Es un momento histórico"](https://www.elperiodico.com/es/sociedad/20261231/emocion-santiago-momento-historico-137961575)<br>
+16:10 [Calendario laboral de Mataró 2027: Semana Santa temprana y reaparece el superpuente de diciembre](https://www.elperiodico.com/es/economia/20261231/calendario-laboral-mataro-2027-festivos-dv-loc-137932830)<br>
+16:03 [Evacuada la catedral de Estrasburgo por un hombre que gritó 'Alá es el más grande'](https://www.elperiodico.com/es/internacional/20261231/evacuada-catedral-estrasburgo-hombre-grito-137961448)<br>
+16:00 [Una funcionaria de València logra la incapacidad total por no poder permanecer sentada y cobrará atrasos desde 2024](https://www.elperiodico.com/es/economia/20261231/funcionaria-valencia-logra-incapacidad-total-cobro-atrasos-dv-137942495)<br>
 15:45 [Sídney recibe 2027 con fuegos artificiales sobre su emblemática bahía](https://www.elperiodico.com/es/videos/internacional/sidney-recibe-2027-fuegos-artificiales/137961187.shtml)<br>
 15:39 [Rodalies reorganiza el servicio de la R3 entre el 1 y el 3 de enero: estos son los cambios y horarios](https://www.elperiodico.com/es/sociedad/20261231/rodalies-reorganiza-servicio-r3-partir-enero-137961091)<br>
 15:31 [El Papa anima a acoger a peregrinos "con fe o sin ella" que tejerán en Santiago "un auténtico campo de estrellas"](https://www.elperiodico.com/es/sociedad/20261231/papa-anima-acoger-peregrinos-santiago-137961024)<br>
