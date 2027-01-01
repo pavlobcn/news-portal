@@ -1,12 +1,16 @@
-# News for 2027-01-01 18:55
+# News for 2027-01-01 19:56
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
 ## as.com
+19:26 [El Madrid ronda a Johnny Davis](https://as.com/baloncesto/acb/el-madrid-ronda-a-johnny-davis-f202701-n/)<br>
 14:36 [El Barça es una silla caliente](https://as.com/baloncesto/acb/el-barca-es-una-silla-caliente-f202701-n/)<br>
 11:32 [Galbiati será el nuevo entrenador del Barça](https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/)<br>
 
 ## www.elperiodico.com
+19:30 [Olvidar los nombres no es culpa de la falta de atención, según los psicólogos](https://www.elperiodico.com/es/ser-feliz/20270101/psicologia-memoria-olvidar-nombres-recordar-caras-dv-132080783)<br>
+19:24 [Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano](https://www.elperiodico.com/es/internacional/20270101/29-presuntos-paramilitares-mueren-bombardeo-137979164)<br>
+18:57 [La tregua de Año Nuevo en Ucrania se mantiene pese a las violaciones](https://www.elperiodico.com/es/internacional/20270101/tregua-ano-nuevo-ucrania-mantiene-137978619)<br>
 18:54 [Creíamos que los neandertales se comían a sus muertos, pero sus huesos cuentan otra historia](https://www.elperiodico.com/es/tendencias21/20270101/creiamos-neandertales-comian-muertos-huesos-137978548)<br>
 18:41 [Un alud provoca 13 muertos en la Cachemira india en pleno rescate por otro con 65 fallecidos](https://www.elperiodico.com/es/internacional/20270101/alud-provoca-13-muertos-cachemira-137978232)<br>
 18:31 [Al menos dos civiles muertos en el primer atentado del año en Colombia](https://www.elperiodico.com/es/internacional/20270101/civiles-muertos-primer-atentado-ano-137977975)<br>
