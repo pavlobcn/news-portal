@@ -1,4 +1,4 @@
-# News for 2027-01-01 21:52
+# News for 2027-01-01 22:55
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
@@ -8,6 +8,8 @@ Previous day: [2026-12-31](./data/2026-12-31.md)
 11:32 [Galbiati será el nuevo entrenador del Barça](https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/)<br>
 
 ## www.elperiodico.com
+22:21 [Israel mata a 18 palestinos en Gaza, entre ellas a dos niños](https://www.elperiodico.com/es/internacional/20270101/israel-mata-18-palestinos-gaza-137980845)<br>
+21:55 [Muere Josep Lluís Gramona, el patriarca de una de las grandes sagas del vino catalán, a los 96 años](https://www.elperiodico.com/es/economia/20270101/muere-josep-lluis-gramona-patriarca-bodega-penedes-137980479)<br>
 21:08 [Paolo Galbiati dirige su primer entrenamiento del Barça en el Palau Blaugrana](https://www.elperiodico.com/es/deportes/20270101/galbiati-dirige-primer-entrenamiento-palau-blaugrana-137980178)<br>
 20:00 [Escenas eróticas con monjas en Sant Benet de Bages](https://www.elperiodico.com/es/sociedad/20270101/escenas-eroticas-monjas-sant-benet-bages-dv-137943997)<br>
 20:00 [Luis Pedernera, expresidente del Comité de los Derechos del Niño de la ONU: "Debemos aprender a escuchar a la infancia"](https://www.elperiodico.com/es/sociedad/20270101/luis-pedernera-expresidente-comite-derechos-137781429)<br>
