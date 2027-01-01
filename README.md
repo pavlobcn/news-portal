@@ -1,4 +1,4 @@
-# News for 2027-01-01 14:55
+# News for 2027-01-01 15:55
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
@@ -7,6 +7,14 @@ Previous day: [2026-12-31](./data/2026-12-31.md)
 11:32 [Galbiati será el nuevo entrenador del Barça](https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/)<br>
 
 ## www.elperiodico.com
+15:53 [Rescatadas en plena Nochevieja dos personas atrapadas por la nieve y la ventisca en la sierra de Madrid](https://www.elperiodico.com/es/sociedad/20270101/rescatadas-dos-personas-nochevieja-atrapadas-nieve-ventisca-sierra-madrid-137975385)<br>
+15:44 [¿Quién vive realmente en tu casa? Descubren 2.100 especies de animales que comparten techo con los humanos](https://www.elperiodico.com/es/tendencias21/20270101/vive-realmente-casa-descubren-2-137975460)<br>
+15:41 [Eufy Window Camera E10: la cámara que vigila la calle desde el salón y se instala sin un solo agujero](https://www.elperiodico.com/es/tecnologia/20270101/eufy-window-camera-e10-camara-137975007)<br>
+15:24 [El director de orquesta ruso Tugán Sójiev debuta entre aplausos en el Concierto de Año Nuevo de Viena pese al boicot por su nombramiento](https://www.elperiodico.com/es/ocio-y-cultura/20270101/director-orquesta-ruso-sojiev-debuta-concierto-ano-nuevo-viena-boicot-ucrania-137975040)<br>
+15:20 [Protecció Civil activa la alerta por fuertes rachas de viento en 15 comarcas](https://www.elperiodico.com/es/sociedad/20270101/proteccio-civil-activa-fase-alerta-plan-ventcat-fuertes-vientos-137975008)<br>
+15:15 [Nayara Malnero, sexóloga, desmonta uno de los grandes mitos sobre el placer femenino: "El orgasmo vaginal no existe, nos han engañado"](https://www.elperiodico.com/es/salud/20270101/nayara-malnero-sexologa-desmonta-grandes-mitos-placer-femenino-orgasmo-vaginal-no-existe-dv-137813283)<br>
+15:10 [Juan del Val (56 años), sobre su época estudiantil: "Fue un fracaso estrepitoso, me creó una herida que no sabía solucionar"](https://www.elperiodico.com/es/gente/20270101/juan-del-val-estudiante-fracaso-albanil-obra-premio-planeta-dv-136546329)<br>
+14:57 [Al menos 15 muertos, incluidos dos menores, en los primeros ataques de 2027 sobre Gaza](https://www.elperiodico.com/es/internacional/20270101/15-muertos-incluidos-menores-primeros-ataques-gaza-2027-137974566)<br>
 14:36 [El Supremo absuelve a un capitán de acoso a varias subordinadas al no ver "hostigamiento"](https://www.elperiodico.com/es/sociedad/20270101/supremo-absuelve-capitan-acoso-subordinadas-137974561)<br>
 14:22 [De la Luna nueva a la llena: todas las fases del único satélite natural de la Tierra en enero de 2027](https://www.elperiodico.com/es/ciencia/20270101/luna-enero-2027-fases-calendario-dv-137795402)<br>
 14:21 [Un muerto y tres heridos en dos incendios graves en Nochevieja en Almería y Jaén](https://www.elperiodico.com/es/sucesos/20270101/muerto-tres-heridos-incendios-graves-137974386)<br>
