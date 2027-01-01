@@ -1,8 +1,12 @@
-# News for 2027-01-01 06:55
+# News for 2027-01-01 07:57
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
 ## www.elperiodico.com
+07:00 [De ligar en catalán hasta planes con Pokémon: las tendencias que se avecinan este 2027 en Barcelona](https://www.elperiodico.com/es/que-hacer/planes/20270101/ligar-catalan-planes-pokemon-tendencias-2027-barcelona-137963905)<br>
+07:00 [Danny Boyle: "Si dejamos la prensa en manos de periodistas generados con la IA, la verdad será destruida por completo"](https://www.elperiodico.com/es/ocio-y-cultura/20270101/danny-boyle-prensa-the-sun-ink-ia-137939211)<br>
+07:00 [La RAE aclara la duda: por qué 'mí' se escribe con tilde pero 'ti' no](https://www.elperiodico.com/es/ocio-y-cultura/20270101/rae-aclara-duda-escribe-tilde-137967308)<br>
+07:00 [Que el odio no tenga sitio en la mesa de estas fiestas: datos para desmentir bulos xenófobos y lgtbifóbicos](https://www.elperiodico.com/es/sociedad/20270101/bulos-discursos-ultraderecha-verificat-homosexualidad-inmigracion-137920730)<br>
 06:00 [Caminar el día uno](https://www.elperiodico.com/es/opinion/20270101/caminar-dia-uno-enero-137944901)<br>
 06:00 [El juez abre pieza separada para investigar el blanqueo de la red narco en la que está implicado un sobrino segundo del rey emérito por su "complejidad"](https://www.elperiodico.com/es/politica/20270101/juez-abre-pieza-separada-investigar-borbon-blanqueo-narco-137944583)<br>
 06:00 [Adiós, adiós, decimos](https://www.elperiodico.com/es/opinion/20270101/adios-adios-decimos-137928552)<br>
