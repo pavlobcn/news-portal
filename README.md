@@ -1,4 +1,4 @@
-# News for 2027-01-01 15:55
+# News for 2027-01-01 16:54
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
@@ -7,6 +7,10 @@ Previous day: [2026-12-31](./data/2026-12-31.md)
 11:32 [Galbiati será el nuevo entrenador del Barça](https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/)<br>
 
 ## www.elperiodico.com
+16:40 [Lara Ferreiro, psicóloga, sobre las relaciones de pareja: "A veces, el desprecio no aparece en forma de gritos o insultos; puede esconderse en gestos pequeños, bromas..."](https://www.elperiodico.com/es/ser-feliz/20270101/red-flag-pareja-microdesprecios-alerta-psicologa-lara-ferreiro-dv-et-134516041)<br>
+16:30 [El rincón poco conocido de Cerdanyola del Vallès que se ha convertido en historia del cine](https://www.elperiodico.com/es/catalunya/20270101/rincon-conocido-cerdanyola-valles-convertido-129961515)<br>
+16:00 [Badalona tendrá 19 viviendas sociales construidas con un sistema modular industrializado](https://www.elperiodico.com/es/barcelona/20270101/badalona-tendra-19-viviendas-sociales-construidas-sistema-modular-industrializado-137794932)<br>
+16:00 [Así es la joya modernista fuera de Barcelona que parece detenida en el tiempo: conserva hasta los teléfonos de 1908](https://www.elperiodico.com/es/catalunya/20270101/casa-navas-tarragona-joya-modernista-visitas-horario-dv-loc-137919093)<br>
 15:53 [Rescatadas en plena Nochevieja dos personas atrapadas por la nieve y la ventisca en la sierra de Madrid](https://www.elperiodico.com/es/sociedad/20270101/rescatadas-dos-personas-nochevieja-atrapadas-nieve-ventisca-sierra-madrid-137975385)<br>
 15:44 [¿Quién vive realmente en tu casa? Descubren 2.100 especies de animales que comparten techo con los humanos](https://www.elperiodico.com/es/tendencias21/20270101/vive-realmente-casa-descubren-2-137975460)<br>
 15:41 [Eufy Window Camera E10: la cámara que vigila la calle desde el salón y se instala sin un solo agujero](https://www.elperiodico.com/es/tecnologia/20270101/eufy-window-camera-e10-camara-137975007)<br>
@@ -26,6 +30,7 @@ Previous day: [2026-12-31](./data/2026-12-31.md)
 13:30 [Pescanova SA o el tedio de especular: la empresa se hunde en Bolsa y anota su menor valor desde el concurso](https://www.elperiodico.com/es/economia/20270101/pescanova-sa-o-tedio-especular-empresa-hunde-bolsa-anota-menor-valor-concurso-137927845)<br>
 13:23 [Unos 1.600 bañistas vuelven a desafiar al frío y reciben al 2027 con un primer baño en la Barceloneta](https://www.elperiodico.com/es/barcelona/20270101/barceloneses-dan-bienvenida-2027-primer-bano-ano-barceloneta-137972540)<br>
 13:15 [Salvador Orellana, electricista, sobre la nueva normativa: "Tenemos que instalar un protector de sobretensiones en el cuadro eléctrico"](https://www.elperiodico.com/es/economia/20270101/nueva-normativa-protector-sobretensiones-cuadro-electrico-salvador-orellana-electricista-dv-137569549)<br>
+13:07 [Barcelona preestrenará la nueva Rambla el 5 y 6 de febrero con un montaje de luces, fuego y música: "Hemos cambiado su piel"](https://www.elperiodico.com/es/barcelona/20270101/barcelona-preestrenara-nueva-rambla-febrero-espectaculo-luz-fuego-musica-137972230)<br>
 12:37 [La borrasca Eric azota Francia con vientos de hasta 130 km/h y activa la alerta roja por lluvias excepcionales en Gironda y las Landas](https://www.elperiodico.com/es/sociedad/20270101/borrasca-eric-francia-vientos-inundaciones-gironda-las-landas-137971611)<br>
 12:16 [Muere el neurocientífico portugués António Damásio, premio Príncipe de Asturias](https://www.elperiodico.com/es/sociedad/20270101/muere-neurocientifico-portugues-antonio-damasio-137971496)<br>
 12:12 [Vera, primera recién nacida en España este 2027: vino al mundo en la quinta uva en Madrid](https://www.elperiodico.com/es/sociedad/20270101/vera-primera-recien-nacida-espana-2027-137971087)<br>
