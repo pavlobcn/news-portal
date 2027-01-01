@@ -1,8 +1,16 @@
-# News for 2027-01-01 09:50
+# News for 2027-01-01 10:53
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
 ## www.elperiodico.com
+10:50 [Belén de la Hoz, terapeuta que superó sus adicciones: "Bebía una botella entera yo sola el viernes y otra el sábado. Llegaba al coma"](https://www.elperiodico.com/es/ser-feliz/20270101/adiccion-alcohol-benzodiacepinas-ansioliticos-belen-de-la-hoz-terapeuta-dv-136553548)<br>
+10:40 [Se llama Lucas y es de Badalona: este es el primer bebé nacido en Catalunya este 2027](https://www.elperiodico.com/es/sanidad/20270101/lucas-badalona-primer-bebe-nacido-cataluna-2027-137968894)<br>
+10:36 [La autopista Terrassa-Manresa estrena tarifas: más de 10 euros en el peaje troncal y cinco en el lateral](https://www.elperiodico.com/es/sociedad/20270101/autopista-terrassa-manresa-subida-precios-2027-cataluna-137968948)<br>
+10:30 [Las motos que llegan este 2027: todas las grandes novedades, marca a marca](https://www.elperiodico.com/es/motor/20270101/motos-llegan-2027-todas-grandes-novedades-137930656)<br>
+10:30 [Jordi (23 años), transportista: "Al camión tienes que dedicarle la vida. No son solo las horas de conducción, es el tiempo de carga y descarga y tiempo de papeleos"](https://www.elperiodico.com/es/economia/20270101/camionero-transportista-jordi-dv-136422018)<br>
+10:18 [Un incendio en un edificio de la calle Enric Granados deja varios afectados por inhalación de humo](https://www.elperiodico.com/es/videos/barcelona/incendio-edificio-calle-enric-granados/137968644.shtml)<br>
+10:16 [Cinco heridos y 12 personas atendidas por inhalación de humo en un incendio en Barcelona](https://www.elperiodico.com/es/barcelona/20270101/incendio-domicilio-calle-enric-granados-barcelona-heridos-atendidos-137968503)<br>
+09:59 [Fundan un bufete de abogados especializado en asesorar a hermandades y cofradías](https://www.elperiodico.com/es/sociedad/20270101/fundan-bufete-abogados-especializado-asesorar-137928182)<br>
 09:40 [¿Estrellas con agujeros negros en su interior? El telescopio Webb podría haber descubierto algo nunca visto](https://www.elperiodico.com/es/tendencias21/20270101/estrellas-agujeros-negros-interior-telescopio-137968282)<br>
 09:30 [El calendario laboral de 2027 trae un puente de cinco días que se puede disfrutar pidiendo solo un día de vacaciones](https://www.elperiodico.com/es/economia/20270101/calendario-laboral-2027-semana-santa-festivos-137968111)<br>
 09:30 [La edad legal de jubilación llega a los 67 años después de trece años de subida progresiva](https://www.elperiodico.com/es/economia/20270101/novedades-jubilacion-2027-edad-calculo-pension-137968123)<br>
