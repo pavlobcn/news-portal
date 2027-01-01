@@ -1,4 +1,4 @@
-# News for 2027-01-01 19:56
+# News for 2027-01-01 20:57
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
@@ -8,6 +8,8 @@ Previous day: [2026-12-31](./data/2026-12-31.md)
 11:32 [Galbiati será el nuevo entrenador del Barça](https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/)<br>
 
 ## www.elperiodico.com
+20:00 [Escenas eróticas con monjas en Sant Benet de Bages](https://www.elperiodico.com/es/sociedad/20270101/escenas-eroticas-monjas-sant-benet-bages-dv-137943997)<br>
+20:00 [Luis Pedernera, expresidente del Comité de los Derechos del Niño de la ONU: "Debemos aprender a escuchar a la infancia"](https://www.elperiodico.com/es/sociedad/20270101/luis-pedernera-expresidente-comite-derechos-137781429)<br>
 19:30 [Olvidar los nombres no es culpa de la falta de atención, según los psicólogos](https://www.elperiodico.com/es/ser-feliz/20270101/psicologia-memoria-olvidar-nombres-recordar-caras-dv-132080783)<br>
 19:24 [Al menos 29 presuntos paramilitares mueren en un bombardeo del Gobierno colombiano](https://www.elperiodico.com/es/internacional/20270101/29-presuntos-paramilitares-mueren-bombardeo-137979164)<br>
 18:57 [La tregua de Año Nuevo en Ucrania se mantiene pese a las violaciones](https://www.elperiodico.com/es/internacional/20270101/tregua-ano-nuevo-ucrania-mantiene-137978619)<br>
