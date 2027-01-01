@@ -1,5 +1,68 @@
 [
   {
+    "title": "Los autónomos cierran 2026 cobrando un 40% menos de pensión que los asalariados: 700 euros al mes de diferencia",
+    "link": "https://www.elperiodico.com/es/economia/20270101/autonomos-cierran-2026-cobrando-40-pension-137976989",
+    "pubDate": "2027-01-01 17:32:03",
+    "category": "",
+    "description": "<h2>Un total de 1,3 millones de autónomos reciben su pensión de jubilación frente al 5,1 millones de asalariados</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Kia tendrá en cuenta hasta cómo frenas para ayudarte a pagar menos por el seguro",
+    "link": "https://www.elperiodico.com/es/motor/20270101/kia-tendra-cuenta-frenas-ayudarte-137898210",
+    "pubDate": "2027-01-01 17:30:41",
+    "category": "",
+    "description": "<h2>La marca surcoreana se alía con Mapfre en España para ofrecer pólizas adaptadas a los hábitos de cada conductor</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "La Guardia Urbana desaloja una pequeña 'rave' en Montjuïc y los Mossos controlan los accesos a otra en Lleida",
+    "link": "https://www.elperiodico.com/es/barcelona/20270101/guardia-urbana-desaloja-pequena-rave-barcelona-mossos-vigilan-fiesta-segria-lleida-137976557",
+    "pubDate": "2027-01-01 17:20:11",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/sociedad/20270101/nochevieja-cataluna-incidentes-112-mossos-esquadra-137968352\">La Nochevieja en Catalunya deja 63 detenidos, 22 por violencia machista o doméstica, y 23 incendios en viviendas</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "César Millán, adiestrador de perros: \"La gente quiere amar a un perro como a un humano y termina aplicando psicología humana en un perro\"",
+    "link": "https://www.elperiodico.com/es/medio-ambiente/20270101/cesar-millan-adiestrador-perros-principantes-dv-136491827",
+    "pubDate": "2027-01-01 17:15:00",
+    "category": "",
+    "description": "<h2>El experto destaca uno de los principales errores a la hora de relacionarse con un animal</h2><h2><a href=\"https://www.elperiodico.com/es/barcelona/20261023/barcelona-rectifica-permite-acceso-perros-zonas-vetadas-parque-centre-poblenou-135661329\">Barcelona rectifica y permite el acceso de perros en las dos zonas 'vetadas' del parque del Centre del Poblenou</a></h2><h2><a href=\"https://www.elperiodico.com/es/medio-ambiente/20261116/mascoting-barcelona-descuento-elperiodico-perro-gato-mascota-animal-dv-loc-136486738\">Mascoting prepara su desembarco en Barcelona con un descuento para los lectores de El Periódico</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Calendario laboral de Reus 2027: Semana Santa temprana y reaparece el superpuente de diciembre",
+    "link": "https://www.elperiodico.com/es/economia/20270101/calendario-laboral-reus-2027-festivos-dv-loc-137935031",
+    "pubDate": "2027-01-01 17:10:03",
+    "category": "",
+    "description": "<h2>El calendario de festivos de la capital del Baix Camp consta de 9 fiestas de ámbito español, 3 de carácter autonómico y 2 locales</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "¿Por qué hay tantos derbis en la primera jornada de Liga de 2027? \"Más tiempo en familia y menos de viaje\"",
+    "link": "https://www.elperiodico.com/es/deportes/20270101/derbis-primera-jornada-liga-2027-137562872",
+    "pubDate": "2027-01-01 17:06:45",
+    "category": "",
+    "description": "<h2>La proximidad con Año Nuevo ha llevado a LaLiga a configurar un fin de semana en el que siete partidos de Primera y cinco de Segunda serán entre rivales muy cercanos en el mapa</h2>",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "El horóscopo de mañana, sábado 2 de enero: amor, trabajo, dinero y salud para todos los signos del zodíaco",
+    "link": "https://www.elperiodico.com/es/vida-y-estilo/20270101/horoscopo-hoy-sabado-2-enero-dv-137796611",
+    "pubDate": "2027-01-01 17:00:12",
+    "category": "",
+    "description": "<h2 class=\"item\">Conoce la suerte de tu horóscopo a partir de los signos del zodíaco, según la astrología</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/temas/horoscopo-11990\" >Consulta el horóscopo diario de tu signo de ayer, hoy y mañana</a></h2>",
+    "topic": "гороскопи",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Sarabia planta cara al Barça antes del derbi: \"Es un día grande y vamos a ser valientes. Nos lo creemos\"",
     "link": "https://www.elperiodico.com/es/deportes/20270101/sarabia-planta-cara-barca-derbi-137976375",
     "pubDate": "2027-01-01 16:48:15",
@@ -556,6 +619,15 @@
     "description": "<h2 class=\"item\">Representan cerca de un tercio del total de Catalunya y cursan estudios de formación profesional, grados universitarios y másteres</h2>",
     "topic": "",
     "topic_match_probability": 0
+  },
+  {
+    "title": "Cayetana Álvarez de Toledo y el tango",
+    "link": "https://www.elperiodico.com/es/opinion/20270101/cayetana-alvarez-toledo-tango-137950777",
+    "pubDate": "2027-01-01 12:00:11",
+    "category": "",
+    "description": "<h2>La elección de la marquesa de Casa Fuerte para el tercer cargo institucional del Estado ha ido acompañada de la especulación sobre las intenciones reales de Alberto Núñez Feijóo</h2>",
+    "topic": "політика",
+    "topic_match_probability": 95
   },
   {
     "title": "Galbiati será el nuevo entrenador del Barça",

@@ -1,4 +1,4 @@
-# News for 2027-01-01 16:54
+# News for 2027-01-01 17:53
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
@@ -7,6 +7,10 @@ Previous day: [2026-12-31](./data/2026-12-31.md)
 11:32 [Galbiati será el nuevo entrenador del Barça](https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/)<br>
 
 ## www.elperiodico.com
+17:32 [Los autónomos cierran 2026 cobrando un 40% menos de pensión que los asalariados: 700 euros al mes de diferencia](https://www.elperiodico.com/es/economia/20270101/autonomos-cierran-2026-cobrando-40-pension-137976989)<br>
+17:20 [La Guardia Urbana desaloja una pequeña 'rave' en Montjuïc y los Mossos controlan los accesos a otra en Lleida](https://www.elperiodico.com/es/barcelona/20270101/guardia-urbana-desaloja-pequena-rave-barcelona-mossos-vigilan-fiesta-segria-lleida-137976557)<br>
+17:15 [César Millán, adiestrador de perros: "La gente quiere amar a un perro como a un humano y termina aplicando psicología humana en un perro"](https://www.elperiodico.com/es/medio-ambiente/20270101/cesar-millan-adiestrador-perros-principantes-dv-136491827)<br>
+17:10 [Calendario laboral de Reus 2027: Semana Santa temprana y reaparece el superpuente de diciembre](https://www.elperiodico.com/es/economia/20270101/calendario-laboral-reus-2027-festivos-dv-loc-137935031)<br>
 16:40 [Lara Ferreiro, psicóloga, sobre las relaciones de pareja: "A veces, el desprecio no aparece en forma de gritos o insultos; puede esconderse en gestos pequeños, bromas..."](https://www.elperiodico.com/es/ser-feliz/20270101/red-flag-pareja-microdesprecios-alerta-psicologa-lara-ferreiro-dv-et-134516041)<br>
 16:30 [El rincón poco conocido de Cerdanyola del Vallès que se ha convertido en historia del cine](https://www.elperiodico.com/es/catalunya/20270101/rincon-conocido-cerdanyola-valles-convertido-129961515)<br>
 16:00 [Badalona tendrá 19 viviendas sociales construidas con un sistema modular industrializado](https://www.elperiodico.com/es/barcelona/20270101/badalona-tendra-19-viviendas-sociales-construidas-sistema-modular-industrializado-137794932)<br>
