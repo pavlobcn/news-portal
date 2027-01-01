@@ -1,4 +1,4 @@
-# News for 2027-01-01 17:53
+# News for 2027-01-01 18:55
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
@@ -7,6 +7,9 @@ Previous day: [2026-12-31](./data/2026-12-31.md)
 11:32 [Galbiati será el nuevo entrenador del Barça](https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/)<br>
 
 ## www.elperiodico.com
+18:54 [Creíamos que los neandertales se comían a sus muertos, pero sus huesos cuentan otra historia](https://www.elperiodico.com/es/tendencias21/20270101/creiamos-neandertales-comian-muertos-huesos-137978548)<br>
+18:41 [Un alud provoca 13 muertos en la Cachemira india en pleno rescate por otro con 65 fallecidos](https://www.elperiodico.com/es/internacional/20270101/alud-provoca-13-muertos-cachemira-137978232)<br>
+18:31 [Al menos dos civiles muertos en el primer atentado del año en Colombia](https://www.elperiodico.com/es/internacional/20270101/civiles-muertos-primer-atentado-ano-137977975)<br>
 17:32 [Los autónomos cierran 2026 cobrando un 40% menos de pensión que los asalariados: 700 euros al mes de diferencia](https://www.elperiodico.com/es/economia/20270101/autonomos-cierran-2026-cobrando-40-pension-137976989)<br>
 17:20 [La Guardia Urbana desaloja una pequeña 'rave' en Montjuïc y los Mossos controlan los accesos a otra en Lleida](https://www.elperiodico.com/es/barcelona/20270101/guardia-urbana-desaloja-pequena-rave-barcelona-mossos-vigilan-fiesta-segria-lleida-137976557)<br>
 17:15 [César Millán, adiestrador de perros: "La gente quiere amar a un perro como a un humano y termina aplicando psicología humana en un perro"](https://www.elperiodico.com/es/medio-ambiente/20270101/cesar-millan-adiestrador-perros-principantes-dv-136491827)<br>
