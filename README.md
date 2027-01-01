@@ -1,4 +1,4 @@
-# News for 2027-01-01 12:54
+# News for 2027-01-01 13:57
 
 Previous day: [2026-12-31](./data/2026-12-31.md)
 
@@ -6,6 +6,11 @@ Previous day: [2026-12-31](./data/2026-12-31.md)
 11:32 [Galbiati será el nuevo entrenador del Barça](https://as.com/baloncesto/acb/galbiati-sera-el-nuevo-entrenador-del-barca-f202701-n/)<br>
 
 ## www.elperiodico.com
+13:47 [La fotovoltaica hace historia en 2026 al liderar la producción eléctrica por primera vez](https://www.elperiodico.com/es/economia/20270101/fotovoltaica-historia-2026-liderar-produccion-electrica-primera-vez-137973570)<br>
+13:31 [Primer baño del año en la playa de la Barceloneta](https://www.elperiodico.com/es/fotos/en-imagenes/primer-bano-ano-playa-barceloneta-137973065)<br>
+13:30 [Pescanova SA o el tedio de especular: la empresa se hunde en Bolsa y anota su menor valor desde el concurso](https://www.elperiodico.com/es/economia/20270101/pescanova-sa-o-tedio-especular-empresa-hunde-bolsa-anota-menor-valor-concurso-137927845)<br>
+13:23 [Unos 1.600 bañistas vuelven a desafiar al frío y reciben al 2027 con un primer baño en la Barceloneta](https://www.elperiodico.com/es/barcelona/20270101/barceloneses-dan-bienvenida-2027-primer-bano-ano-barceloneta-137972540)<br>
+13:15 [Salvador Orellana, electricista, sobre la nueva normativa: "Tenemos que instalar un protector de sobretensiones en el cuadro eléctrico"](https://www.elperiodico.com/es/economia/20270101/nueva-normativa-protector-sobretensiones-cuadro-electrico-salvador-orellana-electricista-dv-137569549)<br>
 12:37 [La borrasca Eric azota Francia con vientos de hasta 130 km/h y activa la alerta roja por lluvias excepcionales en Gironda y las Landas](https://www.elperiodico.com/es/sociedad/20270101/borrasca-eric-francia-vientos-inundaciones-gironda-las-landas-137971611)<br>
 12:16 [Muere el neurocientífico portugués António Damásio, premio Príncipe de Asturias](https://www.elperiodico.com/es/sociedad/20270101/muere-neurocientifico-portugues-antonio-damasio-137971496)<br>
 12:12 [Vera, primera recién nacida en España este 2027: vino al mundo en la quinta uva en Madrid](https://www.elperiodico.com/es/sociedad/20270101/vera-primera-recien-nacida-espana-2027-137971087)<br>
