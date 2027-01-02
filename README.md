@@ -1,4 +1,4 @@
-# News for 2027-01-02 08:51
+# News for 2027-01-02 09:52
 
 Previous day: [2027-01-01](./data/2027-01-01.md)
 
@@ -6,6 +6,11 @@ Previous day: [2027-01-01](./data/2027-01-01.md)
 08:02 [Real Madrid - La Laguna Tenerife: horario, TV y dónde ver la Liga Endesa 2026-27](https://as.com/baloncesto/acb/real-madrid-la-laguna-tenerife-horario-tv-y-donde-ver-la-liga-endesa-2026-27-f202701-n/)<br>
 
 ## www.elperiodico.com
+09:48 [Nochevieja y un Cardenal](https://www.elperiodico.com/es/opinion/20270102/nochevieja-cardenal-articulo-carlos-perez-laporta-137983817)<br>
+09:43 [Estados Unidos ataca posiciones y vehículos en Irán](https://www.elperiodico.com/es/videos/internacional/estados-unidos-ataca-posiciones-vehiculos/137983784.shtml)<br>
+09:02 [Guerra Ucrania - Rusia, última hora en directo](https://www.elperiodico.com/es/internacional/20270102/guerra-ucrania-rusia-ultima-hora-126605559)<br>
+08:59 [Javier Luxor, mentalista: "No se trata de leer la mente, se trata de saber cómo piensan las personas"](https://www.elperiodico.com/es/sociedad/20270102/javier-luxor-mentalista-leer-mente-cafe-alturas-137983324)<br>
+08:58 [El Meteocat alerta de rachas fuertes de viento en el litoral y prelitoral central y sitúa la cota de nieve entre 1.000 y 1.300 metros](https://www.elperiodico.com/es/sociedad/20270102/meteocat-alerta-rachas-fuertes-viento-cataluna-137983244)<br>
 08:37 [Un colombiano residente en la Cerdanya compara la vivienda con la de Barcelona: "Estás pagando por una habitación casi la mitad del sueldo"](https://www.elperiodico.com/es/economia/20270102/colombiano-residente-cerdanya-vivienda-barcelona-habitacion-sueldo-dv-137983000)<br>
 08:33 ['La madre de todas las bombas': EEUU usa su mayor bomba convencional en los nuevos ataques contra Irán](https://www.elperiodico.com/es/internacional/20270102/madre-bombas-eeuu-mayor-bomba-ataques-iran-137983001)<br>
 08:32 [Irán dice que destruyó la sede de Defensa israelí y ataca bases de EEUU en cuatro países](https://www.elperiodico.com/es/internacional/20270102/iran-dice-destruyo-sede-defensa-137983007)<br>

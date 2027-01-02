@@ -1,5 +1,86 @@
 [
   {
+    "title": "Nochevieja y un Cardenal",
+    "link": "https://www.elperiodico.com/es/opinion/20270102/nochevieja-cardenal-articulo-carlos-perez-laporta-137983817",
+    "pubDate": "2027-01-02 09:48:36",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Jordi Cruz, cocinero catalán, prepara un postre navideño con su hijo Noah: \"Papi, tienes que cocinar leche con galletitas porque a Papá Noel le gusta\"",
+    "link": "https://www.elperiodico.com/es/gente/20270102/jordi-cruz-hijo-cocinero-catalan-receta-postre-dv-137875957",
+    "pubDate": "2027-01-02 09:45:00",
+    "category": "",
+    "description": "<h2 class=\"item\">El primogénito de 3 años del chef ha eclipsado la receta con sus divertidas y tiernas intervenciones</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/tele/20261221/jordi-cruz-masterchef-tv3-137624698\">Jordi Cruz recuerda sus primeros años en 'Masterchef': \"Iba un poco pasado de vueltas\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gastronomia/restaurantes/20261007/jordi-cruz-abrira-restaurante-cocina-catalana-barcelona-135069151\">Jordi Cruz abrirá un restaurante de cocina catalana junto a Àbac: “Es que yo también soy tradicional”</a></h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Estados Unidos ataca posiciones y vehículos en Irán",
+    "link": "https://www.elperiodico.com/es/videos/internacional/estados-unidos-ataca-posiciones-vehiculos/137983784.shtml",
+    "pubDate": "2027-01-02 09:43:47",
+    "category": "",
+    "description": "",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Gremi de Pastisseria de Barcelona prevé una buena campaña de roscones de Reyes con precios estables",
+    "link": "https://www.elperiodico.com/es/economia/20270102/gremi-pastisseria-barcelona-preve-buena-campana-roscones-reyes-137983684",
+    "pubDate": "2027-01-02 09:31:53",
+    "category": "",
+    "description": "<h2>Cada familia se gastará entre 25 y 30 euros y el de mazapán sigue siendo el más solicitado</h2>",
+    "topic": "ресторани, їжа",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Audiencias | Cristina Pedroche y Chicote remontan con Las Campanadas de los 100.000 euros y recuperan el liderazgo de la Nochevieja",
+    "link": "https://www.elperiodico.com/es/tele/yotele/20270102/audiencias-campanadas-cristina-pedroche-chicote-remontan-lideran-137983102",
+    "pubDate": "2027-01-02 09:21:38",
+    "category": "",
+    "description": "<h2>Antena 3 lidera la retransmisión por cuatro décimas y las uvas por nueve</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Guerra Ucrania - Rusia, última hora en directo",
+    "link": "https://www.elperiodico.com/es/internacional/20270102/guerra-ucrania-rusia-ultima-hora-126605559",
+    "pubDate": "2027-01-02 09:02:00",
+    "category": "",
+    "description": "<h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/internacional/20260319/iran-guerra-eeuu-israel-ultima-hora-directo-127474899\">Directo GUERRA DE IRÁN | Última hora</a></h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Cuba proyecta su sombra sobre el Congreso de EEUU en su toma de posesión tras la victoria demócrata",
+    "link": "https://www.elperiodico.com/es/internacional/20270102/cubra-proyecta-sombra-congreso-eeuu-limita-poder-guerra-presidente-trump-137983424",
+    "pubDate": "2027-01-02 09:00:59",
+    "category": "",
+    "description": "<h2>La oposición recupera el control de las dos cámaras de EEUU y prepara una ofensiva legislativa de 100 horas y una batería de investigaciones sobre los negocios del presidente</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Javier Luxor, mentalista: \"No se trata de leer la mente, se trata de saber cómo piensan las personas\"",
+    "link": "https://www.elperiodico.com/es/sociedad/20270102/javier-luxor-mentalista-leer-mente-cafe-alturas-137983324",
+    "pubDate": "2027-01-02 08:59:27",
+    "category": "",
+    "description": "<h2>Ingeniero de formación y alumno de Robert Cialdini, el conocido como “mentalista de los negocios” desmonta algunos mitos sobre su disciplina y reflexiona sobre la memoria, la influencia y la persuasión en una charla interesante entre jugadas de ajedrez y números en directo</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "El Meteocat alerta de rachas fuertes de viento en el litoral y prelitoral central y sitúa la cota de nieve entre 1.000 y 1.300 metros",
+    "link": "https://www.elperiodico.com/es/sociedad/20270102/meteocat-alerta-rachas-fuertes-viento-cataluna-137983244",
+    "pubDate": "2027-01-02 08:58:50",
+    "category": "",
+    "description": "<h2>Madrugada marcada por el viento de componente oeste, que ha dejado rachas fuertes y algunas de muy fuertes en el sector central del litoral y prelitoral.</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
     "title": "Un colombiano residente en la Cerdanya compara la vivienda con la de Barcelona: \"Estás pagando por una habitación casi la mitad del sueldo\"",
     "link": "https://www.elperiodico.com/es/economia/20270102/colombiano-residente-cerdanya-vivienda-barcelona-habitacion-sueldo-dv-137983000",
     "pubDate": "2027-01-02 08:37:36",
