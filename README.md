@@ -1,4 +1,4 @@
-# News for 2027-01-02 09:52
+# News for 2027-01-02 10:50
 
 Previous day: [2027-01-01](./data/2027-01-01.md)
 
@@ -6,6 +6,12 @@ Previous day: [2027-01-01](./data/2027-01-01.md)
 08:02 [Real Madrid - La Laguna Tenerife: horario, TV y dónde ver la Liga Endesa 2026-27](https://as.com/baloncesto/acb/real-madrid-la-laguna-tenerife-horario-tv-y-donde-ver-la-liga-endesa-2026-27-f202701-n/)<br>
 
 ## www.elperiodico.com
+10:38 [Barcelona rehabilitará la histórica masía Can Crehuet de Horta para usarla como equipamiento](https://www.elperiodico.com/es/barcelona/20270102/barcelona-rehabilitara-historica-masia-can-crehuet-horta-137984741)<br>
+10:21 [Manual de instrucciones](https://www.elperiodico.com/es/opinion/20270102/manual-instrucciones-agnes-marques-137984263)<br>
+10:11 [El pívot Kao Akobundu, cedido al Joventut procedente del Zalgiris Kaunas](https://www.elperiodico.com/es/deportes/20270102/pivot-kao-akobundu-cedido-joventut-137984103)<br>
+10:10 [Precio de la gasolina y diésel hoy, 2 de enero en España: consulta el precio de los carburantes](https://www.elperiodico.com/es/economia/20270102/precio-gasolina-diesel-hoy-2-enero-dv-137984177)<br>
+10:01 [El ataque de EEUU e Israel a Irán sacude el tráfico aéreo en Oriente Próximo](https://www.elperiodico.com/es/internacional/20270102/ataque-eeuu-israel-iran-sacude-trafico-oriente-medio-dv-137983953)<br>
+10:00 [El ciberataque a la DGT impide consultar la nota del examen de conducir y hay otra forma de saber si has aprobado](https://www.elperiodico.com/es/motor/20270102/ciberataque-dgt-impide-consultar-nota-137954945)<br>
 09:48 [Nochevieja y un Cardenal](https://www.elperiodico.com/es/opinion/20270102/nochevieja-cardenal-articulo-carlos-perez-laporta-137983817)<br>
 09:43 [Estados Unidos ataca posiciones y vehículos en Irán](https://www.elperiodico.com/es/videos/internacional/estados-unidos-ataca-posiciones-vehiculos/137983784.shtml)<br>
 09:02 [Guerra Ucrania - Rusia, última hora en directo](https://www.elperiodico.com/es/internacional/20270102/guerra-ucrania-rusia-ultima-hora-126605559)<br>
