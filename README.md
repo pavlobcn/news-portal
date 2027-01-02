@@ -1,8 +1,15 @@
-# News for 2027-01-02 06:56
+# News for 2027-01-02 07:58
 
 Previous day: [2027-01-01](./data/2027-01-01.md)
 
 ## www.elperiodico.com
+07:14 [¿Qué es la Cúpula de hierro? Así es el principal escudo de Israel contra misiles y cohetes](https://www.elperiodico.com/es/internacional/20270102/cupula-hierro-que-es-escudo-defensa-antimisiles-108810245)<br>
+07:00 [El precio de una carta](https://www.elperiodico.com/es/opinion/20270102/precio-carta-137975740)<br>
+07:00 [Amancio Ortega bate su récord de inversión este año: casi 3.800 millones entre rascacielos de Chicago, oficinas de París y puertos de Australia](https://www.elperiodico.com/es/economia/20270102/amancio-ortega-record-inversion-inmuebles-pontegadea-137982674)<br>
+07:00 [Las películas más esperadas de 2027: de 'Narnia' a la nueva película española de Woody Allen](https://www.elperiodico.com/es/ocio-y-cultura/20270102/peliculas-esperadas-2027-narnia-nueva-137921852)<br>
+07:00 [Los pederastas captan menores en plataformas de juego 'on line': "No suelen dedicarse solo a una víctima"](https://www.elperiodico.com/es/sucesos/20270102/pederastas-pedofilos-plataformas-juego-on-menores-line-captar-contactar-137883052)<br>
+07:00 [La RAE lo aclara: ¿se escribe "a ver" o "haber"?](https://www.elperiodico.com/es/ocio-y-cultura/20270102/rae-aclara-escribe-a-ver-o-haber-137982608)<br>
+07:00 [Los Mossos estrechan el cerco sobre webs que sexualizan imágenes de menores con IA](https://www.elperiodico.com/es/sucesos/20270102/mossos-estrechan-cerco-webs-sexualizan-fotos-menores-imagenes-ia-137882427)<br>
 06:27 [Última hora del ataque de EEUU e Israel a Irán: bombardeos en Teherán y Fordo, muerte de Saeed Jalili y respuesta con misiles](https://www.elperiodico.com/es/internacional/20270102/ataque-eeuu-israel-iran-ultima-hora-bombardeos-respuesta-misiles-137982536)<br>
 06:00 [Estar alerta ante los ciberataques](https://www.elperiodico.com/es/opinion/20270102/estar-alerta-ante-ciberataques-editorial-el-periodico-137972825)<br>
 06:00 [Así afectará 2027 a tu cartera](https://www.elperiodico.com/es/economia/20270102/afectara-2027-cartera-137883763)<br>
