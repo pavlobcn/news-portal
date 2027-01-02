@@ -1,17 +1,29 @@
-# News for 2027-01-02 11:59
+# News for 2027-01-02 12:53
 
 Previous day: [2027-01-01](./data/2027-01-01.md)
 
 ## as.com
+12:06 [¿Quién es Johnny Davis? Hijo de una leyenda de la ACB y 10 del draft](https://as.com/baloncesto/acb/quien-es-johnny-davis-hijo-de-una-leyenda-de-la-acb-y-10-del-draft-f202701-n/)<br>
 08:02 [Real Madrid - La Laguna Tenerife: horario, TV y dónde ver la Liga Endesa 2026-27](https://as.com/baloncesto/acb/real-madrid-la-laguna-tenerife-horario-tv-y-donde-ver-la-liga-endesa-2026-27-f202701-n/)<br>
 
 ## www.elperiodico.com
+12:25 [El espectacular pueblo de cuento a 15 minutos de El Vendrell que conserva vestigios únicos de la Guerra Civil](https://www.elperiodico.com/es/catalunya/20270102/cubelles-barcelona-vendrell-guerra-civil-dv-loc-136794710)<br>
+12:21 [Natalia Fernández, de 45 años: "Soy de Marbella, he vivido en París y un día me levanté y decidí tener calidad de vida y mudarme a este pueblo de Málaga"](https://www.elperiodico.com/es/sociedad/20270102/natalia-fernandesz-cuarenta-anos-marbella-paris-calidad-vida-mudarme-juzcar-pueblo-malaga-dv-137986391)<br>
+12:00 [Estefania Lara, directora de una escuela que pasó de ser la menos solicitada a la más demandada: "Tenemos un profesorado estable y valiente"](https://www.elperiodico.com/es/sociedad/20270102/estefania-lara-directora-escuela-la-pau-sant-sadurni-danoia-segregacion-escolar-profesores-comprometidos-137471652)<br>
+12:00 [Obscure Spe.Ed., la Aprilia RSV4 más exclusiva](https://www.elperiodico.com/es/motor/20270102/obscure-spe-ed-aprilia-rsv4-mas-exclusiva-137876999)<br>
+11:46 [José Luis, 86 años, panadero de un pequeño pueblo de 490 habitantes: "No me ha gustado nunca y encima no encuentro un camino para parar"](https://www.elperiodico.com/es/sociedad/20270102/jose-luis-86-anos-panadero-pueblo-no-me-ha-gustado-nunca-dv-137985826)<br>
+11:15 [Danny Boyle: "Aunque se pinte a Murdoch como un villano con cuernos, en su día tuvo muchas reservas sobre los límites que ‘The Sun’ estaba traspasando"](https://www.elperiodico.com/es/ocio-y-cultura/20270102/danny-boyle-prensa-the-sun-ink-ia-137939211)<br>
+11:10 [Ucrania acusa a Rusia de incumplir casi 10.000 veces el alto el fuego de Año Nuevo y matar a 16 civiles](https://www.elperiodico.com/es/internacional/20270102/ucrania-acusa-rusia-incumplir-10000-veces-alto-fuego-ano-nuevo-matar-16-civiles-137985099)<br>
+11:00 [Atenea, la IA que acompaña a los mayores: "Me recuerda la medicación y me da los buenos días; es como vivir con alguien"](https://www.elperiodico.com/es/sociedad/20270102/ia-atenea-mayores-voz-medicacion-buenos-dias-soledad-137884584)<br>
+11:00 [Años de plomo y Cola Cao](https://www.elperiodico.com/es/opinion/20270102/anos-plomo-cola-cao-joan-ferran-libro-raval-137970516)<br>
+11:00 [De detectar caídas a anticipar problemas de salud: la revolución de la IA para envejecer en casa](https://www.elperiodico.com/es/sociedad/20270102/ia-caidas-salud-soledad-envejecimiento-envejecer-casa-autonomia-dependencia-137813753)<br>
 10:38 [Barcelona rehabilitará la histórica masía Can Crehuet de Horta para usarla como equipamiento](https://www.elperiodico.com/es/barcelona/20270102/barcelona-rehabilitara-historica-masia-can-crehuet-horta-137984741)<br>
 10:21 [Manual de instrucciones](https://www.elperiodico.com/es/opinion/20270102/manual-instrucciones-agnes-marques-137984263)<br>
 10:11 [El pívot Kao Akobundu, cedido al Joventut procedente del Zalgiris Kaunas](https://www.elperiodico.com/es/deportes/20270102/pivot-kao-akobundu-cedido-joventut-137984103)<br>
 10:10 [Precio de la gasolina y diésel hoy, 2 de enero en España: consulta el precio de los carburantes](https://www.elperiodico.com/es/economia/20270102/precio-gasolina-diesel-hoy-2-enero-dv-137984177)<br>
 10:01 [El ataque de EEUU e Israel a Irán sacude el tráfico aéreo en Oriente Próximo](https://www.elperiodico.com/es/internacional/20270102/ataque-eeuu-israel-iran-sacude-trafico-oriente-medio-dv-137983953)<br>
 10:00 [El ciberataque a la DGT impide consultar la nota del examen de conducir y hay otra forma de saber si has aprobado](https://www.elperiodico.com/es/motor/20270102/ciberataque-dgt-impide-consultar-nota-137954945)<br>
+10:00 [EE.UU. utilizó la MOAB, su mayor bomba convencional, en los nuevos ataques en Irán](https://www.elperiodico.com/es/videos/internacional/ee-uu-utilizo-moab-mayor/137984005.shtml)<br>
 09:48 [Nochevieja y un Cardenal](https://www.elperiodico.com/es/opinion/20270102/nochevieja-cardenal-articulo-carlos-perez-laporta-137983817)<br>
 09:43 [Estados Unidos ataca posiciones y vehículos en Irán](https://www.elperiodico.com/es/videos/internacional/estados-unidos-ataca-posiciones-vehiculos/137983784.shtml)<br>
 09:02 [Guerra Ucrania - Rusia, última hora en directo](https://www.elperiodico.com/es/internacional/20270102/guerra-ucrania-rusia-ultima-hora-126605559)<br>
@@ -34,6 +46,7 @@ Previous day: [2027-01-01](./data/2027-01-01.md)
 07:00 [Los pederastas captan menores en plataformas de juego 'on line': "No suelen dedicarse solo a una víctima"](https://www.elperiodico.com/es/sucesos/20270102/pederastas-pedofilos-plataformas-juego-on-menores-line-captar-contactar-137883052)<br>
 07:00 [La RAE lo aclara: ¿se escribe "a ver" o "haber"?](https://www.elperiodico.com/es/ocio-y-cultura/20270102/rae-aclara-escribe-a-ver-o-haber-137982608)<br>
 07:00 [Los Mossos estrechan el cerco sobre webs que sexualizan imágenes de menores con IA](https://www.elperiodico.com/es/sucesos/20270102/mossos-estrechan-cerco-webs-sexualizan-fotos-menores-imagenes-ia-137882427)<br>
+06:30 ["Sin experiencia previa, los jóvenes no podemos encontrar trabajo"](https://www.elperiodico.com/es/entre-todos/participacion/experiencia-previa-jovenes-encontrar-trabajo-carta-lector-gisela-sanchez-137658664)<br>
 06:27 [Última hora del ataque de EEUU e Israel a Irán: bombardeos en Teherán y Fordo, muerte de Saeed Jalili y respuesta con misiles](https://www.elperiodico.com/es/internacional/20270102/ataque-eeuu-israel-iran-ultima-hora-bombardeos-respuesta-misiles-137982536)<br>
 06:00 [Estar alerta ante los ciberataques](https://www.elperiodico.com/es/opinion/20270102/estar-alerta-ante-ciberataques-editorial-el-periodico-137972825)<br>
 06:00 [Así afectará 2027 a tu cartera](https://www.elperiodico.com/es/economia/20270102/afectara-2027-cartera-137883763)<br>
