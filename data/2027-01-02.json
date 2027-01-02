@@ -1,5 +1,68 @@
 [
   {
+    "title": "Trent Alexander-Arnold sufre una lesión en el sóleo y estará unas tres semanas de baja",
+    "link": "https://www.elperiodico.com/es/deportes/20270102/trent-alexander-arnold-sufre-lesion-137990417",
+    "pubDate": "2027-01-02 15:49:57",
+    "category": "",
+    "description": "",
+    "topic": "спорт",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "De un Sekulic \"demasiado buen tío\" a las palmas y el estruendo de Galbiati: el Barça de Xevi Pujol busca una nueva oportunidad",
+    "link": "https://www.elperiodico.com/es/deportes/20270102/sekulic-buen-tio-palmas-estrundo-137985920",
+    "pubDate": "2027-01-02 15:42:59",
+    "category": "",
+    "description": "<h2>El director deportivo azulgrana asume \"el riesgo\" de la profunda reconstrucción sufrida por el equipo de baloncesto, dice no arrepentirse de su plan y fía su suerte al técnico italiano tras el despido del entrenador esloveno</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Archie Ted, ‘influencer’ de 24 años, regala a sus padres la liquidación de la hipoteca por Navidad: \"Es un sueño que todo hijo tiene\"",
+    "link": "https://www.elperiodico.com/es/gente/20270102/archie-ted-influencer-liquida-hipoteca-padres-dv-137877479",
+    "pubDate": "2027-01-02 15:15:00",
+    "category": "",
+    "description": "<h2 class=\"item\">El creador de contenido, de origen británico pero criado en España, comparte el emotivo momento en el que comunica la noticia a sus progenitores</h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261101/mario-casas-patrimonio-vivienda-la-revuelta-dv-135833162\">Mario Casas (40 años), sobre su patrimonio: \"Tengo piso, varias casas y terreno en Madrid, pero en el banco no tengo mucho\"</a></h2><h2 class=\"item\"><a href=\"https://www.elperiodico.com/es/gente/20261031/jordi-cruz-patrimonio-cocinero-chef-estrellas-michelin-masterchef-dv-135491078\">El desconocido patrimonio del chef catalán Jordi Cruz tras los fogones: las millonarias cifras que facturan sus empresas</a></h2>",
+    "topic": "блогери",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Un motorista muere al chocar contra un autocar en la C-242 en Arbolí",
+    "link": "https://www.elperiodico.com/es/sociedad/20270102/motorista-muere-chocar-autocar-arboli-tarragona-137990002",
+    "pubDate": "2027-01-02 15:05:03",
+    "category": "",
+    "description": "<h2>Es la primera víctima mortal en las carreteras catalanas de 2027</h2>",
+    "topic": "ситуація на дорогах в Барселоні, автомобільні, мотоциклетні аварії",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Un conductor cazado hablando por el móvil en Sant Feliu de Llobregat destapa una banda que vendía coches robados en Francia e Italia",
+    "link": "https://www.elperiodico.com/es/sucesos/20270102/infraccion-conductor-hablar-movil-sant-red-criminal-robo-coches-137800489",
+    "pubDate": "2027-01-02 15:00:33",
+    "category": "",
+    "description": "<h2>Los agentes detuvieron a un sospechoso e investigan a ocho más por importar, manipular, matricular vehículos sustraídos y venderlos por la Unión Europea</h2><h2>La investigación ha permitido encontrar y recuperar ocho vehículos robados</h2><h2><a href=\"https://www.elperiodico.com/es/sucesos/20261230/unidad-persigue-conductores-huyen-lugar-accidente-mossos-137800091\">A la caza del conductor a la fuga: así rastrean los Mossos piezas de vehículos y talleres ilegales para hallar fugitivos de accidentes de tráfico</a></h2><h2><a href=\"https://www.elperiodico.com/es/sociedad/20251121/cajas-negras-vehiculos-investigacion-accidentes-trafico-cataluna-123556044\">La investigación de los accidentes de tráfico mejora en Catalunya gracias a las 'cajas negras' de los vehículos</a></h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "María Corina Machado sueña con elecciones en 2027 y Delcy Rodríguez esconde su voluntad de ser candidata",
+    "link": "https://www.elperiodico.com/es/internacional/20270102/maria-corina-machado-suena-elecciones-venezuela-137989972",
+    "pubDate": "2027-01-02 15:00:31",
+    "category": "",
+    "description": "<h2>Para realizar comicios, EEUU exige la renovación del Supremo y del organismo electoral, algo que discute el Gobierno y un sector opositor</h2>",
+    "topic": "вибори",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Netanyahu incendia las calles en Israel con una estrategia de tierra quemada para provocar el colapso del Gobierno de Eisenkot",
+    "link": "https://www.elperiodico.com/es/internacional/20270102/netanyahu-incendia-calles-israel-estrategia-tierra-quemada-provocar-colapso-gobierno-eisenkot-137989950",
+    "pubDate": "2027-01-02 15:00:31",
+    "category": "",
+    "description": "<h2>Durante las tres últimas semanas, al menos 127 policías han resultado heridos por los manifestantes violentos que provocan disturbios y atacan a periodistas y a la población palestina de Israel</h2>",
+    "topic": "політика",
+    "topic_match_probability": 100
+  },
+  {
     "title": "La Granja d'Escarp (Lleida) reclama cortar los accesos a la multitudinaria 'rave' para evitar que siga llegando gente",
     "link": "https://www.elperiodico.com/es/sucesos/20270102/granja-descarp-lleida-reclama-cortar-accesos-rave-137989652",
     "pubDate": "2027-01-02 14:50:06",
