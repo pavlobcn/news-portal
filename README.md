@@ -1,4 +1,4 @@
-# News for 2027-01-02 13:58
+# News for 2027-01-02 14:59
 
 Previous day: [2027-01-01](./data/2027-01-01.md)
 
@@ -10,6 +10,8 @@ Previous day: [2027-01-01](./data/2027-01-01.md)
 08:02 [Real Madrid - La Laguna Tenerife: horario, TV y dónde ver la Liga Endesa 2026-27](https://as.com/baloncesto/acb/real-madrid-la-laguna-tenerife-horario-tv-y-donde-ver-la-liga-endesa-2026-27-f202701-n/)<br>
 
 ## www.elperiodico.com
+14:50 [La Granja d'Escarp (Lleida) reclama cortar los accesos a la multitudinaria 'rave' para evitar que siga llegando gente](https://www.elperiodico.com/es/sucesos/20270102/granja-descarp-lleida-reclama-cortar-accesos-rave-137989652)<br>
+14:37 [Osos por la calle junto a Oviedo: el paseo de una hembra y tres crías reabre el debate sobre la expansión de ese animal](https://www.elperiodico.com/es/sociedad/20270102/osos-calle-oviedo-paseo-hembra-137989142)<br>
 13:42 [La escalada bélica en Irán amenaza con volver a disparar el precio de la gasolina y agravar la inflación en España](https://www.elperiodico.com/es/economia/20270102/guerra-iran-amenaza-disparar-precio-gasolina-inflacion-espana-137987215)<br>
 12:25 [El espectacular pueblo de cuento a 15 minutos de El Vendrell que conserva vestigios únicos de la Guerra Civil](https://www.elperiodico.com/es/catalunya/20270102/cubelles-barcelona-vendrell-guerra-civil-dv-loc-136794710)<br>
 12:21 [Natalia Fernández, de 45 años: "Soy de Marbella, he vivido en París y un día me levanté y decidí tener calidad de vida y mudarme a este pueblo de Málaga"](https://www.elperiodico.com/es/sociedad/20270102/natalia-fernandesz-cuarenta-anos-marbella-paris-calidad-vida-mudarme-juzcar-pueblo-malaga-dv-137986391)<br>

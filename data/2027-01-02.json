@@ -1,5 +1,86 @@
 [
   {
+    "title": "La Granja d'Escarp (Lleida) reclama cortar los accesos a la multitudinaria 'rave' para evitar que siga llegando gente",
+    "link": "https://www.elperiodico.com/es/sucesos/20270102/granja-descarp-lleida-reclama-cortar-accesos-rave-137989652",
+    "pubDate": "2027-01-02 14:50:06",
+    "category": "",
+    "description": "<h2>La fiesta ilegal reúne a unas 5.000 personas desde la noche de Nochevieja</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Detenido en Mallorca por pedir fotos sexuales a una niña de 13 años por internet",
+    "link": "https://www.elperiodico.com/es/sucesos/20270102/detenido-mallorca-pedir-fotos-sexuales-137989702",
+    "pubDate": "2027-01-02 14:47:48",
+    "category": "",
+    "description": "<h2>La menor informó de lo ocurrido a su hermana y sus padres, que denunciaron los hechos ante la Policía Nacional</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 65
+  },
+  {
+    "title": "Muere a los 50 años el actor y monologuista Raúl Cimas, uno de los renovadores de la comedia española",
+    "link": "https://www.elperiodico.com/es/ocio-y-cultura/20270102/muere-50-anos-actor-monologuista-raul-cimas-comedia-espanola-137989586",
+    "pubDate": "2027-01-02 14:47:18",
+    "category": "",
+    "description": "<h2 class=\"item\">Protagonizó divertidas series y programas como ‘La hora chanante’, ‘Muchachada Nui, ‘Museo Coconout’ y la más reciente ‘Poquita fe’, además de participar en ‘Ilustres ignorantes’</h2>",
+    "topic": "телебачення",
+    "topic_match_probability": 75
+  },
+  {
+    "title": "Tres detenidos en Alicante por presuntamente drogar a un conocido y vaciarle la cuenta",
+    "link": "https://www.elperiodico.com/es/sucesos/20270102/tres-detenidos-alicante-presuntamente-drogar-137989647",
+    "pubDate": "2027-01-02 14:45:27",
+    "category": "",
+    "description": "<h2>La investigación de la Policía Nacional apunta a que los sospechosos suministraron una bebida a la víctima y se aprovecharon de su pérdida de facultades para hacerse con su móvil y acceder a sus aplicaciones bancarias</h2>",
+    "topic": "пограбування, афера",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "GALERÍA | Carlos Martínez exige responsabilidades a Mañueco por la gestión del Centro del Lobo de Sanabria: \"Han creado un problema ellos solos\"",
+    "link": "https://www.elperiodico.com/es/fotos/en-imagenes/galeria-carlos-martinez-exige-responsabilidades-137989496",
+    "pubDate": "2027-01-02 14:37:38",
+    "category": "",
+    "description": "",
+    "topic": "політика",
+    "topic_match_probability": 95
+  },
+  {
+    "title": "Concentración en el Centro del Lobo con críticas a la \"gestión catastrófica\" del gobierno de Mañueco",
+    "link": "https://www.elperiodico.com/es/sociedad/20270102/concentracion-centro-lobo-criticas-gestion-137989519",
+    "pubDate": "2027-01-02 14:37:34",
+    "category": "",
+    "description": "<h2 class=\"item\">El PSOE duda de la legalidad con la que la Junta ha hecho las cosas ante un \"problema que han creado ellos solos\"</h2><h2 class=\"item\">\"Habrá que estudiar la letra pequeña de un anuncio que se hizo “con nocturnidad” en plenas fechas navideñas\" </h2>",
+    "topic": "політика",
+    "topic_match_probability": 90
+  },
+  {
+    "title": "Osos por la calle junto a Oviedo: el paseo de una hembra y tres crías reabre el debate sobre la expansión de ese animal",
+    "link": "https://www.elperiodico.com/es/sociedad/20270102/osos-calle-oviedo-paseo-hembra-137989142",
+    "pubDate": "2027-01-02 14:37:34",
+    "category": "",
+    "description": "<h2>La Unión Rural Asturiana exige \"medidas\" ante la \"creciente presencia de osos en los núcleos habitados\"</h2>",
+    "topic": "",
+    "topic_match_probability": 0
+  },
+  {
+    "title": "Las siete claves del Kia EV2, finalista del Car of the Year 2027",
+    "link": "https://www.elperiodico.com/es/motor/20270102/siete-claves-kia-ev2-finalista-coty-car-of-the-year-2027-137938261",
+    "pubDate": "2027-01-02 14:09:22",
+    "category": "",
+    "description": "<h2>El SUV eléctrico más pequeño de la firma coreana ofrece hasta 444 kilómetros de autonomía, versiones de cuatro y cinco plazas y un precio de partida inferior a los 30.000 euros</h2>",
+    "topic": "автомобілі",
+    "topic_match_probability": 100
+  },
+  {
+    "title": "Quedan libres los cinco detenidos por la violación en grupo a una menor en Mallorca",
+    "link": "https://www.elperiodico.com/es/sucesos/20270102/quedan-libres-cinco-detenidos-violacion-137988620",
+    "pubDate": "2027-01-02 14:04:46",
+    "category": "",
+    "description": "<h2 class=\"item\">Los acusados, cuatro menores de 15 y 17 años y un joven de 23, fueron puestos en libertad mientras avanza la investigación</h2><h2 class=\"item\">El Ayuntamiento ha expresado su \"más absoluta condena\" a la agresión sexual y su solidaridad con la víctima</h2>",
+    "topic": "дрібні злочини: пограбування, згвалтування, бійки, аварії, афери",
+    "topic_match_probability": 100
+  },
+  {
     "title": "Armengol y Feijóo reaccionan mediante X a los ataques a Irán y piden frenar la escalada de violencia en Oriente Medio",
     "link": "https://www.elperiodico.com/es/videos/politica/armengol-feijoo-reaccionan-mediante-x/137988094.shtml",
     "pubDate": "2027-01-02 13:43:35",
